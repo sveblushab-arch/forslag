@@ -117,8 +117,9 @@ def bygg_sida(d, s):
     # Besöksräknare (Elliots ja 26 nov): ett anonymt "forslag_visning" till PostHog när sidan öppnas på
     # forslag.sveblush.shop. Inga cookies, ingen lagring i webbläsaren, ingen person (IP anonymiseras i projektet).
     # Ringlistan ringer de som tittat först. Aldrig spårning i själva mejlen.
+    # v.48: egna kontroller med ?test=… eller ?intern=1 i adressen räknas inte (Wahras 26 nov var ?test=claude).
     if s.get("posthog"):
-        rakna = ("<script>try{if(location.hostname==='forslag.sveblush.shop'&&navigator.sendBeacon){navigator.sendBeacon("
+        rakna = ("<script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){navigator.sendBeacon("
                  "'https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'" + s["posthog"] + "',event:'forslag_visning',"
                  "distinct_id:'anon-'+Math.random().toString(36).slice(2),properties:{slug:'" + d["slug"] + "',"
                  "las_saljpanel:location.hash==='#forslag',mobil:innerWidth<700,$current_url:location.href,"
@@ -193,7 +194,7 @@ Två sätt att gå vidare, välj det som passar bäst:
 1. Svara "ja, testa" – så lägger jag in era egna bilder, utan kostnad, innan ni bestämmer er.
 2. Svara med en tid – så ringer jag er eller {m["kontaktVal"]} i tio minuter.
 
-Ni behöver inte göra något själva – texter, bilder, domän och Google-uppgifter sköter jag.
+Ni behöver inte göra något själva – texter, bilder, domän och Google-uppgifter sköter jag. Passar det inte räcker det att svara "nej tack".
 
 Varma hälsningar
 {s["namn"]} · {s["tel"]}

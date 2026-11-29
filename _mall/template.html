@@ -250,10 +250,13 @@ footer{padding:28px max(5vw,18px) 120px;font-size:13.5px;color:var(--muted);text
   .t-art{min-height:200px}
   .nav .bar{padding-left:18px}
 }
+/* v.48 surfplatta 701–980 px: bild + klocka + betyg sida vid sida i stället för en meterhög bildruta */
+@media(min-width:701px) and (max-width:980px){.bento{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.t-art{grid-column:1;grid-row:1/3;min-height:0;padding:18px}.t-art .ring{width:min(86%,230px)}.art{width:min(76%,200px)}}
 @media(max-width:420px){.hero .cta .btn,.contact .cta .btn{flex:1 1 100%}.chip b{font-size:26px}.bento{gap:10px}.tile{padding:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.hero h1 .w{opacity:1;transform:none;filter:none}.reveal{opacity:1;transform:none;filter:none}.hours li .tr i{width:var(--w)}}
 /* Signatur 2 (26 nov, Elliots ja): egen design per bransch + snabbmodul */
-html[data-bransch=verkstad] .hero h1{text-transform:uppercase;font-size:clamp(46px,7.2vw,112px);line-height:.9;letter-spacing:-.035em}
+html[data-bransch=verkstad] .hero h1{text-transform:uppercase;font-size:clamp(46px,7.2vw,112px);line-height:1.04;letter-spacing:-.035em}
+/* v.48: versala Å/Ä/Ö krockade med raden ovanför vid line-height .9 */
 html[data-bransch=verkstad] h2{letter-spacing:-.03em}
 html[data-bransch=salong] .hero h1{font-weight:500;letter-spacing:-.025em}html[data-bransch=salong] .hero h1 .w:last-child{font-style:italic}
 html[data-bransch=hantverk] .hero h1{letter-spacing:-.04em}
