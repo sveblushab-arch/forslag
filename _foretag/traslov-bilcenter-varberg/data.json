@@ -1,0 +1,214 @@
+{
+  "slug": "traslov-bilcenter-varberg",
+  "namn": "Träslöv Bilcenter",
+  "bolag": "Träslöv Bilcenter AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Träslöv",
+    "Bilcenter"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Träslövsvägen 132",
+  "postnr": "432 37",
+  "stad": "Varberg",
+  "lat": null,
+  "lng": null,
+  "telefon": "0340-23 29 99",
+  "telefonIntl": "+46340232999",
+  "bokning": "https://boka.mekopartner.se/?workshop=3313-098",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,4",
+      "antal": "40 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7.5,
+      17.5
+    ],
+    [
+      "Tisdag",
+      7.5,
+      17.5
+    ],
+    [
+      "Onsdag",
+      7.5,
+      17.5
+    ],
+    [
+      "Torsdag",
+      7.5,
+      17.5
+    ],
+    [
+      "Fredag",
+      7.5,
+      17.5
+    ],
+    [
+      "Lördag",
+      10,
+      17
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Regelbunden bilservice",
+        "Alla bilmärken och modeller",
+        "Ring för pris"
+      ],
+      [
+        "Däckservice",
+        "Däckbyten och balansering",
+        "Ring för pris"
+      ],
+      [
+        "Avancerade reparationer",
+        "Från motor till elektronik",
+        "Ring för pris"
+      ],
+      [
+        "Drop-in",
+        "Kom förbi utan bokning",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,4",
+      "titel": "av 5 på Google",
+      "text": "40 omdömen. En kund fick en diagnos direkt när motorlampan lyste en måndagsmorgon."
+    },
+    {
+      "big": "07.30",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07.30–17.30, lördag 10–17. Söndag stängt."
+    },
+    {
+      "big": "6",
+      "titel": "dagar i veckan",
+      "text": "Öppet även lördagar – boka online eller kom på drop-in."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Boka online via knappen Boka tid eller ring 0340-23 29 99."
+    ],
+    [
+      "Kan jag komma utan bokning?",
+      "Ja, verkstaden tar drop-in – eller boka tid i förväg."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07.30–17.30 och lördag 10–17. Söndag stängt."
+    ],
+    [
+      "Var ligger ni?",
+      "På Träslövsvägen 132 i Varberg – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "Träslöv Bilcenter – Bilverkstad i Varberg",
+    "description": "Service, däck och reparationer på Träslövsvägen 132 i Varberg. 4,4 på Google. Boka online eller ring 0340-23 29 99."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Boka tid",
+    "varforKicker": "Därför väljer Varberg oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Boka tid online, ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Varberg, öppet lördagar",
+    "ingress": "Service, däck och reparationer på Träslövsvägen 132. 4,4 på Google med 40 omdömen. Boka online, ring eller kom på drop-in.",
+    "varforRubrik": "Snabbt, kunnigt och nära",
+    "pitchRubrik": "Träslöv Bilcenter, nu med rätt öppettider på nätet",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder i Varberg. Det som saknas är en egen plats på nätet med rätt öppettider. Den här sidan är redan byggd och kan vara live på traslovbilcenter.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "traslovbilcenter.se",
+    "idag": [
+      "Google-profilen leder bara till MekoPartners kedjesida",
+      "Olika öppettider på Google och MekoPartner",
+      "Ingen egen hemsida med era tjänster",
+      "Att ni har lördagsöppet syns dåligt"
+    ],
+    "medSida": [
+      "Egen adress, traslovbilcenter.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Visar om ni har öppet just nu – boka ett tryck bort",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "traslov@mekopartner.se",
+    "amne": "Träslöv Bilcenter, jag har byggt en hemsida åt er",
+    "hej": "Zlatko",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Träslöv Bilcenter i Varberg: 4,4 på Google med 40 omdömen, och en kund skriver att ni körde en diagnos direkt när motorlampan lyste en måndagsmorgon.",
+    "problem": "Men ni har ingen egen hemsida, och tiderna spretar – på Google öppnar ni 07.30 på vardagar, medan MekoPartners sida säger 09.00.",
+    "adressKalla": "MekoPartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler bokningar",
+        "Den som läser era omdömen kan ringa eller boka direkt med ett tryck."
+      ],
+      [
+        "Ni syns som er själva",
+        "Inte bara som en rad i MekoPartners lista bland andra verkstäder."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt öppettider, nummer och adress – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, traslovbilcenter.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): Träslöv Bilcenter AB (MekoPartner Bilverkstad Varberg), Träslövsvägen 132, 432 37 Varberg, 0340-23 29 99, 4,4/40, webbplats: MekoPartners kedjesida; tider mån–fre 07:30–17:30, lör 10–17",
+    "Google-omdömen (Firecrawl Maps reviews, nyast först, 20 st lästa 30 nov 2026): Simon (för 3 mån sedan) – diagnos direkt när motorlampan lyste en måndagsmorgon; Joachim – drop-in för feldiagnos; även flera 1-stjärniga omdömen",
+    "https://www.mekopartner.se/hitta-verkstad/varberg/traslov-bilcenter-ab/ – e-post traslov@mekopartner.se, tel 0340-23 29 99, Träslövsvägen 132, tider mån–fre 09:00–18:00, lör 10–17 (skiljer från Google), tjänster: regelbunden bilservice, däckservice (däckbyten, balansering), avancerade reparationer (motor–elektronik), drop-in, onlinebokning",
+    "https://www.mekopartner.se/hitta-verkstad/varberg/ – listar Träslöv Bilcenter AB med traslov@mekopartner.se",
+    "https://www.allabolag.se/foretag/tr%C3%A4sl%C3%B6v-bilcenter-ab/varberg/bilar/2KI1U9BI5YCZW – aktiebolag, reg. 2021, aktivt, oms. 1,98 Mkr (2026), resultat efter finansnetto +1 tkr, 2 anställda, ledamot Zlatko, ingen webbplats",
+    "Shopify domänkoll 2026-11-30: traslovbilcenter.se ledig; traslovbil.se registrerad men saknar DNS (går inte att öppna, ingen sida)",
+    "Webbsökning 'Träslöv Bilcenter Varberg' 30 nov: ingen egen sida i träffarna"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 5,
+    "signaler": "olika tider Google (07.30–17.30) vs MekoPartner (09–18) (+2), oms. 1,98 Mkr med vinst (+1), onlinebokning/drop-in (+1), verkstad (+1); 40 omdömen 4,4",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "traslovbilcenter.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: traslovbilcenter.se ledig (traslovbil.se registrerad men utan DNS – ingen sida); allabolag och Google: ingen egen webbplats (Google länkar till MekoPartner); sökning 'Träslöv Bilcenter Varberg': ingen egen sida"
+  }
+}

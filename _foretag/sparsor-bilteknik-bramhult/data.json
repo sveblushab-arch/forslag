@@ -1,0 +1,219 @@
+{
+  "slug": "sparsor-bilteknik-bramhult",
+  "namn": "Sparsör Bilteknik",
+  "bolag": "Sparsör Bilteknik AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Sparsör",
+    "Bilteknik"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Vävlagargatan 2E",
+  "postnr": "507 30",
+  "stad": "Brämhult",
+  "lat": 57.7253266,
+  "lng": 13.0106442,
+  "telefon": "070-641 41 30",
+  "telefonIntl": "+46706414130",
+  "bokning": "https://boka.meca.se/?workshop=4ab8c1ba-918f-e611-80e9-5065f38b56b1",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,9",
+      "antal": "52 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Service och reparation",
+        "Vanliga bilmärken och modeller",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning av elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Lätta lastbilar",
+        "Service även på transportbilar",
+        "Ring för pris"
+      ],
+      [
+        "Fleetverkstad",
+        "För företag med flera bilar",
+        "Offert"
+      ],
+      [
+        "Låne- eller hyrbil",
+        "Fråga när ni bokar",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Google",
+      "text": "52 omdömen. En kund skriver att ni löser allt, stort som smått."
+    },
+    {
+      "big": "2012",
+      "titel": "sedan start",
+      "text": "Verkstaden på Vävlagargatan har servat bilar i Brämhult sedan 2012."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07–17, lunch 12–13. Helger stängt."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 070-641 41 30 eller boka online via MECA."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–17 med lunch 12–13. Lördag och söndag stängt."
+    ],
+    [
+      "Kan jag låna en bil under tiden?",
+      "Vi har låne- eller hyrbil – fråga när ni bokar."
+    ],
+    [
+      "Var ligger ni?",
+      "På Vävlagargatan 2E i Brämhult – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "Sparsör Bilteknik – Bilverkstad i Brämhult",
+    "description": "Service, reparationer och felsökning på Vävlagargatan 2E i Brämhult. 4,9 på Google. Ring 070-641 41 30."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring oss",
+    "varforKicker": "Därför väljer Brämhult Sparsör",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss, boka online eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Brämhult",
+    "ingress": "Service, reparationer och felsökning på Vävlagargatan 2E. 4,9 på Google med 52 omdömen. Ring eller boka online.",
+    "varforRubrik": "Kunnigt, hjälpsamt och nära",
+    "pitchRubrik": "Sparsör Bilteknik, kunderna hittar er på kartan – nu kan de hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,9. Det som saknas är en egen plats på nätet med rätt öppettider. Den här sidan är redan byggd och kan vara live på sparsor.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "sparsor.se",
+    "idag": [
+      "Ingen egen hemsida – bara en rad i MECA:s lista",
+      "Google visar lunch 12–13, MECA:s lista inte",
+      "Det finns ingen sida som visar vad ni gör",
+      "Era 52 omdömen syns bara på kartan"
+    ],
+    "medSida": [
+      "Egen adress, sparsor.se, som ni äger",
+      "Rätt öppettider och nummer på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "bramhult@mecabilservice.se",
+    "amne": "Sparsör Bilteknik, jag har byggt en hemsida åt er",
+    "hej": "Sparsör Bilteknik",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Sparsör Bilteknik i Brämhult: 4,9 på Google med 52 omdömen, och den senaste kunden skriver att ni löser allt, stort som smått.",
+    "problem": "Men ni har ingen egen hemsida, och öppettiderna går isär – på Google stänger ni 12–13 för lunch, i MECA:s lista har ni öppet 07–17 utan uppehåll.",
+    "adressKalla": "MECA:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen kan ringa direkt med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Service, reparationer och felsökning – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt adress, nummer och öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, sparsor.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.meca.se/hitta-verkstad/bramhult/sparsor-bilteknik-ab – Sparsör Bilteknik AB, Vävlagargatan 2E, 507 30 Brämhult, 0706-414130, bramhult@mecabilservice.se, onlinebokning, tider mån–fre 07–17 (ingen lunch), tjänster Elektronik (felsökning), Fleetverkstad, Godkänd Bilverkstad, Låne- eller hyrbil, Lätta Lastbilar",
+    "Google (Firecrawl Maps, 30 nov 2026): MECA Bilservice Brämhult / Sparsör Bilteknik AB, Vävlagargatan 2E, 507 30 Brämhult, 070-641 41 30, 4,9/52, webbplats: MECA-sidan; tider mån–fre 07–12, 13–17 (sidan använder 07–17, lunch i FAQ)",
+    "Google-omdömen (Firecrawl Maps, 10 senaste, alla 5/5): Albena J-M 19 nov 2026 'Löser allt - stort som smått'",
+    "https://www.reco.se/sparsor-bilteknik (sökträff) – 'Vi servar och reparerar alla de mest vanligt förekommande bilarna'",
+    "https://www.allabolag.se/foretag/spars%C3%B6r-bilteknik-ab/br%C3%A4mhult/bilar/2K3KEYYI5YCZW – aktiebolag, reg. 2012, aktivt, oms. 13,2 Mkr 2025, resultat efter finansnetto 1,1 Mkr, 4 anställda, ledamot Thanh Hai Duong",
+    "Sökning '\"Sparsör Bilteknik\" Brämhult' 30 nov: MECA, allabolag, reco, cylex, Facebook (MECA Bilservice), biltid – ingen egen webbplats",
+    "Domänkoll 30 nov: Shopify sparsor.se ledig, sparsorbilteknikbramhult.se ledig; sparsorbilteknik.se 'upptagen' hos Shopify men DNS saknas och whois: not found (ej registrerad)"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 7,
+    "signaler": "lunch 12–13 på Google, 07–17 utan uppehåll hos MECA (+2), 52 omdömen (+2), oms. 13,2 Mkr med vinst (+1), onlinebokning via MECA (+1), verkstad (+1)",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "sparsor.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: sparsor.se ledig, sparsorbilteknikbramhult.se ledig; sparsorbilteknik.se 'upptagen' hos Shopify men DNS saknas och whois: not found (ej registrerad); sökning: ingen egen sida"
+  }
+}

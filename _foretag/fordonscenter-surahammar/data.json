@@ -1,0 +1,224 @@
+{
+  "slug": "fordonscenter-surahammar",
+  "namn": "Fordonscenter",
+  "bolag": "Fordonscenter i Surahammar AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Fordonscenter",
+    ""
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Enbärsvägen 18",
+  "postnr": "735 37",
+  "stad": "Surahammar",
+  "lat": 59.70397,
+  "lng": 16.24542,
+  "telefon": "0220-318 20",
+  "telefonIntl": "+4622031820",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,5",
+      "antal": "42 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Service och reparationer",
+        "Personbilar och lätta lastbilar",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Batteri",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Test av elbilsbatteri",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Besiktning",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Låne- eller hyrbil",
+        "Medan er bil står på verkstaden",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,5",
+      "titel": "av 5 på Google",
+      "text": "42 omdömen. En kund skriver: fantastisk service och trevligt bemötande."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07–16. Lördag och söndag stängt."
+    },
+    {
+      "big": "2003",
+      "titel": "på Enbärsvägen",
+      "text": "Verkstaden i Surahammar har servat bilar i över tjugo år."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 0220-318 20 under öppettiderna så hittar vi en tid."
+    ],
+    [
+      "Kan jag låna en bil under tiden?",
+      "Ja, vi har låne- eller hyrbil. Fråga när ni bokar."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–16. Lördag och söndag stängt."
+    ],
+    [
+      "Var ligger ni?",
+      "På Enbärsvägen 18 i Surahammar – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "Fordonscenter – Bilverkstad i Surahammar",
+    "description": "Service, reparationer och felsökning på Enbärsvägen 18 i Surahammar. 4,5 på Google. Ring 0220-318 20."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Surahammar oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Surahammar",
+    "ingress": "Service, reparationer och felsökning på Enbärsvägen 18. 4,5 på Google med 42 omdömen. Ring och boka – lånebil finns.",
+    "varforRubrik": "Trevligt, pålitligt och nära",
+    "pitchRubrik": "Fordonscenter, kunderna hittar er på kartan – nu kan de hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,5. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på fordonscentersurahammar.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "fordonscentersurahammar.se",
+    "idag": [
+      "Ingen egen hemsida med era tjänster",
+      "Den som googlar hamnar i en kedjelista",
+      "Grannar i Surahammar syns med egna sidor",
+      "Kunderna ser inte att ni har lånebil"
+    ],
+    "medSida": [
+      "Egen adress, fordonscentersurahammar.se, som ni äger",
+      "Rätt adress och öppettider på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "fordoncenter@allcom.se",
+    "amne": "Fordonscenter, jag har byggt en hemsida åt er",
+    "hej": "Fordonscenter",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Fordonscenter i Surahammar: 4,5 på Google med 42 omdömen, och ni svarar på nästan vartenda omdöme – senast för två veckor sedan.",
+    "problem": "Men ni har ingen egen hemsida. Den som söker hittar er bara på Google och i MECA:s verkstadslista, medan grannarna på Enbärsvägen syns med egna sidor.",
+    "adressKalla": "MECA:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen kan ringa direkt med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Service, felsökning, batteri och lånebil – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt adress, nummer och öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, fordonscentersurahammar.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): Fordonscenter AB - Meca, Enbärsvägen 18, 735 37 Surahammar, 0220-318 20, 4,5/42, webbplats: ingen; tider mån–fre 07–16",
+    "Google-omdömen (Firecrawl Maps reviews, nyast först, 30 nov 2026): ägaren har svarat på 9 av de 10 senaste omdömena, senast för 2 veckor sedan; Johanna Baggström – 'Fantastisk service och trevligt bemötande'",
+    "https://www.meca.se/hitta-verkstad/surahammar/fordonscenter-ab – Fordonscenter AB, Enbärsvägen 18, 735 37, 0220-318 20, fordoncenter@allcom.se, tider mån–fre 07–16 (samma som Google), tjänster: batteri, besiktning, elektronik (felsökning), godkänd bilverkstad, låne- eller hyrbil, lätta lastbilar, test av elbilsbatteri; onlinebokning via MECA",
+    "https://www.allabolag.se/foretag/fordonscenter-i-surahammar-ab/surahammar/bilreparationer/2K24R11I5YD2A – Fordonscenter i Surahammar AB, aktiebolag, reg. 2003, aktivt, oms. 5,5 Mkr 2025, resultat efter finansnetto −177 tkr 2025 (2024 vinstmarginal +1,6 %, alltså ett förlustår), 3 anställda, verksamhet reparation, service och försäljning av bilar, uthyrning av bilar och släp, ingen webbplats",
+    "Firecrawl Maps sök 'bilverkstad Surahammar' 30 nov: konkurrenter med egen webbplats – Surahammars Däckservice AB (Enbärsvägen 3), Motorteknik i Surahammar AB, OKQ8 Bilverkstad; Fordonscenter saknar webbplats",
+    "https://fordonscenter.se – GoDaddy-sida 'is for sale' (parkerad, inte företagets)",
+    "Shopify domänkoll 2026-11-30: fordonscentersurahammar.se ledig"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 3,
+    "signaler": "digitalt aktiv – svarar på Google-omdömen, senast 2 veckor sedan, + MECA-onlinebokning (+1), konkurrenter i orten med egen sida (Surahammars Däckservice, Motorteknik i Surahammar) (+1), verkstad (+1); 42 omdömen 4,5; oms. 5,5 Mkr, förlust −177 tkr 2025 (ett år)",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "fordonscentersurahammar.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: fordonscentersurahammar.se ledig; fordonscenter.se upptagen men parkerad hos GoDaddy (till salu); Google-profil, MECA och allabolag: ingen webbplats"
+  }
+}

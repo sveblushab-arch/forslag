@@ -439,10 +439,10 @@ const countUp=el=>{const f=el.dataset.n,m=f.match(/^(\d[\d\s]*)([,.]\d+)?(.*)$/)
   const tick=t=>{const k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,3);el.textContent=k<1?fm(end*e):f;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
 /* öppettider som tidslinje */
 const H=D.oppettider;const now=new Date(),d=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
-const fmt=x=>x[1]==null?'Stängt':`${x[1]}–${x[2]}`.replace(/\.5/g,':30');
+const tt=v=>{const h=Math.floor(v),m=Math.round((v-h)*60);return m?h+':'+String(m).padStart(2,'0'):String(h)};const fmt=x=>x[1]==null?'Stängt':`${tt(x[1])}–${tt(x[2])}`;
 const opn=H.filter(x=>x[1]!=null);const lo=Math.min(7,...opn.map(x=>Math.floor(x[1]))),hi=Math.max(20,...opn.map(x=>Math.ceil(x[2]))),span=hi-lo,pc=v=>((v-lo)/span*100).toFixed(2)+'%';
 $('hours').innerHTML=H.map((x,i)=>`<li class="${i===d?'today':''}"><span>${esc(x[0])}${i===d?' <span class="sr">(idag)</span>':''}</span><span class="tr" aria-hidden="true">${x[1]!=null?`<i style="--a:${pc(x[1])};--w:${((x[2]-x[1])/span*100).toFixed(2)}%"></i>`:''}${i===d&&hr>=lo&&hr<=hi?`<span class="now" style="--n:${pc(hr)}"></span>`:''}</span><span class="tm">${fmt(x)}</span></li>`).join('');
-const st=$('status'),t=H[d],hh=v=>String(v).replace('.5',':30').replace(/^(\d+)$/,'$1:00');let stTxt;
+const st=$('status'),t=H[d],hh=v=>{const q=tt(v);return q.includes(':')?q:q+':00'};let stTxt;
 if(t[1]!=null&&hr>=t[1]&&hr<t[2]){st.classList.add('open');stTxt=`Öppet nu · stänger ${hh(t[2])}`}
 else{let k=1;while(k<7&&H[(d+k)%7][1]==null)k++;const nx=H[(d+k)%7];const today=t[1]!=null&&hr<t[1];stTxt=today?`Stängt · öppnar idag ${hh(t[1])}`:`Stängt · öppnar ${k===1?'imorgon':nx[0].toLowerCase()} ${hh(nx[1])}`}
 st.lastElementChild.textContent=stTxt;

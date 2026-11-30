@@ -1,0 +1,223 @@
+{
+  "slug": "motorakuten-saffle",
+  "namn": "Motorakuten i Säffle",
+  "bolag": "Motorakuten i Säffle AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Motorakuten",
+    "i Säffle"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Karlstadsvägen 24",
+  "postnr": "661 41",
+  "stad": "Säffle",
+  "lat": 59.13735,
+  "lng": 12.941791,
+  "telefon": "0533-170 36",
+  "telefonIntl": "+4653317036",
+  "bokning": "https://boka.meca.se/?workshop=2fee0818-9010-e811-814a-e0071b647f91",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,5",
+      "antal": "60 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7.5,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Fredag",
+      7.5,
+      12
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Service",
+        "Service på er bil",
+        "Ring för pris"
+      ],
+      [
+        "Däckbyte (hjulskifte)",
+        "Byte mellan sommar och vinter",
+        "Ring för pris"
+      ],
+      [
+        "Elektronik och felsökning",
+        "Vi hittar felet",
+        "Ring för pris"
+      ],
+      [
+        "El- och hybridbilar",
+        "Certifierad verkstad",
+        "Ring för pris"
+      ],
+      [
+        "Husbil och lätta lastbilar",
+        "Husbil exklusive bodelen",
+        "Offert"
+      ],
+      [
+        "Låne- eller hyrbil",
+        "Medan bilen står hos oss",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,5",
+      "titel": "av 5 på Google",
+      "text": "60 omdömen. En kund som flyttat kör gärna 20 mil för att serva bilen här."
+    },
+    {
+      "big": "07.30",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–torsdag 07.30–16.30, lunch 12–12.45. Fredag 07.30–12."
+    },
+    {
+      "big": "1",
+      "titel": "MECA-verkstad i Säffle",
+      "text": "Godkänd bilverkstad, certifierad för el- och hybridbilar."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Boka online via knappen Boka tid eller ring 0533-170 36."
+    ],
+    [
+      "Har ni lånebil?",
+      "Ja, verkstaden erbjuder låne- eller hyrbil."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 07.30–16.30 med lunch 12–12.45, fredag 07.30–12."
+    ],
+    [
+      "Var ligger ni?",
+      "På Karlstadsvägen 24 i Säffle – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "Motorakuten i Säffle – Bilverkstad i Säffle",
+    "description": "Service, däck och felsökning på Karlstadsvägen 24 i Säffle. 4,5 på Google. Boka online eller ring 0533-170 36."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Boka tid",
+    "varforKicker": "Därför väljer Säffle oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Boka tid online, ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad mitt i Säffle",
+    "ingress": "Service, däck och felsökning på Karlstadsvägen 24. 4,5 på Google med 60 omdömen. Boka online, ring eller kom förbi.",
+    "varforRubrik": "Kunnigt, hjälpsamt och nära",
+    "pitchRubrik": "Motorakuten, nu med rätt öppettider på nätet",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder som kommer tillbaka. Det som saknas är en egen plats på nätet med rätt öppettider. Den här sidan är redan byggd och kan vara live på motorakutensaffle.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "motorakutensaffle.se",
+    "idag": [
+      "Google-profilen leder bara till MECA:s startsida",
+      "Olika fredagstider på Google och MECA",
+      "Två olika postnummer ute på nätet",
+      "Ingen egen hemsida med era tjänster"
+    ],
+    "medSida": [
+      "Egen adress, motorakutensaffle.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Visar om ni har öppet just nu – boka ett tryck bort",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "motorakuten.saffle@yahoo.se",
+    "amne": "Motorakuten i Säffle, jag har byggt en hemsida åt er",
+    "hej": "Andreas",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Motorakuten i Säffle: 4,5 på Google med 60 omdömen, och en kund som flyttat skriver att hon gärna kör 20 mil för att serva bilen hos er.",
+    "problem": "Men ni har ingen egen hemsida, och tiderna spretar – på Google stänger ni 12 på fredagar, medan MECA:s verkstadslista säger 16.30.",
+    "adressKalla": "MECA:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler bokningar",
+        "Den som läser era omdömen kan ringa eller boka direkt med ett tryck."
+      ],
+      [
+        "Ni syns som er själva",
+        "Inte bara som en rad i MECA:s lista bland andra verkstäder."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt öppettider, nummer och adress – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, motorakutensaffle.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): Motorakuten i Säffle AB, Karlstadsvägen 24, 661 40 Säffle, 0533-170 36, 4,5/60, webbplats: meca.se (bara startsidan); tider mån–tors 07:30–12, 12:45–16:30, fre 07:30–12",
+    "Google-omdömen (Firecrawl Maps reviews, nyast först, 20 st lästa 30 nov 2026): Susanne (för 11 mån sedan) – har flyttat men kör gärna 20 mil för att serva bilen där; Katia – felsökning i stort sett omgående",
+    "https://www.meca.se/hitta-verkstad/saffle/motorakuten-i-saffle-ab – e-post motorakuten.saffle@yahoo.se, tel 0533-17036, Karlstadsvägen 24, 661 41 Säffle (Google: 661 40), tider mån–fre 07:30–16:30 (skiljer från Google: fredag 12, lunch), tjänster: däckbyte, el-hybridbilscertifierad, elektronik (felsökning), godkänd bilverkstad, husbil exkl bodelen, låne- eller hyrbil, lätta lastbilar, service; onlinebokning",
+    "https://www.allabolag.se/foretag/motorakuten-i-s%C3%A4ffle-ab/s%C3%A4ffle/bilar/2K2PW24I5YCZW – aktiebolag, reg. 2007, aktivt, oms. 5,8 Mkr 2025, resultat efter finansnetto 579 tkr, 3 anställda, ledamot Andreas, adress 661 41, ingen webbplats",
+    "Shopify domänkoll 2026-11-30: motorakutensaffle.se ledig; motorakuten.se upptagen – öppnad: Websupports parkeringssida ('Det finns inget på den här domänen än')",
+    "Webbsökning 'Motorakuten Säffle bilverkstad' 30 nov: ingen egen sida i träffarna"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 7,
+    "signaler": "olika fredagstider Google (07.30–12) vs MECA (07.30–16.30) och postnr 661 40 vs 661 41 (+2), 60 omdömen (+2), oms. 5,8 Mkr med vinst (+1), onlinebokning (+1), verkstad (+1); 4,5",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "motorakutensaffle.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: motorakutensaffle.se ledig; motorakuten.se upptagen men öppnad = Websupports parkeringssida; Google länkar bara till MECA:s startsida, allabolag: ingen webbplats; sökning: ingen egen sida"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "slug": "carlings-bilverkstad-tvarred",
+  "namn": "Carlings Bilverkstad",
+  "bolag": "Carlings Bilverkstad AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Carlings",
+    "Bilverkstad"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Ulricehamnsvägen 1",
+  "postnr": "523 94",
+  "stad": "Tvärred",
+  "lat": 57.69999,
+  "lng": 13.29581,
+  "telefon": "0321-503 93",
+  "telefonIntl": "+4632150393",
+  "bokning": "https://boka.mekopartner.se/?workshop=3802-001",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "22 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7,
+      16.5
+    ],
+    [
+      "Fredag",
+      7,
+      13
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Regelbunden bilservice",
+        "Alla bilmärken och modeller",
+        "Ring för pris"
+      ],
+      [
+        "Däckbyte (hjulskifte)",
+        "Däckbyten och balansering",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "Rätt inställda hjul",
+        "Ring för pris"
+      ],
+      [
+        "Avancerade reparationer",
+        "Från motor till elektronik",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "22 omdömen. En kund skriver: trevlig och kunnig personal som gör ett kanonjobb."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–torsdag 07.00–16.30, fredag 07.00–13.00. Helger stängt."
+    },
+    {
+      "big": "1",
+      "titel": "verkstad i Tvärred",
+      "text": "Service, däck och reparationer på Ulricehamnsvägen 1."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Boka online via knappen Boka tid eller ring 0321-503 93."
+    ],
+    [
+      "Kan jag komma utan bokning?",
+      "Ja, verkstaden tar drop-in – eller boka tid i förväg."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 07.00–16.30 och fredag 07.00–13.00. Helger stängt."
+    ],
+    [
+      "Var ligger ni?",
+      "På Ulricehamnsvägen 1 i Tvärred – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "Carlings Bilverkstad – Bilverkstad i Tvärred",
+    "description": "Service, däck och reparationer på Ulricehamnsvägen 1 i Tvärred. 4,7 på Google. Boka online eller ring 0321-503 93."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Boka tid",
+    "varforKicker": "Därför väljer Tvärred oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Boka tid online, ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Tvärred",
+    "ingress": "Service, däck och reparationer på Ulricehamnsvägen 1. 4,7 på Google med 22 omdömen. Boka online, ring eller kom förbi.",
+    "varforRubrik": "Trevligt, kunnigt och nära",
+    "pitchRubrik": "Carlings Bilverkstad, nu med öppettider på nätet",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Det som saknas är en egen plats på nätet där öppettiderna syns. Den här sidan är redan byggd och kan vara live på carlingsbilverkstad.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "carlingsbilverkstad.se",
+    "idag": [
+      "Inga öppettider på Google",
+      "Ingen webbplats länkad från Google-profilen",
+      "Ingen egen hemsida med era tjänster",
+      "Onlinebokningen syns inte när någon söker"
+    ],
+    "medSida": [
+      "Egen adress, carlingsbilverkstad.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Visar om ni har öppet just nu – boka ett tryck bort",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "carlingsbilverkstad@telia.com",
+    "amne": "Carlings Bilverkstad, jag har byggt en hemsida åt er",
+    "hej": "Carlings Bilverkstad",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Carlings Bilverkstad i Tvärred: 4,7 på Google med 22 omdömen, och en kund beskriver er som trevlig och kunnig personal som gör ett kanonjobb.",
+    "problem": "Men ni har ingen egen hemsida, och på Google står inga öppettider alls – de finns bara på MekoPartners sida.",
+    "adressKalla": "MekoPartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler bokningar",
+        "Den som läser era omdömen kan ringa eller boka direkt med ett tryck."
+      ],
+      [
+        "Ni syns som er själva",
+        "Inte bara som en rad i MekoPartners lista bland andra verkstäder."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt öppettider, nummer och adress – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, carlingsbilverkstad.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): Carlings Bilverkstad AB, Ulricehamnsvägen 1, 523 94 Tvärred, 0321-503 93, 4,7/22, webbplats: ingen; öppettider saknas på Google",
+    "Google-omdömen (Firecrawl Maps reviews, nyast först, 20 st lästa 30 nov 2026): Tomas – 'Trevlig och kunnig personal som gör ett kanonjobb.'; Tony – 'Bra bemötande. Trevlig och kunnig personal.'",
+    "https://www.mekopartner.se/hitta-verkstad/tvarred/carlings-bilverkstad-ab/ – e-post carlingsbilverkstad@telia.com, tel 0321-503 93, tider mån–tors 07:00–16:30, fre 07:00–13:00, lör–sön stängt; tjänster: däckbyte (hjulskifte), hjulinställning, regelbunden bilservice, däckservice med balansering, avancerade reparationer (motor–elektronik); drop-in och onlinebokning",
+    "https://www.allabolag.se/foretag/carlings-bilverkstad-ab/tv%C3%A4rred/bilar/2K1MAU7I5YCZW – aktiebolag, reg. 1998, aktivt, oms. 6,0 Mkr 2025, resultat efter finansnetto 374 tkr, 3 anställda, ingen webbplats",
+    "Shopify domänkoll 2026-11-30: carlingsbilverkstad.se ledig, carlingsbil.se ledig",
+    "Webbsökning 'Carlings Bilverkstad Tvärred' 30 nov: ingen egen sida i träffarna"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 5,
+    "signaler": "Google saknar öppettider/webbplats medan MekoPartner har tider (+2), oms. 6,0 Mkr med vinst (+1), onlinebokning/drop-in (+1), verkstad (+1); 22 omdömen 4,7",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "carlingsbilverkstad.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: carlingsbilverkstad.se ledig, carlingsbil.se ledig; Google och allabolag: ingen webbplats; sökning 'Carlings Bilverkstad Tvärred': ingen egen sida"
+  }
+}

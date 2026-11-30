@@ -1,0 +1,219 @@
+{
+  "slug": "f-hans-bil-vasteras",
+  "namn": "F-Hans Bil",
+  "bolag": "F-Hans Bil AB",
+  "bolagsform": "AB",
+  "logo": [
+    "F-Hans",
+    "Bil"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Hejargränd 2",
+  "postnr": "721 33",
+  "stad": "Västerås",
+  "lat": 59.604524,
+  "lng": 16.483153,
+  "telefon": "070-212 92 14",
+  "telefonIntl": "+46702129214",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "16 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Service",
+        "Personbilar",
+        "Ring för pris"
+      ],
+      [
+        "AC-service",
+        "AC-kontroll när kylan sviker",
+        "Ring för pris"
+      ],
+      [
+        "AC-reparation",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Kamremsbyte",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "16 omdömen. En kund skriver: bästa servicen i stan!"
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07–17. Lördag och söndag stängt."
+    },
+    {
+      "big": "AC",
+      "titel": "service och reparation",
+      "text": "En kund vars AC slutat kyla fick snabbt besked om pris och fick det löst."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 070-212 92 14 under öppettiderna så hittar vi en tid."
+    ],
+    [
+      "Fixar ni AC:n?",
+      "Ja, vi gör både AC-service och AC-reparation."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–17. Lördag och söndag stängt."
+    ],
+    [
+      "Var ligger ni?",
+      "På Hejargränd 2 i Bäckby, Västerås – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "F-Hans Bil – Bilverkstad i Västerås",
+    "description": "Service, AC, kamrem och felsökning på Hejargränd 2 i Västerås. 4,8 på Google. Ring 070-212 92 14."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Västerås oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Västerås",
+    "ingress": "Service, AC, kamrem och felsökning på Hejargränd 2. 4,8 på Google. Ring och boka – ni får besked om pris innan vi börjar.",
+    "varforRubrik": "Snabbt, kunnigt och trevligt",
+    "pitchRubrik": "F-Hans Bil, kunderna hittar er på kartan – nu kan de hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på fhansbil.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "fhansbil.se",
+    "idag": [
+      "Ingen egen hemsida med era tjänster",
+      "Den som googlar hamnar i en kedjelista",
+      "Verkstaden i samma hus syns med egen sida",
+      "Kunderna ser inte att ni fixar AC och kamrem"
+    ],
+    "medSida": [
+      "Egen adress, fhansbil.se, som ni äger",
+      "Rätt adress och öppettider på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "backby@mecabilservice.se",
+    "amne": "F-Hans Bil, jag har byggt en hemsida åt er",
+    "hej": "Ferhan",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för F-Hans Bil i Bäckby: 4,8 på Google, och en kund vars AC slutat kyla skriver att ni snabbt ringde med pris och löste det.",
+    "problem": "Men ni har ingen egen hemsida – den som söker hittar er bara på Google och i MECA:s verkstadslista, medan verkstaden i samma hus på Hejargränd 2 har en egen.",
+    "adressKalla": "MECA:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen kan ringa direkt med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Service, AC, kamrem och felsökning – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt adress, nummer och öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, fhansbil.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): MECA Bilservice Västerås / F-Hans Bil AB, Hejargränd 2, 721 33 Västerås, 070-212 92 14, 4,8/16, webbplats: ingen; tider mån–fre 07–17",
+    "Google-omdömen (Firecrawl Maps reviews, nyast först, 30 nov 2026): Sophie Andersson (1 mån sedan) – 'Bästa servicen I stan!'; Alin Pirow (4 mån sedan) – AC slutat kyla, bokade via MECA, snabb återkoppling via telefon om pris, löst snabbt; Ola Frykmo – trevlig och kunnig verkstad",
+    "https://www.meca.se/hitta-verkstad/vasteras/f-hans-bil-ab – F-Hans Bil AB, Hejargränd 2, 721 33, 070-2129214, backby@mecabilservice.se, tider mån–fre 07–17 (samma som Google), tjänster: AC-reparation, AC-service, elektronik (felsökning), godkänd bilverkstad, kamremsbyte, service",
+    "https://www.allabolag.se/foretag/f-hans-bil-ab/v%C3%A4ster%C3%A5s/bilreparationer/2KGK089I5YD2A – F-Hans bil AB, aktiebolag, reg. 2016, aktivt, oms. 2,2 Mkr 2025, resultat efter finansnetto +29 tkr, 1 anställd, ledamot Ferhan Altun, ingen webbplats",
+    "Firecrawl Maps sök 'bilverkstad Västerås Bäckby' 30 nov: DHS Bilservice på samma adress (Hejargränd 2) har egen webbplats, likaså Autospeedfix och Hacksta Däck & Bilservice i närheten; F-Hans saknar webbplats",
+    "WebSearch \"F-Hans Bil\" Västerås Hejargränd 30 nov: ingen egen sida i träffarna",
+    "Shopify domänkoll 2026-11-30: fhansbil.se ledig, f-hansbil.se ledig"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 3,
+    "signaler": "oms. 2,2 Mkr med vinst 2025 (+1), konkurrent i samma hus (DHS Bilservice) och i Bäckby med egen sida (+1), verkstad (+1); 16 omdömen men andra signaler finns, så inget −1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "fhansbil.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: fhansbil.se ledig, f-hansbil.se ledig; Google-profil, MECA och allabolag: ingen webbplats; namnsökning gav ingen egen sida"
+  }
+}

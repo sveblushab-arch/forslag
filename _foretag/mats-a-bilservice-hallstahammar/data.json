@@ -1,0 +1,165 @@
+{
+  "slug": "mats-a-bilservice-hallstahammar",
+  "namn": "Mats Å. Bilservice",
+  "bolag": "Mats Å. Bilservice AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Mats Å.",
+    "Bilservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Västeråsvägen 8",
+  "postnr": "734 32",
+  "stad": "Hallstahammar",
+  "lat": 59.608456,
+  "lng": 16.247406,
+  "telefon": "0220-161 33",
+  "telefonIntl": "+4622016133",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,4",
+      "antal": "85 omdömen"
+    }
+  ],
+  "oppettider": [
+    ["Måndag", 7.5, 16.5],
+    ["Tisdag", 7.5, 16.5],
+    ["Onsdag", 7.5, 16.5],
+    ["Torsdag", 7.5, 16.5],
+    ["Fredag", 7.5, 16.5],
+    ["Lördag", null, null],
+    ["Söndag", null, null]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      ["Service", "Service på personbilar", "Ring för pris"],
+      ["Oljebyte", "", "Ring för pris"],
+      ["Bromsar", "Felsökning, skivor, belägg och backar", "Ring för pris"],
+      ["Kamremsbyte", "", "Ring för pris"],
+      ["Felsökning elektronik", "När en varningslampa tänds", "Ring för pris"],
+      ["Batteri", "Batteritest och batteribyte", "Ring för pris"]
+    ],
+    "Däck och montering": [
+      ["Däckbyte och däckhotell", "Hjulskifte, däckförsäljning och förvaring", "Ring för pris"],
+      ["Hjulinställning och balansering", "", "Ring för pris"],
+      ["Montering av dragkrok", "", "Offert"],
+      ["Motorvärmare och extraljus", "Montering på er bil", "Offert"]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,4",
+      "titel": "av 5 på Google",
+      "text": "85 omdömen. En kund blev bärgad hit en söndag – på måndagen hade verkstaden ordnat en ny generator över dagen."
+    },
+    {
+      "big": "85",
+      "titel": "omdömen på Google",
+      "text": "Kunderna skriver om snabb hjälp, ärlighet och vänligt bemötande."
+    },
+    {
+      "big": "07.30",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07.30–16.30, lunchstängt 12–13. Helger stängt."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 0220-161 33 under öppettiderna så hittar vi en tid."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07.30–12 och 13–16.30. Lördag och söndag stängt."
+    ],
+    [
+      "Kan ni förvara mina däck?",
+      "Ja, vi har däckhotell och byter hjul åt er när säsongen kommer."
+    ],
+    [
+      "Var ligger ni?",
+      "På Västeråsvägen 8 i Hallstahammar – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "Mats Å. Bilservice – Bilverkstad i Hallstahammar",
+    "description": "Service, bromsar, däck och däckhotell på Västeråsvägen 8 i Hallstahammar. 4,4 på Google. Ring 0220-161 33."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Hallstahammar oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Hallstahammar",
+    "ingress": "Service, bromsar, däck och däckhotell på Västeråsvägen 8. 4,4 på Google med 85 omdömen. Ring och boka eller kom förbi.",
+    "varforRubrik": "Snabb hjälp, ärligt och nära",
+    "pitchRubrik": "Mats Å. Bilservice, kunderna hittar er på kartan – nu kan de hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: 85 omdömen och nöjda kunder. Det som saknas är en egen plats på nätet med rätt öppettider. Den här sidan är redan byggd och kan vara live på matsabilservice.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "matsabilservice.se",
+    "idag": [
+      "Ingen egen hemsida med era tjänster",
+      "Google säger lunchstängt 12–13, MECA:s lista inte",
+      "Kunderna ser inte att ni har däckhotell och dragkrok",
+      "Den som googlar hamnar i kataloger och en kedjelista"
+    ],
+    "medSida": [
+      "Egen adress, matsabilservice.se, som ni äger",
+      "Rätt öppettider och lunchstängning på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "hallstahammar@mecabilservice.se",
+    "amne": "Mats Å. Bilservice, jag har byggt en hemsida åt er",
+    "hej": "Andreas",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Mats Å. Bilservice i Hallstahammar: 4,4 på Google med 85 omdömen, och en kund som blev bärgad dit en söndag skriver att ni ordnade en ny generator över dagen.",
+    "problem": "Men ni har ingen egen hemsida, och tiderna spretar – på Google står lunchstängt 12–13, medan MECA:s verkstadslista säger öppet 07.30–16.30 i ett sträck.",
+    "adressKalla": "MECA:s verkstadssida",
+    "fordelar": [
+      ["Fler samtal", "Den som läser era omdömen kan ringa direkt med ett tryck."],
+      ["Allt syns", "Service, bromsar, däckhotell och dragkrok – samlat på ett ställe."],
+      ["Rätt uppgifter överallt", "Rätt öppettider och lunchstängning – inga kunder som står vid en stängd dörr."],
+      ["Den är er", "Er egen adress, matsabilservice.se, som ni äger och styr."]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): MECA Bilservice Hallstahammar / Mats Å. Bilservice AB, Västeråsvägen 8, 734 32 Hallstahammar, 0220-161 33, 4,4/85, webbplats: ingen; tider mån–fre 07:30–12, 13–16:30, lör–sön stängt",
+    "Google-omdömen (Firecrawl Maps reviews, nyast först, 30 nov 2026): Mattias af Jasche (5 mån sedan) – bärgad en söndag, ny generator ordnad över dagen; Jacob Ekekrantz – 'den mest ärliga och snabba'; Gudrun Svensson – vänligt bemötande och bra service",
+    "https://www.meca.se/hitta-verkstad/hallstahammar/mats-a-bilservice-ab – Mats Å. Bilservice AB, Västeråsvägen 8, 734 32, 0220-16133, hallstahammar@mecabilservice.se, tider mån–fre 07:30–16:30 utan lunch (skiljer sig från Google), tjänster bl.a. service, oljebyte, bromsar, kamrem, däckbyte, däckhotell, däckförsäljning, hjulinställning, balansering, dragkrok, motorvärmare, extraljus, batteri, elektronikfelsökning, onlinebokning via MECA",
+    "https://www.allabolag.se/foretag/mats-%C3%A5.-bilservice-ab/hallstahammar/bilreparationer/2K40QVEI5YD2A – aktiebolag, reg. 2014, aktivt, oms. 11,1 Mkr 2025, resultat efter finansnetto +67 tkr (2024 vinstmarginal −0,6 %), 6 anställda, ledamot Mats Andreas Åhlman, postadress c/o Andreas Åhlman, besöksadress anges med postnr 734 31, ingen webbplats",
+    "WebSearch \"Mats Å. Bilservice\" Hallstahammar 30 nov: bara kataloger (Syna, Eniro, Reco för annan verkstad), ingen egen sida",
+    "Shopify domänkoll 2026-11-30: matsabilservice.se ledig, matsabilservicehallstahammar.se ledig"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 6,
+    "signaler": "Google lunchstängt 12–13 vs MECA 07:30–16:30 i ett sträck (+2), 85 omdömen (+2), oms. 11,1 Mkr med vinst 2025 (+1), verkstad (+1)",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "matsabilservice.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: matsabilservice.se ledig, matsabilservicehallstahammar.se ledig; Google-profil utan webbplats; sökning på namn + ort gav bara kataloger"
+  }
+}

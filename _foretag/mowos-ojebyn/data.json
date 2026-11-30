@@ -1,0 +1,233 @@
+{
+  "slug": "mowos-ojebyn",
+  "namn": "MoWoS",
+  "bolag": "MoWoS AB",
+  "bolagsform": "AB",
+  "logo": [
+    "MoWoS",
+    "Bilservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Hammarvägen 5",
+  "postnr": "943 36",
+  "stad": "Öjebyn",
+  "lat": 65.342163,
+  "lng": 21.409497,
+  "telefon": "079-313 19 83",
+  "telefonIntl": "+46793131983",
+  "bokning": "https://boka.meca.se/?workshop=75d8316a-c799-ee11-be37-000d3a2e4649",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "56 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Service",
+        "Service på bil och lätta lastbilar",
+        "Ring för pris"
+      ],
+      [
+        "Elektronik och felsökning",
+        "Vi letar upp felet",
+        "Ring för pris"
+      ],
+      [
+        "Däckbyte",
+        "Hjulskifte inför säsongen",
+        "Ring för pris"
+      ],
+      [
+        "Husbil och transportbil",
+        "Husbil exkl. bodelen",
+        "Offert"
+      ],
+      [
+        "Släpvagn",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Rekond",
+        "Ren bil in och ut",
+        "Ring för pris"
+      ],
+      [
+        "Fleetverkstad",
+        "För företag med flera bilar",
+        "Offert"
+      ],
+      [
+        "Nyckelinkast",
+        "Lämna bilen när det passar",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Google",
+      "text": "56 omdömen. En kund skriver: kunnig personal som fixar alla problem till helt rimliga priser."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07–16. Lördag och söndag stängt."
+    },
+    {
+      "big": "8",
+      "titel": "tjänster under ett tak",
+      "text": "Från service och felsökning till husbil, släp och rekond."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 079-313 19 83 eller boka online via knappen här på sidan."
+    ],
+    [
+      "Kan jag få pris innan?",
+      "Ja, vissa jobb har fast pris direkt, annars återkommer vi med offert."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–16. Lördag och söndag stängt."
+    ],
+    [
+      "Var ligger ni?",
+      "På Hammarvägen 5 i Öjebyn utanför Piteå – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "MoWoS – Bilverkstad i Öjebyn, Piteå",
+    "description": "Service, felsökning, däck, husbil och släp på Hammarvägen 5 i Öjebyn. 4,6 på Google. Ring 079-313 19 83."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring oss",
+    "varforKicker": "Därför väljer Piteå oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss, boka online eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Öjebyn",
+    "ingress": "Service, felsökning, däckbyte, husbil och släpvagn på Hammarvägen 5. 4,6 på Google med 56 omdömen. Ring, boka online eller kom förbi.",
+    "varforRubrik": "Kunnigt och rimliga priser",
+    "pitchRubrik": "MoWoS, 56 kunder har gett er betyg – nu kan de hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,6. Det som saknas är en egen plats på nätet med ett namn. Den här sidan är redan byggd och kan vara live på mowos.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "mowos.se",
+    "idag": [
+      "Ingen egen hemsida – Google länkar till MECA:s lista",
+      "Två namn: Piteå på Google, Öjebyn hos MECA",
+      "Husbil, släp och rekond syns knappt",
+      "Era 56 omdömen syns bara på Google"
+    ],
+    "medSida": [
+      "Egen adress, mowos.se, som ni äger",
+      "Ett namn, rätt adress och öppettider",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "mowosmeca@outlook.com",
+    "amne": "MoWoS, jag har byggt en hemsida åt er",
+    "hej": "Mathias",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för MoWoS i Öjebyn: 4,6 på Google med 56 omdömen, och en kund skriver att ni fixar alla problem till helt rimliga priser.",
+    "problem": "Men ni har ingen egen hemsida, och namnet spretar – på Google heter ni MECA Bilservice Piteå, i MECA:s verkstadslista Öjebyn.",
+    "adressKalla": "MECA:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen kan ringa direkt med ett tryck."
+      ],
+      [
+        "Ni syns som er själva",
+        "Inte bara som en rad i MECA:s lista bland andra verkstäder."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt adress, nummer och öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, mowos.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): MECA Bilservice Piteå, Hammarvägen 5, 943 36 Öjebyn, 079-313 19 83, 4,6/56, webbplats: MECA:s verkstadssida, tider mån–fre 07–16",
+    "Google-omdömen (Firecrawl Maps, nyast först, 30 nov 2026): Egon 5★ 'Kunning personal som fixar alla problem till helt rimliga priser.', pontus b 5★ 'Väldigt gott kundbemötande och kommunikation.'",
+    "https://www.meca.se/hitta-verkstad/ojebyn/mowos-ab – MoWoS AB, Hammarvägen 5, 943 36 Öjebyn, tel 079-313 19 83, e-post mowosmeca@outlook.com, mån–fre 07–16, tjänster: däckbyte, elektronik (felsökning), fleetverkstad, godkänd bilverkstad, husbil exkl bodelen, lätta lastbilar, nyckelinkast, rekond, service, släpvagn, transportbil; onlinebokning; titel 'MECA Bilservice Öjebyn'",
+    "https://www.allabolag.se/foretag/mowos-ab/%C3%B6jebyn/bilar/2KIW5JNI5YCZW – aktiebolag, reg. 2023-12, aktivt, oms. 6,5 Mkr (bokslut 2025-06), resultat −53 tkr (2024 positivt), 3 anställda, VD Mathias Nilsson, kommun Piteå",
+    "Sökning \"MoWoS\" bilverkstad Öjebyn Piteå (Firecrawl, 30 nov): MECA, Facebook, RankX, allabolag – ingen egen sida",
+    "Shopify domänkoll 2026-11-30: mowos.se, mowosab.se lediga"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 6,
+    "signaler": "56 omdömen (+2), två namn – MECA Bilservice Piteå på Google vs Öjebyn hos MECA (+2), onlinebokning (+1), verkstad (+1); oms. 6,5 Mkr men −53 tkr 2025 (inget +1)",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "mowos.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: mowos.se, mowosab.se lediga; sökning på namn + Öjebyn/Piteå: ingen egen sida; Google-webbplats = MECA"
+  }
+}

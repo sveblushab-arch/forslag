@@ -1,0 +1,124 @@
+{
+  "slug": "bkk-bil-maskin-tjallmo",
+  "namn": "BKK Bil o Maskin",
+  "bolag": "BKK Bil- & Maskinservice Aktiebolag",
+  "bolagsform": "AB",
+  "logo": ["BKK", "Bil o Maskin"],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Länsvägen 50",
+  "postnr": "591 90",
+  "stad": "Tjällmo",
+  "lat": null,
+  "lng": null,
+  "telefon": "0141-604 11",
+  "telefonIntl": "+4614160411",
+  "bokning": "https://boka.mekopartner.se?workshop=3462-002",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [{"kalla": "Google", "snitt": "5,0", "antal": "19 omdömen"}],
+  "oppettider": [
+    ["Måndag", 7, 16],
+    ["Tisdag", 7, 16],
+    ["Onsdag", 7, 16],
+    ["Torsdag", 7, 16],
+    ["Fredag", 7, 14],
+    ["Lördag", null, null],
+    ["Söndag", null, null]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      ["Bilservice", "Regelbunden service, alla bilmärken", "Se bokning"],
+      ["Däckbyte", "Hjulskifte inför säsongen", "Se bokning"],
+      ["Balansering", "Däckservice med balansering", "Ring för pris"],
+      ["Hjulinställning", "Rätt inställda hjul", "Ring för pris"],
+      ["Reparationer", "Från motor till elektronik", "Ring för pris"]
+    ]
+  },
+  "varfor": [
+    {"big": "5,0", "titel": "av 5 på Google", "text": "Toppbetyg från alla 19 som har lämnat omdöme."},
+    {"big": "07.00", "titel": "öppnar vardagar", "text": "Måndag–torsdag 07.00–16.00, fredag 07.00–14.00. Helger stängt."},
+    {"big": "24/7", "titel": "boka online", "text": "Boka tid när det passar dig – eller kom på drop-in."}
+  ],
+  "faq": [
+    ["Hur bokar jag tid?", "Boka online via knappen Boka tid eller ring 0141-604 11."],
+    ["Kan jag komma utan bokning?", "Ja, verkstaden tar drop-in – eller boka tid i förväg."],
+    ["När har ni öppet?", "Måndag–torsdag 07.00–16.00 och fredag 07.00–14.00. Lördag och söndag stängt."],
+    ["Var ligger ni?", "På Länsvägen 50 i Tjällmo – tryck på Hitta hit."]
+  ],
+  "seo": {
+    "title": "BKK Bil o Maskin – Bilverkstad i Tjällmo",
+    "description": "Service, däck, hjulinställning och reparationer på Länsvägen 50 i Tjällmo. 5,0 på Google. Boka online eller ring 0141-604 11."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Boka tid",
+    "varforKicker": "Därför väljer Tjällmo oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Boka tid online, ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad mitt i Tjällmo",
+    "ingress": "Service, däck, hjulinställning och reparationer på Länsvägen 50. 5,0 på Google med 19 omdömen. Boka online, ring eller kom på drop-in.",
+    "varforRubrik": "Kunnigt, snabbt och nära",
+    "pitchRubrik": "BKK Bil o Maskin, en adress som stämmer överallt",
+    "pitchIngress": "Ni har redan det svåraste: toppbetyg från era kunder. Det som saknas är en egen plats på nätet med rätt adress. Den här sidan är redan byggd och kan vara live på bkkbil.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "bkkbil.se",
+    "idag": [
+      "Google-profilen leder bara till MekoPartners kedjesida",
+      "Olika gatunummer för verkstaden ute på nätet",
+      "Ingen egen hemsida med era tjänster",
+      "Onlinebokningen syns inte när någon söker"
+    ],
+    "medSida": [
+      "Egen adress, bkkbil.se, som ni äger",
+      "Rätt adress och öppettider på ett ställe",
+      "Visar om ni har öppet just nu – boka ett tryck bort",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "bkkbil@telia.com",
+    "amne": "BKK Bil o Maskin, jag har byggt en hemsida åt er",
+    "hej": "BKK Bil o Maskin",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för BKK Bil o Maskin i Tjällmo: 5,0 på Google med 19 omdömen – toppbetyg från varenda kund som har skrivit.",
+    "problem": "Men ni har ingen egen hemsida, och adressen spretar – på Google står Länsvägen 50, medan MekoPartners sida säger Länsvägen 48.",
+    "adressKalla": "MekoPartners verkstadssida",
+    "fordelar": [
+      ["Fler bokningar", "Den som läser era omdömen kan ringa eller boka direkt med ett tryck."],
+      ["Ni syns som er själva", "Inte bara som en rad i MekoPartners lista bland andra verkstäder."],
+      ["Rätt uppgifter överallt", "Rätt adress, nummer och öppettider – inga missade kunder."],
+      ["Den är er", "Er egen adress, bkkbil.se, som ni äger och styr."]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "domankoll": {
+    "namnDoman": "bkkbil.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: bkkbil.se, bkkbilomaskin.se, bkkbilmaskin.se, bkkbilochmaskin.se, bkkbilmaskintjallmo.se lediga; MekoPartner och allabolag: ingen egen webbplats; sökning 'BKK Bil Maskin Tjällmo Länsvägen': ingen egen sida i träffarna"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): MekoPartner Bilverkstad Tjällmo / BKK Bil o Maskin AB, Länsvägen 50, 590 34 Tjällmo, 0141-604 11, 5,0/19, webbplats: https://www.mekopartner.se/verkstad/mekopartner-bilverkstad-bkk-bil-o-maskin-ab, tider mån–tors 07–16, fre 07–14",
+    "https://www.mekopartner.se/hitta-verkstad/tjallmo/bkk-bil-o-maskin-ab/ – BKK Bil o Maskin AB, Länsvägen 48, 591 90 Tjällmo, 0141-604 11, e-post bkkbil@telia.com, tider mån–tors 07–16, fre 07–14, tjänster däckbyte/hjulskifte, hjulinställning, regelbunden service, däckservice med balansering, reparationer från motor till elektronik, drop-in, bokningslänk boka.mekopartner.se?workshop=3462-002, ingen egen webbplats",
+    "https://mekopartner.se/verkstad/mekopartner-bilverkstad-bkk-bil-o-maskin-ab – verkstadslistan: samma uppgifter (Länsvägen 48, 591 90, bkkbil@telia.com, 07–16, fre 14)",
+    "https://www.allabolag.se/foretag/bkk-bil-maskinservice-aktiebolag/tj%C3%A4llmo/bilreparationer/2K0WPSSI5YD2A – BKK Bil- & Maskinservice Aktiebolag, aktiebolag, reg. 1992, aktivt, oms. 5 675 tkr (räkenskapsår 2025-08), resultat efter finansnetto 255 tkr, 4 anställda, adress Länsvägen 50, 591 90 Tjällmo, ingen webbplats, verksamhet reparation av bilar, lastbilar och traktorer",
+    "Shopify domänkoll 2026-11-30: bkkbil.se, bkkbilomaskin.se, bkkbilmaskin.se, bkkbilochmaskin.se, bkkbilmaskintjallmo.se lediga"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 5,
+    "signaler": "olika gatunummer Google (Länsvägen 50) vs MekoPartner (Länsvägen 48) (+2), onlinebokning (+1), oms. 5,7 Mkr med vinst (+1), verkstad (+1); 19 omdömen 5,0 men andra signaler finns, så inget avdrag",
+    "variant": "B"
+  }
+}

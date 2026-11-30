@@ -1,0 +1,223 @@
+{
+  "slug": "kennys-bilservice-hede",
+  "namn": "Kennys Bilservice",
+  "bolag": "Kennys Bilservice AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Kennys",
+    "Bilservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Råndalsvägen 2",
+  "postnr": "846 31",
+  "stad": "Hede",
+  "lat": 62.42015,
+  "lng": 13.515004,
+  "telefon": "070-851 03 19",
+  "telefonIntl": "+46708510319",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "14 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      12
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Besiktning",
+        "Besiktning hos oss",
+        "Ring för pris"
+      ],
+      [
+        "Elektronik och felsökning",
+        "Vi letar upp felet",
+        "Ring för pris"
+      ],
+      [
+        "Släcka 2:or",
+        "Åtgärda anmärkningar efter besiktning",
+        "Ring för pris"
+      ],
+      [
+        "Däckbyte",
+        "Hjulskifte inför säsongen",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era däck",
+        "Ring för pris"
+      ],
+      [
+        "Fleetverkstad",
+        "För företag med flera bilar",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "14 omdömen. En kund skriver: Kenny räddade semestern – bilen var klar morgonen efter."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–torsdag 07–17, fredag 07–12. Helger stängt."
+    },
+    {
+      "big": "6",
+      "titel": "tjänster under ett tak",
+      "text": "Besiktning, felsökning, däck och däckhotell i Hede."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 070-851 03 19 så hittar vi en tid som passar."
+    ],
+    [
+      "Kan jag besikta bilen hos er?",
+      "Ja, besiktning finns bland våra tjänster – ring för tid."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 07–17 och fredag 07–12. Lördag och söndag stängt."
+    ],
+    [
+      "Var ligger ni?",
+      "På Råndalsvägen 2 i Hede – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "Kennys Bilservice – Bilverkstad i Hede",
+    "description": "Besiktning, felsökning, däck och däckhotell på Råndalsvägen 2 i Hede. 4,7 på Google. Ring 070-851 03 19."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring oss",
+    "varforKicker": "Därför väljer Hede oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Hede",
+    "ingress": "Besiktning, felsökning, däckbyte och däckhotell på Råndalsvägen 2. 4,7 på Google. Ring oss eller kom förbi.",
+    "varforRubrik": "Snabb hjälp när det krisar",
+    "pitchRubrik": "Kennys Bilservice, ni räddar semestrar – nu kan kunderna hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Det som saknas är en egen plats på nätet med rätt adress. Den här sidan är redan byggd och kan vara live på kennysbilservice.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "kennysbilservice.se",
+    "idag": [
+      "Ingen egen hemsida – Google länkar till MECA:s lista",
+      "Två olika postnummer för verkstaden",
+      "Besiktning och däckhotell syns knappt",
+      "Turister i kris hittar bara en kedjesida"
+    ],
+    "medSida": [
+      "Egen adress, kennysbilservice.se, som ni äger",
+      "Rätt adress och öppettider på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "hede@mecabilservice.se",
+    "amne": "Kennys Bilservice, jag har byggt en hemsida åt er",
+    "hej": "Kenny",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Kennys Bilservice i Hede: 4,7 på Google, och en kund skriver att Kenny räddade semestern – bilen kom in med bärgare och var klar morgonen efter.",
+    "problem": "Men ni har ingen egen hemsida, och adressen spretar – på Google står 846 31 Hede, i MECA:s verkstadslista 840 93.",
+    "adressKalla": "MECA:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen kan ringa direkt med ett tryck."
+      ],
+      [
+        "Ni syns som er själva",
+        "Inte bara som en rad i MECA:s lista bland andra verkstäder."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt adress, nummer och öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, kennysbilservice.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): MECA Bilservice Hede, Råndalsvägen 2, 846 31 Hede, 070-851 03 19, 4,7/14, webbplats: MECA:s verkstadssida, tider mån–tors 07–17, fre 07–12",
+    "Google-omdömen (Firecrawl Maps, nyast först, 30 nov 2026): Johan A 5★ 'Kenny räddade semestern! Skickade dit bilen med bärgaren tisdagskväll, sen var den reparerad och klr morgonen efter.'; Anders Vikström 5★ 'Ni ha räddat vår semester!'",
+    "https://www.meca.se/hitta-verkstad/hede/kennys-bilservice-ab – Kennys Bilservice AB, Råndalsvägen 2, 840 93 Hede (annat postnummer än Google/allabolag), tel 070-8510319, e-post hede@mecabilservice.se, mån–tors 07–17, fre 07–12, tjänster: besiktning, däckbyte, däckhotell, elektronik (felsökning), fleetverkstad, godkänd bilverkstad, släcka 2:or; onlinebokning via MECA",
+    "https://www.allabolag.se/foretag/kennys-bilservice-ab/hede/bilar/2KILBR2I5YCZW – aktiebolag, reg. 2022-12, aktivt, oms. 8,4 Mkr (bokslut 2025-08), resultat efter finansnetto 135 tkr, 5 anställda, ledamot Jan Kenny Håkansson, adress Råndalsvägen 2, 846 31 Hede",
+    "Sökning \"Kennys Bilservice\" Hede (Firecrawl, 30 nov): MECA, allabolag, Facebook, Swedac (webbplats: meca.se), bilverkstad.se – ingen egen sida",
+    "Shopify domänkoll 2026-11-30: kennysbilservice.se, kennysbilservicehede.se lediga"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 5,
+    "signaler": "olika postnummer – 846 31 (Google/allabolag) vs 840 93 (MECA) (+2), oms. 8,4 Mkr med vinst (+1), onlinebokning (+1), verkstad (+1); bara 14 omdömen men andra signaler finns (inget −1)",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "kennysbilservice.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: kennysbilservice.se, kennysbilservicehede.se lediga; sökning på namn + Hede: ingen egen sida; Google-webbplats = MECA"
+  }
+}

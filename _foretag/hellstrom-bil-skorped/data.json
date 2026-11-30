@@ -1,0 +1,218 @@
+{
+  "slug": "hellstrom-bil-skorped",
+  "namn": "Hellström Bil & Maskinverkstad",
+  "bolag": "Hellström Bil & Maskinverkstad AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Hellström",
+    "Bil & Maskin"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Skorpedsvägen 77",
+  "postnr": "895 97",
+  "stad": "Skorped",
+  "lat": 63.38046,
+  "lng": 17.88871,
+  "telefon": "0661-302 39",
+  "telefonIntl": "+4666130239",
+  "bokning": "https://boka.mekopartner.se/?workshop=3349-112",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,9",
+      "antal": "42 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Bilservice",
+        "Service på alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Reparationer",
+        "Från motor till elektronik",
+        "Offert"
+      ],
+      [
+        "Däckbyte",
+        "Hjulskifte inför säsongen",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "Rakt och säkert på vägen",
+        "Ring för pris"
+      ],
+      [
+        "Däckförsäljning",
+        "Nya däck till bilen",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Google",
+      "text": "42 omdömen. En kund skriver: bästa bilmekaniker och bästa servicen."
+    },
+    {
+      "big": "08.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 08–17. Lördag och söndag stängt."
+    },
+    {
+      "big": "1",
+      "titel": "verkstad för bil och däck",
+      "text": "Service, reparationer, däck och hjulinställning på Skorpedsvägen 77."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0661-302 39 eller boka online via knappen här på sidan."
+    ],
+    [
+      "Kan jag få pris innan?",
+      "Ja, ring och berätta vad bilen behöver så får ni besked innan vi börjar."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 08–17. Lördag och söndag stängt."
+    ],
+    [
+      "Var ligger ni?",
+      "På Skorpedsvägen 77 i Skorped – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "Hellström Bil & Maskinverkstad – Bilverkstad i Skorped",
+    "description": "Service, reparationer, däck och hjulinställning på Skorpedsvägen 77 i Skorped. 4,9 på Google. Ring 0661-302 39."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring oss",
+    "varforKicker": "Därför väljer Skorped oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss, boka online eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Skorped",
+    "ingress": "Service, reparationer, däckbyte och hjulinställning på Skorpedsvägen 77. 4,9 på Google med 42 omdömen. Ring, boka online eller kom förbi.",
+    "varforRubrik": "Kunnigt, prisvärt och nära",
+    "pitchRubrik": "Hellström Bil & Maskin, kunderna ger er 4,9 – nu kan de hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,9. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på hellstrombil.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "hellstrombil.se",
+    "idag": [
+      "Ingen egen hemsida – Google länkar till kedjans sida",
+      "Kedjesidan visar bara tre däcktjänster",
+      "Kunderna ser inte att ni gör service och reparationer",
+      "Era 42 omdömen syns bara på Google"
+    ],
+    "medSida": [
+      "Egen adress, hellstrombil.se, som ni äger",
+      "Alla tjänster och öppettider på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "skorped@mekopartner.se",
+    "amne": "Hellström Bil & Maskinverkstad, jag har byggt en hemsida åt er",
+    "hej": "Erik",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Hellström Bil & Maskinverkstad i Skorped: 4,9 på Google med 42 omdömen, och en kund skriver bästa bilmekaniker och bästa servicen.",
+    "problem": "Men ni har ingen egen hemsida – Google länkar till MekoPartners sida, och där listas bara däckbyte, hjulinställning och däckförsäljning.",
+    "adressKalla": "MekoPartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen kan ringa direkt med ett tryck."
+      ],
+      [
+        "Ni syns som er själva",
+        "Inte bara som en rad i en kedjelista bland andra verkstäder."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt adress, nummer och öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, hellstrombil.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): MekoPartner Bilverkstad Skorped, Skorpedsvägen 77, 895 97 Skorped, 0661-302 39, 4,9/42, webbplats: MekoPartners verkstadssida, tider mån–fre 08–17",
+    "Google-omdömen (Firecrawl Maps, nyast först, 30 nov 2026): bo gustavsson 5★ 'Bästa bilmekaniker och bästa servicen. Kunnig personal.', Johan Nyholm 5★ 'Prisvärt'",
+    "https://www.mekopartner.se/hitta-verkstad/skorped/hellstrom-bil-maskinverkstad-ab/ – Hellström Bil & Maskinverkstad AB, Skorpedsvägen 77, 895 97 Skorped, tel 0661-30239, e-post skorped@mekopartner.se, mån–fre 08–17, tjänster: däckbyte (hjulskifte), hjulinställning, däckförsäljning; text: bilservice, däckbyten, reparationer; onlinebokning; koordinater 63.38046,17.88871",
+    "https://www.allabolag.se/foretag/hellstr%C3%B6m-bil-maskinverkstad-ab/skorped/bilar/2KICUVLI5YCZW – aktiebolag, reg. 2022, aktivt, oms. 6,0 Mkr (bokslut 2025-02), resultat efter finansnetto 841 tkr, 2 anställda, ledamot Erik Hellström, ingen webbplats",
+    "Sökning \"Hellström Bil\" Maskinverkstad Skorped (Firecrawl, 30 nov): MekoPartner, allabolag, 7an, bolagsfakta, biltid – ingen egen sida",
+    "Shopify domänkoll 2026-11-30: hellstrombil.se, hellstrombilskorped.se, hellstrombilochmaskinverkstad.se lediga"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 3,
+    "signaler": "oms. 6,0 Mkr med vinst (+1), onlinebokning via MekoPartner (+1), verkstad (+1); 42 omdömen 4,9; kedjesidan listar bara däcktjänster",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "hellstrombil.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: hellstrombil.se, hellstrombilskorped.se, hellstrombilochmaskinverkstad.se lediga; sökning på namn + Skorped: ingen egen sida; Google-webbplats = MekoPartner"
+  }
+}

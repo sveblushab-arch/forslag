@@ -1,0 +1,208 @@
+{
+  "slug": "nordmalings-bil-mek",
+  "namn": "Nordmalings Bil & Mek",
+  "bolag": "Nordmalings Bil & Mek AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Nordmalings",
+    "Bil & Mek"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Drottninggatan 29",
+  "postnr": "914 31",
+  "stad": "Nordmaling",
+  "lat": 63.5724,
+  "lng": 19.48952,
+  "telefon": "070-334 29 51",
+  "telefonIntl": "+46703342951",
+  "bokning": "https://boka.mekopartner.se/?workshop=3350-012",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "27 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Bilservice",
+        "Regelbunden service på alla märken",
+        "Ring för pris"
+      ],
+      [
+        "Däckservice",
+        "Däckbyte och balansering",
+        "Ring för pris"
+      ],
+      [
+        "Reparationer",
+        "Från motor till elektronik",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Google",
+      "text": "27 omdömen. En kund skriver: fantastisk kommunikation och tydliga priser och förklaringar."
+    },
+    {
+      "big": "08.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 08–17. Lördag och söndag stängt."
+    },
+    {
+      "big": "1",
+      "titel": "verkstad mitt i orten",
+      "text": "Service, däck och reparationer på Drottninggatan 29 i Nordmaling."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 070-334 29 51 eller boka online via knappen här på sidan."
+    ],
+    [
+      "Kan jag få pris innan?",
+      "Ja, ring och berätta vad bilen behöver så får ni besked innan vi börjar."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 08–17. Lördag och söndag stängt."
+    ],
+    [
+      "Var ligger ni?",
+      "På Drottninggatan 29 i Nordmaling – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "Nordmalings Bil & Mek – Bilverkstad i Nordmaling",
+    "description": "Service, däck och reparationer på Drottninggatan 29 i Nordmaling. 4,6 på Google. Ring 070-334 29 51."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring oss",
+    "varforKicker": "Därför väljer Nordmaling oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss, boka online eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Nordmaling",
+    "ingress": "Service, däckbyte och reparationer på Drottninggatan 29. 4,6 på Google med 27 omdömen. Ring, boka online eller kom förbi.",
+    "varforRubrik": "Tydligt, snabbt och nära",
+    "pitchRubrik": "Nordmalings Bil & Mek, kunderna litar på er – nu kan de hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,6. Det som saknas är en egen plats på nätet med rätt nummer. Den här sidan är redan byggd och kan vara live på nordmalingsbilochmek.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "nordmalingsbilochmek.se",
+    "idag": [
+      "Ingen egen hemsida – Google länkar till kedjans sida",
+      "Två olika telefonnummer ute på nätet",
+      "Kedjesidan visar inga riktiga tjänster",
+      "Era 27 omdömen syns bara på Google"
+    ],
+    "medSida": [
+      "Egen adress, nordmalingsbilochmek.se, som ni äger",
+      "Rätt nummer och öppettider på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "nordmaling@mekopartner.se",
+    "amne": "Nordmalings Bil & Mek, jag har byggt en hemsida åt er",
+    "hej": "Nordmalings Bil & Mek",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Nordmalings Bil & Mek: 4,6 på Google med 27 omdömen, och en kund skrev nyligen om fantastisk kommunikation och tydliga priser.",
+    "problem": "Men ni har ingen egen hemsida, och numret spretar – Google och MekoPartner har 070-334 29 51, bolagsregistret 0930-102 10.",
+    "adressKalla": "MekoPartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen kan ringa direkt med ett tryck."
+      ],
+      [
+        "Ni syns som er själva",
+        "Inte bara som en rad i en kedjelista bland andra verkstäder."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt adress, nummer och öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, nordmalingsbilochmek.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): MekoPartner Bilverkstad Nordmaling, Drottninggatan 29, 914 31 Nordmaling, 070-334 29 51, 4,6/27, webbplats: MekoPartners verkstadssida, tider mån–fre 08–17",
+    "Google-omdömen (Firecrawl Maps, nyast först, 30 nov 2026): Robin Adolfsson 5★ (en vecka sedan) 'Fantastisk kommunikation och tydliga priser och förklaringar … Tillgång till däckservice också!'",
+    "https://www.mekopartner.se/hitta-verkstad/nordmaling/nordmalings-bil-mek-ab/ – Nordmalings Bil & Mek AB, Drottninggatan 29, 914 31 Nordmaling, tel 070-3342951, e-post nordmaling@mekopartner.se, mån–fre 08–17; tjänstelistan visar bara 'Antal mekaniker, Avtal farligt avfall, Källsortering, Verkstadstyp: MP'; text: regelbunden bilservice, däckservice (däckbyten, balansering), reparationer motor/elektronik; onlinebokning",
+    "https://www.allabolag.se/foretag/nordmalings-bil-mek-ab/nordmaling/bilar/2K2NTJ2I5YCZW – aktiebolag, reg. 2007, aktivt, oms. 1,7 Mkr (bokslut 2025-06), resultat efter finansnetto 140 tkr, 2 anställda, telefon 0930-102 10, ingen webbplats",
+    "Sökning \"Nordmalings Bil\" Mek Nordmaling (Firecrawl, 30 nov): MekoPartner, allabolag, lasingoo, biltid, yelp – ingen egen sida",
+    "Shopify domänkoll 2026-11-30: nordmalingsbilochmek.se, nordmalingsbilmek.se lediga"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 5,
+    "signaler": "olika nummer – 070-334 29 51 (Google/MekoPartner) vs 0930-102 10 (allabolag) (+2), oms. 1,7 Mkr med vinst (+1), onlinebokning (+1), verkstad (+1); 27 omdömen 4,6",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "nordmalingsbilochmek.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: nordmalingsbilochmek.se, nordmalingsbilmek.se lediga; sökning på namn + Nordmaling: ingen egen sida; Google-webbplats = MekoPartner"
+  }
+}

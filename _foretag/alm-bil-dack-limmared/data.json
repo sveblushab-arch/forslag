@@ -1,0 +1,266 @@
+{
+  "slug": "alm-bil-dack-limmared",
+  "namn": "A.L.M Bil & Däckservice",
+  "bolag": "A.L.M. Bil - och Däckservice Handelsbolag",
+  "bolagsform": "HB",
+  "logo": [
+    "A.L.M",
+    "Bil & Däckservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Storgatan 105",
+  "postnr": "514 42",
+  "stad": "Limmared",
+  "lat": 57.525836,
+  "lng": 13.347632,
+  "telefon": "0325-761 11",
+  "telefonIntl": "+4632576111",
+  "bokning": "https://boka.mekopartner.se/?workshop=3479-004",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "38 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8.25,
+      17.25
+    ],
+    [
+      "Tisdag",
+      8.25,
+      17.25
+    ],
+    [
+      "Onsdag",
+      8.25,
+      17.25
+    ],
+    [
+      "Torsdag",
+      8.25,
+      17.25
+    ],
+    [
+      "Fredag",
+      8.25,
+      17.25
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service": [
+      [
+        "Service",
+        "Service enligt tillverkarens schema",
+        "Ring för pris"
+      ],
+      [
+        "Oljebyte",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Kamremsbyte",
+        "",
+        "Ring för pris"
+      ]
+    ],
+    "Däck": [
+      [
+        "Däckbyte",
+        "Hjulskifte",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era däck",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning och balansering",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Däckförsäljning",
+        "",
+        "Ring för pris"
+      ]
+    ],
+    "Bromsar och el": [
+      [
+        "Bromsar",
+        "Felsökning, skivor, belägg och trummor",
+        "Ring för pris"
+      ],
+      [
+        "Batteri",
+        "Batteritest och batteribyte",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning av elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ]
+    ],
+    "Fler fordon": [
+      [
+        "Lätta lastbilar och transportbilar",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Husbil",
+        "Exklusive bodelen",
+        "Ring för pris"
+      ],
+      [
+        "Släpvagn och hästtransport",
+        "",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "38 omdömen. En kund skriver att han inte upplevt sådan service på många verkstäder."
+    },
+    {
+      "big": "2008",
+      "titel": "sedan start",
+      "text": "Bil- och däckservice på Storgatan i Limmared sedan 2008."
+    },
+    {
+      "big": "08.15",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 08.15–17.15. Helger stängt."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 0325-761 11 eller boka online via MekoPartner."
+    ],
+    [
+      "Kan jag komma utan bokning?",
+      "Ja, ni kan boka i förväg eller komma på drop-in."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 08.15–17.15. Lördag och söndag stängt."
+    ],
+    [
+      "Var ligger ni?",
+      "På Storgatan 105 i Limmared – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "A.L.M Bil & Däckservice – Bilverkstad i Limmared",
+    "description": "Service, däck, bromsar och felsökning på Storgatan 105 i Limmared. 4,8 på Google. Ring 0325-761 11."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring oss",
+    "varforKicker": "Därför väljer Limmared A.L.M",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss, boka online eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bil- och däckservice i Limmared",
+    "ingress": "Service, däck, bromsar och felsökning på Storgatan 105. 4,8 på Google med 38 omdömen. Ring, boka online eller kom på drop-in.",
+    "varforRubrik": "Snabbt, personligt och nära",
+    "pitchRubrik": "A.L.M Bil & Däckservice, kunderna hittar er på kartan – nu kan de hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Det som saknas är en egen plats på nätet med rätt adress. Den här sidan är redan byggd och kan vara live på almbildack.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "almbildack.se",
+    "idag": [
+      "Ingen egen hemsida – bara en rad hos MekoPartner",
+      "Hitta anger Järnvägsgatan 12 i Tranemo",
+      "Hitta länkar till Mekonomen, inte till er",
+      "Konkurrent i Limmared syns med egen sida"
+    ],
+    "medSida": [
+      "Egen adress, almbildack.se, som ni äger",
+      "Rätt adress och öppettider på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "limmared@mekopartner.se",
+    "amne": "A.L.M Bil & Däckservice, jag har byggt en hemsida åt er",
+    "hej": "A.L.M Bil & Däckservice",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för A.L.M Bil & Däckservice i Limmared: 4,8 på Google med 38 omdömen, och en kund skriver att han inte upplevt sådan service på många bilverkstäder.",
+    "problem": "Men ni har ingen egen hemsida, och i Hittas katalog står ni på Järnvägsgatan 12 i Tranemo med länk till Mekonomen – inte Storgatan 105.",
+    "adressKalla": "MekoPartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen kan ringa direkt med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Service, däck, bromsar och husbil – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt adress, nummer och öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, almbildack.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.mekopartner.se/hitta-verkstad/limmared/a-l-m-bil-och-dackservice-handelsbolag/ – A.L.M Bil & Däckservice HB, Storgatan 105, 514 42 Limmared, 0325-761 11, limmared@mekopartner.se, onlinebokning, drop-in, tider mån–fre 08:15–17:15, tjänster service, oljebyte, kamremsbyte, däckbyte, däckhotell, hjulinställning, balansering, batteri, bromsar, däckförsäljning, elektronik, husbil exkl bodelen, hästtransportbil, lätta lastbilar, släpvagn, transportbil",
+    "Google (Firecrawl Maps, 30 nov 2026): MekoPartner Bilverkstad Limmared / A.L.M Bil & Däckservice, Storgatan 105, 514 42 Limmared, 0325-761 11, 4,8/38, webbplats: ingen; tider mån–fre 08:15–17:15",
+    "Google-omdömen (Firecrawl Maps, 10 senaste): Henke J sep 2025 'Den service som jag fick, har jag inte upplevt många ggr på bilverkstäder'; inga ägarsvar",
+    "https://www.hitta.se/verksamhet/mekopartner-alm-bil-och-dackservice-hb-lpvvehcrs – 'Mekopartner / A.L.M Bil & Däckservice HB', besöksadress Järnvägsgatan 12, 514 33 Tranemo, webbsida mekonomen.se, aktivt sedan 2008",
+    "https://www.allabolag.se/foretag/a.l.m.-bil-och-d%C3%A4ckservice-handelsbolag/limmared/bilar/4GDKKJ2I5YCZW – handelsbolag, reg. 2008-10-20, aktivt, oms. intervall 1,5–3 Mkr, 1–4 anställda, Storgatan 105 Limmared",
+    "Firecrawl Maps 'bilverkstad Limmared' 30 nov: konkurrent Christer Haglunds Bilservice AB (4,6/37) har egen webbplats",
+    "Sökning '\"ALM Bil\" Däckservice Limmared' 30 nov: MekoPartner, allabolag, lasingoo, biltid, eniro, hitta – ingen egen webbplats",
+    "Domänkoll 30 nov: Shopify almbildack.se ledig, almbildacklimmared.se ledig; almbilochdackservice.se 'upptagen' hos Shopify men DNS saknas och whois: not found (ej registrerad)"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 5,
+    "signaler": "Hitta: Järnvägsgatan 12 Tranemo + länk till Mekonomen vs Storgatan 105 Limmared (+2), onlinebokning via MekoPartner (+1), konkurrent Christer Haglunds har egen sida (+1), verkstad (+1); 38 omdömen 4,8, oms. 1,5–3 Mkr (vinst okänd)",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "almbildack.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: almbildack.se ledig, almbildacklimmared.se ledig; almbilochdackservice.se 'upptagen' hos Shopify men DNS saknas och whois: not found (ej registrerad); sökning: ingen egen sida"
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "slug": "bema-bil-herrljunga",
+  "namn": "BEMA Bil & Motor",
+  "bolag": "Bengtsson Max Bil & Motor Aktiebolag",
+  "bolagsform": "AB",
+  "logo": [
+    "BEMA",
+    "Bil & Motor"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Östergårdsgatan 20",
+  "postnr": "524 33",
+  "stad": "Herrljunga",
+  "lat": 58.0812377,
+  "lng": 13.0244855,
+  "telefon": "0513-211 01",
+  "telefonIntl": "+4651321101",
+  "bokning": "https://boka.meca.se/?workshop=412597e3-e98e-e611-80f4-5065f38bc5d1",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "86 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7,
+      16.5
+    ],
+    [
+      "Fredag",
+      7,
+      13
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Service",
+        "Service på er bil",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning av elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "El- och hybridbilar",
+        "Certifierad verkstad för el och hybrid",
+        "Ring för pris"
+      ],
+      [
+        "Karosseri",
+        "Plåt- och krockskador",
+        "Offert"
+      ],
+      [
+        "Stenskottslagning",
+        "Laga stenskott i rutan",
+        "Ring för pris"
+      ],
+      [
+        "Byte av vindruta",
+        "Ny vindruta på er bil",
+        "Offert"
+      ],
+      [
+        "Däckförvaring",
+        "Vi förvarar era däck",
+        "Ring för pris"
+      ],
+      [
+        "Lätta lastbilar",
+        "Service även på transportbilar",
+        "Ring för pris"
+      ],
+      [
+        "Fleetverkstad",
+        "För företag med flera bilar",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Google",
+      "text": "86 omdömen. En kund skriver att ni fixade bilen med kort varsel."
+    },
+    {
+      "big": "1994",
+      "titel": "sedan start",
+      "text": "Grundat 1994 och MECA-verkstad sedan 2012, i dag drivet av Robert och Sanna."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–torsdag 07–16.30, fredag 07–13. Helger stängt."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 0513-211 01 eller boka online via MECA."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 07–16.30 (lunch 13–13.45) och fredag 07–13. Helger stängt."
+    ],
+    [
+      "Lagar ni krockskador?",
+      "Ja, vi gör karosseri och stenskottslagning – ring så tittar vi på skadan."
+    ],
+    [
+      "Var ligger ni?",
+      "På Östergårdsgatan 20 i Herrljunga – tryck på Hitta hit."
+    ]
+  ],
+  "seo": {
+    "title": "BEMA Bil & Motor – Bilverkstad i Herrljunga",
+    "description": "Service, felsökning, karosseri och stenskott på Östergårdsgatan 20 i Herrljunga. 4,6 på Google. Ring 0513-211 01."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring oss",
+    "varforKicker": "Därför väljer Herrljunga BEMA",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss, boka online eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Herrljunga sedan 1994",
+    "ingress": "Service, felsökning, karosseri och stenskott på Östergårdsgatan 20. 4,6 på Google med 86 omdömen. Ring eller boka online.",
+    "varforRubrik": "Snabbt, kunnigt och nära",
+    "pitchRubrik": "BEMA Bil & Motor, kunderna hittar er på kartan – nu kan de hitta er på riktigt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,6. Det som saknas är en egen plats på nätet med ett namn och rätt öppettider. Den här sidan är redan byggd och kan vara live på bemabilmotor.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "bemabilmotor.se",
+    "idag": [
+      "Ingen egen hemsida – bara en rad i MECA:s lista",
+      "Två namn: Bengtsson Max på Google, BeMa på Facebook",
+      "Google visar lunchstängt, MECA:s lista inte",
+      "Olika postnummer på Google och hos MECA"
+    ],
+    "medSida": [
+      "Egen adress, bemabilmotor.se, som ni äger",
+      "Ett namn, rätt adress och öppettider på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Byggd för mobilen, där bilägare letar verkstad"
+    ]
+  },
+  "mejl": {
+    "till": "herrljunga@mecabilservice.se",
+    "amne": "BEMA Bil & Motor, jag har byggt en hemsida åt er",
+    "hej": "Robert och Sanna",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för BEMA Bil & Motor i Herrljunga: 4,6 på Google med 86 omdömen, och en kund kallar er Sveriges bästa MECA.",
+    "problem": "Men ni har ingen egen hemsida, och uppgifterna spretar – på Google heter ni Bengtsson Max, på Facebook BeMa, och Google visar lunch 13–13.45 som MECA:s lista saknar.",
+    "adressKalla": "MECA:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen kan ringa direkt med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Service, karosseri, stenskott och el/hybrid – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter överallt",
+        "Rätt adress, nummer och öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, bemabilmotor.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.meca.se/hitta-verkstad/herrljunga/bengtsson-max-bil-motor-aktiebolag – Bengtsson Max Bil & Motor Aktiebolag, Östergårdsgatan 20, 524 32 Herrljunga, 0513-21101, herrljunga@mecabilservice.se, onlinebokning, tider mån–tors 07–16:30, fre 07–13 (ingen lunch), tjänster El-Hybridbils certifierad, Elektronik (felsökning), Fleetverkstad, Godkänd Bilverkstad, Karosseri, Lätta Lastbilar, Stenskottslagning; text: BEMA drivs av Robert Teiffel & Sanna Hallengren, grundat 1994, MECA sedan 2012, däckförvaring, byte av vindruta, service",
+    "Google (Firecrawl Maps, 30 nov 2026): MECA Bilservice Herrljunga / Bengtsson Max Bil & Motor AB, Östergårdsgatan 20, 524 33 Herrljunga, 0513-211 01, 4,6/86, webbplats: MECA-sidan; tider mån–tors 07–13 + 13:45–16:30, fre 07–13, lör–sön stängt (sidan använder 07–16.30 resp. 07–13)",
+    "Google-omdömen (Firecrawl Maps, 10 senaste): Claes Lindskog jul 2025 'fixa tid åt en med kort varsel', Peter Muller dec 2024 'Sveriges BÄSTA Meca', Henric Andersson maj 2025",
+    "https://www.allabolag.se/foretag/bengtsson-max-bil-motor-aktiebolag/herrljunga/bilar/2K18D8SI5YCZW – aktiebolag, reg. 1994, aktivt, oms. 20,2 Mkr (bokslut 2025-08), resultat efter finansnetto 2,0 Mkr, 7 anställda, ledamot Robert Teiffel, adress 524 33",
+    "https://www.facebook.com/p/BeMa-Bil-Motor-AB-100057232398392/ – Facebooksida under namnet BeMa Bil & Motor AB (sökträff, ej öppnad)",
+    "Sökning 'BEMA Bil Motor Herrljunga' 30 nov: MECA, Facebook, hitta, cylex, allabolag, BT-artikel – ingen egen webbplats",
+    "Domänkoll 30 nov: Shopify bemabilmotor.se ledig, bemabilherrljunga.se ledig; bemabil.se angavs upptagen av Shopify men gick inte att öppna (DNS saknas) och whois (Internetstiftelsen via whois.com) säger 'not found' = ej registrerad"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 7,
+    "signaler": "två namn (Bengtsson Max/BEMA/BeMa) + lunch 13–13.45 på Google men inte hos MECA + postnr 524 33/524 32 (+2), 86 omdömen (+2), oms. 20,2 Mkr med vinst (+1), onlinebokning via MECA (+1), verkstad (+1)",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "bemabilmotor.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: bemabilmotor.se ledig, bemabilherrljunga.se ledig; bemabil.se 'upptagen' hos Shopify men DNS saknas och whois: not found (ej registrerad); sökning: ingen egen sida, bara MECA och Facebook"
+  }
+}
