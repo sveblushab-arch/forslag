@@ -1,0 +1,266 @@
+{
+  "slug": "bruzaholms-bil",
+  "namn": "Bruzaholms Bil",
+  "bolag": "Bruzaholms Bil AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Bruzaholms",
+    "Bil"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Eksjövägen 29",
+  "postnr": "575 99",
+  "stad": "Bruzaholm",
+  "lat": 57.6409341,
+  "lng": 15.2860953,
+  "telefon": "0381-201 55",
+  "telefonIntl": "+4638120155",
+  "bokning": "https://boka.meca.se/?workshop=2c568d7d-bd8f-e611-80e9-5065f38b3531",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "32 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Personbilar och lätta lastbilar",
+        "Ring för pris"
+      ],
+      [
+        "Kamremsbyte",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Bromsar",
+        "Skivor, belägg och trummor",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Oljebyte",
+        "",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och hjul": [
+      [
+        "Däckbyte",
+        "Hjulskifte",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Däckförsäljning",
+        "",
+        "Ring för pris"
+      ]
+    ],
+    "Mer": [
+      [
+        "Husbil och hästtransport",
+        "Husbil exkl. bodelen",
+        "Ring för pris"
+      ],
+      [
+        "Dragkrok och motorvärmare",
+        "Montering",
+        "Ring för pris"
+      ],
+      [
+        "Lånebil",
+        "Låne- eller hyrbil",
+        "Ring för pris"
+      ],
+      [
+        "Rekond och biltvätt",
+        "In- och utvändigt",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "32 omdömen från kunder i och runt Bruzaholm."
+    },
+    {
+      "big": "08.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 08–17. Lördag och söndag stängt."
+    },
+    {
+      "big": "2012",
+      "titel": "aktiebolag sedan",
+      "text": "Verkstaden på Eksjövägen 29 har drivits som aktiebolag sedan 2012."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 0381-201 55 eller boka tid online via knappen Boka."
+    ],
+    [
+      "Tar ni husbilar och hästtransporter?",
+      "Ja, vi tar husbilar (exkl. bodelen), hästtransportbilar, transportbilar och lätta lastbilar."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi har däckhotell, säljer däck och gör hjulbyte och hjulinställning."
+    ],
+    [
+      "Kan jag låna en bil medan min står inne?",
+      "Ja, vi har låne- eller hyrbil – fråga när du bokar."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 08–17. Lördag och söndag stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Bruzaholms Bil – Bilverkstad i Bruzaholm",
+    "description": "Service, däck, bromsar och kamrem på Eksjövägen 29 i Bruzaholm. 4,7 på Google. Ring 0381-201 55."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer bygden oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss, boka online eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Bruzaholm",
+    "ingress": "Service, däck, bromsar och kamrem på Eksjövägen 29 – även husbilar och hästtransporter. 4,7 på Google. Ring eller boka online.",
+    "varforRubrik": "Allt för bilen på ett ställe",
+    "pitchRubrik": "Bruzaholms Bil, kunderna hittar två av er på Google – nu kan de hitta rätt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Det som saknas är en egen plats på nätet med rätt nummer. Den här sidan är redan byggd och kan vara live på bruzaholmsbil.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "bruzaholmsbil.se",
+    "idag": [
+      "Två Google-profiler med olika uppgifter",
+      "Profilen med betyget saknar telefonnummer",
+      "Den som googlar hamnar i en kedjelista",
+      "Husbil, hästtransport och lånebil syns inte"
+    ],
+    "medSida": [
+      "Egen adress, bruzaholmsbil.se, som ni äger",
+      "Ett rätt nummer och rätta tider på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Alla tjänster synliga, från däckhotell till husbil"
+    ]
+  },
+  "mejl": {
+    "till": "bruzaholmsbil@hotmail.com",
+    "amne": "Bruzaholms Bil, jag har byggt en hemsida åt er",
+    "hej": "Bruzaholms Bil",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Bruzaholms Bil: 4,7 på Google med 32 omdömen, och ni tar allt från service och däckhotell till husbilar och hästtransporter.",
+    "problem": "Men på Google finns två profiler för er: den med betyget saknar telefonnummer, och den andra står som tillfälligt stängd. Den som söker kan tro att ni inte går att nå.",
+    "adressKalla": "MECA:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer rätt nummer med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Service, däck, husbil och lånebil – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter",
+        "Ett nummer och rätta öppettider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, bruzaholmsbil.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "14 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "Google (Firecrawl Maps, 30 nov 2026): 'Bruzaholms BIL AB', Eksjövägen 29, 575 99 Bruzaholm, 4,7/32, telefon: saknas, webbplats: ingen, tider mån–fre 08–17, lör–sön stängt",
+    "Google (Firecrawl Maps, 30 nov 2026): andra profil 'MECA Bilservice Bruzaholm / Bruzaholms Bil AB', samma adress, 4,6/18, 073-631 76 55, status tillfälligt stängd, webbplats = MECA-sidan",
+    "https://www.meca.se/hitta-verkstad/bruzaholm/bruzaholms-bil-ab (Firecrawl 30 nov 2026) – Bruzaholms Bil AB, Eksjövägen 29, 575 99 Bruzaholm, 0381-201 55, bruzaholmsbil@hotmail.com, onlinebokning, tider mån–fre 08–17, lör–sön stängt; tjänster bl.a. service, kamremsbyte, bromsar, elektronik felsökning, oljebyte, däckbyte, däckhotell, däckförsäljning, hjulinställning, husbil exkl bodelen, hästtransportbil, transportbil, lätta lastbilar, dragkrok, motorvärmare, låne- eller hyrbil, rekond, biltvätt",
+    "https://www.allabolag.se/foretag/bruzaholms-bil-ab/bruzaholm/bilar/2K3ONSKI5YCZW (30 nov 2026) – aktiebolag, aktivt, registrerat 2012, oms. 5 483 tkr 2025, resultat efter finansnetto 359 tkr, 5–9 anställda, ingen webbplats",
+    "WebSearch \"Bruzaholms Bil\" Bruzaholm 30 nov: ingen egen sida i träffarna",
+    "Shopify domänkoll 2026-11-30: bruzaholmsbil.se ledig"
+  ],
+  "status": {
+    "byggd": "2026-11-30",
+    "kopsignal": 5,
+    "signaler": "två Google-profiler – den med betyget utan telefon, den andra (073-nummer) tillfälligt stängd, MECA anger 0381-201 55 (+2), oms. 5,5 Mkr med vinst 2025 (+1), onlinebokning via MECA (+1), verkstad (+1); 32 omdömen 4,7",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "bruzaholmsbil.se",
+    "status": "ledig",
+    "bevis": "Shopify 30 nov: bruzaholmsbil.se ledig; Google-profilen, MECA och allabolag: ingen webbplats; sökning \"Bruzaholms Bil\" Bruzaholm: ingen egen sida"
+  }
+}
