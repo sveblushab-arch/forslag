@@ -1,0 +1,216 @@
+{
+  "slug": "asarums-motorservice",
+  "namn": "Asarums Motorservice",
+  "bolag": "AB Asarums Motorservice",
+  "bolagsform": "AB",
+  "logo": [
+    "Asarums",
+    "Motorservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Stillmans väg 4",
+  "postnr": "374 93",
+  "stad": "Karlshamn",
+  "telefon": "0454-32 02 19",
+  "telefonIntl": "+46454320219",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "42 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7.5,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Fredag",
+      7.5,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Personbilar",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Mer": [
+      [
+        "Assistans vid service",
+        "Fri AD Assistans när service är utförd",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "42 omdömen – kunderna lyfter snabb och god service."
+    },
+    {
+      "big": "07.30",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07.30–16.30, lunch 12–12.30. Helger stängt."
+    },
+    {
+      "big": "1963",
+      "titel": "aktiebolag sedan",
+      "text": "Asarums Motorservice har drivits som aktiebolag sedan 1963."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 0454-32 02 19 under öppettiderna."
+    ],
+    [
+      "Tar ni dieselbilar?",
+      "Ja, vi gör service och reparationer på dieselbilar."
+    ],
+    [
+      "Kan ni felsöka elektroniken?",
+      "Ja, vi felsöker elsystem och elektronik när en varningslampa tänds."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07.30–16.30, lunchstängt 12–12.30. Lördag och söndag stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Asarums Motorservice – Bilverkstad i Asarum, Karlshamn",
+    "description": "Service, reparation och felsökning på Stillmans väg 4 i Karlshamn. 4,7 på Google. Ring 0454-32 02 19."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Asarum oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Asarum",
+    "ingress": "Service, reparation och felsökning på Stillmans väg 4 i Karlshamn. 4,7 på Google. Ring så hjälper vi er.",
+    "varforRubrik": "Snabb och god service sedan 1963",
+    "pitchRubrik": "Asarums Motorservice, kunderna ser två olika öppettider – nu kan de se rätt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Det som saknas är en egen plats på nätet med rätta tider. Den här sidan är redan byggd och kan vara live på asarumsmotorservice.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "asarumsmotorservice.se",
+    "idag": [
+      "Ingen egen hemsida – bara AD:s kedjelista",
+      "Kundernas sida visar öppet 07.30–12, AD säger till 16.30",
+      "Lunchen står bara hos AD",
+      "Över 60 år som aktiebolag syns ingenstans"
+    ],
+    "medSida": [
+      "Egen adress, asarumsmotorservice.se, som ni äger",
+      "Rätta tider på ett ställe – även lunchen",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Er historia och era omdömen samlade"
+    ]
+  },
+  "mejl": {
+    "till": "motorservice@adbilverkstad.se",
+    "amne": "Asarums Motorservice, jag har byggt en hemsida åt er",
+    "hej": "Asarums Motorservice",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Asarums Motorservice: 4,7 på Google med 42 omdömen, och kunderna lyfter snabb och god service och en verkstad med stor erfarenhet av bilar.",
+    "problem": "Men ni har ingen egen hemsida, och tiderna spretar: på Kundernas sida står att ni har öppet 07.30–12, medan AD:s verkstadssida säger 07.30–16.30.",
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer rätt nummer med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Service, reparation och felsökning – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter",
+        "Rätta öppettider på ett ställe – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, asarumsmotorservice.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "15 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-karlshamn/verkstaeder/asarums-motorservice-ab/ (Firecrawl 1 dec 2026) – Asarums Motorservice AB, ansvariga Jerry Jonsson, Roger Henriksson, Stillmans väg 4, 374 93 Karlshamn, 0454-320219, motorservice@adbilverkstad.se, mån–fre 07:30–16:30, lunch 12:00–12:30; tjänster: elektronik, service, reparation, assistansförsäkring, diesel, webbokning",
+    "https://kundernas.se/asarum-motorservice-ad-bilverkstad (1 dec 2026) – Google 4,7/42 (+1 Trustpilot), mån–fre 07:30–12, webbplats = AD-sidan; omdömen: 'snabb och god service', 'Kanonställe, bra service och duktiga', 'en känsla av stor erfarenhet och goda kunskaper om bilar'",
+    "allabolag.se (Aktiebolaget Asarums Motorservice), 1 dec 2026 – aktiebolag reg. 1963, oms. 2 657 tkr, resultat 58 tkr",
+    "Shopify domänkoll 1 dec 2026: asarumsmotorservice.se ledig"
+  ],
+  "status": {
+    "byggd": "2026-12-01",
+    "kopsignal": 4,
+    "signaler": "olika öppettider Kundernas 07.30–12 vs AD 07.30–16.30 (+2), oms. 2,7 Mkr med vinst (+1), verkstad (+1); 42 omdömen 4,7",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "asarumsmotorservice.se",
+    "status": "ledig",
+    "bevis": "Shopify 1 dec: asarumsmotorservice.se ledig; Kundernas webbplats = AD-sidan; allabolag ingen webbplats"
+  }
+}

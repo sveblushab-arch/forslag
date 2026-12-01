@@ -1,0 +1,228 @@
+{
+  "slug": "verkstan-i-lidkoping",
+  "namn": "Verkstan i Lidköping",
+  "bolag": "Verkstan i Lidköping AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Verkstan",
+    "Lidköping"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Jungmansgatan 18",
+  "postnr": "531 40",
+  "stad": "Lidköping",
+  "telefon": "0510-202 40",
+  "telefonIntl": "+4651020240",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,5",
+      "antal": "25 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7,
+      16.5
+    ],
+    [
+      "Fredag",
+      7,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Personbilar",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och hjul": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era däck",
+        "Ring för pris"
+      ]
+    ],
+    "Mer": [
+      [
+        "Assistans vid service",
+        "Fri AD Assistans när service är utförd",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,5",
+      "titel": "av 5 på Google",
+      "text": "25 omdömen från kunder i Lidköping."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07–16.30, lunchstängt 13–14. Helger stängt."
+    },
+    {
+      "big": "2011",
+      "titel": "aktiebolag sedan",
+      "text": "Verkstaden på Jungmansgatan 18 har drivits som aktiebolag sedan 2011."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 0510-202 40 under öppettiderna."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi har däckhotell och byter och säljer däck och fälgar."
+    ],
+    [
+      "Tar ni dieselbilar?",
+      "Ja, vi gör service och reparationer på dieselbilar."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–16.30, lunchstängt 13–14. Lördag och söndag stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Verkstan i Lidköping – Bilverkstad på Jungmansgatan",
+    "description": "Service, reparation, däck och däckhotell på Jungmansgatan 18 i Lidköping. 4,5 på Google. Ring 0510-202 40."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Lidköping oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Lidköping",
+    "ingress": "Service, reparation, däck och däckhotell på Jungmansgatan 18. 4,5 på Google. Ring så hjälper vi er.",
+    "varforRubrik": "Allt för bilen på ett ställe",
+    "pitchRubrik": "Verkstan i Lidköping, kunderna ser två olika öppettider – nu kan de se rätt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,5. Det som saknas är en egen plats på nätet med rätta tider. Den här sidan är redan byggd och kan vara live på verkstanilidkoping.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "verkstanilidkoping.se",
+    "idag": [
+      "Ingen egen hemsida – bara AD:s kedjelista",
+      "Kundernas sida visar öppet 07–09, AD säger 07–16.30",
+      "Lunchstängt 13–14 står bara hos AD",
+      "Tjänsterna syns bara som ikoner i kedjelistan"
+    ],
+    "medSida": [
+      "Egen adress, verkstanilidkoping.se, som ni äger",
+      "Rätta tider på ett ställe – även lunchen",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Alla tjänster synliga, från däckhotell till diesel"
+    ]
+  },
+  "mejl": {
+    "till": "verkstanbil@adbilverkstad.se",
+    "amne": "Verkstan i Lidköping, jag har byggt en hemsida åt er",
+    "hej": "Verkstan i Lidköping",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Verkstan i Lidköping: 4,5 på Google med 25 omdömen, och ni tar allt från service och reparationer till däck, däckhotell och dieselbilar.",
+    "problem": "Men ni har ingen egen hemsida, och tiderna spretar: på Kundernas sida står att ni har öppet 07–09, medan AD:s verkstadssida säger 07–16.30.",
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer rätt nummer med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Service, reparation och däck – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter",
+        "Rätta öppettider på ett ställe – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, verkstanilidkoping.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "15 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-lidkoping/verkstaeder/verkstan-i-lidkoping-ab/ (Firecrawl 1 dec 2026) – Verkstan i Lidköping AB, ansvarig Joakim Ahlberg, Jungmansgatan 18, 531 40 Lidköping, 0510-202 40, verkstanbil@adbilverkstad.se, mån–fre 07:00–16:30, lunch 13–14, lör–sön stängt; tjänster: däck och fälg, webbokning, däckhotell, elektronik, service, reparation, assistansförsäkring, diesel",
+    "Kundernas (Google-betyg) 30 nov 2026: Verkstan i Lidköping 4,5/25, tider 07–09, webbplats = AD-sidan",
+    "allabolag.se (Verkstan i Lidköping AB), 30 nov 2026 – aktiebolag reg. 2011, oms. 5 437 tkr, resultat 259 tkr",
+    "Shopify domänkoll 1 dec 2026: verkstanilidkoping.se ledig (verkstanlidkoping.se ledig 30 nov)"
+  ],
+  "status": {
+    "byggd": "2026-12-01",
+    "kopsignal": 5,
+    "signaler": "olika öppettider Kundernas 07–09 vs AD 07–16.30 (+2), oms. 5,4 Mkr med vinst (+1), webbokning via AD (+1), verkstad (+1); 25 omdömen 4,5",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "verkstanilidkoping.se",
+    "status": "ledig",
+    "bevis": "Shopify 1 dec: verkstanilidkoping.se ledig; 30 nov: verkstanlidkoping.se ledig; Kundernas webbplats = AD-sidan, allabolag ingen webbplats"
+  }
+}

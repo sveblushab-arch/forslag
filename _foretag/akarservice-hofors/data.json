@@ -1,0 +1,233 @@
+{
+  "slug": "akarservice-hofors",
+  "namn": "Åkarservice i Hofors",
+  "bolag": "Åkarservice i Hofors AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Åkarservice",
+    "Hofors"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Torsåkersvägen 45",
+  "postnr": "813 33",
+  "stad": "Hofors",
+  "telefon": "0290-216 34",
+  "telefonIntl": "+4629021634",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,4",
+      "antal": "45 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      15
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Personbilar och lätta lastbilar",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och hjul": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ]
+    ],
+    "Mer": [
+      [
+        "Lätta lastbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Släpvagn",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Assistans vid service",
+        "Fri AD Assistans när service är utförd",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,4",
+      "titel": "av 5 på Google",
+      "text": "45 omdömen – kunderna lyfter trevlig och kunnig personal."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–torsdag 07–16, fredag 07–15, lunch 12–13. Helger stängt."
+    },
+    {
+      "big": "1986",
+      "titel": "aktiebolag sedan",
+      "text": "Verkstaden på Torsåkersvägen 45 har drivits som aktiebolag sedan 1986."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 0290-216 34 under öppettiderna."
+    ],
+    [
+      "Tar ni lätta lastbilar och släpvagnar?",
+      "Ja, vi gör service och reparationer på lätta lastbilar och släpvagnar."
+    ],
+    [
+      "Kan ni hjälpa till om bilen strular på resan?",
+      "Ring oss på 0290-216 34 så ser vi vad vi kan göra."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 07–16, fredag 07–15, lunchstängt 12–13. Lördag och söndag stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Åkarservice i Hofors – Bilverkstad på Torsåkersvägen",
+    "description": "Service, reparation, däck, lätta lastbilar och släp på Torsåkersvägen 45 i Hofors. 4,4 på Google. Ring 0290-216 34."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Hofors oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden mitt i Hofors",
+    "ingress": "Service, reparation, däck, lätta lastbilar och släp på Torsåkersvägen 45. 4,4 på Google. Ring så hjälper vi er.",
+    "varforRubrik": "Kunnigt och trevligt sedan 1986",
+    "pitchRubrik": "Åkarservice i Hofors, kunderna ser två olika öppettider – nu kan de se rätt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,4. Det som saknas är en egen plats på nätet med rätta tider. Den här sidan är redan byggd och kan vara live på akarservicehofors.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "akarservicehofors.se",
+    "idag": [
+      "Ingen egen hemsida – bara AD:s kedjelista",
+      "Kundernas sida visar öppet 07–12, AD säger 07–16",
+      "Lunchen och fredagstiden står bara hos AD",
+      "Lastbilar och släp syns inte när man söker"
+    ],
+    "medSida": [
+      "Egen adress, akarservicehofors.se, som ni äger",
+      "Rätta tider på ett ställe – även fredag och lunch",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Allt synligt, från däck till lätta lastbilar och släp"
+    ]
+  },
+  "mejl": {
+    "till": "akarservice@adbilverkstad.se",
+    "amne": "Åkarservice i Hofors, jag har byggt en hemsida åt er",
+    "hej": "Åkarservice i Hofors",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Åkarservice i Hofors: 4,4 på Google med 45 omdömen, och kunderna lyfter trevlig personal med goda kunskaper – även de som bara passerade Hofors.",
+    "problem": "Men ni har ingen egen hemsida, och tiderna spretar: på Kundernas sida står att ni har öppet 07–12, medan AD:s verkstadssida säger 07–16.",
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer rätt nummer med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Service, reparation och däck – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter",
+        "Rätta öppettider på ett ställe – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, akarservicehofors.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "15 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-hofors/verkstaeder/akarservice-i-hofors-ab/ (Firecrawl 1 dec 2026) – Åkarservice i Hofors AB, ansvarig Johan Larsson, Torsåkersvägen 45, 813 33 Hofors, 0290-216 34, akarservice@adbilverkstad.se, mån–tor 07–16, fre 07–15, lunch 12–13, helger stängt; tjänster: elektronik, service, reparation, assistansförsäkring, diesel, däck och fälg, släpvagn, lätta lastbilar, webbokning",
+    "https://kundernas.se/akarservice-i-hofors-ab-ad-bilverkstad (1 dec 2026) – Google 4,4/45, mån–fre 07–12, webbplats = AD-sidan; omdömen: 'Trevlig personal med goda kunskaper', 'ett otroligt trevligt och proffesionellt bemötande' (kund från Mora på genomresa), 'Kunniga, kundorienterade'",
+    "allabolag.se (Åkarservice i Hofors Aktiebolag), 1 dec 2026 – aktiebolag reg. 1986, oms. 9 107 tkr, resultat 949 tkr, ingen webbplats",
+    "Shopify domänkoll 1 dec 2026: akarservicehofors.se ledig; akarservice.se upptagen (generiskt ord – sökning \"Åkarservice i Hofors\": inga träffar på egen sida, bara funnelfeedr/ratsit)"
+  ],
+  "status": {
+    "byggd": "2026-12-01",
+    "kopsignal": 4,
+    "signaler": "olika öppettider Kundernas 07–12 vs AD 07–16 (+2), oms. 9,1 Mkr med vinst 949 tkr (+1), verkstad (+1); 45 omdömen 4,4",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "akarservicehofors.se",
+    "status": "ledig",
+    "bevis": "Shopify 1 dec: akarservicehofors.se ledig (akarservice.se upptagen men generiskt – sökning \"Åkarservice i Hofors\" gav ingen egen sida); Kundernas webbplats = AD-sidan; allabolag ingen webbplats"
+  }
+}

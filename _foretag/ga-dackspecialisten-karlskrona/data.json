@@ -1,0 +1,228 @@
+{
+  "slug": "ga-dackspecialisten-karlskrona",
+  "namn": "GA Däckspecialisten",
+  "bolag": "GA Däckspecialisten i Karlskrona AB",
+  "bolagsform": "AB",
+  "logo": [
+    "GA",
+    "Däckspecialisten"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Silvervägen 1A",
+  "postnr": "371 50",
+  "stad": "Karlskrona",
+  "telefon": "0455-167 80",
+  "telefonIntl": "+4645516780",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "113 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era däck",
+        "Ring för pris"
+      ]
+    ],
+    "Service och reparation": [
+      [
+        "Service",
+        "Personbilar",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Mer": [
+      [
+        "Assistans vid service",
+        "Fri AD Assistans när service är utförd",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Google",
+      "text": "113 omdömen från kunder i och runt Karlskrona."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–torsdag 07–17, fredag 07–16. Helger stängt."
+    },
+    {
+      "big": "2008",
+      "titel": "aktiebolag sedan",
+      "text": "Däckspecialisten på Silvervägen har drivits som aktiebolag sedan 2008."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring oss på 0455-167 80 under öppettiderna."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi har däckhotell och byter och säljer däck och fälgar."
+    ],
+    [
+      "Gör ni service också?",
+      "Ja, vi gör service, reparationer och felsökning – även på dieselbilar."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 07–17, fredag 07–16. Lördag och söndag stängt."
+    ]
+  ],
+  "seo": {
+    "title": "GA Däckspecialisten – Däck och bilverkstad i Karlskrona",
+    "description": "Däck, däckhotell, service och reparation på Silvervägen 1A i Karlskrona. 4,6 på Google med 113 omdömen. Ring 0455-167 80."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Karlskrona oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och verkstad i Karlskrona",
+    "ingress": "Däck, däckhotell, service och reparation på Silvervägen 1A. 4,6 på Google med 113 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Däckspecialisten med 113 omdömen",
+    "pitchRubrik": "GA Däckspecialisten, 113 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,6. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på gadackspecialisten.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "gadackspecialisten.se",
+    "idag": [
+      "Ingen egen hemsida – bara AD:s kedjelista",
+      "Däckplatsen säger Silvervägen 1, AD säger 1A",
+      "Den som söker hamnar i däckkataloger",
+      "113 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, gadackspecialisten.se, som ni äger",
+      "Rätt adress och rätta tider på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Däckhotell och service synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "ga@adbilverkstad.se",
+    "amne": "GA Däckspecialisten, jag har byggt en hemsida åt er",
+    "hej": "GA Däckspecialisten",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för GA Däckspecialisten i Karlskrona: 4,6 på Google med 113 omdömen, och ni sköter allt från däck och däckhotell till service.",
+    "problem": "Men ni har ingen egen hemsida. Den som söker på er hamnar i AD:s verkstadslista och däckkataloger, där adressen dessutom står som Silvervägen 1 på ett ställe och 1A på ett annat.",
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 113 omdömen ringer med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Däck, däckhotell och service – samlat på ett ställe."
+      ],
+      [
+        "Rätt uppgifter",
+        "Rätt adress och rätta tider – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, gadackspecialisten.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "15 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-karlskrona/verkstaeder/ga-dacksspecialisten-ab/ (Firecrawl 1 dec 2026) – GA Däckspecialisten AB, ansvarig Rickard Mattisson, Silvervägen 1A, 371 50 Karlskrona, 0455-167 80, ga@adbilverkstad.se, mån–tor 07–17, fre 07–16, helger stängt; tjänster: elektronik, service, reparation, assistansförsäkring, diesel, däck och fälg, webbokning, däckhotell",
+    "https://dackplatsen.se/karlskrona/ga-dackspecialisten-i-karlskrona-ab (1 dec 2026) – 4,6 (113 på Google), Silvervägen 1, mån–tor 07–17, fre 07–16, inget webbplatsfält",
+    "allabolag.se (GA Däckspecialisten i Karlskrona AB), 1 dec 2026 – aktiebolag reg. 2008, oms. 11 381 tkr, resultat 552 tkr, ingen webbplats",
+    "Shopify domänkoll 1 dec 2026: gadackspecialisten.se ledig, gadack.se ledig"
+  ],
+  "status": {
+    "byggd": "2026-12-01",
+    "kopsignal": 5,
+    "signaler": "113 omdömen (+2), adressen skiljer Däckplatsen Silvervägen 1 vs AD 1A (+1 svag), oms. 11,4 Mkr med vinst (+1), webbokning via AD (+1), verkstad/däck (+1); 4,6",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "gadackspecialisten.se",
+    "status": "ledig",
+    "bevis": "Shopify 1 dec: gadackspecialisten.se och gadack.se lediga; Däckplatsen och allabolag: ingen webbplats"
+  }
+}
