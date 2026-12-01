@@ -201,3 +201,93 @@ Egen sida: Holmers Barber Lidingö (holmersbarber.se), Fillers By Me Västerås 
 ### Bortvalda 30 nov eftermiddag (sök inte igen)
 City Barbershop Kungälv (koppling till M.A.R HB ej belagd), Salong VardagsLyx Falun (domän går inte att öppna), Comfort Salong Varberg (EF), Studio Mica Skellefteå (oms. 316 tkr), Kungsholmen Bilverkstad AB (MECA, oms. 296 tkr + förlust), Motorcentrum Kumla (finns inte i MECA-listan), Sigtuna Bilverkstad (Däckia-koppling), Karlssons Motor Knivsta, Bilsmidigt, Renbo Städ, Svensk Däcktjänst, ProDOB, Sydsvensk/NVS Fönsterputs, Hansa Estetik, Klinik Vasastan, Gothia Kliniken, Wikerud Beauty, PlusBeauty, Brunn Estetik, Ayaz Beauty, The Touch of Love, AAA Beauty Clinic, Berivans SPA, Söders Spa, MiForMe (egen sida/domän), Vasabilservice + Eslövs Bilproffs (Mekonomen), RS Bil & Däck Skara (EF), Doktor Z Linköping (7 omdömen), NordGear Gävle (inga omdömen/bolag).
 Utan offentlig e-post (annars intressanta): Setareh Beauty Clinic AB Sala (4,9/183), Ivy Nails Varberg, Sandrellas Salong AB Huddinge, Sabina Glow AB Haninge, Hässleholms Bilvård AB (anställer), Skadeverkstaden i Varalöv AB (anställer), Bromma Bilanalys (anställer), Skanstulls Bil & Däck AB (anställer), BStäd AB Landskrona (anställer).
+
+## Del A 1 dec 03:23 – AD Bilverkstad: 3 byggda (Firecrawl-krediterna slut efter ca 100 sidor kl. ca 03:35)
+**Lärdom (viktig):** domänkollen med Shopify räcker inte när namndomänen är upptagen – och Kundernas "webbplats"-fält + allabolag missar egna sidor. Av 10 "OK" hade 6 egen sida: Motala Bilteknik (motalabilteknik.se), Bilgallerian i Katrineholm (bilgalleriankatrineholm.se), GV Autoservice (gvautoservice.se), Kövlinge Bilelektriska (kovlingebilelektriska.se), Skrea Bilverkstad (skreabilverkstad.se), 4Auto Motala (4auto.se) – och två som redan var byggda: Åkarservice i Hofors (akarservice.se) och SA Bil & Maskin (sabilomaskin.se – samma som e-postens namn!). **Snabbaste beviset: WebSearch med `allowed_domains` = 3–8 troliga namndomäner (även e-postens lokala del, t.ex. sabilomaskin.se) – en sökning täcker många företag; träff = egen sida.**
+Byggda: Verkstan i Lidköping (A), Asarums Motorservice (B), GA Däckspecialisten Karlskrona (A).
+### Nästan klara 1 dec (e-post från AD klar – saknar bara att öppna en upptagen domän med Firecrawl)
+- ER Bilkyl AB, Falkenberg – er.bilkyl@adbilverkstad.se, Google 4,3/43, AB, 6,5 Mkr vinst 579 tkr, Kundernas 07–12 vs AD 07–17. **erbilkyl.se upptagen** (0 träffar i domänsökning) – öppna.
+- Yrkesakuten AB, Örebro – yrkesakuten@adbilverkstad.se, 019-244443, Google 4,3/128 (+ andra profil Bista), AB, 17,8 Mkr vinst 775 tkr. **yrkesakuten.se upptagen** (ej indexerad) – öppna.
+### AD-verkstadssidor som inte hann skrapas (Firecrawl slut) – skrapa dessa först, de har e-post på sidan (80 st; ortsidorna i Kumla/Lidköping-regionen ej gjorda)
+- https://adbildelar.se/butik-verkstad/ad-butik-landskrona/verkstaeder/kk-autocenter/
+- https://adbildelar.se/butik-verkstad/ad-butik-ronneby/verkstaeder/sa-bil-dackservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-tingsryd/verkstaeder/bil-husvagnsservice-i-konga-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-vaxjo/verkstaeder/kronobergs-bil-i-vaxjo/
+- https://adbildelar.se/butik-verkstad/ad-butik-vaxjo/verkstaeder/sjolins-fordonsverkstad-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-skurup/verkstaeder/skurups-dackservice/
+- https://adbildelar.se/butik-verkstad/ad-butik-farjestaden/verkstaeder/rogers-bilel-och-service-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-vimmerby/verkstaeder/cg-maskin-o-service-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-tranas/verkstaeder/jk-bilexperten-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-kristianstad/verkstaeder/ts-motor/
+- https://adbildelar.se/butik-verkstad/ad-butik-vaxjo/verkstaeder/rottne-motorverkstad-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-karlshamn/verkstaeder/steve-tillquist-garage-i-karlshamn-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-tingsryd/verkstaeder/rh-motorsport-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-trelleborg/verkstaeder/b-m-bensin-service-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-malmo/verkstaeder/amg-bilservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-malmo/verkstaeder/liljekvist-bilverkstad-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-lund/verkstaeder/stp-bilteknik/
+- https://adbildelar.se/butik-verkstad/ad-butik-vimmerby/verkstaeder/morlunda-mackens-bilservice/
+- https://adbildelar.se/butik-verkstad/ad-butik-tranas/verkstaeder/gamleby-bilcenter-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-kalmar/verkstaeder/rogers-bilel-o-service-morbylanga-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-skurup/verkstaeder/rickard-borjesson-bilverkstad-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-skurup/verkstaeder/andersson-auto-i-veberod-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-nykoping/verkstaeder/jakobsens-fordonsservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-sundsvall/verkstaeder/cmv-bil-el-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-skelleftea/verkstaeder/hjoggbole-bilverkstad-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-skelleftea/verkstaeder/skelleftea-gummi-verkstad-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-vilhelmina/verkstaeder/r-ericssons-bilservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-haninge/verkstaeder/lk-auto-motor-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-arboga/verkstaeder/erikssons-bil-o-mekaniska/
+- https://adbildelar.se/butik-verkstad/ad-butik-arboga/verkstaeder/lings-bilservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-arboga/verkstaeder/wallons-motor/
+- https://adbildelar.se/butik-verkstad/ad-butik-orebro/verkstaeder/patriks-optimering-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-orebro/verkstaeder/gsons-dack-bilverkstad-laxa/
+- https://adbildelar.se/butik-verkstad/ad-butik-orebro/verkstaeder/j-nilsson-customworks-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-orebro/verkstaeder/ljs-bilrenovering-hb/
+- https://adbildelar.se/butik-verkstad/ad-butik-orebro/verkstaeder/windahls/
+- https://adbildelar.se/butik-verkstad/ad-butik-sala/verkstaeder/autoconsult-i-heby-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-sala/verkstaeder/bjornarbo-garage/
+- https://adbildelar.se/butik-verkstad/ad-butik-avesta/verkstaeder/bilverkstan-johan-eriksson-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-avesta/verkstaeder/mgs-bilar/
+- https://adbildelar.se/butik-verkstad/ad-butik-avesta/verkstaeder/widhs-motor-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-norsborg/verkstaeder/as-bilverkstad/
+- https://adbildelar.se/butik-verkstad/ad-butik-norsborg/verkstaeder/isko-bilservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-norsborg/verkstaeder/tullinge-bilmolla/
+- https://adbildelar.se/butik-verkstad/ad-butik-norsborg/verkstaeder/jyma-bil-i-nacka-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-norsborg/verkstaeder/ks-nordberg-bil-slap-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-norsborg/verkstaeder/saltsjobadens-bilservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-balsta/verkstaeder/np-dack/
+- https://adbildelar.se/butik-verkstad/ad-butik-balsta/verkstaeder/roslagens-lastbils-service-aktiebolag/
+- https://adbildelar.se/butik-verkstad/ad-butik-balsta/verkstaeder/biltrean-bil-dackservice/
+- https://adbildelar.se/butik-verkstad/ad-butik-balsta/verkstaeder/osterskars-bil-maskin-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-borlange/verkstaeder/cartech-i-dalarna-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-vansbro/verkstaeder/granstroms-bilservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-vansbro/verkstaeder/jb-motor-bjorbo-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-motala/verkstaeder/bil-maskinteknik/
+- https://adbildelar.se/butik-verkstad/ad-butik-motala/verkstaeder/ibs-bensin-service-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-osthammar/verkstaeder/ca-cegerblads-bil-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-nykoping/verkstaeder/rikard-backlund-bilservice/
+- https://adbildelar.se/butik-verkstad/ad-butik-skelleftea/verkstaeder/frostkage-fordonsservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-vilhelmina/verkstaeder/lb-fordonsservice-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-ludvika/verkstaeder/barke-mek-fordonsteknik-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-ludvika/verkstaeder/plat-mek-fagersta/
+- https://adbildelar.se/butik-verkstad/ad-butik-ludvika/verkstaeder/longy-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-karlstad/verkstaeder/grens-bil-bargning/
+- https://adbildelar.se/butik-verkstad/ad-butik-karlstad/verkstaeder/halvarssons-entr-allservice/
+- https://adbildelar.se/butik-verkstad/ad-butik-karlstad/verkstaeder/olsaters-bil-motor-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-karlstad/verkstaeder/furubergs-gummi-hb/
+- https://adbildelar.se/butik-verkstad/ad-butik-arjang/verkstaeder/turessons-bil-rep-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-uddevalla/verkstaeder/172ans-bilverkstad/
+- https://adbildelar.se/butik-verkstad/ad-butik-uddevalla/verkstaeder/bokenas-bil-maskin/
+- https://adbildelar.se/butik-verkstad/ad-butik-uddevalla/verkstaeder/bullarens-bilmaskinservice/
+- https://adbildelar.se/butik-verkstad/ad-butik-uddevalla/verkstaeder/centrumverkstaden-i-uddevalla-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-uddevalla/verkstaeder/idealbilar/
+- https://adbildelar.se/butik-verkstad/ad-butik-uddevalla/verkstaeder/kurods-rostskyddscenter-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-uddevalla/verkstaeder/motor-vast-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-norrkoping/verkstaeder/excellent-cars/
+- https://adbildelar.se/butik-verkstad/ad-butik-norrkoping/verkstaeder/walls-bilplat-ab/
+- https://adbildelar.se/butik-verkstad/ad-butik-norrkoping/verkstaeder/gpe-service/
+- https://adbildelar.se/butik-verkstad/ad-butik-norrkoping/verkstaeder/dackstop/
+- https://adbildelar.se/butik-verkstad/ad-butik-tranas/verkstaeder/jk-bilexperten-ab/
+### Bortvalda 1 dec (sök inte igen)
+Egen sida: se lärdomen ovan + Laholms Bilaffär, Uffes Bilverkstad, Skåne-Däck Eslöv, Däckassistent, Söders Bil, Newman Bil, Falu B&M, Norrtälje Maskinteknik, RF Bilservice, Belins, LTE Bil, Automobil Norra. Enskild firma: Pelles Bilservice, Sala MotorCenter, Johns Bil & Allservice. Kedja: Vulko Eslöv (Euromaster). För få/inga omdömen: BM Bilservice, Torpvikens, F Nilsson Auto, Fordex, Stenbergs, TLA, E.K Auto, Heko´s/RP, Johanssons Karosseri, Arboga Bilservice, HE Motor, Tomas Rep & Mek, SN Group, Svensk Bilvård, Elirab, Esses, Eneby, Jansson & Söner. Oklar: Malungs Nya Vulk (kundernas-sida utan betyg).

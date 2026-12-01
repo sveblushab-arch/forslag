@@ -24,5 +24,7 @@ Mappar som börjar med `_` publiceras inte av GitHub Pages.
 - Google Maps och Pages-adressen går inte att hämta från molnmiljön – kontrollera publicering med GitHub-connectorn (filer + Actions "pages build and deployment").
 
 
+- **Domänkoll med sökning (lärdom 2026-12-01):** Shopify-kollen säger bara upptagen/ledig, och Kundernas webbplatsfält + allabolag missar egna sidor (6 av 10 "OK" hade egen sida 1 dec). Kör alltid EN WebSearch med `allowed_domains` = 3–8 troliga domäner (namnet, namnet+ort, e-postens lokala del, .se/.com) innan du bygger – träff = egen sida. 0 träffar på en upptagen namndomän räcker inte; öppna den (Firecrawl).
+
 ## Sista kontroll före utskick (sedan 24 nov)
 `python3 _verktyg/sista_kontroll.py <slug> … [--mejl 2|3]` kontrollerar mottagare, företagsnamn, exakt en rätt länk, platshållare, Signatur (`class="bento`), enskild firma och `_verktyg/sparrlista.txt`, och skriver ut to/subject/body som JSON för send_message. Gmail-kontrollerna (tidigare mejl, avsändarnamn, taket) och kontroll.py körs fortfarande separat. Nytt nej → lägg adressen i sparrlista.txt.
