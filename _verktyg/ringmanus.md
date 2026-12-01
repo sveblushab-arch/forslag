@@ -14,7 +14,7 @@ Säg aldrig något du inte vet (antal kunder, resultat, omdömen). Notera utfall
 ## Lyft: företag som redan har en hemsida (från 1 dec)
 Ha både deras nuvarande sida och vår nya öppna i mobilen.
 1. **Öppning:** "Hej, det är Elliot från SveBlush. Jag mejlade om er hemsida. Jag har byggt en ny version som fungerar i mobilen. Har du hunnit titta?"
-2. **Har sett den:** "Vad tyckte du, jämfört med den ni har i dag?" Lyssna. Sedan priset och "Ska jag byta ut den åt er? Ni behåller adressen och e-posten."
+2. **Har sett den:** "Vad tyckte du, jämfört med den ni har i dag?" Lyssna. Sedan: "6 900 kr en gång och 349 kr i månaden, exkl. moms, och du betalar först när du är nöjd. Ska jag byta ut den åt er? Ni behåller adressen och e-posten."
 3. **"Vi har redan en hemsida":** "Ja, och den har tjänat er. Men de flesta som letar efter er gör det i mobilen, och där är den svår att läsa. Den nya gör samma jobb, fast i mobilen."
 4. **"En kompis/brorsan gjorde den":** "Då ska han ha tack, den har gjort jobbet länge. Ni kan ju visa honom den nya, och vill ni behålla den gamla är det helt okej."
 5. **"Tappar vi Google-placeringen?":** "Nej. Ni behåller samma adress, och jag flyttar över sidorna så att Google hittar dem. En sida som fungerar i mobilen brukar dessutom ha det lättare hos Google."
