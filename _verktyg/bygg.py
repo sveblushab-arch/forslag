@@ -15,7 +15,7 @@ KRAV = ["slug", "namn", "bolag", "bolagsform", "logo", "tema", "adress", "postnr
 TEXTKRAV = ["rubrik", "ingress", "tjanstRubrik", "prisNot", "varforKicker", "varforRubrik", "kontaktRubrik", "kontaktText",
             "pitchRubrik", "pitchIngress", "enhet", "enhetPlural", "pratText"]
 # Fält som aldrig får hamna i den publika sidan (mottagare, källor, interna anteckningar, id-nummer)
-PRIVAT = {"mejl", "besok", "kallor", "status", "orgnr", "personnr", "kanal", "epost", "notering", "ab", "domankoll", "kopsignal", "signaler"}
+PRIVAT = {"befintligSajt", "typ", "mejl", "besok", "kallor", "status", "orgnr", "personnr", "kanal", "epost", "notering", "ab", "domankoll", "kopsignal", "signaler"}
 IDNUMMER = re.compile(r"\b(?:\d{2})?\d{6}[-+]?\d{4}\b")
 MEJLKRAV = ["till", "amne", "hej", "iakttagelse", "problem", "fordelar", "prisJamforelse", "psDatum", "kontaktVal"]
 
@@ -72,7 +72,13 @@ def kontrollera(d):
     # Krav för nya mejl-leads: domankoll = {"namnDoman": "<namn>.se", "status": "ledig" | "parkerad", "bevis": "..."}.
     # "ledig" = Shopify-kollen säger ledig. "parkerad" = domänen öppnad och visar bara registrarens parkeringssida.
     # Upptagen domän som inte kunnat öppnas och visats parkerad = HOPPA ÖVER företaget.
-    if d.get("kanal") != "besok" and not (ROT / "_foretag" / d["slug"] / "mejl1.txt").exists():
+    # Lyft (Elliots ja 1 dec): företaget HAR en hemsida men den är dålig. Ingen domänkoll –
+    # i stället befintligSajt = {url, poang, brister: [kod…], kontrollerad: datum} från sajtkoll.py.
+    if d.get("typ") == "lyft":
+        bs = d.get("befintligSajt") or {}
+        if not bs.get("url") or not bs.get("kontrollerad") or len(bs.get("brister") or []) < 2 or (bs.get("poang") or 0) < 3:
+            fel("typ lyft kräver befintligSajt {url, poang ≥ 3, brister (minst 2 koder från sajtkoll.py), kontrollerad}")
+    elif d.get("kanal") != "besok" and not (ROT / "_foretag" / d["slug"] / "mejl1.txt").exists():
         dk = d.get("domankoll") or {}
         if not dk.get("namnDoman") or dk.get("status") not in ("ledig", "parkerad") or not dk.get("bevis"):
             fel("domankoll saknas eller är inte godkänd – öppna <namn>.se (och varianter med ort) och skriv "
@@ -174,6 +180,28 @@ Vill ni se den? Svara bara "ja", så skickar jag länken.
 {sig}
 
 P.S. Sidan ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl från mig räcker det att svara "nej tack".
+'''
+    if d.get("typ") == "lyft":
+        # Lyft (1 dec): samma upplägg, men de HAR en sida. Problem = högst två brister från sajtkoll.py.
+        # Ämnesraden är densamma (räknas av utskick/leadjakt via "jag har byggt en hemsida åt er").
+        bygg_rad = "Så jag har byggt en ny version av er sida, gjord för mobilen."
+        live_rad = (f"Vill ni ha den byter jag ut den gamla inom 7 dagar, och ni behåller adressen och e-posten. "
+                    f"{kr(s['engang'])} en gång och {kr(s['manad'])} i månaden, exkl. moms – och ni betalar först när ni är nöjda.")
+        if m.get("variant") == "B" and m.get("test") == "lank-2":
+            mitt = f'{bygg_rad} Den är redan klar.\n\n{live_rad}\n\nVill ni se den bredvid er nuvarande? Svara bara "ja", så skickar jag länken.'
+        else:
+            mitt = f'{bygg_rad} Den är redan klar:\n{lank}\n\n{live_rad}\n\nSka jag göra klart den åt er? Ett "ja" räcker.'
+        m1 = f'''Hej {m["hej"]},
+
+Jag heter {s["namn"]} och bygger hemsidor åt lokala företag. {m["iakttagelse"]}
+
+{m["problem"]}
+
+{mitt}
+
+{sig}
+
+P.S. Förslaget ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl från mig räcker det att svara "nej tack".
 '''
     mlank = f'''Hej {m["hej"]},
 

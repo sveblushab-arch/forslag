@@ -54,7 +54,12 @@ def kontrollera(slug, nr):
         dom = re.search(r"\b[\w-]+\.(?:se|com|nu|net|org|io)\b", text_utan, re.I)
         if dom:
             fel.append(f"webbadress i mejltexten ({dom.group(0)}) blir en extra länk – skriv om (t.ex. 'på Kundernas sida')")
-    if nr == 1:
+    if nr == 1 and data.get("typ") == "lyft":
+        # Lyft (1 dec): har egen sida – ingen domänkoll, men sajtkollen måste finnas och visa brister.
+        bs = data.get("befintligSajt") or {}
+        if not bs.get("url") or len(bs.get("brister") or []) < 2 or (bs.get("poang") or 0) < 3:
+            fel.append("typ lyft utan godkänd befintligSajt (sajtkoll.py: poäng ≥ 3, minst 2 brister)")
+    elif nr == 1:
         # Domänkoll (26 nov 13:23): bygg.py kräver den bara för nya byggen – leads byggda före regeln
         # stod i kön utan. Förstamejlet går bara om <namn>.se är ledig eller visad parkerad.
         dk = data.get("domankoll") or {}

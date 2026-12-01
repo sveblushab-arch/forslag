@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""Sajtkoll för Lyft-paketet (Elliots ja 1 dec): mäter ett företags BEFINTLIGA hemsida.
+
+Användning:
+  python3 _verktyg/sajtkoll.py <slutlig-url> <html-fil> [--idag ÅÅÅÅ]
+
+<slutlig-url> = adressen sidan faktiskt hamnade på (Firecrawl metadata.url / sourceURL efter
+omdirigering), inte den du skrev in. <html-fil> = rå HTML (Firecrawl formats: ["rawHtml"]).
+
+Skriver JSON: {url, poang, lyftKandidat, modernByggare, brister: [{kod, poang, mejl, bevis}]}.
+Bara brister som går att se i koden räknas. Texten i "mejl" får användas ordagrant i mejl.problem
+(max två brister i mejlet). Allt annat (fart, hur det ser ut) får bara skrivas om du själv har
+öppnat sidan i mobilbredd och sett det.
+
+Lyft-kandidat = poäng 3 eller mer OCH minst en stark brist (ej mobilanpassad, osäker anslutning
+eller gammal teknik). Moderna byggare (Wix, Squarespace, Webflow, Shopify, nya WordPress-teman)
+med viewport räknas sällan som kandidater – hoppa över dem om inget starkt finns.
+"""
+import json, re, sys, datetime
+
+STARKA = {"ej_mobil", "osaker", "gammal_teknik"}
+
+
+def koll(url, html, idag=None):
+    idag = idag or datetime.date.today().year
+    h = html.lower()
+    brister = []
+
+    def add(kod, p, mejl, bevis):
+        brister.append({"kod": kod, "poang": p, "mejl": mejl, "bevis": bevis})
+
+    gen = re.search(r'<meta[^>]+name=["\']generator["\'][^>]+content=["\']([^"\']+)', h)
+    generator = gen.group(1) if gen else ""
+    modern = any(x in h for x in ("wix.com", "static.parastorage", "squarespace", "webflow", "cdn.shopify", "framer.com"))
+    viewport = re.search(r'<meta[^>]+name=["\']viewport["\']', h) is not None
+
+    if not viewport:
+        add("ej_mobil", 3,
+            "När jag öppnade er hemsida i mobilen var den inte anpassad för mobil, så texten blir liten och man får zooma för att läsa.",
+            "ingen <meta name=viewport>")
+    if url.lower().startswith("http://"):
+        add("osaker", 2,
+            "Er hemsida saknar säker anslutning, så webbläsaren visar \"Inte säker\" för den som besöker den.",
+            f"slutlig adress {url}")
+    gammalt = []
+    if "<frameset" in h or re.search(r"<frame\s", h):
+        gammalt.append("ramar (frameset)")
+    if re.search(r"\.swf\b|shockwave-flash", h):
+        gammalt.append("Flash")
+    if len(re.findall(r"<font\b", h)) >= 3:
+        gammalt.append("<font>-taggar")
+    if len(re.findall(r"<table[^>]+width=", h)) >= 3 and not viewport:
+        gammalt.append("tabellayout")
+    jq = re.search(r"jquery[.-]?(1\.[0-8])(?:\.\d+)?(?:\.min)?\.js", h)
+    if jq:
+        gammalt.append(f"jQuery {jq.group(1)}")
+    if "frontpage" in generator or "dreamweaver" in h or "microsoft word" in generator:
+        gammalt.append(generator or "Dreamweaver")
+    if gammalt:
+        add("gammal_teknik", 2,
+            "Er hemsida är byggd med äldre teknik, och sådana sidor fungerar ofta dåligt på dagens mobiler.",
+            ", ".join(gammalt))
+
+    ar = [int(a) for a in re.findall(r"(?:©|&copy;|copyright)\s*(?:\d{4}\s*[-–]\s*)?((?:19|20)\d{2})", h)]
+    if ar and max(ar) <= idag - 3:
+        add("gammalt_ar", 1,
+            f"I sidfoten står © {max(ar)}, så det ser ut som att sidan inte har uppdaterats på några år.",
+            f"©-år {max(ar)}")
+
+    tel_text = re.search(r"\b0\d{1,3}[- ]?\d{2,3}[ ]?\d{2}[ ]?\d{2}\b", re.sub(r"<[^>]+>", " ", h))
+    if tel_text and 'href="tel:' not in h and "href='tel:" not in h:
+        add("tel_ej_klick", 1,
+            "Telefonnumret går inte att trycka på i mobilen, så den som vill ringa får skriva av det.",
+            f"nummer {tel_text.group(0)} utan tel:-länk")
+
+    if not re.search(r'<meta[^>]+name=["\']description["\']', h):
+        add("ingen_beskrivning", 1,
+            "Sidan saknar en beskrivning för Google, så sökresultatet visar slumpmässig text.",
+            "ingen <meta name=description>")
+
+    poang = sum(b["poang"] for b in brister)
+    starka = any(b["kod"] in STARKA for b in brister)
+    if modern and viewport:
+        poang = max(0, poang - 2)
+    return {
+        "url": url,
+        "poang": poang,
+        "lyftKandidat": poang >= 3 and starka,
+        "modernByggare": bool(modern),
+        "generator": generator,
+        "brister": brister,
+    }
+
+
+def main():
+    a = sys.argv[1:]
+    idag = None
+    if "--idag" in a:
+        i = a.index("--idag"); idag = int(a[i + 1]); del a[i:i + 2]
+    if len(a) != 2:
+        print(__doc__); sys.exit(2)
+    html = open(a[1], encoding="utf-8", errors="replace").read()
+    print(json.dumps(koll(a[0], html, idag), ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()
