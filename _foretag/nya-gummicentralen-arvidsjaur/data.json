@@ -1,0 +1,231 @@
+{
+  "slug": "nya-gummicentralen-arvidsjaur",
+  "namn": "Nya Gummicentralen",
+  "bolag": "Nya Gummicentralen i Arvidsjaur AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Nya",
+    "Gummicentralen"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Järnvägsgatan 40",
+  "postnr": "933 31",
+  "stad": "Arvidsjaur",
+  "telefon": "070-557 50 66",
+  "telefonIntl": "+46705575066",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,5",
+      "antal": "27 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Hjulskifte",
+        "Byte till sommar- eller vinterhjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era hjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckreparation",
+        "Laga punktering",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ]
+    ],
+    "Fordon": [
+      [
+        "Personbilsdäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Montering och byte",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "Även entreprenaddäck",
+        "Ring för pris"
+      ],
+      [
+        "TPMS",
+        "Däcktryckssensorer",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,5",
+      "titel": "av 5 på Google",
+      "text": "27 omdömen från kunder i Arvidsjaur."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07–16. Helger stängt."
+    },
+    {
+      "big": "8",
+      "titel": "sorters däckjobb",
+      "text": "Från personbil och MC till lastbil och entreprenad."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 070-557 50 66 under öppettiderna."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi förvarar era hjul och skiftar när det är dags."
+    ],
+    [
+      "Tar ni lastbilsdäck?",
+      "Ja, även entreprenaddäck och MC-däck."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–16. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Nya Gummicentralen – Däck och hjulskifte i Arvidsjaur",
+    "description": "Hjulskifte, däckhotell och däckreparation på Järnvägsgatan 40 i Arvidsjaur. 4,5 på Google med 27 omdömen. Ring 070-557 50 66."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Arvidsjaur oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och hjul i Arvidsjaur",
+    "ingress": "Hjulskifte, däckhotell och däckreparation på Järnvägsgatan 40. 4,5 på Google med 27 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Däck för allt som rullar",
+    "pitchRubrik": "Nya Gummicentralen, 27 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder i Arvidsjaur. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på nyagummicentralen.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "nyagummicentralen.se",
+    "idag": [
+      "Ingen egen hemsida – bara Däckpartners kedjesida",
+      "Konkurrenten i Arvidsjaur har en egen sida",
+      "Den som söker hamnar i däckkataloger",
+      "27 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, nyagummicentralen.se, som ni äger",
+      "Syns lika bra som konkurrenten när någon söker",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Hjulskifte och däckhotell synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "nyagummicentralenab@gmail.com",
+    "amne": "Nya Gummicentralen, jag har byggt en hemsida åt er",
+    "hej": "Nya Gummicentralen",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Nya Gummicentralen i Arvidsjaur: 4,5 på Google med 27 omdömen, och ni tar allt från MC- och personbilsdäck till lastbil och entreprenad.",
+    "problem": "Men ni har ingen egen hemsida. Den som söker däck i Arvidsjaur hittar en konkurrent med egen sida, medan ni bara syns på Däckpartners kedjesida.",
+    "adressKalla": "Däckpartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som söker däck i Arvidsjaur ringer er med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Hjulskifte, däckhotell och alla däcktyper på ett ställe."
+      ],
+      [
+        "Rätt uppgifter",
+        "Rätt tider och nummer – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, nyagummicentralen.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "16 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.dackpartner.se/arvidsjaur/nya-gummicentralen-i-arvidsjaur (1 dec 2026) – Järnvägsgatan 40, 933 31 Arvidsjaur, 070-557 50 66, nyagummicentralenab@gmail.com, mån–fre 07–16; tjänster: däckhotell, däckreparation, elscooterdäck, entreprenaddäck, fälgar, hjulskifte, lastbilsdäck, MC-däck, personbilsdäck, TPMS",
+    "https://kundernas.se/dackpartner-nya-gummicentralen-i-arvidsjaur (1 dec 2026) – 4,5 (27 Google), samma telefon, webbplatsfält tomt",
+    "https://kundernas.se/ab-mellanstroms-motor-dack (1 dec 2026) – konkurrenten i Arvidsjaur har egen webbplats",
+    "allabolag.se (Nya Gummicentralen i Arvidsjaur AB), 1 dec 2026 – AB reg. 2019, oms. 5 269 tkr, resultat 170 tkr"
+  ],
+  "status": {
+    "byggd": "2026-12-01",
+    "kopsignal": 4,
+    "signaler": "konkurrent i Arvidsjaur med egen sida (Mellanströms) +1, onlinebokning via Däckpartner +1, oms. 5,3 Mkr med vinst +1, däck +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "nyagummicentralen.se",
+    "status": "ledig",
+    "bevis": "Shopify 1 dec: nyagummicentralen.se ledig; domänsökning [nyagummicentralen.se, gummicentralenarvidsjaur.se, nyagummicentralenarvidsjaur.se, nyagummicentralen.com, arvidsjaursdack.se]: 0 träffar (gummicentralen.se = annat bolag i Lidköping); Kundernas: webbplatsfält tomt"
+  }
+}

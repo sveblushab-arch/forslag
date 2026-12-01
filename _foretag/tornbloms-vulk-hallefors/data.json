@@ -1,0 +1,252 @@
+{
+  "slug": "tornbloms-vulk-hallefors",
+  "namn": "Törnbloms Vulk",
+  "bolag": "Törnbloms Vulkverkstads Aktiebolag",
+  "bolagsform": "AB",
+  "logo": [
+    "Törnbloms",
+    "Vulk"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Köpmannavägen 12",
+  "postnr": "712 34",
+  "stad": "Hällefors",
+  "telefon": "0591-100 23",
+  "telefonIntl": "+4659110023",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "58 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7,
+      16.5
+    ],
+    [
+      "Fredag",
+      7,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Hjulskifte",
+        "Byte till sommar- eller vinterhjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era hjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckreparation",
+        "Laga punktering",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ]
+    ],
+    "Fordon": [
+      [
+        "Personbilsdäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Montering och byte",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "Även entreprenaddäck",
+        "Ring för pris"
+      ],
+      [
+        "TPMS",
+        "Däcktryckssensorer",
+        "Ring för pris"
+      ]
+    ],
+    "Bilservice": [
+      [
+        "Bilservice",
+        "Personbilar",
+        "Ring för pris"
+      ],
+      [
+        "Oljebyte",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "",
+        "Ring för pris"
+      ],
+      [
+        "Akut däckservice",
+        "Ring så hjälper vi er",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "58 omdömen från kunder i och runt Hällefors."
+    },
+    {
+      "big": "1967",
+      "titel": "aktiebolag sedan",
+      "text": "Vulkverkstad i Hällefors i snart 60 år."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07–16.30. Helger stängt."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0591-100 23 under öppettiderna."
+    ],
+    [
+      "Gör ni bilservice också?",
+      "Ja, service, oljebyte och hjulinställning utöver däck."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi förvarar era hjul och skiftar när det är dags."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–16.30. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Törnbloms Vulk – Däck och bilservice i Hällefors",
+    "description": "Däck, hjulskifte, däckhotell och bilservice på Köpmannavägen 12 i Hällefors. 4,7 på Google med 58 omdömen. Ring 0591-100 23."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Hällefors oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och service i Hällefors",
+    "ingress": "Däck, hjulskifte, däckhotell och bilservice på Köpmannavägen 12. 4,7 på Google med 58 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Vulkverkstaden sedan 1967",
+    "pitchRubrik": "Törnbloms Vulk, 58 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på tornblomsvulk.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1800,
+    "doman": "tornblomsvulk.se",
+    "idag": [
+      "Ingen egen hemsida – bara Däckpartners kedjesida",
+      "Bilservice och hjulinställning syns inte direkt",
+      "Den som söker hamnar i däckkataloger",
+      "58 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, tornblomsvulk.se, som ni äger",
+      "Däck och bilservice synliga på ett ställe",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Snart 60 år i Hällefors – berättat på er egen sida"
+    ]
+  },
+  "mejl": {
+    "till": "steven.tornblomsvulk@telia.com",
+    "amne": "Törnbloms Vulk, jag har byggt en hemsida åt er",
+    "hej": "Törnbloms Vulk",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Törnbloms Vulk i Hällefors: 4,7 på Google med 58 omdömen, och ni har skött ortens däck sedan 1967 – i dag även service och hjulinställning.",
+    "problem": "Men ni har ingen egen hemsida. Den som söker på er hamnar på Däckpartners kedjesida och i däckkataloger, där bilservicen inte syns direkt.",
+    "adressKalla": "Däckpartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 58 omdömen ringer med ett tryck."
+      ],
+      [
+        "Allt syns",
+        "Däck, service och hjulinställning på ett ställe."
+      ],
+      [
+        "Rätt uppgifter",
+        "Rätt tider och nummer – inga missade kunder."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, tornblomsvulk.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "16 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.dackpartner.se/hallefors/tornbloms-vulk (1 dec 2026) – Köpmannavägen 12, 712 34 Hällefors, 0591-100 23, steven.tornblomsvulk@telia.com, mån–fre 07–16.30; tjänster: akut däckservice, bilservice, biltillbehör, däckhotell, däckreparation, entreprenaddäck, fälgar, hjulinställning, hjulskifte, lastbilsdäck, MC-däck, oljebyte, personbilsdäck",
+    "https://kundernas.se/tornbloms-vulkverkstads-hllefors (1 dec 2026) – 4,7 (58 Google), samma telefon, adress och tider, webbplatsfält = Däckpartner-sidan",
+    "allabolag.se (Törnbloms Vulkverkstads Aktiebolag), 1 dec 2026 – AB reg. 1967, oms. 10 727 tkr, resultat 334 tkr, ingen webbplats"
+  ],
+  "status": {
+    "byggd": "2026-12-01",
+    "kopsignal": 4,
+    "signaler": "58 omdömen (4,7 Google) +2, oms. 10,7 Mkr med vinst +1, däck/verkstad +1",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "tornblomsvulk.se",
+    "status": "ledig",
+    "bevis": "Shopify 1 dec: tornblomsvulk.se ledig (.com ledig); domänsökning [tornblomsvulk.se, tornblomsvulk.com, tornblomsvulk.nu, tornbloms.se]: enda träffen tornbloms.se = annat bolag (Törnbloms Design); Kundernas: webbplatsfält = Däckpartner-sidan; allabolag: ingen webbplats"
+  }
+}

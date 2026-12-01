@@ -1,0 +1,237 @@
+{
+  "slug": "svinninge-gummiverkstad-akersberga",
+  "namn": "Svinninge Gummiverkstad",
+  "bolag": "Svinninge Gummi Verkstad AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Svinninge",
+    "Gummi"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Svinninge Industriområde",
+  "postnr": "184 92",
+  "stad": "Åkersberga",
+  "telefon": "08-540 261 54",
+  "telefonIntl": "+46854026154",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "53 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Hjulskifte",
+        "Byte till sommar- eller vinterhjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era hjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckreparation",
+        "Laga punktering",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ]
+    ],
+    "Fordon": [
+      [
+        "Personbilsdäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Montering och byte",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "Även entreprenaddäck",
+        "Ring för pris"
+      ],
+      [
+        "TPMS",
+        "Däcktryckssensorer",
+        "Ring för pris"
+      ]
+    ],
+    "Mer": [
+      [
+        "Akut däckservice",
+        "Jour dygnet runt: 070-540 15 10",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "53 omdömen från kunder i Åkersberga och Österåker."
+    },
+    {
+      "big": "24/7",
+      "titel": "akut däckservice",
+      "text": "Jourtelefon dygnet runt: 070-540 15 10."
+    },
+    {
+      "big": "2006",
+      "titel": "aktiebolag sedan",
+      "text": "Däck och hjul i Svinninge sedan 2006."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 08-540 261 54 under öppettiderna."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi förvarar era hjul och skiftar när det är dags."
+    ],
+    [
+      "Vad gör jag vid punktering?",
+      "Ring vår jour dygnet runt på 070-540 15 10."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 07–17, fredag 07–16. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Svinninge Gummiverkstad – Däck och hjulskifte i Åkersberga",
+    "description": "Hjulskifte, däckhotell och akut däckservice i Svinninge, Åkersberga. 4,7 på Google med 53 omdömen. Ring 08-540 261 54."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Åkersberga oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och hjul i Åkersberga",
+    "ingress": "Hjulskifte, däckhotell och akut däckservice i Svinninge. 4,7 på Google med 53 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Däckverkstaden med jour",
+    "pitchRubrik": "Svinninge Gummiverkstad, 53 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på svinningegummi.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "svinningegummi.se",
+    "idag": [
+      "Ingen egen hemsida – bara Däckpartners kedjesida",
+      "Jouren dygnet runt syns inte när någon söker",
+      "Den som söker hamnar i däckkataloger",
+      "53 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, svinningegummi.se, som ni äger",
+      "Jourtelefonen synlig överst – ring med ett tryck",
+      "Visar om ni har öppet just nu",
+      "Hjulskifte och däckhotell synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "svinningegummi@gmail.com",
+    "amne": "Svinninge Gummiverkstad, jag har byggt en hemsida åt er",
+    "hej": "Svinninge Gummiverkstad",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Svinninge Gummiverkstad: 4,7 på Google med 53 omdömen, och ni har dessutom akut däckservice med jour dygnet runt.",
+    "problem": "Men ni har ingen egen hemsida. Den som söker på er hamnar på Däckpartners kedjesida och i däckkataloger, där jouren inte syns direkt.",
+    "adressKalla": "Däckpartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 53 omdömen ringer med ett tryck."
+      ],
+      [
+        "Jouren syns",
+        "Akut däckservice dygnet runt – överst på sidan."
+      ],
+      [
+        "Rätt uppgifter",
+        "Rätt tider och nummer på ett ställe."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, svinningegummi.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "16 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.dackpartner.se/osteraker/svinninge-gummiverkstad (1 dec 2026) – Svinninge Ind Omr, 184 92 Åkersberga, 08-540 261 54, jour 070-540 15 10 dygnet runt, svinningegummi@gmail.com, mån–tor 07–17, fre 07–16; tjänster: akut däckservice, däckhotell, däckreparation, entreprenaddäck, fälgar, hjulskifte, lastbilsdäck, MC-däck, personbilsdäck, TPMS",
+    "https://dackplatsen.se/akersberga/svinninge-gummiverkstad (1 dec 2026) – 4,7 (53 på Google), samma tider, webbplatsfält = Däckpartner",
+    "allabolag.se (Svinninge Gummi Verkstad AB), 1 dec 2026 – AB reg. 2006, oms. 5 807 tkr, resultat 135 tkr"
+  ],
+  "status": {
+    "byggd": "2026-12-01",
+    "kopsignal": 5,
+    "signaler": "53 omdömen (4,7 Google) +2, onlinebokning via Däckpartner +1, oms. 5,8 Mkr med vinst +1, däck +1; jour dygnet runt",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "svinningegummi.se",
+    "status": "ledig",
+    "bevis": "Shopify 1 dec: svinningegummi.se ledig (.com/.net lediga); domänsökning [svinningegummi.se, svinningegummiverkstad.se, svinningegummi.com]: 0 träffar; Däckplatsen: webbplatsfält = Däckpartner (kedjan); allabolag: ingen webbplats"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "slug": "hedins-dack-hallstavik",
+  "namn": "Hedins Däck",
+  "bolag": "Hedins Däck & Gummiverkstad Aktiebolag",
+  "bolagsform": "AB",
+  "logo": [
+    "Hedins",
+    "Däck"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Norra Uppsalavägen 59",
+  "postnr": "763 30",
+  "stad": "Hallstavik",
+  "telefon": "0175-232 40",
+  "telefonIntl": "+4617523240",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "89 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7,
+      16.5
+    ],
+    [
+      "Fredag",
+      7,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Hjulskifte",
+        "Byte till sommar- eller vinterhjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era hjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckreparation",
+        "Laga punktering",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ]
+    ],
+    "Fordon": [
+      [
+        "Personbilsdäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Montering och byte",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "Även entreprenaddäck",
+        "Ring för pris"
+      ],
+      [
+        "TPMS",
+        "Däcktryckssensorer",
+        "Ring för pris"
+      ]
+    ],
+    "Mer": [
+      [
+        "Akut däckservice",
+        "Ring så hjälper vi er",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "89 omdömen från kunder i och runt Hallstavik."
+    },
+    {
+      "big": "1981",
+      "titel": "aktiebolag sedan",
+      "text": "Däck och gummiverkstad i Hallstavik sedan 1981."
+    },
+    {
+      "big": "07.00",
+      "titel": "öppnar vardagar",
+      "text": "Måndag–fredag 07–16.30, lunch 10.30–11.30."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0175-232 40 under öppettiderna."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi förvarar era hjul och skiftar när det är dags."
+    ],
+    [
+      "Tar ni lastbils- och entreprenaddäck?",
+      "Ja, utöver personbils- och MC-däck."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–16.30, lunch 10.30–11.30. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Hedins Däck & Gummiverkstad – Däck i Hallstavik",
+    "description": "Hjulskifte, däckhotell och däckreparation på Norra Uppsalavägen 59 i Hallstavik. 4,8 på Google med 89 omdömen. Ring 0175-232 40."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Hallstavik oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och hjul i Hallstavik",
+    "ingress": "Hjulskifte, däckhotell och däckreparation på Norra Uppsalavägen 59. 4,8 på Google med 89 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Däckverkstaden med 89 omdömen",
+    "pitchRubrik": "Hedins Däck, 89 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på hedinsdack.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "hedinsdack.se",
+    "idag": [
+      "Ingen egen hemsida – bara Däckpartners kedjesida",
+      "Där står ni under Norrtälje, inte Hallstavik",
+      "Den som söker hamnar i däckkataloger",
+      "89 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, hedinsdack.se, som ni äger",
+      "Hallstavik och rätt adress tydligt överst",
+      "Visar om ni har öppet just nu – ring med ett tryck",
+      "Hjulskifte och däckhotell synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "hedinsdack@telia.com",
+    "amne": "Hedins Däck, jag har byggt en hemsida åt er",
+    "hej": "Hedins Däck",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Hedins Däck & Gummiverkstad: 4,8 på Google med 89 omdömen, och ni har funnits i Hallstavik sedan 1981.",
+    "problem": "Men ni har ingen egen hemsida. Den som söker på er hamnar på Däckpartners kedjesida – och där står ni under Norrtälje, inte Hallstavik.",
+    "adressKalla": "Däckpartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 89 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt ort",
+        "Hallstavik och rätt adress – inte Norrtälje."
+      ],
+      [
+        "Allt syns",
+        "Hjulskifte, däckhotell och reparationer på ett ställe."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, hedinsdack.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "16 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.dackpartner.se/norrtalje/hedins-dack-o-gummiverkstad-ab (1 dec 2026) – Norra Uppsalavägen 59, 763 30 Hallstavik, 0175-232 40, hedinsdack@telia.com, mån–fre 07–16.30, lunch 10.30–11.30; tjänster: akut däckservice, däckhotell, däckreparation, entreprenaddäck, fälgar, hjulskifte, lastbilsdäck, MC-däck, personbilsdäck, TPMS",
+    "https://kundernas.se/hedins-dack-gummiverkstad-ab-dack-norrtalje (1 dec 2026) – 4,8 (89 Google), samma telefon och tider, webbplatsfält = Däckpartner-sidan",
+    "allabolag.se (Hedins Däck & Gummiverkstad Aktiebolag), 1 dec 2026 – AB reg. 1981, oms. 11 987 tkr, resultat 456 tkr, ingen webbplats"
+  ],
+  "status": {
+    "byggd": "2026-12-01",
+    "kopsignal": 5,
+    "signaler": "89 omdömen (4,8 Google) +2, onlinebokning via Däckpartner +1, oms. 12,0 Mkr med vinst +1, däck +1; Däckpartner listar dem under Norrtälje",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "hedinsdack.se",
+    "status": "ledig",
+    "bevis": "Shopify 1 dec: hedinsdack.se ledig (.com ledig); domänsökning [hedinsdack.se, hedinsdack.com, hedinsgummiverkstad.se, hedinsdackhallstavik.se]: 0 träffar; Kundernas: webbplatsfält = Däckpartner-sidan; allabolag: ingen webbplats"
+  }
+}
