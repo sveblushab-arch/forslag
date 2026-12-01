@@ -193,7 +193,7 @@
     "prisJamforelse": "ungefär 400 kr i månaden under första året",
     "kontaktVal": "tar ett kort videosamtal",
     "psDatum": "15 december",
-    "variant": "A",
+    "variant": "B",
     "test": "lank-2"
   },
   "kallor": [
@@ -206,11 +206,11 @@
     "byggd": "2026-12-01",
     "kopsignal": 4,
     "signaler": "olika öppettider Kundernas 07.30–12 vs AD 07.30–16.30 (+2), oms. 2,7 Mkr med vinst (+1), verkstad (+1); 42 omdömen 4,7",
-    "variant": "A"
+    "variant": "B"
   },
   "domankoll": {
     "namnDoman": "asarumsmotorservice.se",
     "status": "ledig",
-    "bevis": "Shopify 1 dec: asarumsmotorservice.se ledig; Kundernas webbplats = AD-sidan; allabolag ingen webbplats"
+    "bevis": "Shopify 1 dec: asarumsmotorservice.se ledig; Kundernas webbplats = AD-sidan; allabolag ingen webbplats; sökning begränsad till namndomänerna (1 dec): 0 träffar"
   }
 }

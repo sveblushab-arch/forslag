@@ -205,7 +205,7 @@
     "prisJamforelse": "ungefär 400 kr i månaden under första året",
     "kontaktVal": "tar ett kort videosamtal",
     "psDatum": "15 december",
-    "variant": "B",
+    "variant": "A",
     "test": "lank-2"
   },
   "kallor": [
@@ -218,11 +218,11 @@
     "byggd": "2026-12-01",
     "kopsignal": 5,
     "signaler": "113 omdömen (+2), adressen skiljer Däckplatsen Silvervägen 1 vs AD 1A (+1 svag), oms. 11,4 Mkr med vinst (+1), webbokning via AD (+1), verkstad/däck (+1); 4,6",
-    "variant": "B"
+    "variant": "A"
   },
   "domankoll": {
     "namnDoman": "gadackspecialisten.se",
     "status": "ledig",
-    "bevis": "Shopify 1 dec: gadackspecialisten.se och gadack.se lediga; Däckplatsen och allabolag: ingen webbplats"
+    "bevis": "Shopify 1 dec: gadackspecialisten.se och gadack.se lediga; Däckplatsen och allabolag: ingen webbplats; sökning begränsad till namndomänerna (1 dec): 0 träffar"
   }
 }
