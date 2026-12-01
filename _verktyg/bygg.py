@@ -288,6 +288,9 @@ if __name__ == "__main__":
     if d["slug"] != slug:
         fel("slug i data.json stämmer inte med mappen")
     kontrollera(d)
+    if d.get("typ") == "lyft":
+        # Lyft-priset (Elliots ja 1 dec 13:10): 6 900 kr + 349 kr/mån exkl. moms – gäller sidan och alla mejl.
+        s["engang"], s["manad"] = s.get("lyftEngang", s["engang"]), s.get("lyftManad", s["manad"])
     sida = bygg_sida(d, s)
     if d.get("kanal") == "besok":
         n = bygg_besok(d, s)
