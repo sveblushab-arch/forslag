@@ -1,0 +1,252 @@
+{
+  "slug": "ringcentralen-flen",
+  "namn": "Ringcentralen i Flen",
+  "bolag": "Ringcentralen i Flen AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Ring",
+    "centralen"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "TireShop",
+  "adress": "Bolmängsgatan 5A",
+  "postnr": "642 32",
+  "stad": "Flen",
+  "telefon": "0157-108 21",
+  "telefonIntl": "+4615710821",
+  "bokning": "https://booking.eontyre.com/11543",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,9",
+      "antal": "65 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Hjulskifte",
+        "Byte till sommar- eller vinterhjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era hjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckreparation",
+        "Laga punktering",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "Rätt vinklar, jämnare slitage",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ]
+    ],
+    "Bilservice": [
+      [
+        "Bilservice",
+        "Service på personbilen",
+        "Ring för pris"
+      ],
+      [
+        "Oljebyte",
+        "Byte av motorolja",
+        "Ring för pris"
+      ],
+      [
+        "AC-service",
+        "Kontroll och påfyllning",
+        "Ring för pris"
+      ],
+      [
+        "TPMS",
+        "Däcktryckssensorer",
+        "Ring för pris"
+      ]
+    ],
+    "Fordon": [
+      [
+        "Personbilsdäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Montering och byte",
+        "Ring för pris"
+      ],
+      [
+        "Entreprenaddäck",
+        "För maskiner och tunga jobb",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Google",
+      "text": "65 omdömen från kunder i Flen med omnejd."
+    },
+    {
+      "big": "13",
+      "titel": "tjänster under ett tak",
+      "text": "Däck, hjulinställning, oljebyte, AC-service och bilservice."
+    },
+    {
+      "big": "5 dagar",
+      "titel": "öppet i veckan",
+      "text": "Måndag–fredag 07–16 på Bolmängsgatan."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Boka direkt på nätet eller ring 0157-108 21."
+    ],
+    [
+      "Gör ni service på bilen?",
+      "Ja, bilservice, oljebyte och AC-service – inte bara däck."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi förvarar era hjul och skiftar när det är dags."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–16. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Ringcentralen i Flen – Däck, hjulskifte och bilservice",
+    "description": "Hjulskifte, däckhotell, hjulinställning och bilservice i Flen. 4,9 på Google med 65 omdömen. Boka på nätet eller ring 0157-108 21."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Boka tid",
+    "varforKicker": "Därför väljer Flen oss",
+    "kontaktRubrik": "Dags för hjulbyte?",
+    "kontaktText": "Boka på nätet, ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och bilservice i Flen",
+    "ingress": "Hjulskifte, däckhotell, hjulinställning och service på bilen. 4,9 på Google med 65 omdömen. Boka direkt eller ring.",
+    "varforRubrik": "Däck och service på ett ställe",
+    "pitchRubrik": "Ringcentralen i Flen, 65 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder, ett snitt på 4,9 och bokning på nätet. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på ringcentralenflen.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "ringcentralenflen.se",
+    "idag": [
+      "Ingen egen hemsida – bara Däckpartners kedjesida",
+      "Bilservice, oljebyte och AC syns inte bland däcken",
+      "Den som söker hamnar i däckkataloger",
+      "65 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, ringcentralenflen.se, som ni äger",
+      "Boka tid med ett tryck – överst på sidan",
+      "Både däck och bilservice synliga direkt",
+      "Visar om ni har öppet just nu"
+    ]
+  },
+  "mejl": {
+    "till": "519@dackpartner.se",
+    "amne": "Ringcentralen i Flen, jag har byggt en hemsida åt er",
+    "hej": "Ringcentralen i Flen",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Ringcentralen i Flen: 4,9 på Google med 65 omdömen, och man kan dessutom boka tid hos er direkt på nätet.",
+    "problem": "Men ni har ingen egen hemsida. Den som söker på er hamnar på Däckpartners kedjesida och i däckkataloger, där er bilservice och AC-service inte syns först.",
+    "adressKalla": "Däckpartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler bokningar",
+        "Den som läser era 65 omdömen bokar med ett tryck."
+      ],
+      [
+        "Mer än däck",
+        "Bilservice, oljebyte och AC-service syns direkt."
+      ],
+      [
+        "Rätt uppgifter",
+        "Rätt tider och nummer på ett ställe."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, ringcentralenflen.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "16 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.dackpartner.se/flen/ringcentralen (2 dec 2026) – Ringcentralen i Flen AB, Bolmängsgatan 5A, 642 32 Flen, 0157-108 21, 519@dackpartner.se, mån–fre 07–16, bokning booking.eontyre.com/11543; tjänster: AC-service, bilservice, däckhotell, däckreparation, elscooterdäck, entreprenaddäck, fälgar, hjulinställning, hjulskifte, MC-däck, oljebyte, personbilsdäck, TPMS",
+    "https://dackplatsen.se/flen/dackpartner-ringcentralen-i-flen-ab (2 dec 2026) – Google 4,9 (65), mån–fre 07–16, webbplatsfält = Däckpartner",
+    "allabolag.se (Ringcentralen i Flen AB), 1 dec 2026 – AB, oms. ca 8,7 Mkr, resultat ca 510 tkr (bokslut 2025-08)"
+  ],
+  "status": {
+    "byggd": "2026-12-02",
+    "kopsignal": 5,
+    "signaler": "65 omdömen 4,9 +2, onlinebokning +1, oms. 8,7 Mkr med vinst +1, däck/verkstad +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "ringcentralen.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 2 dec: ringcentralen.se och www.ringcentralen.se saknar DNS (ingen sida); domänsökning 1 dec [ringcentralen.se, ringcentralenflen.se, ringcentraleniflen.se, ringcentralen-flen.se, .com, .nu] 0 träffar och 2 dec [ringcentralen.se, ringcentralenflen.se] 0 träffar; Shopify 2 dec: ringcentralenflen.se ledig; Däckplatsens webbplatsfält = Däckpartner"
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "slug": "kronholms-bil-gummi-bergshamra",
+  "namn": "Kronholms Bil & Gummi",
+  "bolag": "Kronholms Bil o Gummi Handelsbolag",
+  "bolagsform": "HB",
+  "logo": [
+    "Kronholms",
+    "Gummi"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "TireShop",
+  "adress": "Södra Kustvägen 310",
+  "postnr": "761 12",
+  "stad": "Bergshamra",
+  "telefon": "0176-26 22 85",
+  "telefonIntl": "+46176262285",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,9",
+      "antal": "111 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Hjulskifte",
+        "Byte till sommar- eller vinterhjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era hjul",
+        "Ring för pris"
+      ],
+      [
+        "Däckreparation",
+        "Laga punktering",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ]
+    ],
+    "Fordon": [
+      [
+        "Personbilsdäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Montering och byte",
+        "Ring för pris"
+      ],
+      [
+        "Entreprenaddäck",
+        "För maskiner och tunga jobb",
+        "Ring för pris"
+      ],
+      [
+        "Elscooterdäck",
+        "Däck till elsparkcykeln",
+        "Ring för pris"
+      ]
+    ],
+    "Mer": [
+      [
+        "TPMS",
+        "Däcktryckssensorer",
+        "Ring för pris"
+      ],
+      [
+        "Biltillbehör",
+        "Tillbehör till bilen",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Google",
+      "text": "111 omdömen – kunderna lyfter snabba hjulbyten och trevlig personal."
+    },
+    {
+      "big": "1972",
+      "titel": "handelsbolag sedan",
+      "text": "Däck och hjul i Bergshamra i över femtio år."
+    },
+    {
+      "big": "5 dagar",
+      "titel": "öppet i veckan",
+      "text": "Måndag–fredag 08–17, lunchstängt 11–12."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0176-26 22 85 under öppettiderna."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi förvarar era hjul och skiftar när det är dags."
+    ],
+    [
+      "Tar ni MC- och entreprenaddäck?",
+      "Ja, både MC-däck och entreprenaddäck."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 08–17, lunch 11–12. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Kronholms Bil & Gummi – Däck och hjulskifte i Bergshamra",
+    "description": "Hjulskifte, däckhotell och däckreparation i Bergshamra utanför Norrtälje. 4,9 på Google med 111 omdömen. Ring 0176-26 22 85."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Roslagen oss",
+    "kontaktRubrik": "Dags för hjulbyte?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och hjul i Bergshamra",
+    "ingress": "Hjulskifte, däckhotell och däckreparation på Södra Kustvägen. 4,9 på Google med 111 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Däckverkstaden sedan 1972",
+    "pitchRubrik": "Kronholms Bil & Gummi, 111 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,9. Det som saknas är en egen plats på nätet med rätt öppettider. Den här sidan är redan byggd och kan vara live på kronholmsgummi.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "kronholmsgummi.se",
+    "idag": [
+      "Ingen egen hemsida – bara Däckpartners kedjesida",
+      "Kundernas sida säger öppet 08–11, Däckpartner 08–17",
+      "Den som söker hamnar i däckkataloger",
+      "111 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, kronholmsgummi.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Däckhotell och hjulskifte synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "kronholms.gummi@gmail.com",
+    "amne": "Kronholms Bil & Gummi, jag har byggt en hemsida åt er",
+    "hej": "Kronholms Bil & Gummi",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Kronholms Bil & Gummi: 4,9 på Google med 111 omdömen, och kunderna lyfter snabba hjulbyten och att ni har däck som andra saknar.",
+    "problem": "Men ni har ingen egen hemsida, och på Kundernas sida står att ni har öppet 08–11 medan Däckpartner säger 08–17.",
+    "adressKalla": "Däckpartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 111 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Däckhotellet syns",
+        "Hjulskifte och förvaring – överst på sidan."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, kronholmsgummi.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "16 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.dackpartner.se/norrtalje/kronholms-bil-o-gummi-hb/kontakt (2 dec 2026) – Södra Kustvägen 310, 761 12 Bergshamra, 0176-26 22 85, kronholms.gummi@gmail.com, mån–fre 08–17, lunch 11–12; tjänster: biltillbehör, däckhotell, däckreparation, elscooterdäck, entreprenaddäck, fälgar, hjulskifte, MC-däck, personbilsdäck, TPMS",
+    "https://kundernas.se/kronholms-bil-gummi (2 dec 2026) – Google 4,9 (111), mån–fre 08–11, webbplatsfält = Däckpartner; kunder lyfter hjälpsam personal, snabba hjulbyten, bra lager och däckhotell",
+    "https://dackplatsen.se/bergshamra/kronholms-bil-gummi-ab – 4,9 (113), tider 12–17 enligt eftermiddagsjakten 1 dec",
+    "https://www.allabolag.se/foretag/kronholms-bil-o-gummi-handelsbolag/bergshamra/bilreparationer/47K0PH0I5YD2A (2 dec 2026) – handelsbolag reg. 1972, aktivt, omsättning 5–10 Mkr, ingen webbplats"
+  ],
+  "status": {
+    "byggd": "2026-12-02",
+    "kopsignal": 5,
+    "signaler": "111 omdömen 4,9 +2, olika tider Däckpartner/Kundernas/Däckplatsen +2, däck +1; sedan 1972",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "kronholms.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 2 dec: kronholms.se visar bara one.coms platshållarsida ('Hosted by one.com'); domänsökning 2 dec [kronholms.se, kronholmsbilogummi.se, kronholmsgummi.se]: 0 träffar; Shopify: kronholmsgummi.se ledig; Kundernas webbplatsfält = Däckpartner; allabolag: ingen webbplats"
+  }
+}

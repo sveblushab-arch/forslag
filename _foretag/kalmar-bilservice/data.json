@@ -211,7 +211,7 @@
     ],
     "prisJamforelse": "ungefär 400 kr i månaden under första året",
     "kontaktVal": "tar ett kort videosamtal",
-    "psDatum": "10 december",
+    "psDatum": "16 december",
     "variant": "B",
     "test": "lank-2"
   },
@@ -226,5 +226,10 @@
     "variant": "B",
     "kopsignal": 6,
     "signaler": "60 omdömen (4,8), olika lunchtider MECA/Kundernas, 3,6 Mkr med vinst, verkstad"
+  },
+  "domankoll": {
+    "namnDoman": "kalmarbilservice.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 2 dec 2026: kalmarbilservice.se visar Miss Hostings parkeringssida ('kalmarbilservice.se is parked with Miss Hosting'); tidigare: Kundernas webbplatsfält = MECA-sidan, ingen egen sida i sökningar 26 nov"
   }
 }

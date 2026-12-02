@@ -1,0 +1,250 @@
+{
+  "slug": "johnnys-dackservice-hammaro",
+  "namn": "Johnnys Däckservice",
+  "bolag": "Johnnys Däckservice i Hammarö AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Johnnys",
+    "Däckservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Kvarnvägen 3",
+  "postnr": "663 40",
+  "stad": "Hammarö",
+  "telefon": "054-52 11 30",
+  "telefonIntl": "+4654521130",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "70 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Bildäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Däck till motorcykel",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "Även lantbruksdäck",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ],
+      [
+        "Hjulbalansering",
+        "Jämn gång utan vibrationer",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "Rätt vinklar på hjulen",
+        "Ring för pris"
+      ]
+    ],
+    "Bilen": [
+      [
+        "Oljebyte",
+        "Ny olja och filter",
+        "Ring för pris"
+      ],
+      [
+        "Bromsar",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Stötdämpare och fjädring",
+        "Byte av slitna delar",
+        "Ring för pris"
+      ],
+      [
+        "Avgassystem",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Bilbatterier",
+        "Byte av batteri",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder på Hammarö och i Karlstad."
+    },
+    {
+      "big": "2015",
+      "titel": "aktiebolag sedan",
+      "text": "Däck och bilservice på Kvarnvägen i Hammarö."
+    },
+    {
+      "big": "70",
+      "titel": "omdömen på Google",
+      "text": "Flest av de tre däckverkstäderna på Hammarö."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 054-52 11 30 under öppettiderna."
+    ],
+    [
+      "Byter ni däck på motorcykel?",
+      "Ja, vi monterar även MC-däck."
+    ],
+    [
+      "Gör ni service på bilen?",
+      "Ja, bland annat oljebyte, bromsar, stötdämpare och batteribyte."
+    ],
+    [
+      "Var ligger ni?",
+      "Kvarnvägen 3 på Hammarö."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–17. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Johnnys Däckservice – Däck och bilservice på Hammarö",
+    "description": "Däck, fälgar, hjulinställning och bilservice på Kvarnvägen 3, Hammarö. 4,8 på Google med 70 omdömen. Ring 054-52 11 30."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Hammarö oss",
+    "kontaktRubrik": "Dags för däckbyte?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och bilservice på Hammarö",
+    "ingress": "Däck, fälgar, hjulinställning och service på Kvarnvägen 3. 4,8 på Google med 70 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Däckverkstaden på Hammarö",
+    "pitchRubrik": "Johnnys Däckservice, 70 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på johnnysdackservice.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "johnnysdackservice.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjornas sidor",
+      "Olika stängningstider på olika sajter",
+      "Den som söker hamnar i däckkataloger",
+      "70 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, johnnysdackservice.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Däck och service synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "dackjohnny@gmail.com",
+    "amne": "Johnnys Däckservice, jag har byggt en hemsida åt er",
+    "hej": "Johnnys Däckservice",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Johnnys Däckservice: 4,8 på Google med 70 omdömen – flest omdömen av de tre däckverkstäderna på Hammarö.",
+    "problem": "Men ni har ingen egen hemsida, och tiderna skiljer sig åt: i Point S lista stänger ni 17, i en däckkatalog 16. Kunden vet inte vad som gäller.",
+    "adressKalla": "Point S verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 70 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Däck, fälgar och service synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, johnnysdackservice.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "16 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.point-s.se/hitta-verkstad/svealand-ostra/johnnys-dackservice-i-hammaro-ab (2 dec 2026) – Johnnys Däckservice i Hammarö AB, Kvarnvägen 3, 663 40 Hammarö, 054-521130, dackjohnny@gmail.com, mån–fre 07–17, lör–sön stängt; tjänster: bildäck, lastbilsdäck, MC-däck, lantbruksdäck, bilunderhåll, bromsar, bilbatterier, vägassistans, avgaser, hjulbalansering, hjulinställning, stötdämpare, fälgar, fjädring, oljebyte",
+    "https://dackplatsen.se/hammaro/johnnys-dackservice-i-hammaro-ab (2 dec 2026) – 4,8 (70 på Google), mån–fre 07–16 (skiljer från Point S), webbplatsfält = dackteam.se (kedjan)",
+    "https://dackplatsen.se/kommun/hammaro (2 dec 2026) – tre däckverkstäder i Hammarö: Johnnys 4,8/70, Lasses Mc & Däck 5,0/17, Wijks Däckcenter 4,3/53",
+    "allabolag.se (Johnnys Däckservice i Hammarö AB), 2 dec 2026 – AB reg. 2015, oms. 4 374 tkr, resultat 356 tkr (2025-08), 3 anställda, ingen webbplats"
+  ],
+  "status": {
+    "byggd": "2026-12-02",
+    "kopsignal": 6,
+    "signaler": "70 omdömen (4,8 Google) +2, olika stängningstid Point S 17 vs Däckplatsen 16 +2, oms. 4,4 Mkr med vinst +1, däck +1",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "johnnysdackservice.se",
+    "status": "ledig",
+    "bevis": "Shopify 2 dec: johnnysdackservice.se ledig, dackjohnny.se ledig; domänsökning [johnnysdackservice.se, dackjohnny.se, johnnysdack.se, johnnysdackservice.com]: 0 träffar; Däckplatsen: webbplatsfält = dackteam.se (kedjan); allabolag: ingen webbplats"
+  }
+}

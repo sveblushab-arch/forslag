@@ -1,0 +1,249 @@
+{
+  "slug": "dackservice-hono",
+  "namn": "Däckservice på Hönö",
+  "bolag": "Däckservice på Hönö AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Däckservice",
+    "Hönö"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Andvägen 1",
+  "postnr": "475 40",
+  "stad": "Hönö",
+  "telefon": "031-96 23 88",
+  "telefonIntl": "+4631962388",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "54 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Bildäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Däck till motorcykel",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "Däck till lastbil",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ],
+      [
+        "Hjulbalansering",
+        "Jämn gång utan vibrationer",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "Rätt vinklar på hjulen",
+        "Ring för pris"
+      ]
+    ],
+    "Bilen": [
+      [
+        "Oljebyte",
+        "Ny olja och filter",
+        "Ring för pris"
+      ],
+      [
+        "Bromsar",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Stötdämpare och fjädring",
+        "Byte av slitna delar",
+        "Ring för pris"
+      ],
+      [
+        "Avgassystem",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Bilbatterier",
+        "Byte av batteri",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "54 omdömen från kunder på Hönö och Öckerööarna."
+    },
+    {
+      "big": "1996",
+      "titel": "aktiebolag sedan",
+      "text": "Däck och bilservice på Hönö i 30 år."
+    },
+    {
+      "big": "4",
+      "titel": "anställda",
+      "text": "Ett litet team på Andvägen 1, Hönö."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 031-96 23 88 under öppettiderna."
+    ],
+    [
+      "Byter ni däck på motorcykel?",
+      "Ja, vi monterar även MC-däck."
+    ],
+    [
+      "Gör ni service på bilen?",
+      "Ja, bland annat oljebyte, bromsar, stötdämpare och batteribyte."
+    ],
+    [
+      "Var ligger ni?",
+      "Andvägen 1 på Hönö."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 08–17. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Däckservice på Hönö – Däck och bilservice på Hönö",
+    "description": "Däck, fälgar, hjulinställning och bilservice på Andvägen 1, Hönö. 4,8 på Google med 54 omdömen. Ring 031-96 23 88."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Hönö oss",
+    "kontaktRubrik": "Dags för däckbyte?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och bilservice på Hönö",
+    "ingress": "Däck, fälgar, hjulinställning och service på Andvägen 1. 4,8 på Google med 54 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Öns egen däckverkstad",
+    "pitchRubrik": "Däckservice på Hönö, 54 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på dackservicehono.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "dackservicehono.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjornas sidor",
+      "Olika öppettider på olika sajter",
+      "Den som söker hamnar i däckkataloger",
+      "54 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, dackservicehono.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Däck och service synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "dackservicehono@telia.com",
+    "amne": "Däckservice på Hönö, jag har byggt en hemsida åt er",
+    "hej": "Däckservice på Hönö",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Däckservice på Hönö: 4,8 på Google med 54 omdömen, och ni har skött däck och bilar på ön som aktiebolag sedan 1996.",
+    "problem": "Men ni har ingen egen hemsida, och öppettiderna skiljer sig åt: i Point S lista står 08–17, i en däckkatalog 14–17. Kunden vet inte vad som gäller.",
+    "adressKalla": "Point S verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 54 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Däck, fälgar och service synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, dackservicehono.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "16 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.point-s.se/hitta-verkstad/dackservice-pa-hono-ab (2 dec 2026) – Däckservice på Hönö AB, Andvägen 1, 475 40 Hönö, 031-962388, dackservicehono@telia.com, mån–fre 08–17, lör–sön stängt; tjänster: bildäck, lastbilsdäck, MC-däck, bilunderhåll, oljebyte, bromsar, hjulbalansering, hjulinställning, stötdämpare, fjädring, fälgar, bilbatterier, vägassistans, avgaser",
+    "https://dackplatsen.se/hono/dackteam-8 (2 dec 2026) – Däckteam Hönö, Andvägen 1, 031-96 23 88, 4,8 (54 på Google), mån–tor 14–17, fre 14–16 (skiljer från Point S), webbplatsfält = dackteam.se (kedjan)",
+    "allabolag.se (Däckservice på Hönö AB), 2 dec 2026 – AB reg. 1996, oms. 7 402 tkr, resultat 254 tkr (2025), 4 anställda, ingen webbplats"
+  ],
+  "status": {
+    "byggd": "2026-12-02",
+    "kopsignal": 6,
+    "signaler": "54 omdömen (4,8 Google) +2, olika öppettider Point S 08–17 vs Däckplatsen 14–17 +2, oms. 7,4 Mkr med vinst +1, däck +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "dackservicehono.se",
+    "status": "ledig",
+    "bevis": "Shopify 2 dec: dackservicehono.se ledig, honodack.se ledig; domänsökning [dackservicehono.se, honodack.se, dackservicehono.com, dackservice-hono.se]: 0 träffar; Däckplatsen: webbplatsfält = dackteam.se (kedjan); allabolag: ingen webbplats"
+  }
+}
