@@ -26,5 +26,9 @@ Mappar som börjar med `_` publiceras inte av GitHub Pages.
 
 - **Domänkoll med sökning (lärdom 2026-12-01):** Shopify-kollen säger bara upptagen/ledig, och Kundernas webbplatsfält + allabolag missar egna sidor (6 av 10 "OK" hade egen sida 1 dec). Kör alltid EN WebSearch med `allowed_domains` = 3–8 troliga domäner (namnet, namnet+ort, e-postens lokala del, .se/.com) innan du bygger – träff = egen sida. 0 träffar på en upptagen namndomän räcker inte; öppna den (Firecrawl).
 
+- **Firecrawl-budget (lärdom 2026-12-02):** dagspotten är ca 100 krediter. Maps kostar ca 10 per sökning, en scrape 1. Fyra parallella agenter med Maps tömde potten på några minuter 2 dec → 0 scrapes. Regel: inga Maps i agenter; huvudpasset gör först kandidatköns "öppna domänen"-scrapes (1 kredit = ofta ett färdigt lead), sedan högst 4 Maps-sökningar, och lämnar ca 30 krediter till 09:41.
+- **Point S** (ny källa 2026-12-02): point-s.se/hitta-verkstad – 158 fristående däckverkstäder, mallsida med bolagsnamn, adress, telefon, e-post, tider. WebSearch allowed_domains ["point-s.se"] + "@telia.com"/"@gmail.com" + region → WebFetch sökträffarna. adressKalla = "Point S verkstadssida". Webbplatsfält = dackteam.se räknas som kedjesida.
+- **Säker Vatten** (rör/VVS): sakervatten.se/company/<id>/<namn>/ visar e-post och hemsida per firma (org.nr syns – skriv aldrig in det). Betyget måste komma från Maps.
+
 ## Sista kontroll före utskick (sedan 24 nov)
 `python3 _verktyg/sista_kontroll.py <slug> … [--mejl 2|3]` kontrollerar mottagare, företagsnamn, exakt en rätt länk, platshållare, Signatur (`class="bento`), enskild firma och `_verktyg/sparrlista.txt`, och skriver ut to/subject/body som JSON för send_message. Gmail-kontrollerna (tidigare mejl, avsändarnamn, taket) och kontroll.py körs fortfarande separat. Nytt nej → lägg adressen i sparrlista.txt.

@@ -1,0 +1,250 @@
+{
+  "slug": "dackarna-i-mellerud",
+  "namn": "Däckarna i Mellerud",
+  "bolag": "Däckarna i Mellerud AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Däckarna",
+    "Mellerud"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Verkstadsgatan 6",
+  "postnr": "464 34",
+  "stad": "Mellerud",
+  "telefon": "0530-101 77",
+  "telefonIntl": "+4653010177",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,9",
+      "antal": "116 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7.5,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Fredag",
+      7.5,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Bildäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Däck till motorcykel",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "Även lantbruksdäck",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ],
+      [
+        "Hjulbalansering",
+        "Jämn gång utan vibrationer",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "Rätt vinklar på hjulen",
+        "Ring för pris"
+      ]
+    ],
+    "Bilen": [
+      [
+        "Oljebyte",
+        "Ny olja och filter",
+        "Ring för pris"
+      ],
+      [
+        "Bromsar",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Stötdämpare och fjädring",
+        "Byte av slitna delar",
+        "Ring för pris"
+      ],
+      [
+        "Avgassystem",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Bilbatterier",
+        "Byte av batteri",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Mellerud och Dalsland."
+    },
+    {
+      "big": "116",
+      "titel": "omdömen på Google",
+      "text": "Flest av däckverkstäderna i Mellerud."
+    },
+    {
+      "big": "1988",
+      "titel": "aktiebolag sedan",
+      "text": "Däck och bilservice på Verkstadsgatan i Mellerud."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0530-101 77 under öppettiderna."
+    ],
+    [
+      "Byter ni däck på motorcykel?",
+      "Ja, vi monterar även MC-däck."
+    ],
+    [
+      "Gör ni service på bilen?",
+      "Ja, bland annat oljebyte, bromsar, stötdämpare och batteribyte."
+    ],
+    [
+      "Var ligger ni?",
+      "Verkstadsgatan 6 i Mellerud."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07.30–16.30. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Däckarna i Mellerud – Däck och bilservice i Mellerud",
+    "description": "Däck, fälgar, hjulinställning och bilservice på Verkstadsgatan 6, Mellerud. 4,9 på Google med 116 omdömen. Ring 0530-101 77."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Mellerud oss",
+    "kontaktRubrik": "Dags för däckbyte?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och bilservice i Mellerud",
+    "ingress": "Däck, fälgar, hjulinställning och service på Verkstadsgatan 6. 4,9 på Google med 116 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Däckverkstaden i Mellerud",
+    "pitchRubrik": "Däckarna i Mellerud, 116 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,9. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på dackarnaimellerud.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "dackarnaimellerud.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Fel öppettider i en omdömeskatalog",
+      "Den som söker hamnar i däckkataloger",
+      "116 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, dackarnaimellerud.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Däck och service synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "dackarna.mellerud@telia.com",
+    "amne": "Däckarna i Mellerud, jag har byggt en hemsida åt er",
+    "hej": "Däckarna i Mellerud",
+    "ert": "verkstaden",
+    "iakttagelse": "Jag fastnade för Däckarna i Mellerud: 4,9 på Google med 116 omdömen – flest omdömen av däckverkstäderna i Mellerud.",
+    "problem": "Men ni har ingen egen hemsida, och i en omdömeskatalog står det att ni stänger 09 på morgonen, fast ni har öppet till 16.30. Kunden vet inte vad som gäller.",
+    "adressKalla": "Point S verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 116 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Däck, fälgar och service synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, dackarnaimellerud.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "16 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.point-s.se/hitta-verkstad/dackarna-i-mellerud-ab (2 dec 2026) – Däckarna i Mellerud AB, Verkstadsgatan 6, 464 34 Mellerud, 0530-10177, dackarna.mellerud@telia.com, mån–fre 07.30–16.30, lör–sön stängt; webbplatsfält dackteam.se (kedjan); tjänster: bildäck, MC-däck, lantbruksdäck, lätta lastbilsdäck, lastbilsdäck, bilunderhåll, bromsar, bilbatterier, vägassistans, avgaser, hjulbalansering, hjulinställning, stötdämpare, fälgar, fjädring, oljebyte",
+    "https://kundernas.se/dackteam-dackarna-i-mellerud (2 dec 2026) – 4,9 (116 omdömen på Google), öppettider mån–fre angivna som 07:30–09 (fel jämfört med Point S), webbplatsfält = dackteam.se/dackarna-mellerud (kedjans sida)",
+    "https://kundernas.se/dackverkstad/mellerud (2 dec 2026) – två däckverkstäder i Mellerud: Däckarna 4,9/116, Superdäck Mellerud 4,4/12",
+    "allabolag.se (Däckarna i Mellerud AB), 2 dec 2026 – AB reg. 1988, oms. 14 160 tkr, resultat efter finansnetto 3 661 tkr, årets resultat 38 tkr (2025-12), 5 anställda, ingen webbplats"
+  ],
+  "status": {
+    "byggd": "2026-12-02",
+    "kopsignal": 6,
+    "signaler": "116 omdömen (4,9 Google) +2, fel öppettider i omdömeskatalog (07:30–09 mot 07.30–16.30) +2, oms. 14,2 Mkr med vinst +1, däck +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "dackarnaimellerud.se",
+    "status": "oppnas",
+    "bevis": "Shopify 2 dec: dackarnaimellerud.se ledig; dackarnamellerud.se och dackarna.se upptagna (ej öppnade – Firecrawl slut); domänsökning [dackarnamellerud.se, dackarnaimellerud.se, dackarna.se]: 0 träffar; Point S och kundernas: webbplatsfält = dackteam.se (kedjan); allabolag: ingen webbplats | 2 dec huvudpasset: dackarnamellerud.se och dackarna.se UPPTAGNA och ej öppnade (Firecrawl slut) – öppna innan utskick"
+  }
+}
