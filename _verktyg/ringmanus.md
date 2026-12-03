@@ -20,3 +20,10 @@ Ha både deras nuvarande sida och vår nya öppna i mobilen.
 5. **"Tappar vi Google-placeringen?":** "Nej. Ni behåller samma adress, och jag flyttar över sidorna så att Google hittar dem. En sida som fungerar i mobilen brukar dessutom ha det lättare hos Google."
 6. **"Vi har avtal med någon annan":** "Förstår. När går det ut? Jag kan höra av mig då."
 Säg aldrig att deras sida är dålig eller ful. Säg vad som händer i mobilen, det är fakta.
+
+## Svagheter: tryck på dem med fakta (från 3 dec)
+Dagens lista ger varje lead en rad "Svaghet:". Öppna med den, inte med dig själv.
+- Har de en sida: "Jag öppnade er sida i mobilen. [svagheten, t.ex. texten blir pytteliten / webbläsaren säger att den inte är säker]. Det är där de flesta letar verkstad i dag."
+- Saknar de sida: "När jag sökte [bransch] i [ort] kom [konkurrent] upp med [antal] omdömen. Er hittade jag bara i kataloger, och där står olika tider."
+- Säg aldrig att sidan är ful eller att den som byggt den gjort dåligt jobb. Prata om kunderna de tappar.
+- Bara fakta som står i listan. Gissa aldrig.
