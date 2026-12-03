@@ -2,6 +2,7 @@
 
 ## Google Maps-kandidater (3 dec, Google Places i Elliots chatt – Google-betyget är BELAGT)
 Källa för betyget: Google Maps (places_search 3 dec). Skriv i `betyg`: "4,8 (44 omdömen, Google)". Saknas för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform. Har de egen sida → sajtkolla (Lyft, 1 Firecrawl-kredit). Kedjor är redan bortsorterade.
+- **HobbyShopen Gävle, Norra Rådmansgatan 2 – hobbybutik, Google 4,6/155, 026-18 62 99. ELLIOTS EGET FYND 3 dec – BYGG FÖRST.** Har egen sida (Lyft på innehåll): sidan visar fortfarande "Allhelgonadagen lördag 1/11" i december, och webbutiken är "på is tills vidare" efter strul (Elliots skärmdump 3 dec). Saknas: sidans adress, offentlig e-post (står troligen på sidan), bolagsform. Gävle = Elliots hemort, kan även bli besök/samtal.
 - Torstenssons Rör, Jönköping – rör/VVS, Google 4,8/44, 036-12 22 21, jour dygnet runt
 - Jönköpings Rörtjänst AB – rör, Google 4,8/10, 036-36 65 10
 - Jönköpings VVS AB – VVS, Google 4,2/26, 073-430 45 45, mån–fre 06–18
