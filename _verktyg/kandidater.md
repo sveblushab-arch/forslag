@@ -1,4 +1,21 @@
-# Kandidatkö – leads som bara saknar 1–3 kontroller (uppdaterad 2026-11-26)
+# Kandidatkö – leads som bara saknar 1–3 kontroller
+
+## Google Maps-kandidater (3 dec, Google Places i Elliots chatt – Google-betyget är BELAGT)
+Källa för betyget: Google Maps (places_search 3 dec). Skriv i `betyg`: "4,8 (44 omdömen, Google)". Saknas för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform. Har de egen sida → sajtkolla (Lyft, 1 Firecrawl-kredit). Kedjor är redan bortsorterade.
+- Torstenssons Rör, Jönköping – rör/VVS, Google 4,8/44, 036-12 22 21, jour dygnet runt
+- Jönköpings Rörtjänst AB – rör, Google 4,8/10, 036-36 65 10
+- Jönköpings VVS AB – VVS, Google 4,2/26, 073-430 45 45, mån–fre 06–18
+- Amples Städfirma (Flyttstädning Örebro) – städ, Google 4,6/100, 073-721 11 67
+- Charlottes Städ Örebro – städ, Google 4,2/30, 070-416 70 29, mån–fre 08–19
+- The cleaners in Örebro – städ, Google 4,1/41, 010-555 85 00
+- Däckfix & Birsta bilvård, Sundsvall – däck/verkstad, Google 4,7/72, 072-269 64 73, alla dagar kväll
+- Elite El Mälardalen AB, Västerås – el, Google 5,0/78, 070-365 92 78
+- Västerås Eltjänst AB – el, Google 5,0/28, 021-244 60
+- Elektriker'N Jimmy Wilhelmsson AB, Västerås – el/sol, Google 4,4/32, 021-38 02 20
+- Ag-El i Västerås AB – el, Google 4,8/10, 021-470 76 60
+- Växjö verkstäder: Växjö Autoservice (4,7/84, 0470-179 66), Biltec Bilverkstad (4,6/59, 0470-400 65), SwedenCars Service (4,1/56), Växjö Auto Klinik (4,7/29, 0470-222 30), AutoCare Bilverkstad Växjö (4,9/28, 070-019 79 39), Super Auto Repair (4,1/22), Bilverkstad i Växjö (5,0/17, 076-042 60 55), OBD Bilteknik (4,8/16, 076-042 54 54)
+Konkurrentfakta för svagheter (samma källa): Växjö – Motorsport Bröderna Svensson 4,6/458, Dahlqvists Bil 4,5/232. Sundsvall – SE Däckservice (First Stop) 4,9/130. Örebro – Virent 4,8/57.
+
 
 **Lärdom 26 nov – börja med betyget:** 8 agenter kontrollerade hela kön. Nästan alla kandidater nedan som "saknar betyg" har INGEN sida på kundernas.se/dackplatsen.se – Google-betyget går då inte att belägga från molnet, och de föll. Det som gav leads var tvärtom: sök `MECA Bilservice <län>` med `allowed_domains: ["kundernas.se"]` → sidor med Googles snitt + antal → hämta sedan MECA-sidan (via en sökträff med `allowed_domains: ["meca.se"]`) för e-post. Kolla stad mot senaste 14 dagarna innan du verifierar vidare.
 
