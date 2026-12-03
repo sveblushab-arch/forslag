@@ -55,6 +55,11 @@ def kontrollera(d):
         fel("oppettider måste ha 7 rader (måndag–söndag)")
     if len(d["varfor"]) != 3 or len(d["pitch"]["idag"]) != 4 or len(d["pitch"]["medSida"]) != 4:
         fel("varfor ska ha 3 kort, pitch.idag och pitch.medSida 4 punkter var")
+    for x in (d.get("mejl") or {}).get("svagheter") or []:
+        if not all(str(x.get(k, "")).strip() for k in ("brist", "forbattring", "kalla")):
+            fel("mejl.svagheter: varje punkt behöver brist, forbattring och kalla")
+    if len((d.get("mejl") or {}).get("svagheter") or []) > 2:
+        fel("mejl.svagheter: högst 2 punkter")
     if len((d.get("besok") if besok else d["mejl"])["fordelar"]) != 4:
         fel("mejl.fordelar ska ha 4 punkter")
     if not re.fullmatch(r"\+46\d{7,10}", d["telefonIntl"]):
@@ -137,6 +142,16 @@ def bygg_sida(d, s):
     return out
 
 
+def svag_block(m):
+    """Svagheter (Elliots order 3 dec): 1–2 verifierade brister, var och en med vad vår sida gör bättre.
+    Ärligt och sakligt – samma punkter hamnar i ringlistan. Saknas de används m["problem"]."""
+    sv = m.get("svagheter") or []
+    if not sv:
+        return m["problem"]
+    rader = "\n".join(f'• {x["brist"].rstrip(".")}. {x["forbattring"].rstrip(".")}.' for x in sv[:2])
+    return f"Ärligt talat, två saker kostar er kunder i dag:\n{rader}" if len(sv) > 1 else f"Ärligt talat, en sak kostar er kunder i dag:\n{rader}"
+
+
 def bygg_mejl(d, s):
     m, lank = d["mejl"], f'{BAS_URL}/{d["slug"]}/#forslag'
     ford = "\n".join(f"• {a}. {b}" for a, b in m["fordelar"])
@@ -144,14 +159,15 @@ def bygg_mejl(d, s):
     # Förstamejl v2 (24 nov, efter forskning: Gong/Woodpecker/Instantly – under ca 125 ord, ett enda
     # intresse-CTA, max två länkar, källa till adressen enligt GDPR art. 14). Samma text för A och B;
     # från 25 nov testar variant A/B ämnesraden (sätts i data.json av Del A).
+    svag = svag_block(m)
     kalla = f' Er adress hittade jag på {m["adressKalla"]}.' if m.get("adressKalla") else ""
     m1 = f'''Hej {m["hej"]},
 
 Jag heter {s["namn"]} och bygger hemsidor åt lokala företag. {m["iakttagelse"]}
 
-{m["problem"]}
+{svag}
 
-Så jag har byggt en hemsida åt er. Den är redan klar:
+{"Så jag har byggt en hemsida åt er som löser det. Den är redan klar:" if m.get("svagheter") else "Så jag har byggt en hemsida åt er. Den är redan klar:"}
 {lank}
 
 Vill ni ha den är den live på er egen adress inom 7 dagar. {kr(s["engang"])} en gång och {kr(s["manad"])} i månaden, exkl. moms – och ni betalar först när ni är nöjda.
@@ -169,9 +185,9 @@ P.S. Sidan ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl fr
 
 Jag heter {s["namn"]} och bygger hemsidor åt lokala företag. {m["iakttagelse"]}
 
-{m["problem"]}
+{svag}
 
-Så jag har byggt en hemsida åt er, med era tjänster, öppettider och omdömen. Den är redan klar.
+{"Så jag har byggt en hemsida åt er som löser det. Den är redan klar." if m.get("svagheter") else "Så jag har byggt en hemsida åt er, med era tjänster, öppettider och omdömen. Den är redan klar."}
 
 Vill ni ha den är den live på er egen adress inom 7 dagar. {kr(s["engang"])} en gång och {kr(s["manad"])} i månaden, exkl. moms – och ni betalar först när ni är nöjda.
 
@@ -184,7 +200,7 @@ P.S. Sidan ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl fr
     if d.get("typ") == "lyft":
         # Lyft (1 dec): samma upplägg, men de HAR en sida. Problem = högst två brister från sajtkoll.py.
         # Ämnesraden är densamma (räknas av utskick/leadjakt via "jag har byggt en hemsida åt er").
-        bygg_rad = "Så jag har byggt en ny version av er sida, gjord för mobilen."
+        bygg_rad = "Så jag har byggt en ny version av er sida som löser det." if m.get("svagheter") else "Så jag har byggt en ny version av er sida, gjord för mobilen."
         live_rad = (f"Vill ni ha den byter jag ut den gamla inom 7 dagar, och ni behåller adressen och e-posten. "
                     f"{kr(s['engang'])} en gång och {kr(s['manad'])} i månaden, exkl. moms – och ni betalar först när ni är nöjda.")
         if m.get("variant") == "B" and m.get("test") == "lank-2":
@@ -195,7 +211,7 @@ P.S. Sidan ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl fr
 
 Jag heter {s["namn"]} och bygger hemsidor åt lokala företag. {m["iakttagelse"]}
 
-{m["problem"]}
+{svag}
 
 {mitt}
 

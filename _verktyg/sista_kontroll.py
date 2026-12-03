@@ -65,6 +65,15 @@ def kontrollera(slug, nr):
         dk = data.get("domankoll") or {}
         if not dk.get("namnDoman") or dk.get("status") not in ("ledig", "parkerad") or not dk.get("bevis"):
             fel.append("domankoll saknas/ej godkänd i data.json – kolla <namn>.se (Shopify-koll ledig, eller öppnad och parkerad) innan förstamejlet")
+    if nr == 1:
+        # Svagheter (Elliots order 3 dec): varje förstamejl ska ha 1–2 verifierade brister med källa,
+        # samma punkter som ringlistan använder. Högst 150 ord före signaturen.
+        sv = (data.get("mejl") or {}).get("svagheter") or []
+        if not (1 <= len(sv) <= 2) or not all(x.get("brist") and x.get("forbattring") and x.get("kalla") for x in sv):
+            fel.append("mejl.svagheter saknas eller ofullständig (1–2 punkter med brist, forbattring, kalla)")
+        ord_ = len(re.sub(r"https?://\S+", "", body.split("Varma hälsningar")[0]).split())
+        if ord_ > 150:
+            fel.append(f"förstamejlet har {ord_} ord före signaturen – högst 150")
     if re.search(r"[\[\]{}]|XXX|TODO|<[a-z]", body + amne):
         fel.append("hakparenteser eller platshållare kvar")
     sida = ROT / slug / "index.html"
