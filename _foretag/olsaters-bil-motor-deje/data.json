@@ -1,0 +1,226 @@
+{
+  "slug": "olsaters-bil-motor-deje",
+  "namn": "Olsäters Bil & Motor",
+  "bolag": "Olsäters Bil & Motor AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Olsäters",
+    "Bil & Motor"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Olsätersvägen 17",
+  "postnr": "669 92",
+  "stad": "Deje",
+  "telefon": "070-399 15 54",
+  "telefonIntl": "+46703991554",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "36 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      16
+    ],
+    [
+      "Tisdag",
+      8,
+      16
+    ],
+    [
+      "Onsdag",
+      8,
+      16
+    ],
+    [
+      "Torsdag",
+      8,
+      16
+    ],
+    [
+      "Fredag",
+      null,
+      null
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Enligt tillverkarens program",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och mer": [
+      [
+        "Fri AD Assistans",
+        "När service är utförd hos oss",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Deje."
+    },
+    {
+      "big": "36",
+      "titel": "omdömen på Google",
+      "text": "Nöjda kunder på Olsätersvägen."
+    },
+    {
+      "big": "2016",
+      "titel": "aktiebolag sedan",
+      "text": "Bil och motor utanför Deje."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 070-399 15 54 under öppettiderna."
+    ],
+    [
+      "Har ni öppet på fredagar?",
+      "Nej, vi har öppet måndag–torsdag 08–16, lunch 12–13."
+    ],
+    [
+      "Tar ni dieselbilar?",
+      "Ja, vi gör service och reparationer på dieselbilar."
+    ],
+    [
+      "Var ligger ni?",
+      "Olsätersvägen 17 i Deje."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 08–16. Fredag stängt. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Olsäters Bil & Motor – Bilverkstad i Deje",
+    "description": "Service, reparation och felsökning på Olsätersvägen 17, Deje. 4,6 på Google med 36 omdömen. Ring 070-399 15 54."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Deje oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bil och motor i Deje",
+    "ingress": "Service, reparation och felsökning på Olsätersvägen 17. 4,6 på Google med 36 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Er verkstad i Deje",
+    "pitchRubrik": "Olsäters Bil & Motor, kunderna ser inte era tider – nu kan de se rätt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,6. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på olsatersbil.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "olsatersbil.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Inga öppettider i Google-profilen",
+      "Kunderna ser inte att fredag är stängt",
+      "36 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, olsatersbil.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Tjänsterna synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "olsaters@adbilverkstad.se",
+    "amne": "Olsäters Bil & Motor, jag har byggt en hemsida åt er",
+    "hej": "Olsäters Bil & Motor",
+    "ert": "verkstaden",
+    "iakttagelse": "Olsäters Bil & Motor har 4,6 på Google med 36 omdömen.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Google-profilen saknar öppettider, så kunderna ser inte att ni har stängt på fredagar och kan åka förgäves",
+        "forbattring": "Sidan jag byggt visar era tider tydligt, och man ringer er med ett tryck",
+        "kalla": "Kundernas (Google-profilen) vs AD:s verkstadssida"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 36 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Service, reparation och felsökning synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, olsatersbil.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "18 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-karlstad/verkstaeder/olsaters-bil-motor-ab/ (Firecrawl 4 dec 2026) – Olsätersvägen 17, 669 92 Deje, 070-3991554, olsaters@adbilverkstad.se, mån–tor 08:00–16:00, fre–sön stängt, lunch 12–13; tjänster: elektronik, service, reparation, assistansförsäkring, diesel, AD AutoClub, webbokning",
+    "https://kundernas.se/olsaters-bil-motor-ab-ad-bilverkstad (4 dec 2026) – 4,6 (36, Google), inga öppettider, webbplatsfält = AD",
+    "https://www.allabolag.se/foretag/ols%C3%A4ters-bil-motor-ab/deje/bilar/2KGIPF7I5YCZW (4 dec 2026) – AB reg. 2016, oms. 2 330 tkr, resultat 9 tkr (2025-04)"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 3,
+    "signaler": "inga tider i Google-profilen (fredag stängt) +2, verkstad +1 (oms. 2,3 Mkr men resultat 9 tkr – ingen +1)",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "olsatersbil.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 4 dec: olsatersbil.se saknar DNS; domänsökning 4 dec [olsatersbil.se, olsaters.se, olsatersbilmotor.se, olsatersbilochmotor.se]: 0 träffar; Kundernas: webbplatsfält = AD:s kedjesida"
+  }
+}

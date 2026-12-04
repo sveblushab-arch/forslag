@@ -1,0 +1,227 @@
+{
+  "slug": "granstroms-bilservice-mockfjard",
+  "namn": "Granströms Bilservice",
+  "bolag": "Åke Granströms Bilservice AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Granströms",
+    "Bilservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Industriområdet 42",
+  "postnr": "785 42",
+  "stad": "Mockfjärd",
+  "telefon": "0241-208 50",
+  "telefonIntl": "+4624120850",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "70 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7.5,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Fredag",
+      7.5,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Enligt tillverkarens program",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och mer": [
+      [
+        "Fri AD Assistans",
+        "När service är utförd hos oss",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Mockfjärd."
+    },
+    {
+      "big": "70",
+      "titel": "omdömen på Google",
+      "text": "Flest av verkstäderna i Mockfjärd."
+    },
+    {
+      "big": "1993",
+      "titel": "aktiebolag sedan",
+      "text": "Bilservice i Mockfjärd i över 30 år."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0241-208 50 under öppettiderna."
+    ],
+    [
+      "Tar ni dieselbilar?",
+      "Ja, vi gör service och reparationer på dieselbilar."
+    ],
+    [
+      "Kan ni felsöka elektronik?",
+      "Ja, vi felsöker när en varningslampa tänds."
+    ],
+    [
+      "Var ligger ni?",
+      "Industriområdet 42 i Mockfjärd."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07.30–16.30. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Granströms Bilservice – Bilverkstad i Mockfjärd",
+    "description": "Service, reparation och felsökning på Industriområdet 42, Mockfjärd. 4,7 på Google med 70 omdömen. Ring 0241-208 50."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Mockfjärd oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Mockfjärd",
+    "ingress": "Service, reparation och felsökning i Industriområdet 42. 4,7 på Google med 70 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Bilservice sedan 1993",
+    "pitchRubrik": "Granströms Bilservice, 70 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på granstromsbilservice.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "granstromsbilservice.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Olika namn: Granströms AD-Bilverkstad och Åke Granströms Bilservice",
+      "Den som söker hamnar i kataloger",
+      "70 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, granstromsbilservice.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Tjänsterna synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "granstroms@adbilverkstad.se",
+    "amne": "Granströms Bilservice, jag har byggt en hemsida åt er",
+    "hej": "Granströms Bilservice",
+    "ert": "verkstaden",
+    "iakttagelse": "Granströms har 4,7 på Google med 70 omdömen – flest av verkstäderna i Mockfjärd.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Ni har 4,7 på Google men ingen egen sida att skicka kunderna till, och i katalogerna finns ingen hemsida att klicka vidare till",
+        "forbattring": "Sidan jag byggt samlar era tjänster, tider och omdömen på en egen adress",
+        "kalla": "Kundernas (inget webbplatsfält)"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 70 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Service, reparation och felsökning synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, granstromsbilservice.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "18 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-vansbro/verkstaeder/granstroms-bilservice-ab/ (Firecrawl 4 dec 2026) – Industriområdet 42, 785 42 Mockfjärd, 0241-208 50, granstroms@adbilverkstad.se, mån–fre 07:30–16:30, lör–sön stängt; tjänster: elektronik, service, reparation, assistansförsäkring, diesel, AD AutoClub, webbokning",
+    "https://kundernas.se/granstroms-ad-bilverkstad (4 dec 2026) – 4,7 (Google 69 + Kundernas 1 = 70), inget webbplatsfält",
+    "https://kundernas.se/stad/mockfjard (4 dec 2026) – närmaste konkurrent Bigero 4,7/47",
+    "https://www.allabolag.se/foretag/%C3%A5ke-granstr%C3%B6ms-bilservice-aktiebolag/mockfj%C3%A4rd/bilar/2K11GUHI5YCZW (4 dec 2026) – AB reg. 1993, oms. 4 258 tkr, res. e. fin. 425 tkr (2025-08)"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 4,
+    "signaler": "70 omdömen +2, oms. 4,3 Mkr med vinst 425 tkr +1, verkstad +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "granstromsbilservice.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 4 dec: granstromsbilservice.se saknar DNS; domänsökning 4 dec [granstromsbilservice.se, granstroms.se, granstromsbil.se, akegranstroms.se, akegranstromsbilservice.se]: 0 träffar; Kundernas: inget webbplatsfält"
+  }
+}

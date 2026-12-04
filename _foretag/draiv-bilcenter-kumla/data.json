@@ -1,0 +1,262 @@
+{
+  "slug": "draiv-bilcenter-kumla",
+  "namn": "DRAIV Bilcenter",
+  "bolag": "DRAIV Bilcenter AB",
+  "bolagsform": "AB",
+  "logo": [
+    "DRAIV",
+    "Bilcenter"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Viagatan 3",
+  "postnr": "692 35",
+  "stad": "Kumla",
+  "telefon": "076-424 21 82",
+  "telefonIntl": "+46764242182",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "51 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Enligt tillverkarens program",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "AC-service",
+        "Kontroll och påfyllning",
+        "Ring för pris"
+      ],
+      [
+        "Lätta lastbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och mer": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era däck",
+        "Ring för pris"
+      ],
+      [
+        "Husvagn",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Släpvagn",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Fri AD Assistans",
+        "När service är utförd hos oss",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Kumla."
+    },
+    {
+      "big": "51",
+      "titel": "omdömen på Google",
+      "text": "Nöjda kunder på Viagatan."
+    },
+    {
+      "big": "5",
+      "titel": "dagar i veckan",
+      "text": "Måndag–fredag 08–17."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 076-424 21 82 under öppettiderna."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi byter däck och har däckhotell."
+    ],
+    [
+      "Tar ni husvagn och släpvagn?",
+      "Ja, vi gör service även på husvagnar och släpvagnar."
+    ],
+    [
+      "Var ligger ni?",
+      "Viagatan 3 i Kumla."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 08–17. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "DRAIV Bilcenter – Bilverkstad i Kumla",
+    "description": "Service, reparation, AC, däck och däckhotell på Viagatan 3, Kumla. 4,7 på Google med 51 omdömen. Ring 076-424 21 82."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Kumla oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Kumla",
+    "ingress": "Service, reparation, AC, däck och däckhotell på Viagatan 3. 4,7 på Google med 51 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Allt för bilen på ett ställe",
+    "pitchRubrik": "DRAIV Bilcenter, 51 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på draivbilcenter.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "draivbilcenter.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Konkurrenten i Kumla har fler omdömen",
+      "Den som söker hamnar i kataloger",
+      "51 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, draivbilcenter.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Tjänsterna synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "draiv@adbilverkstad.se",
+    "amne": "DRAIV Bilcenter, jag har byggt en hemsida åt er",
+    "hej": "DRAIV Bilcenter",
+    "ert": "verkstaden",
+    "iakttagelse": "DRAIV Bilcenter har 4,7 på Google med 51 omdömen.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Kundernas länk till er hemsida går till AD-kedjans sida",
+        "forbattring": "Sidan jag byggt blir er egen",
+        "kalla": "Kundernas"
+      },
+      {
+        "brist": "Bil & Däckservice i Kumla har 78 omdömen, ni har 51",
+        "forbattring": "En egen sida gör att era nöjda kunder syns lika tydligt",
+        "kalla": "Kundernas (Google-betyg)"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 51 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Service, AC och däck synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, draivbilcenter.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "18 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-kumla/verkstaeder/draiv-bilcenter-ab/ (Firecrawl 4 dec 2026) – Viagatan 3, 692 35 Kumla, 019-571140 och 076-4242182, draiv@adbilverkstad.se, mån–fre 08:00–17:00, lör–sön stängt, 15–30/1 semesterstängt; tjänster: elektronik, service, reparation, assistansförsäkring, diesel, AD AutoClub, A-C, däck och fälg, släpvagn, webbokning, däckhotell, husvagn, lätta lastbilar",
+    "https://kundernas.se/draiv-bilcenter (4 dec 2026) – 4,7 (51, Google), +46 76 424 21 82, mån–fre 08–17, hemsidelänk = adbildelar.se",
+    "https://kundernas.se/bil-dackservice-i-kumla-ab-ad-bilverkstad (4 dec 2026) – konkurrent Bil & Däckservice i Kumla 4,6/78 (Google)",
+    "https://www.allabolag.se/foretag/draiv-bilcenter-ab/kumla/bilreparationer/2KG7Z7VI5YD2A (4 dec 2026) – AB reg. 2015, oms. 2 945 tkr, resultat 39 tkr (2024-12)"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 4,
+    "signaler": "51 omdömen +2, konkurrent med fler omdömen +1, verkstad +1 (oms. 2,9 Mkr, vinst bara 39 tkr – ingen +1)",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "draivbilcenter.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 4 dec: draivbilcenter.se saknar DNS; Kundernas: hemsidelänk = adbildelar.se (kedjan); allabolag 30 nov: ingen webbplats"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "slug": "bilverkstan-johan-eriksson",
+  "namn": "Bilverkstan Johan Eriksson",
+  "bolag": "Bilverksta'n Johan Eriksson AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Johan",
+    "Eriksson"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Brobackevägen 6",
+  "postnr": "733 62",
+  "stad": "Västerfärnebo",
+  "telefon": "076-555 95 81",
+  "telefonIntl": "+46765559581",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "19 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7,
+      16.5
+    ],
+    [
+      "Fredag",
+      7,
+      13.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Enligt tillverkarens program",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Lätta lastbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och mer": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ],
+      [
+        "Husvagn",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Släpvagn",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Fri AD Assistans",
+        "När service är utförd hos oss",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Västerfärnebo."
+    },
+    {
+      "big": "2012",
+      "titel": "aktiebolag sedan",
+      "text": "Bilverkstaden på Brobackevägen."
+    },
+    {
+      "big": "07",
+      "titel": "öppnar vi vardagar",
+      "text": "Måndag–torsdag 07–16.30, fredag 07–13.30."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 076-555 95 81 under öppettiderna."
+    ],
+    [
+      "Tar ni husvagn och släpvagn?",
+      "Ja, vi gör service på husvagnar och släpvagnar."
+    ],
+    [
+      "Byter ni däck?",
+      "Ja, vi byter och säljer däck och fälgar."
+    ],
+    [
+      "Var ligger ni?",
+      "Brobackevägen 6 i Västerfärnebo."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 07–16.30. Fredag 07–13.30. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Bilverkstan Johan Eriksson – Bilverkstad i Västerfärnebo",
+    "description": "Service, reparation, däck och husvagnsservice på Brobackevägen 6, Västerfärnebo. 4,8 på Google med 19 omdömen. Ring 076-555 95 81."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Västerfärnebo oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Västerfärnebo",
+    "ingress": "Service, reparation, däck och husvagnsservice på Brobackevägen 6. 4,8 på Google. Ring så hjälper vi er.",
+    "varforRubrik": "Er verkstad i Västerfärnebo",
+    "pitchRubrik": "Bilverkstan Johan Eriksson, kunderna hittar två olika nummer – nu kan de se rätt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på bilverkstanjohaneriksson.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "bilverkstanjohaneriksson.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Olika telefonnummer på Google och hos AD",
+      "Inga öppettider i Google-profilen",
+      "4,8 i snitt men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, bilverkstanjohaneriksson.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Tjänsterna synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "bilverkstan.johan@adbilverkstad.se",
+    "amne": "Bilverkstan Johan Eriksson, jag har byggt en hemsida åt er",
+    "hej": "Bilverkstan Johan Eriksson",
+    "ert": "verkstaden",
+    "iakttagelse": "Bilverkstan Johan Eriksson har 4,8 på Google, och ni är den enda bilverkstaden i Västerfärnebo på Kundernas.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "På Google står numret 0224-151 00, men hos AD står 076-555 95 81, och Google-profilen saknar öppettider",
+        "forbattring": "Sidan jag byggt visar rätt nummer, som går att trycka på, och era tider",
+        "kalla": "Kundernas (Google-profilen) vs AD:s verkstadssida"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 19 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Service, däck och husvagn synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, bilverkstanjohaneriksson.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "18 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-avesta/verkstaeder/bilverkstan-johan-eriksson-ab/ (Firecrawl 4 dec 2026) – Brobackevägen 6, 733 62 Västerfärnebo, 076-555 95 81, bilverkstan.johan@adbilverkstad.se, mån–tor 07:00–16:30, fre 07:00–13:30, lör–sön stängt; tjänster: däck och fälg, släpvagn, lätta lastbilar, husvagn, elektronik, service, reparation, assistansförsäkring, diesel",
+    "https://kundernas.se/johan-eriksson-bilverkstan (4 dec 2026) – 4,8 (19, Google), telefon 0224-151 00, inga öppettider, inget webbplatsfält",
+    "https://kundernas.se/stad/vasterfarnebo (4 dec 2026) – enda bilverkstaden i Västerfärnebo",
+    "https://www.allabolag.se/foretag/bilverkstan-johan-eriksson-ab/v%C3%A4sterf%C3%A4rnebo/bilreparationer/2K3ODUFI5YD2A (4 dec 2026) – AB reg. 2012, oms. 1 588 tkr, res. e. fin. 29 tkr (2025)"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 3,
+    "signaler": "olika telefonnummer Google vs AD + inga tider på Google +2, oms. 1,6 Mkr med vinst +1, verkstad +1, bara 19 omdömen −1",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "bilverkstanjohaneriksson.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 4 dec: bilverkstanjohaneriksson.se saknar DNS; domänsökning 4 dec [bilverkstanjohaneriksson.se, bilverkstan.se, johanerikssonbil.se]: 0 träffar; Kundernas: inget webbplatsfält"
+  }
+}

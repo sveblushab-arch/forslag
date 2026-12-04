@@ -1,0 +1,281 @@
+{
+  "slug": "yrkesakuten-orebro",
+  "namn": "Yrkesakuten",
+  "bolag": "Yrkesakuten AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Yrkesakuten",
+    "Örebro"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Åbyvägen 5",
+  "postnr": "702 27",
+  "stad": "Örebro",
+  "telefon": "019-24 44 43",
+  "telefonIntl": "+4619244443",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,3",
+      "antal": "128 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      18
+    ],
+    [
+      "Tisdag",
+      7,
+      18
+    ],
+    [
+      "Onsdag",
+      7,
+      18
+    ],
+    [
+      "Torsdag",
+      7,
+      18
+    ],
+    [
+      "Fredag",
+      7,
+      18
+    ],
+    [
+      "Lördag",
+      10,
+      14
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Enligt tillverkarens program",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "AC-service",
+        "Kontroll och påfyllning",
+        "Ring för pris"
+      ],
+      [
+        "Släcka 2:or",
+        "Åtgärder efter besiktning",
+        "Ring för pris"
+      ],
+      [
+        "Lätta lastbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och mer": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era däck",
+        "Ring för pris"
+      ],
+      [
+        "Stenskott",
+        "Lagning av vindrutan",
+        "Ring för pris"
+      ],
+      [
+        "Glasbyte",
+        "Byte av bilglas",
+        "Ring för pris"
+      ],
+      [
+        "Försäkringsskador",
+        "Vi hjälper till med skadan",
+        "Ring för pris"
+      ],
+      [
+        "Hyrbil",
+        "Medan bilen står på verkstaden",
+        "Ring för pris"
+      ],
+      [
+        "Tvätt och rekond",
+        "Ren bil in och ut",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "128",
+      "titel": "omdömen på Google",
+      "text": "Kunder från hela Örebro."
+    },
+    {
+      "big": "6",
+      "titel": "dagar i veckan",
+      "text": "Vardagar 07–18 och lördagar 10–14."
+    },
+    {
+      "big": "10",
+      "titel": "anställda",
+      "text": "Service, glas, däck och skador under ett tak."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 019-24 44 43 under öppettiderna."
+    ],
+    [
+      "Har ni öppet på lördagar?",
+      "Ja, lördagar 10–14."
+    ],
+    [
+      "Byter ni vindruta?",
+      "Ja, vi lagar stenskott och byter bilglas."
+    ],
+    [
+      "Kan jag få hyrbil?",
+      "Ja, vi har hyrbil medan er bil står på verkstaden."
+    ],
+    [
+      "Var ligger ni?",
+      "Åbyvägen 5 i Örebro."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–18. Lördag 10–14, söndag stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Yrkesakuten – Bilverkstad i Örebro",
+    "description": "Service, reparation, glas, däck och försäkringsskador på Åbyvägen 5, Örebro. 4,3 på Google med 128 omdömen. Ring 019-24 44 43."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Örebro oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstad i Örebro",
+    "ingress": "Service, reparation, glas, däck och försäkringsskador på Åbyvägen 5. Öppet sex dagar i veckan. Ring så hjälper vi er.",
+    "varforRubrik": "Allt för bilen på ett ställe",
+    "pitchRubrik": "Yrkesakuten, 128 omdömen – men ni syns under två namn på nätet",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,3. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på yrkesakuten.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "yrkesakuten.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Två namn på nätet: Yrkesakuten och AD Bilverkstad Bista",
+      "Konkurrenten i samma område har fler omdömen",
+      "128 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, yrkesakuten.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Tjänsterna synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "yrkesakuten@adbilverkstad.se",
+    "amne": "Yrkesakuten, jag har byggt en hemsida åt er",
+    "hej": "Yrkesakuten",
+    "ert": "verkstaden",
+    "iakttagelse": "Yrkesakuten har 128 omdömen på Google och öppet även på lördagar.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Ni heter Yrkesakuten på Google men AD Bilverkstad Bista på Reco",
+        "forbattring": "Sidan jag byggt samlar allt under ett namn",
+        "kalla": "Däckplatsen (Google) + Reco"
+      },
+      {
+        "brist": "Autoexperten i samma område har 153 omdömen",
+        "forbattring": "En egen sida gör att era 128 syns när någon söker verkstad i Örebro",
+        "kalla": "Däckplatsen (Örebro)"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 128 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Service, glas, däck och hyrbil synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, yrkesakuten.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "18 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-orebro/verkstaeder/yrkesakuten-ab/ (Firecrawl 4 dec 2026) – Åbyvägen 5, 702 27 Örebro, 019-244443, yrkesakuten@adbilverkstad.se, mån–fre 07:00–18:00, lör 10:00–14:00, sön och helgdagar stängt; tjänster: elektronik, service, reparation, assistansförsäkring, diesel, AD AutoClub, stenskott, glasbyte, släcka 2:or, A-C, däck och fälg, hyrbil, webbokning, försäkringsskador, däckhotell, grön punkt, lätta lastbilar, tvätt & rekond",
+    "https://dackplatsen.se/orebro (4 dec 2026) – Yrkesakuten AB - AD Bilverkstad 4,3 (128 på Google); Autoexperten Mi fordonsteknik, Verkstadsgatan 8, 4,5/153",
+    "https://www.reco.se/ad-bilverkstad-bista-orebro-abyvagen-5 (4 dec 2026) – samma adress och telefon under namnet AD Bilverkstad Bista",
+    "https://www.allabolag.se/foretag/yrkesakuten-ab/%C3%B6rebro/bilar/2K383HVI5YCZW (4 dec 2026) – AB reg. 2010, oms. 17 841 tkr, res. e. fin. 775 tkr (2025-08), 10 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 6,
+    "signaler": "128 omdömen +2, två namn (Google Yrkesakuten / Reco AD Bilverkstad Bista) +2, oms. 17,8 Mkr med vinst +1, verkstad +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "yrkesakuten.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 3 dec: yrkesakuten.se saknar DNS; domänsökning 1 dec: ej indexerad; Däckplatsen: webbplats = AD; allabolag: ingen hemsida"
+  }
+}

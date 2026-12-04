@@ -1,0 +1,262 @@
+{
+  "slug": "sahlins-gummiverkstad-arvika",
+  "namn": "Sahlins Gummiverkstad",
+  "bolag": "Sahlins Gummiverkstad AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Sahlins",
+    "Gummi"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Långvaksvägen 10",
+  "postnr": "671 34",
+  "stad": "Arvika",
+  "telefon": "0570-132 65",
+  "telefonIntl": "+4657013265",
+  "bokning": "https://sahlinsgummiverkstad.compilator.com/public/cms?Id=1&CompanyId=f83d9acd-f92d-4533-8653-758b5e398acd&branchId=1",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,5",
+      "antal": "147 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7,
+      16.5
+    ],
+    [
+      "Fredag",
+      7,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Bildäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Däck till motorcykel",
+        "Ring för pris"
+      ],
+      [
+        "Lantbruksdäck",
+        "Till traktor och lantbruk",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "Även lätta lastbilar",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ],
+      [
+        "Hjulbalansering",
+        "Jämn gång utan vibrationer",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "Rätt vinklar på hjulen",
+        "Ring för pris"
+      ]
+    ],
+    "Bilen": [
+      [
+        "Oljebyte",
+        "Ny olja och filter",
+        "Ring för pris"
+      ],
+      [
+        "Bromsar",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Stötdämpare",
+        "Byte av slitna delar",
+        "Ring för pris"
+      ],
+      [
+        "Bilbatterier",
+        "Byte av batteri",
+        "Ring för pris"
+      ],
+      [
+        "Avgassystem",
+        "Kontroll och byte av avgassystem",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "147",
+      "titel": "omdömen på Google",
+      "text": "Snitt 4,5 från kunder i Arvika."
+    },
+    {
+      "big": "1985",
+      "titel": "aktiebolag sedan",
+      "text": "Däck och bilservice på Långvaksvägen."
+    },
+    {
+      "big": "8",
+      "titel": "anställda",
+      "text": "Däck till bil, MC, lastbil och lantbruk."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0570-132 65 under öppettiderna."
+    ],
+    [
+      "Har ni däck till lantbruk och lastbil?",
+      "Ja, vi har även lantbruks- och lastbilsdäck."
+    ],
+    [
+      "Gör ni service på bilen?",
+      "Ja, bland annat oljebyte, bromsar, stötdämpare och batteribyte."
+    ],
+    [
+      "Var ligger ni?",
+      "Långvaksvägen 10 i Arvika."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–16.30. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Sahlins Gummiverkstad – Däck och bilservice i Arvika",
+    "description": "Däck, fälgar, hjulinställning och bilservice på Långvaksvägen 10, Arvika. 4,5 på Google med 147 omdömen. Ring 0570-132 65."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Arvika oss",
+    "kontaktRubrik": "Dags för däckbyte?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och bilservice i Arvika",
+    "ingress": "Däck till bil, MC, lastbil och lantbruk, hjulinställning och service på Långvaksvägen 10. 147 omdömen på Google.",
+    "varforRubrik": "Däckverkstaden i Arvika",
+    "pitchRubrik": "Sahlins Gummiverkstad, 147 omdömen – men uppgifterna om er spretar på nätet",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,5. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på sahlinsgummiverkstad.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "sahlinsgummiverkstad.se",
+    "idag": [
+      "Ingen egen hemsida – bara två kedjesidor",
+      "Olika postnummer och e-post på kedjornas sidor",
+      "Den som söker hamnar i däckkataloger",
+      "147 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, sahlinsgummiverkstad.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Däck och service synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "petter.sahlin@telia.com",
+    "amne": "Sahlins Gummiverkstad, jag har byggt en hemsida åt er",
+    "hej": "Sahlins Gummiverkstad",
+    "ert": "verkstaden",
+    "iakttagelse": "Sahlins Gummiverkstad har 147 omdömen på Google och har funnits i Arvika sedan 1985.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Point S och Däckteam visar olika postnummer och olika e-post för er, så kunden vet inte vilken uppgift som gäller",
+        "forbattring": "Sidan jag byggt samlar rätt adress, tider och tjänster på ett ställe som ni styr",
+        "kalla": "Point S verkstadssida vs Däckteams verkstadssida"
+      }
+    ],
+    "adressKalla": "Point S verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 147 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Däck, fälgar och service synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, sahlinsgummiverkstad.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "18 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.point-s.se/hitta-verkstad/svealand-ostra/sahlins-gummiverkstad-ab (4 dec 2026) – Långvaksvägen 10, 671 34 Arvika, 0570-13265, petter.sahlin@telia.com, mån–fre 07:00–16:30, lör–sön stängt; tjänster: bildäck, MC-däck, lantbruksdäck, lätt lastbilsdäck, lastbilsdäck, bilunderhåll, bromsar, MAGS, bilbatterier, vägassistans, avgaser, hjulbalansering, hjulinställning, stötdämpare, fälgar, fjädring, oljebyte",
+    "https://www.dackteam.se/sahlins-gummiverkstad (Firecrawl 4 dec 2026) – kedjans mallsida: Långvaksvägen 10, 671 92 Arvika, 0570-132 65, info@sahlinsgummiverkstad.se, mån–fre 7.00–16.30, stängt 09:00–09:20 och 12:50–13:30, tidsbokning via compilator",
+    "https://dackplatsen.se/arvika/sahlins-gummiverkstad-ab (4 dec 2026) – 4,5 (147 på Google), webbplatsfält = Däckteams sida",
+    "https://www.allabolag.se/foretag/sahlins-gummiverkstad-aktiebolag/arvika/bilar/2JZUI9SI5YCZW (4 dec 2026) – AB reg. 1985, oms. 21 427 tkr, res. e. fin. 3 961 tkr, årets resultat −63 tkr (2025), 8 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 5,
+    "signaler": "147 omdömen +2, olika postnummer/e-post Point S vs Däckteam +2, däck +1 (årets resultat −63 tkr trots 3,96 Mkr res. e. fin. – ingen +1)",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "sahlinsgummiverkstad.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 3 dec: sahlinsgummiverkstad.se saknar DNS (ingen sida; e-post info@ på domänen finns på Däckteams sida); domänsökning 4 dec [sahlinsgummiverkstad.se, sahlins.se, sahlinsdack.se, sahlinsarvika.se, sahlinsgummi.se, sahlinsgummiverkstad.com]: 0 träffar; Däckplatsens webbplatsfält = dackteam.se/sahlins-gummiverkstad (kedjans mallsida, Firecrawl 4 dec); allabolag: ingen hemsida"
+  }
+}

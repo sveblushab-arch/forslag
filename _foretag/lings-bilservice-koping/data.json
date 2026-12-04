@@ -1,0 +1,257 @@
+{
+  "slug": "lings-bilservice-koping",
+  "namn": "Lings Bilservice",
+  "bolag": "Lings Bilservice AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Lings",
+    "Bilservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Mästaregatan 4",
+  "postnr": "731 50",
+  "stad": "Köping",
+  "telefon": "0221-233 40",
+  "telefonIntl": "+4622123340",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "60 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Enligt tillverkarens program",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "AC-service",
+        "Kontroll och påfyllning",
+        "Ring för pris"
+      ],
+      [
+        "Släcka 2:or",
+        "Åtgärder efter besiktning",
+        "Ring för pris"
+      ],
+      [
+        "Lätta lastbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och mer": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era däck",
+        "Ring för pris"
+      ],
+      [
+        "Hyrbil",
+        "Medan bilen står på verkstaden",
+        "Ring för pris"
+      ],
+      [
+        "Försäkringsskador",
+        "Vi hjälper till med skadan",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Köping."
+    },
+    {
+      "big": "60",
+      "titel": "omdömen på Google",
+      "text": "Nöjda kunder på Mästaregatan."
+    },
+    {
+      "big": "5",
+      "titel": "dagar i veckan",
+      "text": "Måndag–fredag 07–17, lunch 12–13."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0221-233 40 under öppettiderna."
+    ],
+    [
+      "Kan ni hjälpa till efter besiktningen?",
+      "Ja, vi åtgärdar anmärkningar och släcker 2:or."
+    ],
+    [
+      "Kan jag få hyrbil?",
+      "Ja, vi har hyrbil medan er bil står på verkstaden."
+    ],
+    [
+      "Var ligger ni?",
+      "Mästaregatan 4 i Köping."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07–17. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Lings Bilservice – Bilverkstad i Köping",
+    "description": "Service, reparation, AC, däck och däckhotell på Mästaregatan 4, Köping. 4,6 på Google med 60 omdömen. Ring 0221-233 40."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Köping oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Köping",
+    "ingress": "Service, reparation, AC, däck och däckhotell på Mästaregatan 4. 4,6 på Google med 60 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Allt för bilen på ett ställe",
+    "pitchRubrik": "Lings Bilservice, 60 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,6. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på lingsbilservice.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "lingsbilservice.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Ingen hemsida att klicka vidare till i katalogerna",
+      "Konkurrenten i Köping har fler omdömen",
+      "60 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, lingsbilservice.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Tjänsterna synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "lings@adbilverkstad.se",
+    "amne": "Lings Bilservice, jag har byggt en hemsida åt er",
+    "hej": "Lings Bilservice",
+    "ert": "verkstaden",
+    "iakttagelse": "Lings Bilservice har 4,6 på Google med 60 omdömen.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "FA Car Service i Köping har 406 omdömen på Google, och hos er finns ingen hemsida att klicka vidare till",
+        "forbattring": "Sidan jag byggt gör att era 60 omdömen, tjänster och tider syns direkt",
+        "kalla": "Kundernas (Google-betyg)"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 60 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Service, AC och däck synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, lingsbilservice.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "18 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-arboga/verkstaeder/lings-bilservice-ab/ (Firecrawl 4 dec 2026) – Mästaregatan 4, 731 50 Köping, 0221-233 40, lings@adbilverkstad.se, mån–fre 07:00–17:00, lunch 12–13, helger stängt; tjänster: släcka 2:or, elektronik, service, reparation, assistansförsäkring, diesel, AD AutoClub, A-C, däck och fälg, hyrbil, försäkringsskador, däckhotell, grön punkt, lätta lastbilar",
+    "https://kundernas.se/lings-bilservice (4 dec 2026) – 4,6 (60, Google), inget webbplatsfält",
+    "https://kundernas.se/fa-car-service (4 dec 2026) – konkurrent FA Car Service, Köping, 4,6/406 (Google)",
+    "https://www.allabolag.se/foretag/lings-bilservice-ab/k%C3%B6ping/bilreparationer/2KI5F4NI5YD2A (4 dec 2026) – AB reg. 2021, oms. 5 232 tkr, res. e. fin. 480 tkr (2025)"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 4,
+    "signaler": "60 omdömen +2, konkurrent med fler omdömen +1, oms. 5,2 Mkr med vinst 480 tkr +1, verkstad +1 (= 5, men osäker konkurrentsida → 4)",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "lingsbilservice.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 4 dec: lingsbilservice.se saknar DNS; lings.se = Lings Städservice AB i Västerås (annat företag); domänsökning 4 dec [lingsbilservice.se, lings.se, lingsbil.se, lingsbilservice.com]: 0 träffar; Kundernas: inget webbplatsfält"
+  }
+}

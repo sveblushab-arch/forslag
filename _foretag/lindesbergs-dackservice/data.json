@@ -1,0 +1,250 @@
+{
+  "slug": "lindesbergs-dackservice",
+  "namn": "Lindesbergs Däckservice",
+  "bolag": "Lindesbergs Däckservice AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Lindesbergs",
+    "Däck"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Skrinnargatan 4A",
+  "postnr": "711 34",
+  "stad": "Lindesberg",
+  "telefon": "0581-61 10 00",
+  "telefonIntl": "+46581611000",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,9",
+      "antal": "83 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7.5,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Fredag",
+      7.5,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck och hjul": [
+      [
+        "Personbilsdäck",
+        "Sommar- och vinterdäck",
+        "Ring för pris"
+      ],
+      [
+        "Hjulskifte",
+        "Byte mellan sommar och vinter",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era däck",
+        "Ring för pris"
+      ],
+      [
+        "Däckreparation",
+        "Lagning av punktering",
+        "Ring för pris"
+      ],
+      [
+        "Fälgar",
+        "Försäljning och montering",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "Rätt vinklar på hjulen",
+        "Ring för pris"
+      ],
+      [
+        "Däcktryckssensorer (TPMS)",
+        "Däcktrycksgivare",
+        "Ring för pris"
+      ],
+      [
+        "MC-däck",
+        "Däck till motorcykel",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "Även lätta lastbilar",
+        "Ring för pris"
+      ],
+      [
+        "Entreprenaddäck",
+        "Till maskiner och entreprenad",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Lindesberg."
+    },
+    {
+      "big": "83",
+      "titel": "omdömen på Google",
+      "text": "Nöjda kunder på Skrinnargatan."
+    },
+    {
+      "big": "1999",
+      "titel": "aktiebolag sedan",
+      "text": "Däck och hjul i Lindesberg i över 25 år."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0581-61 10 00 under öppettiderna."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi förvarar era däck mellan säsongerna."
+    ],
+    [
+      "Byter ni däck på motorcykel?",
+      "Ja, vi har även MC-däck."
+    ],
+    [
+      "Var ligger ni?",
+      "Skrinnargatan 4A i Lindesberg."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 07.30–16.30. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Lindesbergs Däckservice – Däckverkstad i Lindesberg",
+    "description": "Däck, hjulskifte, däckhotell och hjulinställning på Skrinnargatan 4A, Lindesberg. 4,9 på Google med 83 omdömen. Ring 0581-61 10 00."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Lindesberg oss",
+    "kontaktRubrik": "Dags för däckbyte?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och hjul i Lindesberg",
+    "ingress": "Hjulskifte, däckhotell, fälgar och hjulinställning på Skrinnargatan 4A. 4,9 på Google med 83 omdömen. Ring så hjälper vi er.",
+    "varforRubrik": "Däckverkstaden i Lindesberg",
+    "pitchRubrik": "Lindesbergs Däckservice, 83 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,9. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på lindesbergsdackservice.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "lindesbergsdackservice.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Konkurrenten har fler omdömen och bokning",
+      "Den som söker hamnar i däckkataloger",
+      "83 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, lindesbergsdackservice.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Däck och service synliga direkt"
+    ]
+  },
+  "mejl": {
+    "till": "sjomadack@telia.com",
+    "amne": "Lindesbergs Däckservice, jag har byggt en hemsida åt er",
+    "hej": "Lindesbergs Däckservice",
+    "ert": "verkstaden",
+    "iakttagelse": "Lindesbergs Däckservice har 4,9 på Google med 83 omdömen, så kunderna är uppenbart nöjda.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Söker man däck i Lindesberg har Lindesbergs Gummiverkstad 109 omdömen och bokning på nätet, och ni har ingen egen sida",
+        "forbattring": "Sidan jag byggt visar era 83 omdömen, tjänster och tider, och man ringer er med ett tryck",
+        "kalla": "Däckplatsen (Google-betyg) + Däckpartners verkstadssida"
+      }
+    ],
+    "adressKalla": "Däckpartners verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 83 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Hjulskifte, däckhotell och fälgar synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, lindesbergsdackservice.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "18 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.dackpartner.se/lindesberg/lindesbergs-dackservice/kontakt (4 dec 2026) – Skrinnargatan 4A, 711 34 Lindesberg, 0581-61 10 00, sjomadack@telia.com, mån–fre 07.30–16.30 (frukost 09.00–09.30, lunch 12.00–12.30); tjänster: däckhotell, däckreparation, elscooterdäck, entreprenaddäck, fälgar, hjulinställning, hjulskifte, lastbilsdäck, MC-däck, personbilsdäck, TPMS",
+    "https://dackplatsen.se/lindesberg/lindesbergs-dackservice-ab-dackpartner (2 dec 2026) – 4,9 (83 på Google)",
+    "https://dackplatsen.se/lindesberg/lindesbergs-gummiverkstad-ab-first-stop (4 dec 2026) – konkurrent Lindesbergs Gummiverkstad (First Stop) 4,8/109 med bokning",
+    "https://www.allabolag.se/foretag/lindesbergs-d%C3%A4ckservice-ab/lindesberg/bilar/2K1PIFEI5YCZW (4 dec 2026) – AB reg. 1999, oms. 4 569 tkr, res. e. fin. 142 tkr (2025), 3 anställda, ingen hemsida"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 5,
+    "signaler": "83 omdömen (4,9 Google) +2, konkurrent med fler omdömen och bokning +1, oms. 4,6 Mkr med vinst +1, däck +1",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "lindesbergsdackservice.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 3 dec: lindesbergsdackservice.se och sjomadack.se = 'Parked at Loopia'; domänsökning 4 dec [lindesbergsdackservice.se, sjomadack.se, sjomadack.com, lindesbergsdack.se, sjomadackservice.se, lindesbergsdackservice.com]: 0 träffar; Däckpartner: ingen extern hemsida; allabolag: ingen hemsida"
+  }
+}

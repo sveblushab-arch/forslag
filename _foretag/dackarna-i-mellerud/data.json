@@ -203,7 +203,7 @@
     "amne": "Däckarna i Mellerud, jag har byggt en hemsida åt er",
     "hej": "Däckarna i Mellerud",
     "ert": "verkstaden",
-    "iakttagelse": "Jag fastnade för Däckarna i Mellerud: 4,9 på Google med 116 omdömen – flest omdömen av däckverkstäderna i Mellerud.",
+    "iakttagelse": "Däckarna i Mellerud har 4,9 på Google med 116 omdömen – flest av däckverkstäderna i Mellerud.",
     "problem": "Men ni har ingen egen hemsida, och i en omdömeskatalog står det att ni stänger 09 på morgonen, fast ni har öppet till 16.30. Kunden vet inte vad som gäller.",
     "adressKalla": "Point S verkstadssida",
     "fordelar": [
@@ -226,9 +226,16 @@
     ],
     "prisJamforelse": "ungefär 400 kr i månaden under första året",
     "kontaktVal": "tar ett kort videosamtal",
-    "psDatum": "16 december",
+    "psDatum": "18 december",
     "variant": "B",
-    "test": "lank-2"
+    "test": "lank-2",
+    "svagheter": [
+      {
+        "brist": "På Kundernas står att ni stänger 09 på morgonen, fast ni har öppet till 16.30",
+        "forbattring": "Sidan jag byggt visar rätt tider på en egen adress",
+        "kalla": "Kundernas vs Point S verkstadssida"
+      }
+    ]
   },
   "kallor": [
     "https://www.point-s.se/hitta-verkstad/dackarna-i-mellerud-ab (2 dec 2026) – Däckarna i Mellerud AB, Verkstadsgatan 6, 464 34 Mellerud, 0530-10177, dackarna.mellerud@telia.com, mån–fre 07.30–16.30, lör–sön stängt; webbplatsfält dackteam.se (kedjan); tjänster: bildäck, MC-däck, lantbruksdäck, lätta lastbilsdäck, lastbilsdäck, bilunderhåll, bromsar, bilbatterier, vägassistans, avgaser, hjulbalansering, hjulinställning, stötdämpare, fälgar, fjädring, oljebyte",
@@ -240,11 +247,12 @@
     "byggd": "2026-12-02",
     "kopsignal": 6,
     "signaler": "116 omdömen (4,9 Google) +2, fel öppettider i omdömeskatalog (07:30–09 mot 07.30–16.30) +2, oms. 14,2 Mkr med vinst +1, däck +1",
-    "variant": "B"
+    "variant": "B",
+    "domankoll_klar": "2026-12-04"
   },
   "domankoll": {
-    "namnDoman": "dackarnaimellerud.se",
-    "status": "oppnas",
-    "bevis": "Shopify 2 dec: dackarnaimellerud.se ledig; dackarnamellerud.se och dackarna.se upptagna (ej öppnade – Firecrawl slut); domänsökning [dackarnamellerud.se, dackarnaimellerud.se, dackarna.se]: 0 träffar; Point S och kundernas: webbplatsfält = dackteam.se (kedjan); allabolag: ingen webbplats | 2 dec huvudpasset: dackarnamellerud.se och dackarna.se UPPTAGNA och ej öppnade (Firecrawl slut) – öppna innan utskick"
+    "namnDoman": "dackarnamellerud.se",
+    "status": "parkerad",
+    "bevis": "Shopify 2 dec: dackarnaimellerud.se ledig; Firecrawl 4 dec: http://dackarnamellerud.se = webbhotellets standardsida 'Welcome to the home of dackarnamellerud.se – To change this page, upload your website into the public_html directory' (skapad 2021, ingen sida); dackarna.se saknar DNS (3 dec); domänsökning [dackarnamellerud.se, dackarnaimellerud.se, dackarna.se]: 0 träffar; Point S/Kundernas webbplatsfält = dackteam.se (kedjan); allabolag: ingen webbplats"
   }
 }

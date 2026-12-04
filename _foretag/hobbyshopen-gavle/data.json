@@ -1,0 +1,229 @@
+{
+  "slug": "hobbyshopen-gavle",
+  "namn": "HobbyShopen",
+  "bolag": "HobbyShopen",
+  "bolagsform": "EF",
+  "kanal": "besok",
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.hobbyshopen.com/",
+    "poang": 6,
+    "brister": [
+      "passerat_datum (Allhelgonadagen lördag 1/11 ligger kvar i december)",
+      "webbutik_pausad ('Men vi lägger vår online-försäljning på is tills vidare')",
+      "ingen_epost (bara Facebook/Instagram som skriftlig kontakt)"
+    ],
+    "kontrollerad": "2026-12-04"
+  },
+  "logo": [
+    "Hobby",
+    "Shopen"
+  ],
+  "tema": "butik",
+  "schemaTyp": "Store",
+  "adress": "Norra Rådmansgatan 2",
+  "postnr": "803 11",
+  "stad": "Gävle",
+  "telefon": "026-18 62 99",
+  "telefonIntl": "+4626186299",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/hobbyshopen/",
+  "facebook": "https://www.facebook.com/hobbyshopen/",
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "155 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      11,
+      18
+    ],
+    [
+      "Tisdag",
+      11,
+      18
+    ],
+    [
+      "Onsdag",
+      11,
+      18
+    ],
+    [
+      "Torsdag",
+      11,
+      18
+    ],
+    [
+      "Fredag",
+      11,
+      18
+    ],
+    [
+      "Lördag",
+      11,
+      15
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Spel": [
+      [
+        "Brädspel och kortspel",
+        "För hela familjen",
+        "Fråga i butiken"
+      ],
+      [
+        "Warhammer",
+        "Figurer, färger och tillbehör",
+        "Fråga i butiken"
+      ],
+      [
+        "Samlarkortspel",
+        "Magic, Pokémon och Yu-Gi-Oh",
+        "Fråga i butiken"
+      ]
+    ],
+    "Hobby och pyssel": [
+      [
+        "Pärlplattor",
+        "Hama Midi och Mini, nästan 50 kulörer",
+        "Fråga i butiken"
+      ],
+      [
+        "Smycketillverkning",
+        "Pärlor, lås, kedjor och läderband",
+        "Fråga i butiken"
+      ],
+      [
+        "Scrapbooking",
+        "Papper, stämplar och dekorationer",
+        "Fråga i butiken"
+      ],
+      [
+        "Konstnärsmateriel",
+        "Olja, akryl, akvarell och dukar",
+        "Fråga i butiken"
+      ],
+      [
+        "Pyssel och lera",
+        "Färger, penslar och lera",
+        "Fråga i butiken"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "1996",
+      "titel": "i Gävle sedan",
+      "text": "Din lokala hobby- och spelbutik bredvid Rådhuset."
+    },
+    {
+      "big": "155",
+      "titel": "omdömen på Google",
+      "text": "Snitt 4,6 från kunder i Gävle."
+    },
+    {
+      "big": "50",
+      "titel": "kulörer Hama Midi",
+      "text": "Ett av Sveriges bredaste sortiment av pärlplattor."
+    }
+  ],
+  "faq": [
+    [
+      "Var ligger ni?",
+      "Norra Rådmansgatan 2 i Gävle, alldeles bredvid Rådhuset."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 11–18, lördag 11–15, söndag stängt."
+    ],
+    [
+      "Kan ni beställa hem spel?",
+      "Ja, vi kan beställa massor av spel från våra leverantörer – fråga oss."
+    ],
+    [
+      "Har ni Warhammer?",
+      "Ja, figurer och allt du behöver för hobbyn."
+    ]
+  ],
+  "seo": {
+    "title": "HobbyShopen – Hobby- och spelbutik i Gävle",
+    "description": "Spel, Warhammer, pärlplattor, pyssel och konstnärsmateriel på Norra Rådmansgatan 2 i Gävle sedan 1996. 4,6 på Google. Ring 026-18 62 99."
+  },
+  "text": {
+    "navTjanster": "Sortiment",
+    "tjanstRubrik": "Vad vill du skapa eller spela?",
+    "prisNot": "Fråga i butiken – vi beställer gärna hem det du letar efter.",
+    "tjanstCta": "Ring butiken",
+    "varforKicker": "Därför väljer Gävle oss",
+    "kontaktRubrik": "Välkommen in!",
+    "kontaktText": "Kom förbi butiken bredvid Rådhuset eller ring oss.",
+    "enhet": "köp",
+    "enhetPlural": "köp",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag kommer gärna förbi butiken – jag bor i Gävle.",
+    "rubrik": "Hobby och spel mitt i Gävle",
+    "ingress": "Spel, Warhammer, pärlplattor, pyssel och konstnärsmateriel bredvid Rådhuset sedan 1996. 4,6 på Google med 155 omdömen.",
+    "varforRubrik": "Din lokala hobbybutik sedan 1996",
+    "pitchRubrik": "HobbyShopen, 155 nöjda omdömen – men sidan visar fortfarande allhelgonatider",
+    "pitchIngress": "Ni har redan det svåraste: trogna kunder och 30 år i Gävle. Den här versionen av er sida är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen."
+  },
+  "pitch": {
+    "snittpris": 250,
+    "doman": "hobbyshopen.com",
+    "idag": [
+      "Allhelgonatider ligger kvar i december",
+      "Webbutiken är pausad tills vidare",
+      "Ingen e-post – bara Facebook och Instagram",
+      "Sortimentet syns inte i julhandeln"
+    ],
+    "medSida": [
+      "Rätt öppettider, även inför jul",
+      "Sortimentet synligt utan webbutik",
+      "Ring med ett tryck från mobilen",
+      "Ni behåller adressen hobbyshopen.com"
+    ]
+  },
+  "besok": {
+    "hej": "den som äger eller driver HobbyShopen",
+    "iakttagelse": "4,6 på Google med 155 omdömen och 30 år bredvid Rådhuset.",
+    "problem": "Men er hemsida visar fortfarande allhelgonatiderna för lördag 1/11, och webbutiken är pausad. Den som kollar tider inför julhandeln ser fel datum.",
+    "fordelar": [
+      [
+        "Rätt tider",
+        "julöppet och ordinarie tider på ett ställe"
+      ],
+      [
+        "Sortimentet syns",
+        "spel, pärlplattor och konstnärsmateriel utan att webbutiken behövs"
+      ],
+      [
+        "Fler samtal",
+        "ring butiken med ett tryck från mobilen"
+      ],
+      [
+        "Samma adress",
+        "ni behåller hobbyshopen.com"
+      ]
+    ],
+    "prisJamforelse": "ungefär 900 kr i månaden under första året",
+    "psDatum": "21 december"
+  },
+  "kallor": [
+    "https://www.hobbyshopen.com/ (Firecrawl rawHtml 4 dec 2026) – öppettider mån–fre 11.00–18.00, lör 11.00–15.00, sön stängt; 'Allhelgonadagen Lördag 1/11: 12.00–14.00' ligger kvar; 'Efter mycket strul har vi tyvärr fortfarande inte fått ordning på vår webbutik … vi lägger vår online-försäljning på is tills vidare'; 026-186299; kontakt via Facebook/Instagram; sortiment: smycketillverkning, scrapbooking, pärlplattor (Hama Midi ca 50 kulörer, Mini), konstnärsmateriel, pyssel, spel, Warhammer, Magic, Pokémon, Yu-Gi-Oh; 'sedan 1996'; Norra Rådmansgatan 2 bredvid Rådhuset",
+    "Google Maps via Elliots places_search 3 dec 2026 (kandidatkön) – 4,6/155, 026-18 62 99",
+    "https://www.hitta.se/verksamhet/hobbyshopen-ccqxecgb (4 dec 2026) – HobbyShopen, Enskild firma, Norra Rådmansgatan 2, 803 11 Gävle, webbplats hobbyshopen.com"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 6,
+    "signaler": "Elliots eget fynd; 155 omdömen +2, död info på sajten (allhelgona, pausad webbutik) +2, digitalt aktiv (Facebook/Instagram) +1, butik i Elliots hemort"
+  }
+}

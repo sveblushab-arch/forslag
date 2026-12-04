@@ -1,0 +1,244 @@
+{
+  "slug": "centrumverkstaden-uddevalla",
+  "namn": "Centrumverkstaden",
+  "bolag": "Centrumverkstaden i Uddevalla AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Centrum",
+    "Verkstaden"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Ardmorevägen 4",
+  "postnr": "451 50",
+  "stad": "Uddevalla",
+  "telefon": "0522-105 22",
+  "telefonIntl": "+4652210522",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "53 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      15
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Personbilar och husbilar",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning",
+        "När något inte stämmer",
+        "Ring för pris"
+      ],
+      [
+        "Lätta yrkesfordon",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Hjul": [
+      [
+        "Hjulinställning",
+        "Rätt vinklar på hjulen",
+        "Ring för pris"
+      ],
+      [
+        "Däckbyte",
+        "Byte mellan sommar och vinter",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Uddevalla."
+    },
+    {
+      "big": "53",
+      "titel": "omdömen på Google",
+      "text": "Nöjda kunder på Ardmorevägen."
+    },
+    {
+      "big": "07",
+      "titel": "öppnar vi vardagar",
+      "text": "Måndag–torsdag 07–17, fredag 07–15."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0522-105 22 under öppettiderna."
+    ],
+    [
+      "Tar ni husbilar?",
+      "Ja, vi gör service och reparationer på husbilar och lätta yrkesfordon."
+    ],
+    [
+      "Gör ni hjulinställning?",
+      "Ja, vi gör hjulinställning, felsökning och däckbyten."
+    ],
+    [
+      "Var ligger ni?",
+      "Ardmorevägen 4 i Uddevalla."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 07–17. Fredag 07–15. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Centrumverkstaden – Bilverkstad i Uddevalla",
+    "description": "Service, reparation, hjulinställning och däckbyten på Ardmorevägen 4, Uddevalla. 4,8 på Google med 53 omdömen. Ring 0522-105 22."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Uddevalla oss",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Uddevalla",
+    "ingress": "Service och reparation av bilar, husbilar och lätta yrkesfordon på Ardmorevägen 4. 4,8 på Google. Ring så hjälper vi er.",
+    "varforRubrik": "Allt för bilen på ett ställe",
+    "pitchRubrik": "Centrumverkstaden, 53 nöjda omdömen – men er hemsida hänger inte med",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Er nuvarande sida är från 2017. Den här versionen är redan byggd och kan ersätta den på centrumverkstaden.se inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "centrumverkstaden.se",
+    "idag": [
+      "Sidan saknar säker anslutning (https)",
+      "Telefonnumret går inte att trycka på",
+      "Sidan säger ©2017",
+      "Inga tjänster eller omdömen syns"
+    ],
+    "medSida": [
+      "Säker sida som fungerar i mobilen",
+      "Ring med ett tryck från mobilen",
+      "Rätt öppettider på ett ställe",
+      "Era 53 omdömen syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "centrumverkstaden@adbilverkstad.se",
+    "amne": "Centrumverkstaden, jag har byggt en hemsida åt er",
+    "hej": "Centrumverkstaden",
+    "ert": "verkstaden",
+    "iakttagelse": "Centrumverkstaden har 4,8 på Google med 53 omdömen.",
+    "problem": "Men er hemsida har inte hängt med.",
+    "svagheter": [
+      {
+        "brist": "Er hemsida saknar säker anslutning",
+        "forbattring": "Den nya är säker och byggd för mobilen",
+        "kalla": "sajtkoll.py 4 dec (slutlig adress http://)"
+      },
+      {
+        "brist": "Numret på er sida går inte att trycka på",
+        "forbattring": "På den nya ringer man med ett tryck",
+        "kalla": "sidans kod 4 dec (länken på numret går till '#')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 53 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Service, hjulinställning och däckbyten synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, centrumverkstaden.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "18 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "http://www.centrumverkstaden.se/ (Firecrawl rawHtml 4 dec 2026) – Centrumverkstaden, Ardmorevägen 4, 451 50 Uddevalla, 0522-10522, centrumverkstaden@adbilverkstad.se, mån–tors 07:00–17:00, fredagar 07:00–15:00, lunch 12:30–13:15; service och reparationer av personbilar, husbilar och lätta yrkesfordon, hjulinställning, felsökning, däckbyten; © 2017; ingen https",
+    "https://dackplatsen.se (Uddevalla, 4 dec 2026) – Centrumverkstaden 4,8 (53 på Google), samma adress och telefon",
+    "allabolag.se (Centrumverkstaden i Uddevalla AB), 4 dec 2026 – AB reg. 2015, oms. 5 425 tkr, res. e. fin. 894 tkr (2026-04), 2 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-04",
+    "kopsignal": 5,
+    "signaler": "Lyft: osäker anslutning (stark brist) +2, ©2017 +1, oms. 5,4 Mkr med vinst +1, verkstad +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "http://www.centrumverkstaden.se/",
+    "poang": 5,
+    "brister": [
+      "osaker",
+      "tel_ej_klick",
+      "gammalt_ar",
+      "ingen_beskrivning"
+    ],
+    "kontrollerad": "2026-12-04",
+    "detaljer": "sajtkoll.py: osaker (2), ingen_beskrivning (1); manuellt i koden: telefonlänkarna har href='#' (tel_ej_klick), sidfoten '© 2017' (gammalt_ar)"
+  }
+}
