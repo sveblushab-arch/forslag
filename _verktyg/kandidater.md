@@ -13,6 +13,17 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 4 dec (Dagens lista, places_search – betyget BELAGT)
+- **Nya Motala Cykelaffär AB: Google 4,4/41 (places_search 4 dec)** – betyget nu belagt, se "Nästan klara 4 dec" ovan. BYGG (Lyft på innehåll).
+- VVS Design Niclas Johannesson AB, Karlstad – VVS/badrum, Google 4,9/145, 054-51 09 09, mån–fre 07–16
+- Effektiv VVS Norden AB, Karlstad – VVS, Google 4,8/14, 054-52 54 55, mån–fre 07–16
+- Vvs Partner i Karlstad AB, Skoghall – VVS, Google 4,7/13, 070-383 24 26, mån–fre 07–16
+- Norrstrands VVS, Karlstad – VVS, Google 4,6/17, 070-250 22 43, mån–fre 07–16
+- AB Norrköpings Cykel & Motor, Norrköping – cykel/moped, Google 4,5/84, 011-31 18 34, mån–fre 10–18, lör 10–14
+- Ljura Cykel, Norrköping – cykelverkstad, Google 4,6/72, 011-18 08 90, mån–fre 10–18 (lunch 13–14)
+- Skarphagens cykel, Norrköping – cykel, Google 4,6/38, 011-17 43 22, mån–fre 09–18, lör 10–13
+Konkurrentfakta: Karlstad VVS – Karlstad Rörmontage 3,9/114 (flest omdömen). Norrköping cykel – Haga Cykel 3,8/165 (flest omdömen). Falun måleri: alla under 10 omdömen (bortvalt).
+
 ## Google Maps-kandidater (3 dec, Google Places i Elliots chatt – Google-betyget är BELAGT)
 Källa för betyget: Google Maps (places_search 3 dec). Skriv i `betyg`: "4,8 (44 omdömen, Google)". Saknas för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform. Har de egen sida → sajtkolla (Lyft, 1 Firecrawl-kredit). Kedjor är redan bortsorterade.
 - ~~HobbyShopen Gävle~~ – BYGGD 4 dec som besöksläge (enskild firma, ingen e-post). Tidigare: **HobbyShopen Gävle, Norra Rådmansgatan 2 – hobbybutik, Google 4,6/155, 026-18 62 99. ELLIOTS EGET FYND 3 dec.** Har egen sida (Lyft på innehåll): sidan visar fortfarande "Allhelgonadagen lördag 1/11" i december, och webbutiken är "på is tills vidare" efter strul (Elliots skärmdump 3 dec). Saknas: sidans adress, offentlig e-post (står troligen på sidan), bolagsform. Gävle = Elliots hemort, kan även bli besök/samtal.
