@@ -35,3 +35,9 @@ Mappar som börjar med `_` publiceras inte av GitHub Pages.
 
 ## Sista kontroll före utskick (sedan 24 nov)
 `python3 _verktyg/sista_kontroll.py <slug> … [--mejl 2|3]` kontrollerar mottagare, företagsnamn, exakt en rätt länk, platshållare, Signatur (`class="bento`), enskild firma och `_verktyg/sparrlista.txt`, och skriver ut to/subject/body som JSON för send_message. Gmail-kontrollerna (tidigare mejl, avsändarnamn, taket) och kontroll.py körs fortfarande separat. Nytt nej → lägg adressen i sparrlista.txt.
+
+## Del B – snabbväg och takräkning (lärdom 2026-12-04)
+- Taket är **15 förstamejl per dag** (Elliots order 3 dec, `claude/kallor-och-svagheter.md` går före automation.md:s gamla 30).
+- Räkna dagens förstamejl i Gmail med `in:sent after:<idag> subject:"jag har byggt en hemsida åt er"` (view METADATA_ONLY): räkna bara trådar med `messageCount` 1 vars första meddelande är från i dag – påminnelser i gamla trådar har samma ämne och ska inte räknas.
+- Studsar/Google-varningar: `after:<idag> (from:mailer-daemon OR from:postmaster OR subject:"Delivery Status Notification")` och `after:<idag> from:google.com (begränsat OR limited OR suspended)`.
+- 13:23 med 0 leads i "Klar att skicka" och bara `_verktyg/kandidater.md`/README ändrade sedan Del A (`git show --stat`) → inget kontroll.py/sista_kontroll behövs: logga `runs/<idag>` (klar: true) och avsluta. Hela körningen tar då ca 5 min.
