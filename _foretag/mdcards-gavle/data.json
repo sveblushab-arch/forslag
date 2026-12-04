@@ -1,0 +1,188 @@
+{
+ "slug": "mdcards-gavle",
+ "namn": "MDcards",
+ "bolag": "MDcards",
+ "bolagsform": "okänd",
+ "kanal": "besok",
+ "utanTelefon": true,
+ "logo": [
+  "MD",
+  "cards"
+ ],
+ "tema": "kort",
+ "schemaTyp": "Store",
+ "adress": "Norra Stapeltorgsgatan 11",
+ "postnr": "803 20",
+ "stad": "Gävle",
+ "telefon": null,
+ "telefonIntl": null,
+ "bokning": null,
+ "betyg": [],
+ "oppettider": [
+  [
+   "Måndag",
+   11,
+   19
+  ],
+  [
+   "Tisdag",
+   11,
+   19
+  ],
+  [
+   "Onsdag",
+   11,
+   19
+  ],
+  [
+   "Torsdag",
+   11,
+   19
+  ],
+  [
+   "Fredag",
+   11,
+   19
+  ],
+  [
+   "Lördag",
+   10,
+   19
+  ],
+  [
+   "Söndag",
+   10,
+   16
+  ]
+ ],
+ "tjanster": {
+  "Pokémon": [
+   [
+    "Pokémon-kort",
+    "Hela butiken handlar om Pokémon",
+    "Fråga i butiken"
+   ],
+   [
+    "Hjälp att hitta rätt",
+    "Berätta vad du samlar på, så hjälper vi dig",
+    "Kom in och fråga"
+   ]
+  ],
+  "Besök butiken": [
+   [
+    "Öppet alla dagar",
+    "Vardagar 11–19, lördag 10–19, söndag 10–16",
+    "Välkommen in"
+   ],
+   [
+    "Mitt i Gävle",
+    "Norra Stapeltorgsgatan 11",
+    "Hitta hit"
+   ]
+  ]
+ },
+ "varfor": [
+  {
+   "big": "7",
+   "titel": "dagar i veckan",
+   "text": "Öppet varje dag, även söndag."
+  },
+  {
+   "big": "19",
+   "titel": "öppet till klockan",
+   "text": "Hinn in efter skolan eller jobbet, vardagar och lördag."
+  },
+  {
+   "big": "100 %",
+   "titel": "Pokémon",
+   "text": "En hel butik för dig som samlar Pokémon-kort."
+  }
+ ],
+ "faq": [
+  [
+   "Var ligger ni?",
+   "Norra Stapeltorgsgatan 11 i centrala Gävle."
+  ],
+  [
+   "När har ni öppet?",
+   "Måndag–fredag 11–19, lördag 10–19, söndag 10–16."
+  ],
+  [
+   "Vad säljer ni?",
+   "Pokémon-kort. Kom in och fråga efter det du letar efter."
+  ],
+  [
+   "Har ni öppet på söndagar?",
+   "Ja, söndag 10–16."
+  ]
+ ],
+ "seo": {
+  "title": "MDcards – Pokémon-kort i Gävle",
+  "description": "Pokémon-kort på Norra Stapeltorgsgatan 11 i centrala Gävle. Öppet alla dagar: vardagar 11–19, lördag 10–19, söndag 10–16."
+ },
+ "text": {
+  "navTjanster": "Sortiment",
+  "tjanstRubrik": "Allt om Pokémon-kort",
+  "prisNot": "Priser och lager i butiken – kom in och fråga.",
+  "tjanstCta": "Kom in och kolla",
+  "varforKicker": "Därför MDcards",
+  "kontaktRubrik": "Välkommen in!",
+  "kontaktText": "Kom förbi butiken mitt i Gävle – vi har öppet alla dagar.",
+  "enhet": "köp",
+  "enhetPlural": "köp",
+  "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag kommer gärna förbi butiken – jag bor i Gävle.",
+  "rubrik": "Pokémon-kort mitt i Gävle",
+  "ingress": "En hel butik för dig som samlar Pokémon-kort, på Norra Stapeltorgsgatan 11. Öppet alla dagar i veckan.",
+  "varforRubrik": "Gävles butik för Pokémon-kort",
+  "pitchRubrik": "MDcards – en butik för Pokémon-samlare som knappt syns på nätet",
+  "pitchIngress": "Den här sidan är redan byggd och kan ligga på er egen adress inom 7 dagar. Då hittar samlarna i Gävle er direkt.",
+  "kortKicker": "Samlarhörnan",
+  "kortRubrik": "Vad samlar du på?",
+  "kortText": "Tryck på det du letar efter – kom sedan in, så hjälper vi dig hitta rätt."
+ },
+ "pitch": {
+  "snittpris": 200,
+  "idag": [
+   "Inget telefonnummer på Google",
+   "Ingen egen hemsida hittad",
+   "Google visar inte att ni säljer Pokémon",
+   "Bara 1 omdöme på Google"
+  ],
+  "medSida": [
+   "Pokémon syns direkt i sökningen",
+   "Öppettider alla dagar på ett ställe",
+   "Vägbeskrivning med ett tryck",
+   "Er egen adress, som ni äger"
+  ]
+ },
+ "besok": {
+  "hej": "den som äger eller driver MDcards",
+  "iakttagelse": "En hel butik för Pokémon-kort mitt i Gävle, öppen alla dagar.",
+  "problem": "Men på Google finns varken telefonnummer eller hemsida, och inget som visar att ni säljer Pokémon-kort. Den som söker hittar er knappt.",
+  "fordelar": [
+   [
+    "Ni syns",
+    "Pokémon-kort i Gävle syns direkt när folk söker"
+   ],
+   [
+    "Rätt tider",
+    "öppettider alla dagar på ett ställe"
+   ],
+   [
+    "Hitta hit",
+    "vägbeskrivning med ett tryck från mobilen"
+   ],
+   [
+    "Er egen adress",
+    "en sida ni äger själva"
+   ]
+  ],
+  "prisJamforelse": "ungefär 650 kr i månaden under första året",
+  "psDatum": "21 december"
+ },
+ "kallor": [
+  "Google Maps via Elliots places_search 4 dec 2026 – MDcards, Norra Stapeltorgsgatan 11, 803 20 Gävle, öppet mån–fre 11–19, lör 10–19, sön 10–16, 5,0 (1 omdöme), inget telefonnummer",
+  "Elliot 4 dec 2026: butiken säljer Pokémon-kort",
+  "WebSearch 4 dec 2026: ingen hemsida eller telefon hittad"
+ ]
+}

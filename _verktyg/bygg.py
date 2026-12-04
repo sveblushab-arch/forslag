@@ -39,6 +39,8 @@ def kontrollera(d):
     for k in KRAV:
         if besok and k == "mejl":
             continue
+        if d.get("utanTelefon") and k in ("telefon", "telefonIntl", "betyg"):
+            continue
         if k not in d or d[k] in (None, "", [], {}):
             fel(f"fält saknas: {k}")
     for k in TEXTKRAV:
@@ -68,7 +70,9 @@ def kontrollera(d):
         fel("mejl.svagheter: högst 2 punkter")
     if len((d.get("besok") if besok else d["mejl"])["fordelar"]) != 4:
         fel("mejl.fordelar ska ha 4 punkter")
-    if not re.fullmatch(r"\+46\d{7,10}", d["telefonIntl"]):
+    if d.get("utanTelefon"):
+        pass  # Elliots order 4 dec: sida utan telefonnummer (t.ex. MDcards) – knapparna blir "Hitta hit"
+    elif not re.fullmatch(r"\+46\d{7,10}", d["telefonIntl"] or ""):
         fel("telefonIntl ska vara +46…")
     blob = json.dumps(d, ensure_ascii=False)
     if "orgnr" in d or "personnr" in d or IDNUMMER.search(re.sub(r"\+46\d+", "", blob)):
@@ -109,7 +113,7 @@ def kontrollera(d):
 def bygg_sida(d, s):
     t = TEMAN[d["tema"]]
     adr = f'{d["adress"]}, {d["postnr"]} {d["stad"]}'
-    schema = {"@context": "https://schema.org", "@type": d["schemaTyp"], "name": d["namn"], "telephone": d["telefonIntl"],
+    schema = {"@context": "https://schema.org", "@type": d["schemaTyp"], "name": d["namn"], **({"telephone": d["telefonIntl"]} if d.get("telefonIntl") else {}),
               "address": {"@type": "PostalAddress", "streetAddress": d["adress"], "postalCode": d["postnr"],
                           "addressLocality": d["stad"], "addressCountry": "SE"}}
     if d.get("lat"):
@@ -280,7 +284,7 @@ def bygg_besok(d, s):
     """Ring-/besöksmanus för enskild firma (marknadsföringslagen: inga mejl utan samtycke)."""
     b, lank = d["besok"], f'{BAS_URL}/{d["slug"]}/#forslag'
     ford = "\n".join(f"  • {a} – {c}" for a, c in b["fordelar"])
-    txt = f'''BESÖK/RING – {d["namn"]}, {d["adress"]}, {d["stad"]} · {d["telefon"]}
+    txt = f'''BESÖK/RING – {d["namn"]}, {d["adress"]}, {d["stad"]} · {d.get("telefon") or "inget nummer – gå förbi"}
 Kanal: personligt besök eller samtal (enskild firma – inga säljmejl).
 Visa sidan på mobilen: {lank}
 

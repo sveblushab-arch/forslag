@@ -22,7 +22,7 @@ def kolla(pw, slug):
     if "Förhandsvisning" not in html: fel.append("bannern saknas")
     if "{{" in html: fel.append("mallfält kvar")
     # Promptbiblioteket 26 nov: klickbar telefon på mobil, och inget som markerats [SAKNAS] får nå kunden.
-    if 'href="tel:' not in html: fel.append("ingen klickbar telefonlänk (tel:)")
+    if not d.get("utanTelefon") and 'href="tel:' not in html: fel.append("ingen klickbar telefonlänk (tel:)")
     if "SAKNAS" in html: fel.append("[SAKNAS]-fält kvar i sidan")
     if re.search(r"\b(?:\d{2})?\d{6}[-+]?\d{4}\b", re.sub(r"\+46\d+", "", html)): fel.append("id-nummer (org.nr/personnr) i sidan")
     if d.get("mejl", {}).get("till") and d["mejl"]["till"] in html: fel.append("mottagarens adress läcker in i sidan")
@@ -39,7 +39,7 @@ def kolla(pw, slug):
         if not har((ROT / "_foretag" / slug / "mejl2.txt").read_text()): fel.append("påminnelse 1 saknar länken")
     elif not har(m1): fel.append("fel länk i mejlet/manuset")
     if re.search(r"\[[^\]]*\]", m1): fel.append("hakparentes i mejlet")
-    if d["telefon"].replace(" ", "")[:6] not in html.replace(" ", ""): fel.append("telefonnumret syns inte")
+    if not d.get("utanTelefon") and d["telefon"].replace(" ", "")[:6] not in html.replace(" ", ""): fel.append("telefonnumret syns inte")
     b = pw.chromium.launch()
     for w, h, namn in [(1366, 900, "dator"), (390, 844, "mobil"), (360, 740, "litenmobil")]:
         pg = b.new_page(viewport={"width": w, "height": h}, device_scale_factor=1 if w > 500 else 2)
