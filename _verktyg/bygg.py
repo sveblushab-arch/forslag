@@ -30,6 +30,12 @@ def kr(n):
 
 def kontrollera(d):
     besok = d.get("kanal") == "besok"
+    # Lärdom 4 dec: logotypen klipps med "…" i mobilmenyn när den är lång (kontroll.py fångar inte det).
+    # "Bilverkstan Johan Eriksson" (26) och "Hultmans Gummiverkstad" (22) klipptes, "Granströms Bilservice" (21) gick.
+    logo_len = len(" ".join(d.get("logo") or []))
+    if logo_len > 21:
+        print(f"VARNING: logotypen \"{' '.join(d['logo'])}\" har {logo_len} tecken – klipps troligen i mobilmenyn. "
+              "Korta andra delen (t.ex. \"Gummiverkstad\" → \"Gummi\") och titta på mobil.png.")
     for k in KRAV:
         if besok and k == "mejl":
             continue
