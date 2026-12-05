@@ -9,7 +9,11 @@ const img=b=>B+"bilder/"+b+".webp";
 const LT="https://limitlesstcg.com/cards/",db=p=>p.kod?LT+p.kod:p.jp?LT+"jp":LT,sn=k=>(window.MD_SET||{})[k]||k;
 const IC={pack:'<path d="M7 3h10l1 3v15H6V6z"/><path d="M6 7h12M9 3v4m6-4v4" />',star:'<path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',sleeve:'<rect x="5" y="3" width="11" height="16" rx="2"/><path d="M8 21h11V6"/>',bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',dice:'<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/><circle cx="15" cy="9" r="1.3"/><circle cx="9" cy="15" r="1.3"/>',box:'<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>'};
 const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${IC[k]||IC.box}</svg>`;
-if(!SHOP){try{const o=JSON.parse(localStorage.getItem("mdcards_lager")||"{}");P.forEach(p=>{if(o[p.id])Object.assign(p,o[p.id])})}catch(e){}}
+// lager: antal i butiken styr status och hur många man får reservera
+const LS=v=>v.antal==null?v.status:v.antal>3?"i":v.antal>0?"f":v.kommer?"k":"s";
+function lager(o){P.forEach(p=>{const v=o&&o[p.id];if(!v)return;if(v.antal!=null)p.antal=+v.antal;if(v.pris!==undefined&&v.pris!==null&&v.pris!=="")p.pris=+v.pris;const s=LS(v);if(s)p.status=s})}
+const MAXP=p=>Math.max(1,Math.min(MAX,p.antal??MAX));
+if(window.MD_LAGER_URL){/* hämtas nedan */}else{try{lager(JSON.parse(localStorage.getItem("mdcards_lager")||"{}"))}catch(e){}}
 // öppet nu + tider
 (function(){const n=new Date(),d=(n.getDay()+6)%7,h=n.getHours()+n.getMinutes()/60,[,a,b]=H[d],op=h>=a&&h<b;
  $("#otext").textContent=op?"Öppet nu · stänger "+b+":00":"Stängt · öppnar "+(h<a?a:H[(d+1)%7][1])+":00";if(!op)$("#odot").classList.add("c");
@@ -61,7 +65,7 @@ function res(p){dl(p,`<form id="rf"><p style="margin:0;color:var(--mut)">Vi koll
 function bev(p){dl(p,`<form id="bf"><p style="margin:0;color:var(--mut)">Den är slut just nu. Lämna din e-post så hör vi av oss när den är tillbaka.</p><label for="bM">E-post</label><input id="bM" type="email" required><p style="margin:16px 0 0"><button class="btn" type="submit" style="width:100%">Bevaka</button></p><p class="note" id="bOk" hidden>Förhandsvisning: på den riktiga sidan får du ett mejl när den är tillbaka.</p></form>`);$("#bf").addEventListener("submit",e=>{e.preventDefault();$("#bOk").hidden=false})}
 // varukorg (bara webbshop)
 let C=[];
-function add(id){const r=C.find(x=>x.id===id);if(r){if(r.n<MAX)r.n++}else C.push({id,n:1});uppd();spark();korg(0)}
+function add(id){const r=C.find(x=>x.id===id);if(r){if(r.n<MAXP(fp(id)))r.n++}else C.push({id,n:1});uppd();spark();korg(0)}
 function spark(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const b=document.querySelector(".cartb");if(!b)return;const r=b.getBoundingClientRect();for(let i=0;i<14;i++){const s=document.createElement("i");s.className="spk";s.style.left=r.left+r.width/2+"px";s.style.top=r.top+r.height/2+"px";s.style.setProperty("--dx",(Math.random()*160-80)+"px");s.style.setProperty("--dy",(Math.random()*120-20)+"px");document.body.appendChild(s);setTimeout(()=>s.remove(),900)}}
 function uppd(){const n=C.reduce((s,x)=>s+x.n,0);document.querySelectorAll(".cartN").forEach(e=>e.textContent=n)}
 const sum=()=>C.reduce((s,x)=>s+x.n*fp(x.id).pris,0);
@@ -82,7 +86,7 @@ function korg(steg){if(!SHOP)return;const d=$("#drawer");d.classList.add("on");$
  if(steg===3){$("#drB").innerHTML=st+`<div class="note ok" style="margin-top:20px"><b>Förhandsvisning:</b> här öppnas Shopifys säkra kassa. Ordern mejlas till MDcards, som bekräftar lagret och drar beloppet. Kunden får ett mejl när ordern är redo att hämtas.</div>`;$("#drF").innerHTML=`<button class="btn ghost" type="button" data-stang style="width:100%">Stäng</button>`}}
 function stang(){$("#drawer")?.classList.remove("on");$("#shade")?.classList.remove("on")}
 if(SHOP){document.querySelectorAll(".cartb").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();korg(0)}));$("#shade").addEventListener("click",stang);
- $("#drawer").addEventListener("click",e=>{if(e.target.closest("[data-x],[data-stang]"))return stang();const q=e.target.closest("[data-q]");if(q){const r=C.find(x=>x.id===q.dataset.id);r.n=Math.min(MAX,r.n+ +q.dataset.q);if(r.n<1)C=C.filter(x=>x!==r);uppd();return korg(0)}
+ $("#drawer").addEventListener("click",e=>{if(e.target.closest("[data-x],[data-stang]"))return stang();const q=e.target.closest("[data-q]");if(q){const r=C.find(x=>x.id===q.dataset.id);r.n=Math.min(MAXP(fp(r.id)),r.n+ +q.dataset.q);if(r.n<1)C=C.filter(x=>x!==r);uppd();return korg(0)}
   const s=e.target.closest("[data-steg]");if(s){if(s.dataset.steg==="2"){const f=$("#kf");if(f&&!f.reportValidity())return}return korg(+s.dataset.steg)}
   if(e.target.id==="gUse"){const m=$("#gMsg");m.hidden=false;m.textContent="Förhandsvisning: Shopify kontrollerar koden och drar av saldot direkt. Resten av saldot finns kvar till nästa köp, och samma kod fungerar i butikens kassa."}});
  document.addEventListener("keydown",e=>{if(e.key==="Escape")stang()})}
@@ -115,5 +119,6 @@ $("#ev").innerHTML=evs.length?evs.map((e,i)=>{const d=new Date(e.d);return `<art
 function tick(){document.querySelectorAll("[data-cd]").forEach(el=>{let ms=new Date(el.dataset.cd)-new Date();if(ms<0)ms=0;const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,sx=Math.floor(ms/1e3)%60;
  el.innerHTML=[[d,"dagar"],[h,"tim"],[m,"min"],[sx,"sek"]].map(([v,l])=>`<div><b>${String(v).padStart(2,"0")}</b><small>${l}</small></div>`).join("")})}
 tick();setInterval(tick,1000);
+if(window.MD_LAGER_URL){fetch(window.MD_LAGER_URL,{cache:"no-store"}).then(r=>r.json()).then(o=>{lager(o.lager||o);rita()}).catch(()=>{})}
 
 })();
