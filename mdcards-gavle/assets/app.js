@@ -6,6 +6,7 @@ const ST={i:["I butiken",""],f:["Få kvar","few"],s:["Slut","out"],k:["Kommer sn
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const kr=n=>n==null?"Fråga i butiken":n.toLocaleString("sv-SE")+" kr";
 const img=b=>B+"bilder/"+b+".webp";
+const db=p=>p.kod?`https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/?cardName=&cardText=&evolvesFrom=&simpleSubmit=&format=unlimited&${p.kod}=on`:"https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/";
 const IC={pack:'<path d="M7 3h10l1 3v15H6V6z"/><path d="M6 7h12M9 3v4m6-4v4" />',star:'<path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',sleeve:'<rect x="5" y="3" width="11" height="16" rx="2"/><path d="M8 21h11V6"/>',bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',dice:'<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/><circle cx="15" cy="9" r="1.3"/><circle cx="9" cy="15" r="1.3"/>',box:'<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>'};
 const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${IC[k]||IC.box}</svg>`;
 if(!SHOP){try{const o=JSON.parse(localStorage.getItem("mdcards_lager")||"{}");P.forEach(p=>{if(o[p.id])Object.assign(p,o[p.id])})}catch(e){}}
@@ -22,12 +23,12 @@ function knappar(p,stor){const c=stor?"btn":"btn sm";
  if(SHOP&&p.pris)return `<button class="${c} red" type="button" data-add="${p.id}">Lägg i varukorgen</button>`;
  return `<button class="${c} red" type="button" data-res="${p.id}">Reservera</button>`}
 function rita(){const l=P.filter(p=>F==="alla"||p.typ===F);
- $("#grid").innerHTML=l.map(p=>{const[s,c]=ST[p.status]||ST.i;return `<article class="p" data-open="${p.id}" tabindex="0" aria-label="${esc(p.namn)}"><div class="im"><img loading="lazy" src="${img(p.bild)}" alt="${esc(p.namn+" "+p.sort)}"><span class="holo"></span><span class="st ${c}">${s}</span></div>
+ $("#grid").innerHTML=l.map(p=>{const[s,c]=ST[p.status]||ST.i;return `<article class="p" data-open="${p.id}" tabindex="0" aria-label="${esc(p.namn)}"><div class="im"><img loading="lazy" src="${img(p.bild)}" alt="${esc(p.namn+" "+p.sort)}"><span class="holo"></span><span class="st ${c}">${s}</span>${p.nytt?'<span class="nyb">Nytt set</span>':""}</div>
  <div class="bd"><span class="typ">${esc(p.sort)}</span><h3>${esc(p.namn)}</h3><button class="link" type="button" data-open="${p.id}">${p.inn?"Se vad som finns i "+(p.typ==="etb"?"boxen":"förpackningen")+" →":"Mer info →"}</button><div class="pr">${kr(p.pris)}${p.pris?"<small>inkl. moms</small>":""}</div>
- <div class="act">${knappar(p)}</div></div></article>`}).join("")||`<p class="empty">Inget här just nu.</p>`}
+ <div class="act">${knappar(p)}</div>${p.kod?`<a class="dbl2" href="${db(p)}" target="_blank" rel="noopener">Alla kort i setet ↗</a>`:""}</div></article>`}).join("")||`<p class="empty">Inget här just nu.</p>`}
 rita();
 $("#grid").addEventListener("pointermove",e=>{const c=e.target.closest(".p");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--hx",((e.clientX-r.left)/r.width*100)+"%")});
-$("#grid").addEventListener("click",e=>{const a=e.target.closest("[data-add],[data-res],[data-bev]");if(a){e.stopPropagation();a.dataset.add?add(a.dataset.add):a.dataset.res?res(fp(a.dataset.res)):bev(fp(a.dataset.bev));return}
+$("#grid").addEventListener("click",e=>{if(e.target.closest(".dbl2"))return;const a=e.target.closest("[data-add],[data-res],[data-bev]");if(a){e.stopPropagation();a.dataset.add?add(a.dataset.add):a.dataset.res?res(fp(a.dataset.res)):bev(fp(a.dataset.bev));return}
  const o=e.target.closest("[data-open]");if(o)visa(fp(o.dataset.open))});
 $("#grid").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches(".p"))visa(fp(e.target.dataset.open))});
 const fp=id=>P.find(x=>x.id===id);
@@ -36,7 +37,7 @@ const ps=$("#ps");ps.addEventListener("click",e=>{if(e.target===ps||e.target.clo
 function visa(p){const[s,c]=ST[p.status]||ST.i,set=p.set;
  const inn=p.inn?`<h3 class="h4">I ${p.typ==="etb"?"boxen":"förpackningen"}</h3><div class="tiles">${p.inn.map(([k,n,t,u],i)=>`<div class="tile${i<2?" hl":""}">${svg(k)}${n!=null?`<b>${n}</b>`:""}<span>${esc(t)}</span>${u?`<small>${esc(u)}</small>`:""}</div>`).join("")}</div>`:`<h3 class="h4">I förpackningen</h3><div class="dbl"><p>Fråga oss i butiken, så visar vi exakt vad som ingår i den här utgåvan.</p></div>`;
  const om=set?`<h3 class="h4">Om setet</h3><div class="pack"><div class="pk"><i>10+1</i></div><div><b>Varje boosterpaket</b><p>${esc(set.paket)}</p></div></div><p style="margin:14px 0 0">${esc(set.om)}</p><div class="facts"><div><small>Serie</small><b>${esc(set.serie)}</b></div>${set.release?`<div><small>Släpptes</small><b>${esc(set.release)}</b></div>`:""}</div><small style="color:var(--mut)">Kort att jaga</small><div class="chase">${set.chase.map(x=>`<span>★ ${esc(x)}</span>`).join("")}</div>`:"";
- const alla=`<h3 class="h4">Alla kort i setet</h3><div class="dbl"><p>Se varje kort som kan dyka upp i paketen, med bild och sällsynthet, i Pokémons officiella kortdatabas.</p><a class="btn sm ghost" href="https://www.pokemon.com/us/pokemon-tcg/pokemon-cards" target="_blank" rel="noopener">Öppna kortdatabasen ↗</a></div>`;
+ const alla=`<h3 class="h4">Alla kort i setet</h3><div class="dbl"><p>Se varje kort som kan dyka upp i paketen, med bild och sällsynthet, i Pokémons officiella kortdatabas.</p><a class="btn sm ghost" href="${db(p)}" target="_blank" rel="noopener">${p.kod?"Se alla kort i "+esc(p.namn):"Öppna kortdatabasen"} ↗</a></div>`;
  $("#psBody").innerHTML=`<div class="psl"><div class="bg" style="background-image:url('${img(p.bild)}')"></div><img src="${img(p.bild)}" alt="${esc(p.namn+" "+p.sort)} i butikens vitrin"></div>
  <div class="psr"><span class="typ">${esc(p.sort)}</span><h2>${esc(p.namn)}</h2><div class="prow"><span class="pr">${kr(p.pris)}</span><span class="st ${c}">${s}</span></div>
  <div class="cta">${knappar(p,true)}${SHOP&&p.pris&&p.status!=="s"?`<small style="color:var(--mut)">Hämtas i butiken. Kortet dras först när vi bekräftat att den finns i lager. Max ${MAX} per kund.</small>`:`<small style="color:var(--mut)">Vi bekräftar att den finns och lägger undan den. Du betalar när du hämtar. Max ${MAX} per kund.</small>`}</div>
@@ -81,6 +82,16 @@ if(SHOP){document.querySelectorAll(".cartb").forEach(b=>b.addEventListener("clic
   const s=e.target.closest("[data-steg]");if(s){if(s.dataset.steg==="2"){const f=$("#kf");if(f&&!f.reportValidity())return}return korg(+s.dataset.steg)}
   if(e.target.id==="gUse"){const m=$("#gMsg");m.hidden=false;m.textContent="Förhandsvisning: Shopify kontrollerar koden och drar av saldot direkt. Resten av saldot finns kvar till nästa köp, och samma kod fungerar i butikens kassa."}});
  document.addEventListener("keydown",e=>{if(e.key==="Escape")stang()})}
+// hitta din box
+const Q1=[["eevee","Eevee och söta Pokémon",["prismatic","fp1","fp2","fp3"]],["drake","Drakar och eld",["ascended","phantasmal"]],["mega","Nya Mega Evolution",["chaos","ascended","phantasmal"]],["rocket","Team Rocket",["destined"]],["pika","Pikachu",["surging","pikachuv","30"]]];
+const Q2=[["lag","Under 1 000 kr",x=>x.pris&&x.pris<1000],["mel","1 000–2 000 kr",x=>x.pris>=1000&&x.pris<=2000],["hog","Samlarobjekt",x=>x.pris>2000]];
+let v1=null;
+if($("#quiz")){const qa=$("#qa");
+ const steg1=()=>{qa.innerHTML=`<p class="qq">1. Vad gillar du mest?</p><div class="qo">${Q1.map(([k,t])=>`<button type="button" data-q1="${k}">${t}</button>`).join("")}</div>`};
+ const steg2=()=>{qa.innerHTML=`<p class="qq">2. Hur mycket vill du lägga?</p><div class="qo">${Q2.map(([k,t])=>`<button type="button" data-q2="${k}">${t}</button>`).join("")}</div><button class="link" type="button" data-om>← Börja om</button>`};
+ const svar=k2=>{const ids=Q1.find(x=>x[0]===v1)[2],f=Q2.find(x=>x[0]===k2)[2];let l=P.filter(p=>ids.includes(p.id)&&f(p)&&p.status!=="s");let alt=false;if(!l.length){l=P.filter(p=>ids.includes(p.id)&&p.status!=="s");alt=true}
+  qa.innerHTML=`<p class="qq">${alt?"Inget i den prisklassen, men kolla in:":"Vi tror att du gillar:"}</p><div class="qr">${l.slice(0,3).map(p=>`<button type="button" class="qp" data-open="${p.id}"><img src="${img(p.bild)}" alt=""><span><b>${esc(p.namn)}</b><small>${esc(p.sort)} · ${kr(p.pris)}</small></span></button>`).join("")}</div><button class="link" type="button" data-om>← Börja om</button>`};
+ qa.addEventListener("click",e=>{const a=e.target.closest("[data-q1]"),b=e.target.closest("[data-q2]"),o=e.target.closest("[data-open]");if(a){v1=a.dataset.q1;steg2()}else if(b)svar(b.dataset.q2);else if(o)visa(fp(o.dataset.open));else if(e.target.closest("[data-om]"))steg1()});steg1()}
 // presentkort
 const A=[200,500,1000];let val=500;
 $("#amts").innerHTML=A.map(a=>`<button type="button" data-a="${a}" aria-pressed="${a===val}">${a} kr</button>`).join("")+`<button type="button" data-a="eget" aria-pressed="false">Eget belopp</button>`;
@@ -88,6 +99,14 @@ $("#amts").addEventListener("click",e=>{const b=e.target.closest("button");if(!b
 $("#eget").addEventListener("input",e=>{const v=parseInt(e.target.value,10);if(v>0){val=v;$("#gcAmt").textContent=val.toLocaleString("sv-SE")+" kr"}});
 $("#giftBtn").addEventListener("click",()=>{$("#giftNote").hidden=false});
 // event
-$("#ev").innerHTML=EV.map(e=>`<article class="e"><div class="d"><small>${e.ex?"Exempel":""}</small><b>★</b></div><div>${e.ex?'<span class="tag">Exempel</span>':""}<h3>${esc(e.t)}</h3><p>${esc(e.x)}</p></div></article>`).join("")||`<p class="empty">Inga event just nu. Följ oss på Instagram så missar du inget.</p>`;
+const MAN=["jan","feb","mar","apr","maj","jun","jul","aug","sep","okt","nov","dec"];
+function ics(e){const d=new Date(e.d),f=x=>x.toISOString().replace(/[-:]/g,"").replace(/\.\d+/,""),t=new Date(d.getTime()+2*36e5);
+ return "data:text/calendar;charset=utf-8,"+encodeURIComponent(`BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nDTSTART:${f(d)}\nDTEND:${f(t)}\nSUMMARY:MDcards: ${e.t}\nLOCATION:MDcards, Norra Stapeltorgsgatan 11, Gävle\nDESCRIPTION:${e.x}\nEND:VEVENT\nEND:VCALENDAR`)}
+const evs=EV.filter(e=>new Date(e.d)>new Date()).sort((a,b)=>new Date(a.d)-new Date(b.d));
+$("#ev").innerHTML=evs.length?evs.map((e,i)=>{const d=new Date(e.d);return `<article class="evp${i===0?" big":""}"><div class="evd"><b>${d.getDate()}</b><span>${MAN[d.getMonth()]}</span><small>kl ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}</small></div>
+ <div class="evb">${e.ex?'<span class="tag">Exempel</span> ':""}<span class="tag t2">${esc(e.typ)}</span><h3>${esc(e.t)}</h3><p>${esc(e.x)}</p>${i===0?`<div class="cd" data-cd="${e.d}"></div>`:""}<a class="btn sm ghost" href="${ics(e)}" download="mdcards-event.ics">+ Lägg i kalendern</a></div></article>`}).join(""):`<p class="empty">Inga event just nu. Följ oss på Instagram så missar du inget.</p>`;
+function tick(){document.querySelectorAll("[data-cd]").forEach(el=>{let ms=new Date(el.dataset.cd)-new Date();if(ms<0)ms=0;const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,sx=Math.floor(ms/1e3)%60;
+ el.innerHTML=[[d,"dagar"],[h,"tim"],[m,"min"],[sx,"sek"]].map(([v,l])=>`<div><b>${String(v).padStart(2,"0")}</b><small>${l}</small></div>`).join("")})}
+tick();setInterval(tick,1000);
 $("#igBtn").addEventListener("click",e=>{e.preventDefault();$("#igNote").hidden=false});
 })();
