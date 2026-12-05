@@ -70,6 +70,9 @@ def kontrollera(d):
         fel("mejl.svagheter: högst 2 punkter")
     if len((d.get("besok") if besok else d["mejl"])["fordelar"]) != 4:
         fel("mejl.fordelar ska ha 4 punkter")
+    if d.get("egenSida"):
+        print(f"HOPPAR ÖVER {d['slug']}: egen specialbyggd sida (egenSida) – byggs inte om med mallen")
+        sys.exit(0)
     if d.get("utanTelefon"):
         pass  # Elliots order 4 dec: sida utan telefonnummer (t.ex. MDcards) – knapparna blir "Hitta hit"
     elif not re.fullmatch(r"\+46\d{7,10}", d["telefonIntl"] or ""):

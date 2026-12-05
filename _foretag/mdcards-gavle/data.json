@@ -184,5 +184,12 @@
   "Google Maps via Elliots places_search 4 dec 2026 – MDcards, Norra Stapeltorgsgatan 11, 803 20 Gävle, öppet mån–fre 11–19, lör 10–19, sön 10–16, 5,0 (1 omdöme), inget telefonnummer",
   "Elliot 4 dec 2026: butiken säljer Pokémon-kort",
   "WebSearch 4 dec 2026: ingen hemsida eller telefon hittad"
- ]
+ ],
+ "egenSida": true,
+ "version": "v2-butik 5 dec: katalog, reservera och hämta, presentkort, event, Tradera, Instagram, admin.html",
+ "pris": {
+  "engang": 4900,
+  "manad": 349,
+  "notering": "Elliots beslut 5 dec, exkl. moms"
+ }
 }

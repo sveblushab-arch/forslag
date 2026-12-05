@@ -15,6 +15,8 @@ ROT = pathlib.Path(__file__).resolve().parent.parent
 def kolla(pw, slug):
     fel = []
     d = json.loads((ROT / "_foretag" / slug / "data.json").read_text())
+    if d.get("egenSida"):
+        return []  # specialbyggd sida (t.ex. mdcards-gavle) – granskas för hand, inte mot mallen
     html = (ROT / slug / "index.html").read_text()
     mf = ROT / "_foretag" / slug / "mejl1.txt"
     m1 = mf.read_text() if mf.exists() else (ROT / "_foretag" / slug / "besok.txt").read_text()
