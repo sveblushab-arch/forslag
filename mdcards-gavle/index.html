@@ -101,6 +101,16 @@ dialog{border:1px solid var(--bd);border-radius:26px;padding:0;width:min(620px,1
 label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:14px;border:1px solid var(--bd);font:inherit;font-size:16px;background:rgba(255,255,255,.06);color:#fff}select option{color:#000}input:focus,select:focus{outline:none;border-color:var(--y)}
 .note{background:rgba(255,198,26,.1);border:1px solid rgba(255,198,26,.35);border-radius:14px;padding:12px 14px;font-size:14px;margin-top:14px;color:var(--y2)}
 .ok{background:rgba(52,211,153,.12);border-color:rgba(52,211,153,.4);color:#a7f3d0}
+.cartb{order:3;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--bd);background:var(--glass);font-weight:800}.cartb b{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:999px;background:linear-gradient(135deg,var(--y),var(--fire));color:#1a1203;font-size:12px;margin-left:4px}
+.ci{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--bd)}.ci img{width:56px;height:56px;border-radius:12px;object-fit:cover}.ci small{color:var(--mut)}
+.q{display:flex;align-items:center;gap:6px}.q button{width:36px;height:36px;border-radius:50%;border:1px solid var(--bd);background:var(--glass);font-weight:800}
+.sum{display:flex;justify-content:space-between;font-weight:800;font-size:18px;margin:14px 0}
+.choose{display:grid;gap:10px}.opt{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;border:1px solid var(--bd);background:var(--glass);cursor:pointer}.opt input{width:20px;height:20px;min-height:0;margin-top:2px;accent-color:var(--y)}.opt b{display:block}.opt small{color:var(--mut)}
+.opt:has(input:checked){border-color:var(--y);background:rgba(255,198,26,.08)}
+@media(max-width:900px){.cartb{margin-left:auto}.open{margin-left:0}}
+@media(max-width:420px){.open{display:none}}
+@media(max-width:560px){.p .act{flex-direction:column;gap:6px}.p .act .btn{min-height:40px;padding:0 10px}}
+.btn{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -108,7 +118,8 @@ label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}input,selec
 
 <header class="hd"><div class="wrap">
  <a class="logo" href="#top" aria-label="MDcards startsida"><img src="bilder/logo.webp" alt="MDcards logga"><b>MD<span>cards</span></b></a>
- <nav class="nav" aria-label="Huvudmeny"><a href="#sortiment">Sortiment</a><a href="#event">Event</a><a href="#presentkort">Presentkort</a><a href="#omdomen">Omdömen</a><a href="#hitta">Hitta hit</a></nav>
+ <nav class="nav" aria-label="Huvudmeny"><a href="#sortiment">Sortiment</a><a href="#event">Event</a><a href="#presentkort">Presentkort</a><a href="#hitta">Hitta hit</a></nav>
+ <button class="cartb" id="cartBtn" type="button" aria-label="Varukorg">🛒 <b id="cartN">0</b></button>
  <span class="open" id="open"><span class="dot" id="odot"></span><span id="otext">Öppet</span></span>
 </div></header>
 
@@ -143,13 +154,13 @@ label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}input,selec
 <section id="presentkort" style="padding-top:20px"><div class="wrap"><div class="gift">
  <div>
   <h2>Ge bort ett <span>presentkort</span></h2>
-  <p class="sub">Perfekt när du inte vet vilken box de saknar. Välj belopp, så löser mottagaren in det i butiken.</p>
+  <p class="sub">Perfekt när du inte vet vilken box de saknar. Mottagaren får en kod som löses in här på sidan eller i butiken, och saldot sparas tills det är slut.</p>
   <div class="amts" id="amts" role="group" aria-label="Välj belopp"></div>
   <p id="egetW" hidden style="margin:0 0 14px"><label for="eget" style="color:#fff">Eget belopp (kr)</label><input id="eget" type="number" inputmode="numeric" min="50" placeholder="t.ex. 750" style="max-width:220px"></p>
   <button class="btn" id="giftBtn" type="button" style="background:#fff;color:var(--r);box-shadow:0 6px 0 rgba(0,0,0,.2)">Köp presentkort</button>
-  <p class="note" id="giftNote" hidden style="color:var(--ink)">Förhandsvisning: på den riktiga sidan betalar kunden med kort eller Swish och får presentkortet direkt i mejlen, med en kod som ni löser in i butiken.</p>
+  <p class="note" id="giftNote" hidden style="color:var(--ink)">Förhandsvisning: på den riktiga sidan betalar kunden med kort och får presentkortet med en kod direkt i mejlen. Koden löses in i varukorgen online eller i butikens kassa.</p>
  </div>
- <div class="gc" aria-hidden="true"><img src="bilder/logo.webp" alt=""><div><small>Presentkort</small><br><b id="gcAmt">500 kr</b></div><small>Löses in hos MDcards, Gävle</small></div>
+ <div class="gc" aria-hidden="true"><img src="bilder/logo.webp" alt=""><div><small>Presentkort</small><br><b id="gcAmt">500 kr</b></div><small>Lös in online eller i butiken</small></div>
 </div></div></section>
 
 <section id="event"><div class="wrap">
@@ -157,10 +168,7 @@ label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}input,selec
  <div class="ev" id="ev"></div>
 </div></section>
 
-<section id="omdomen" style="padding-top:20px"><div class="wrap">
- <div class="sh"><div><h2>Vad kunderna <span>säger</span></h2><p class="sub">Omdömen från köpare, ordagrant.</p></div></div>
- <div class="rev" id="rev"></div>
-</div></section>
+
 <section style="padding-top:0"><div class="wrap"><div class="box ig">
   <h2 style="font-size:34px">Följ oss på <span style="color:#fff">Instagram</span></h2>
   <p class="sub" style="color:rgba(255,255,255,.9)">Nya boxar, öppningar och event visas först där.</p>
@@ -211,7 +219,6 @@ const SET={
 const TYP={etb:"Elite Trainer Box",kol:"Kollektioner",boo:"Booster & japanskt"};
 const ST={i:["I butiken",""],f:["Få kvar","few"],s:["Slut","out"],k:["Kommer snart","soon"]};
 const EV=[{d:"Exempel",t:"Release-dag: nytt set",x:"Så här visas ett event. Byts mot era riktiga datum, till exempel release-dagar och öppningskvällar.",ex:true}];
-const REV=[];
 const H=[["Måndag",11,19],["Tisdag",11,19],["Onsdag",11,19],["Torsdag",11,19],["Fredag",11,19],["Lördag",10,19],["Söndag",10,16]];
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const kr=n=>n==null?"Fråga i butiken":n.toLocaleString("sv-SE")+" kr";
@@ -228,28 +235,51 @@ $("#fil").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)
 function rita(){const l=P.filter(p=>F==="alla"||p.typ===F);
  $("#grid").innerHTML=l.length?l.map(p=>{const[s,c]=ST[p.status]||ST.i;return `<article class="p" data-id="${p.id}"><div class="im"><img loading="lazy" src="bilder/${p.bild}.webp" alt="${esc(p.namn)} i butikens vitrin"><span class="holo"></span><span class="st ${c}">${s}</span></div>
  <div class="bd"><span class="typ">${TYP[p.typ]}</span><h3>${esc(p.namn)}</h3><button class="link" type="button" data-inn="${p.id}">Vad finns i ${p.typ==="etb"?"boxen":"förpackningen"}?</button><div class="pr">${kr(p.pris)}${p.pris?"<small>inkl. moms</small>":""}</div>
- <div class="act">${p.status==="s"?`<button class="btn sm" type="button" data-bev="${p.id}">Bevaka</button>`:`<button class="btn sm red" type="button" data-res="${p.id}">Reservera</button>`}</div></div></article>`}).join(""):`<p class="empty">Inget här just nu.</p>`;}
+ <div class="act">${p.status==="s"?`<button class="btn sm" type="button" data-bev="${p.id}">Bevaka</button>`:p.pris?`<button class="btn sm red" type="button" data-add="${p.id}">Köp</button><button class="btn sm ghost" type="button" data-res="${p.id}">Reservera</button>`:`<button class="btn sm red" type="button" data-res="${p.id}">Reservera</button>`}</div></div></article>`}).join(""):`<p class="empty">Inget här just nu.</p>`;}
 rita();
 $("#grid").addEventListener("pointermove",e=>{const c=e.target.closest(".p");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--hx",((e.clientX-r.left)/r.width*100)+"%")});
 // dialog
 const dlg=$("#dlg");dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest("[data-close]"))dlg.close()});
 function oppna(p,html){$("#dImg").src="bilder/"+p.bild+".webp";$("#dTyp").textContent=TYP[p.typ];$("#dNamn").textContent=p.namn;$("#dBody").innerHTML=html;dlg.showModal()}
-$("#grid").addEventListener("click",e=>{const t=e.target.closest("[data-inn],[data-res],[data-bev]");if(!t)return;const p=P.find(x=>x.id===(t.dataset.inn||t.dataset.res||t.dataset.bev));
+$("#grid").addEventListener("click",e=>{const ad=e.target.closest("[data-add]");if(ad){add(ad.dataset.add);return}const t=e.target.closest("[data-inn],[data-res],[data-bev]");if(!t)return;const p=P.find(x=>x.id===(t.dataset.inn||t.dataset.res||t.dataset.bev));
  if(t.dataset.inn){const s=SET[p.id];
   const iBox=p.innehall?`<ul>${p.innehall.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`:`<p style="margin:0">Fråga oss i butiken så visar vi exakt vad som ingår i den här utgåvan.</p>`;
   const iSet=s?`<p style="margin:0">${esc(s.om)}</p><div class="facts"><div><small>Serie</small><b>${esc(s.serie)}</b></div>${s.release?`<div><small>Släpptes</small><b>${esc(s.release)}</b></div>`:""}<div style="grid-column:1/-1"><small>Varje boosterpaket</small><b>${esc(s.paket)}</b></div></div><small style="color:var(--mut)">Kort att jaga</small><div class="chase">${s.chase.map(c=>`<span>★ ${esc(c)}</span>`).join("")}</div>`:`<p style="margin:0">Fråga oss om setet i butiken.</p>`;
   const iKort=`<p style="margin:0">Se alla kort som kan dyka upp i paketen, med bilder och sällsynthet, i Pokémons officiella kortdatabas.</p><p><a class="btn sm" href="https://www.pokemon.com/us/pokemon-tcg/pokemon-cards" rel="noopener" target="_blank">Öppna kortdatabasen ↗</a></p>`;
-  oppna(p,`<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">I boxen</button><button role="tab" aria-selected="false" data-tab="1">Om setet</button><button role="tab" aria-selected="false" data-tab="2">Alla kort</button></div><div data-pane="0">${iBox}</div><div data-pane="1" hidden>${iSet}</div><div data-pane="2" hidden>${iKort}</div><p style="margin-top:16px"><button class="btn red" type="button" data-res2="${p.id}" style="width:100%">Reservera – ${kr(p.pris)}</button></p>`)}
+  oppna(p,`<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">I boxen</button><button role="tab" aria-selected="false" data-tab="1">Om setet</button><button role="tab" aria-selected="false" data-tab="2">Alla kort</button></div><div data-pane="0">${iBox}</div><div data-pane="1" hidden>${iSet}</div><div data-pane="2" hidden>${iKort}</div><p style="margin-top:16px">${p.pris?`<button class="btn red" type="button" data-add2="${p.id}" style="width:100%">Köp – ${kr(p.pris)}</button><button class="btn ghost" type="button" data-res2="${p.id}" style="width:100%;margin-top:8px">Reservera, betala i butiken</button>`:`<button class="btn red" type="button" data-res2="${p.id}" style="width:100%">Reservera</button>`}</p>`)}
  else if(t.dataset.res)res(p);else bev(p)});
-$("#dBody").addEventListener("click",e=>{const tb=e.target.closest("[data-tab]");if(tb){$("#dBody").querySelectorAll("[data-tab]").forEach(x=>x.setAttribute("aria-selected",x===tb));$("#dBody").querySelectorAll("[data-pane]").forEach(x=>x.hidden=x.dataset.pane!==tb.dataset.tab);return}const t=e.target.closest("[data-res2]");if(t)res(P.find(x=>x.id===t.dataset.res2))});
+$("#dBody").addEventListener("click",e=>{const tb=e.target.closest("[data-tab]");if(tb){$("#dBody").querySelectorAll("[data-tab]").forEach(x=>x.setAttribute("aria-selected",x===tb));$("#dBody").querySelectorAll("[data-pane]").forEach(x=>x.hidden=x.dataset.pane!==tb.dataset.tab);return}const a2=e.target.closest("[data-add2]");if(a2){add(a2.dataset.add2);return}const t=e.target.closest("[data-res2]");if(t)res(P.find(x=>x.id===t.dataset.res2))});
 function res(p){oppna(p,`<form id="rf"><p style="margin:0">Vi bekräftar att den finns och lägger undan den. Du betalar när du hämtar i butiken.</p>
  <label for="rAnt">Antal</label><select id="rAnt"><option>1</option><option>2</option></select>
  <label for="rNamn">Namn</label><input id="rNamn" autocomplete="name" required>
  <label for="rTel">Mobilnummer</label><input id="rTel" type="tel" autocomplete="tel" required placeholder="070-123 45 67">
  <label for="rDag">När vill du hämta?</label><select id="rDag"><option>I dag</option><option>I morgon</option><option>Inom 3 dagar</option></select>
  <p style="margin:16px 0 0"><button class="btn red" type="submit" style="width:100%">Skicka reservation</button></p><p class="note" id="rOk" hidden></p></form>`);
- $("#rf").addEventListener("submit",e=>{e.preventDefault();const n=$("#rOk");n.hidden=false;n.classList.add("ok");n.innerHTML="<b>Förhandsvisning:</b> på den riktiga sidan går reservationen direkt till MDcards, och du får ett sms när boxen är undanlagd. Max 2 per kund på heta boxar, så att fler hinner få."})}
+ $("#rf").addEventListener("submit",e=>{e.preventDefault();const n=$("#rOk");n.hidden=false;n.classList.add("ok");n.innerHTML="<b>Förhandsvisning:</b> på den riktiga sidan går reservationen med mejl till MDcards. De kollar lagret och mejlar dig när boxen är undanlagd. Max 2 per kund på heta boxar, så att fler hinner få."})}
 function bev(p){oppna(p,`<form id="bf"><p style="margin:0">Den här är slut just nu. Lämna ditt nummer så hör vi av oss när den är tillbaka.</p><label for="bTel">Mobilnummer</label><input id="bTel" type="tel" required><p style="margin:16px 0 0"><button class="btn" type="submit" style="width:100%">Bevaka</button></p><p class="note" id="bOk" hidden>Förhandsvisning: på den riktiga sidan får du ett sms när den är tillbaka.</p></form>`);$("#bf").addEventListener("submit",e=>{e.preventDefault();$("#bOk").hidden=false})}
+
+// varukorg + kassa (förhandsvisning)
+let C=[];const MAX=2;
+function add(id){const p=P.find(x=>x.id===id);const r=C.find(x=>x.id===id);if(r){if(r.n<MAX)r.n++}else C.push({id,n:1});uppd();visaKorg()}
+function uppd(){$("#cartN").textContent=C.reduce((s,x)=>s+x.n,0)}
+function summa(){return C.reduce((s,x)=>s+x.n*P.find(p=>p.id===x.id).pris,0)}
+function visaKorg(){if(!C.length){$("#dImg").src="bilder/logo.webp";$("#dTyp").textContent="Varukorg";$("#dNamn").textContent="Din varukorg";$("#dBody").innerHTML='<p class="empty" style="margin:0">Varukorgen är tom.</p>';dlg.open||dlg.showModal();return}
+ $("#dImg").src="bilder/logo.webp";$("#dTyp").textContent="Varukorg";$("#dNamn").textContent="Din varukorg";
+ $("#dBody").innerHTML=C.map(x=>{const p=P.find(q=>q.id===x.id);return `<div class="ci"><img src="bilder/${p.bild}.webp" alt=""><div><b style="font-size:14px">${esc(p.namn)}</b><br><small>${kr(p.pris)} st · max ${MAX} per kund</small></div><div class="q"><button type="button" data-q="-1" data-id="${x.id}" aria-label="Färre">−</button><b>${x.n}</b><button type="button" data-q="1" data-id="${x.id}" aria-label="Fler">+</button></div></div>`}).join("")+
+ `<label for="gcode">Presentkort</label><div style="display:flex;gap:8px"><input id="gcode" placeholder="Presentkortskod, t.ex. MD-7K2Q-9XPL" autocomplete="off"><button class="btn sm ghost" type="button" id="gUse">Lös in</button></div><p class="note" id="gMsg" hidden></p>
+ <div class="sum"><span>Totalt</span><span>${kr(summa())}</span></div>
+ <div class="choose" role="radiogroup" aria-label="Hur vill du handla?">
+ <label class="opt"><input type="radio" name="satt" value="betala" checked><span><b>Betala online, hämta i butiken</b><small>Kortet reserveras nu men dras först när MDcards bekräftat att allt finns i lager. Finns något inte, dras inget.</small></span></label>
+ <label class="opt"><input type="radio" name="satt" value="reservera"><span><b>Reservera, betala i butiken</b><small>Inget betalas nu. MDcards kollar lagret och mejlar dig när det är undanlagt.</small></span></label></div>
+ <form id="kf"><label for="kNamn">Namn</label><input id="kNamn" autocomplete="name" required><label for="kMejl">E-post</label><input id="kMejl" type="email" autocomplete="email" required><label for="kTel">Mobilnummer</label><input id="kTel" type="tel" autocomplete="tel" required>
+ <p style="margin:16px 0 0"><button class="btn red" type="submit" style="width:100%" id="kGo">Gå till betalning</button></p><p class="note" id="kOk" hidden></p></form>`;
+ dlg.open||dlg.showModal()}
+$("#cartBtn").addEventListener("click",visaKorg);
+$("#dBody").addEventListener("click",e=>{const q=e.target.closest("[data-q]");if(q){const r=C.find(x=>x.id===q.dataset.id);r.n=Math.min(MAX,r.n+ +q.dataset.q);if(r.n<1)C=C.filter(x=>x!==r);uppd();visaKorg();return}
+ if(e.target.id==="gUse"){const m=$("#gMsg");m.hidden=false;m.textContent="Förhandsvisning: på den riktiga sidan kontrolleras koden och saldot dras av från summan direkt. Samma kod fungerar i butikens kassa."}});
+$("#dBody").addEventListener("change",e=>{if(e.target.name==="satt")$("#kGo").textContent=e.target.value==="betala"?"Gå till betalning":"Skicka reservation"});
+$("#dBody").addEventListener("submit",e=>{if(e.target.id!=="kf")return;e.preventDefault();const b=document.querySelector("input[name=satt]:checked").value,n=$("#kOk");n.hidden=false;n.classList.add("ok");
+ n.innerHTML=b==="betala"?"<b>Förhandsvisning:</b> här öppnas säker kortbetalning. Beloppet reserveras på kortet, ordern mejlas till MDcards, och kortet dras först när de bekräftat lagret. Du får ett mejl när det är klart att hämta.":"<b>Förhandsvisning:</b> reservationen mejlas till MDcards. De kollar lagret och mejlar dig när allt är undanlagt. Du betalar när du hämtar."});
 // presentkort
 const A=[200,500,1000];let val=500;
 $("#amts").innerHTML=A.map(a=>`<button type="button" data-a="${a}" aria-pressed="${a===val}">${a} kr</button>`).join("")+`<button type="button" data-a="eget" aria-pressed="false">Eget belopp</button>`;
@@ -258,7 +288,6 @@ $("#eget").addEventListener("input",e=>{const v=parseInt(e.target.value,10);if(v
 $("#giftBtn").addEventListener("click",()=>{$("#giftNote").hidden=false});
 // event
 $("#ev").innerHTML=EV.length?EV.map(e=>`<article class="e"><div class="d"><small>${e.ex?"Exempel":""}</small><b>★</b></div><div>${e.ex?'<span class="tag">Exempel</span>':""}<h3>${esc(e.t)}</h3><p>${esc(e.x)}</p></div></article>`).join(""):`<p class="empty">Inga event inlagda just nu. Följ oss på Instagram så missar du inget.</p>`;
-$("#rev").innerHTML=REV.length?REV.map(r=>`<article class="rv"><div class="s">★★★★★</div><p>"${esc(r.t)}"</p><small>${esc(r.vem)} · omdöme på Tradera</small></article>`).join(""):`<p class="empty" style="grid-column:1/-1">Förhandsvisning: här visas köparnas omdömen från Tradera, ordagrant, när vi fått dem från er.</p>`;
 $("#igBtn").addEventListener("click",e=>{e.preventDefault();$("#igNote").hidden=false});
 </script>
 <script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){navigator.sendBeacon('https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'phc_wP9WM2RCqjbhnnLc5vghUwTms4P7swYvSCBHRWLp5Wxh',event:'forslag_visning',distinct_id:'anon-'+Math.random().toString(36).slice(2),properties:{slug:'mdcards-gavle',version:'v2-butik'}}))}}catch(e){}</script>
