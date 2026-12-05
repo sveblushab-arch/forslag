@@ -2,50 +2,125 @@
 <html lang="sv">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MDcards – Personalens lagerflik (förhandsvisning)</title>
+<title>MDcards – Lager (personal)</title>
 <meta name="robots" content="noindex, nofollow">
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#14205a;--y:#ffc61a;--r:#e8352d;--line:#e3e6f3;--mut:#5b6386}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f6f7fc;color:#0f1533}
+:root{--navy:#14205a;--y:#ffc61a;--r:#e8352d;--g:#18a058;--o:#e67e00;--line:#e3e6f3;--mut:#5b6386}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f6f7fc;color:#0f1533;padding-bottom:90px}
 .prev{background:#000;color:#fff;text-align:center;font-size:13px;padding:8px}
-header{background:var(--navy);color:#fff;padding:16px}header b{font-family:"Lilita One";font-size:24px}header b span{color:var(--y)}
-.wrap{width:min(860px,100% - 24px);margin:0 auto}
+header{background:var(--navy);color:#fff;padding:14px 0}header .wrap{display:flex;justify-content:space-between;align-items:center}header b{font-family:"Lilita One";font-size:24px;font-weight:400}header b span{color:var(--y)}
+.wrap{width:min(900px,100% - 24px);margin:0 auto}
 .card{background:#fff;border-radius:18px;border:1px solid var(--line);padding:18px;margin:16px 0}
-h1{font-family:"Lilita One";font-weight:400;font-size:30px;margin:0 0 6px}p{color:var(--mut)}
-.row{display:grid;grid-template-columns:56px 1fr 150px 110px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
-.row img{width:56px;height:56px;border-radius:10px;object-fit:cover}.row b{font-size:14px}
-select,input{width:100%;min-height:44px;border:2px solid var(--line);border-radius:12px;padding:6px 10px;font:inherit;font-size:16px;background:#fff}
-@media(max-width:600px){.row{grid-template-columns:48px 1fr;}.row img{width:48px;height:48px}.row select,.row input{grid-column:2}}
-.btn{min-height:48px;padding:0 20px;border-radius:999px;border:0;background:var(--y);font-weight:800;font-size:16px;cursor:pointer}.btn.g{background:#eef0f8}
-.bar{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px;display:flex;gap:10px;justify-content:center}
-.note{background:#fff8e1;border:1px solid #ffe08a;border-radius:12px;padding:12px;font-size:14px;color:#5a4300}
-#lock{max-width:360px;margin:40px auto;text-align:center}
-.ok{color:#18a058;font-weight:700}
+h1{font-family:"Lilita One";font-weight:400;font-size:28px;margin:0 0 6px}h2{font-size:18px;margin:0 0 6px}p{color:var(--mut);margin:6px 0}
+input[type=text],input[type=password],input[type=number],input[type=search]{width:100%;min-height:46px;border:2px solid var(--line);border-radius:12px;padding:6px 12px;font:inherit;font-size:16px;background:#fff}
+input:focus{outline:none;border-color:var(--navy)}
+.btn{min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--y);font-weight:800;font-size:16px;cursor:pointer;color:#0f1533;text-decoration:none;display:inline-grid;place-items:center}.btn.g{background:#eef0f8}.btn:disabled{opacity:.5}
+.row{display:grid;grid-template-columns:60px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row img{width:60px;height:60px;border-radius:12px;object-fit:cover;background:#eef0f8}
+.nm b{display:block;font-size:15px}.nm small{color:var(--mut)}
+.pill{display:inline-block;margin-top:4px;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;background:#e7f7ee;color:var(--g)}
+.pill.f{background:#fff2df;color:var(--o)}.pill.s{background:#fde8e7;color:var(--r)}.pill.k{background:#e9ecfb;color:var(--navy)}.pill.x{background:#eef0f8;color:var(--mut)}
+.ctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.step{display:flex;align-items:center;border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.step button{width:46px;height:46px;border:0;background:#f1f3fa;font-size:22px;font-weight:800;cursor:pointer}
+.step input{width:64px;min-height:46px;border:0;border-radius:0;text-align:center;font-weight:800;padding:0}
+.pr{width:110px}.pr input{min-height:46px}
+label.k{display:flex;gap:6px;align-items:center;font-size:13px;font-weight:700;color:var(--mut);cursor:pointer}label.k input{width:20px;height:20px}
+@media(max-width:640px){.row{grid-template-columns:52px 1fr}.row img{width:52px;height:52px}.ctl{grid-column:1/-1;justify-content:flex-start}}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px;display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
+.note{background:#fff8e1;border:1px solid #ffe08a;border-radius:12px;padding:12px;font-size:14px;color:#5a4300;margin-top:10px}
+.ok{color:var(--g);font-weight:800}.err{color:var(--r);font-weight:800}
+#lock{max-width:380px;margin:40px auto;text-align:center}
+ol{color:var(--mut);padding-left:20px;margin:8px 0}li{margin:4px 0}
+.chg{background:#fffbea}
+input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}input[type=number]{-moz-appearance:textfield}
+.pr{position:relative}.pr::after{content:"kr";position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--mut);font-weight:700;pointer-events:none}.pr input{padding-right:34px}
 </style>
 </head>
 <body>
-<div class="prev"><b>Förhandsvisning</b> av personalens lagerflik – byggd av SveBlush åt MDcards.</div>
-<header><div class="wrap"><b>MD<span>cards</span></b> · Personal</div></header>
+<div class="prev" id="prevbar"><b>Förhandsvisning</b> av personalens lagerflik, byggd av SveBlush åt MDcards.</div>
+<header><div class="wrap"><b>MD<span>cards</span></b><span>Personal</span></div></header>
 <main class="wrap">
-<div id="lock" class="card"><h1>Logga in</h1><p>Bara personalen kommer hit. I förhandsvisningen är koden <b>1234</b>.</p>
- <form id="lf"><input id="pin" type="password" inputmode="numeric" autocomplete="off" aria-label="Kod" placeholder="Kod"><p><button class="btn" style="width:100%">Logga in</button></p><p id="fel" hidden style="color:#e8352d">Fel kod.</p></form></div>
+<div id="lock" class="card"><h1>Logga in</h1><p id="lockinfo">Bara personalen kommer hit.</p>
+ <form id="lf"><input id="pin" type="password" inputmode="numeric" autocomplete="current-password" aria-label="Personalkod" placeholder="Personalkod"><p><button class="btn" style="width:100%">Logga in</button></p><p id="fel" class="err" role="alert" hidden></p></form></div>
+
 <div id="app" hidden>
- <div class="card"><h1>Lager i butiken</h1><p>Ändra status när något säljs i butiken eller kommer in. Kunderna ser det direkt på sidan, och reservationer kan bara göras på det som finns.</p>
- <div class="note">Förhandsvisning: här sparas ändringarna bara i den här mobilen. På den riktiga sidan sparas de i molnet, syns direkt för alla kunder och kräver personlig inloggning.</div>
- <div id="list"></div></div>
- <div class="card"><h1>Reservationer</h1><p>Nya reservationer hamnar här och skickas som sms eller mejl till butiken. Bekräfta, lägg undan boxen och markera som hämtad.</p><div class="note">Inga reservationer i förhandsvisningen.</div></div>
- <div class="card"><h1>Event</h1><p>Lägg till release-dagar och träffar. De visas på startsidan i datumordning och försvinner av sig själva när dagen passerat.</p></div>
+ <div class="card"><h1>Lager i butiken</h1>
+  <p>Skriv hur många ni har av varje produkt. Sidan visar själv rätt läge för kunderna:</p>
+  <p><span class="pill">I butiken</span> 4 eller fler &nbsp; <span class="pill f">Få kvar</span> 1–3 &nbsp; <span class="pill s">Slut</span> 0 &nbsp; <span class="pill k">Kommer snart</span> 0 och "kommer snart" ikryssat</p>
+  <p>Kunder kan aldrig reservera eller köpa fler än ni har inne (och högst 2 per kund). Lämnar ni ett antal tomt ändras inget för den produkten.</p>
+  <div class="note" id="demonote" hidden>Förhandsvisning: ändringarna sparas bara i den här webbläsaren. När lagret är kopplat sparas de i molnet och syns direkt för alla kunder.</div>
+  <p style="margin-top:14px"><input id="sok" type="search" placeholder="Sök produkt…" aria-label="Sök produkt"></p>
+  <div id="list"></div>
+ </div>
+
+ <div class="card"><h1>Ny produkt?</h1>
+  <p>Fick ni in något nytt som inte finns i listan? Skicka det till SveBlush, så lägger vi upp det på sidan.</p>
+  <ol>
+   <li>Ta en bild på förpackningen rakt framifrån, gärna mot en ljus vägg och utan blänk i plasten.</li>
+   <li>Tryck på knappen nedan och fyll i namn, pris och antal i mejlet.</li>
+   <li>Bifoga bilden och skicka. Produkten dyker sedan upp här i listan så ni kan styra lagret själva.</li>
+  </ol>
+  <p><a class="btn" id="nyprod" href="#">Skicka ny produkt till SveBlush</a></p>
+ </div>
 </div>
 </main>
-<div class="bar" id="bar" hidden><button class="btn" id="spara">Spara</button><a class="btn g" href="./" style="display:inline-grid;place-items:center;text-decoration:none;color:inherit">Visa sidan</a><span id="sparat" class="ok" hidden style="align-self:center">Sparat ✓</span></div>
+<div class="bar" id="bar" hidden><button class="btn" id="spara">Spara lagret</button><a class="btn g" href="./" target="_blank" rel="noopener">Visa sidan</a><span id="status" aria-live="polite"></span></div>
+
+<script src="assets/produkter.js"></script>
+<script src="assets/lager-config.js"></script>
 <script>
-const P=[["prismatic","Prismatic Evolutions ETB","prismatic",1899],["ascended","Ascended Heroes ETB","ascended",1799],["surging","Surging Sparks ETB","surging",1799],["phantasmal","Phantasmal Flames ETB","phantasmal",1599],["destined","Destined Rivals ETB","destined",1499],["chaos","Chaos Rising ETB","chaos-rising",1399],["30","30-årsjubileum ETB","30-ars",1499],["crown","Crown Zenith ETB","crown-zenith",4500],["paldean","Paldean Fates ETB","paldean-fates",4500],["darksylveon","Dark Sylveon V Collection","dark-sylveon",1599],["pikachuv","Pikachu V Collection","pikachu-v",899],["fp1","First Partner Series 1","fp-s1",899],["fp2","First Partner Series 2","fp-s2",399],["fp3","First Partner Series 3","fp-s3",299],["pin","Deluxe Pin Collection","deluxe-pin",799],["jp","Japanska boosterboxar","japanska",null],["los","Lösa boosterpaket","lospaket",null]];
-const S=[["i","I butiken"],["f","Få kvar"],["s","Slut"],["k","Kommer snart"]];
-let o={};try{o=JSON.parse(localStorage.getItem("mdcards_lager")||"{}")}catch(e){}
-document.getElementById("lf").addEventListener("submit",e=>{e.preventDefault();if(document.getElementById("pin").value==="1234"){document.getElementById("lock").hidden=true;document.getElementById("app").hidden=false;document.getElementById("bar").hidden=false;rita()}else document.getElementById("fel").hidden=false});
-function rita(){document.getElementById("list").innerHTML=P.map(([id,n,b,pr])=>{const v=o[id]||{};return `<div class="row"><img src="bilder/${b}.webp" alt=""><b>${n}</b><select data-id="${id}" data-k="status" aria-label="Status för ${n}">${S.map(([k,t])=>`<option value="${k}"${(v.status||"i")===k?" selected":""}>${t}</option>`).join("")}</select><input data-id="${id}" data-k="pris" type="number" inputmode="numeric" aria-label="Pris för ${n}" value="${v.pris??pr??""}" placeholder="Pris"></div>`}).join("")}
-document.getElementById("spara").addEventListener("click",()=>{document.querySelectorAll("[data-id]").forEach(el=>{const id=el.dataset.id;o[id]=o[id]||{};o[id][el.dataset.k]=el.dataset.k==="pris"?(el.value?+el.value:null):el.value});try{localStorage.setItem("mdcards_lager",JSON.stringify(o))}catch(e){}const s=document.getElementById("sparat");s.hidden=false;setTimeout(()=>s.hidden=true,2000)});
+(function(){
+const URL=window.MD_LAGER_URL||"",DEMO=!URL,P=window.MD_P,$=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ST={i:["I butiken",""],f:["Få kvar","f"],s:["Slut","s"],k:["Kommer snart","k"]};
+const LS=v=>v.antal===""||v.antal==null?null:v.antal>3?"i":v.antal>0?"f":v.kommer?"k":"s";
+let PIN="",o={},andrat=false;
+if(DEMO){$("#lockinfo").innerHTML+=" I förhandsvisningen är koden <b>1234</b>.";$("#demonote").hidden=false}else{$("#prevbar").hidden=true}
+
+$("#nyprod").href="mailto:sveblushab@gmail.com?subject="+encodeURIComponent("Ny produkt till MDcards-sidan")+"&body="+encodeURIComponent("Hej!\n\nNy produkt till sidan:\n\nNamn på produkten: \nTyp (Elite Trainer Box, kollektion, booster, japanskt): \nPris (kr): \nAntal i butiken: \n\nBilden är bifogad.\n\nMDcards");
+
+async function hamta(){
+ if(DEMO){try{o=JSON.parse(localStorage.getItem("mdcards_lager")||"{}")}catch(e){o={}};return}
+ const r=await fetch(URL,{cache:"no-store"});const d=await r.json();o=d.lager||{};
+}
+async function post(body){const r=await fetch(URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)});return r.json()}
+
+$("#lf").addEventListener("submit",async e=>{e.preventDefault();const pin=$("#pin").value.trim(),fel=$("#fel");fel.hidden=true;
+ try{
+  if(DEMO){if(pin!=="1234")throw new Error("Fel kod.")}
+  else{const d=await post({pin,bara_logga_in:true});if(!d.ok)throw new Error(d.fel==="Fel kod"?"Fel kod.":d.fel||"Kunde inte logga in.")}
+  PIN=pin;await hamta();$("#lock").hidden=true;$("#app").hidden=false;$("#bar").hidden=false;rita();
+ }catch(err){fel.textContent=err.message||"Kunde inte logga in. Kontrollera internet och försök igen.";fel.hidden=false}
+});
+
+function pill(p){const v=o[p.id]||{};const s=LS(v)||p.status||"i";const[t,c]=ST[s];return `<span class="pill ${c}">${t}${LS(v)==null?" (ej inlagt)":""}</span>`}
+function rita(){const q=($("#sok").value||"").toLowerCase();
+ $("#list").innerHTML=P.filter(p=>!q||(p.namn+" "+p.sort).toLowerCase().includes(q)).map(p=>{const v=o[p.id]||{};const antal=v.antal??"";const pris=v.pris??p.pris??"";
+ return `<div class="row" data-id="${p.id}"><img src="bilder/${esc(p.bild)}.webp" alt=""><div class="nm"><b>${esc(p.namn)}</b><small>${esc(p.sort)}</small><br><span data-pill>${pill(p)}</span></div>
+ <div class="ctl"><div class="step"><button type="button" data-d="-1" aria-label="En färre ${esc(p.namn)}">−</button><input type="number" inputmode="numeric" min="0" max="9999" data-k="antal" value="${antal}" placeholder="–" aria-label="Antal ${esc(p.namn)}"><button type="button" data-d="1" aria-label="En till ${esc(p.namn)}">+</button></div>
+ <div class="pr"><input type="number" inputmode="numeric" min="0" data-k="pris" value="${pris}" placeholder="Pris" aria-label="Pris i kronor för ${esc(p.namn)}"></div>
+ <label class="k"><input type="checkbox" data-k="kommer"${v.kommer?" checked":""}>Kommer snart</label></div></div>`}).join("")||"<p>Ingen produkt matchar.</p>"}
+
+function las(row){const id=row.dataset.id,a=row.querySelector("[data-k=antal]").value,pr=row.querySelector("[data-k=pris]").value;
+ o[id]={antal:a===""?"":Math.max(0,parseInt(a,10)||0),pris:pr===""?null:Math.max(0,parseInt(pr,10)||0),kommer:row.querySelector("[data-k=kommer]").checked};
+ row.querySelector("[data-pill]").innerHTML=pill(P.find(x=>x.id===id));row.classList.add("chg");andrat=true;$("#status").textContent="";}
+$("#list").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;const row=b.closest(".row"),inp=row.querySelector("[data-k=antal]");inp.value=Math.max(0,(parseInt(inp.value,10)||0)+ +b.dataset.d);las(row)});
+$("#list").addEventListener("input",e=>{const row=e.target.closest(".row");if(row)las(row)});
+$("#sok").addEventListener("input",rita);
+
+$("#spara").addEventListener("click",async()=>{const s=$("#status"),btn=$("#spara");btn.disabled=true;s.className="";s.textContent="Sparar…";
+ const ut={};Object.keys(o).forEach(id=>{const v=o[id];if(v&&v.antal!==""&&v.antal!=null)ut[id]=v});
+ try{
+  if(DEMO){localStorage.setItem("mdcards_lager",JSON.stringify(ut))}
+  else{const d=await post({pin:PIN,lager:ut});if(!d.ok)throw new Error(d.fel||"Kunde inte spara.")}
+  andrat=false;document.querySelectorAll(".chg").forEach(r=>r.classList.remove("chg"));s.className="ok";s.textContent="Sparat ✓ Kunderna ser det nu.";
+ }catch(err){s.className="err";s.textContent=(err.message||"Kunde inte spara")+" Försök igen."}
+ btn.disabled=false});
+addEventListener("beforeunload",e=>{if(andrat){e.preventDefault();e.returnValue=""}});
+})();
 </script>
 </body>
 </html>
