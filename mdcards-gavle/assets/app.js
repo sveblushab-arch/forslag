@@ -1,0 +1,93 @@
+(function(){
+const MODE=window.MD_MODE||"reservera",B=window.MD_BASE||"",SHOP=MODE==="shop",MAX=2;
+const P=window.MD_P,H=window.MD_H,EV=window.MD_EV;
+const TYP={etb:"Elite Trainer Box",kol:"Kollektioner",boo:"Booster & japanskt"};
+const ST={i:["I butiken",""],f:["Få kvar","few"],s:["Slut","out"],k:["Kommer snart","soon"]};
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const kr=n=>n==null?"Fråga i butiken":n.toLocaleString("sv-SE")+" kr";
+const img=b=>B+"bilder/"+b+".webp";
+const IC={pack:'<path d="M7 3h10l1 3v15H6V6z"/><path d="M6 7h12M9 3v4m6-4v4" />',star:'<path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',sleeve:'<rect x="5" y="3" width="11" height="16" rx="2"/><path d="M8 21h11V6"/>',bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',dice:'<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/><circle cx="15" cy="9" r="1.3"/><circle cx="9" cy="15" r="1.3"/>',box:'<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${IC[k]||IC.box}</svg>`;
+if(!SHOP){try{const o=JSON.parse(localStorage.getItem("mdcards_lager")||"{}");P.forEach(p=>{if(o[p.id])Object.assign(p,o[p.id])})}catch(e){}}
+// öppet nu + tider
+(function(){const n=new Date(),d=(n.getDay()+6)%7,h=n.getHours()+n.getMinutes()/60,[,a,b]=H[d],op=h>=a&&h<b;
+ $("#otext").textContent=op?"Öppet nu · stänger "+b+":00":"Stängt · öppnar "+(h<a?a:H[(d+1)%7][1])+":00";if(!op)$("#odot").classList.add("c");
+ $("#hrs").innerHTML=H.map((r,i)=>`<tr${i===d?' class="today"':''}><td>${r[0]}${i===d?" (i dag)":""}</td><td>${r[1]}–${r[2]}</td></tr>`).join("")})();
+// sortiment
+let F="alla";
+$("#fil").innerHTML=[["alla","Allt"],...Object.entries(TYP)].map(([k,v],i)=>`<button type="button" data-f="${k}" aria-pressed="${i===0}">${v}</button>`).join("");
+$("#fil").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;F=b.dataset.f;$("#fil").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));rita()});
+function knappar(p,stor){const c=stor?"btn":"btn sm";
+ if(p.status==="s")return `<button class="${c}" type="button" data-bev="${p.id}">Bevaka – säg till när den finns</button>`;
+ if(SHOP&&p.pris)return `<button class="${c} red" type="button" data-add="${p.id}">Lägg i varukorgen</button>`;
+ return `<button class="${c} red" type="button" data-res="${p.id}">Reservera</button>`}
+function rita(){const l=P.filter(p=>F==="alla"||p.typ===F);
+ $("#grid").innerHTML=l.map(p=>{const[s,c]=ST[p.status]||ST.i;return `<article class="p" data-open="${p.id}" tabindex="0" aria-label="${esc(p.namn)}"><div class="im"><img loading="lazy" src="${img(p.bild)}" alt="${esc(p.namn+" "+p.sort)}"><span class="holo"></span><span class="st ${c}">${s}</span></div>
+ <div class="bd"><span class="typ">${esc(p.sort)}</span><h3>${esc(p.namn)}</h3><button class="link" type="button" data-open="${p.id}">${p.inn?"Se vad som finns i "+(p.typ==="etb"?"boxen":"förpackningen")+" →":"Mer info →"}</button><div class="pr">${kr(p.pris)}${p.pris?"<small>inkl. moms</small>":""}</div>
+ <div class="act">${knappar(p)}</div></div></article>`}).join("")||`<p class="empty">Inget här just nu.</p>`}
+rita();
+$("#grid").addEventListener("pointermove",e=>{const c=e.target.closest(".p");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--hx",((e.clientX-r.left)/r.width*100)+"%")});
+$("#grid").addEventListener("click",e=>{const a=e.target.closest("[data-add],[data-res],[data-bev]");if(a){e.stopPropagation();a.dataset.add?add(a.dataset.add):a.dataset.res?res(fp(a.dataset.res)):bev(fp(a.dataset.bev));return}
+ const o=e.target.closest("[data-open]");if(o)visa(fp(o.dataset.open))});
+$("#grid").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches(".p"))visa(fp(e.target.dataset.open))});
+const fp=id=>P.find(x=>x.id===id);
+// produktsida
+const ps=$("#ps");ps.addEventListener("click",e=>{if(e.target===ps||e.target.closest("[data-x]"))ps.close()});
+function visa(p){const[s,c]=ST[p.status]||ST.i,set=p.set;
+ const inn=p.inn?`<h3 class="h4">I ${p.typ==="etb"?"boxen":"förpackningen"}</h3><div class="tiles">${p.inn.map(([k,n,t,u],i)=>`<div class="tile${i<2?" hl":""}">${svg(k)}${n!=null?`<b>${n}</b>`:""}<span>${esc(t)}</span>${u?`<small>${esc(u)}</small>`:""}</div>`).join("")}</div>`:`<h3 class="h4">I förpackningen</h3><div class="dbl"><p>Fråga oss i butiken, så visar vi exakt vad som ingår i den här utgåvan.</p></div>`;
+ const om=set?`<h3 class="h4">Om setet</h3><div class="pack"><div class="pk"><i>10+1</i></div><div><b>Varje boosterpaket</b><p>${esc(set.paket)}</p></div></div><p style="margin:14px 0 0">${esc(set.om)}</p><div class="facts"><div><small>Serie</small><b>${esc(set.serie)}</b></div>${set.release?`<div><small>Släpptes</small><b>${esc(set.release)}</b></div>`:""}</div><small style="color:var(--mut)">Kort att jaga</small><div class="chase">${set.chase.map(x=>`<span>★ ${esc(x)}</span>`).join("")}</div>`:"";
+ const alla=`<h3 class="h4">Alla kort i setet</h3><div class="dbl"><p>Se varje kort som kan dyka upp i paketen, med bild och sällsynthet, i Pokémons officiella kortdatabas.</p><a class="btn sm ghost" href="https://www.pokemon.com/us/pokemon-tcg/pokemon-cards" target="_blank" rel="noopener">Öppna kortdatabasen ↗</a></div>`;
+ $("#psBody").innerHTML=`<div class="psl"><div class="bg" style="background-image:url('${img(p.bild)}')"></div><img src="${img(p.bild)}" alt="${esc(p.namn+" "+p.sort)} i butikens vitrin"></div>
+ <div class="psr"><span class="typ">${esc(p.sort)}</span><h2>${esc(p.namn)}</h2><div class="prow"><span class="pr">${kr(p.pris)}</span><span class="st ${c}">${s}</span></div>
+ <div class="cta">${knappar(p,true)}${SHOP&&p.pris&&p.status!=="s"?`<small style="color:var(--mut)">Hämtas i butiken. Kortet dras först när vi bekräftat att den finns i lager. Max ${MAX} per kund.</small>`:`<small style="color:var(--mut)">Vi bekräftar att den finns och lägger undan den. Du betalar när du hämtar. Max ${MAX} per kund.</small>`}</div>
+ ${inn}${om}${alla}</div>`;
+ ps.showModal();$("#psBody").scrollTop=0}
+$("#psBody").addEventListener("click",e=>{const a=e.target.closest("[data-add],[data-res],[data-bev]");if(!a)return;ps.close();a.dataset.add?add(a.dataset.add):a.dataset.res?res(fp(a.dataset.res)):bev(fp(a.dataset.bev))});
+// formulärdialog (reservera/bevaka)
+const dlg=$("#dlg");dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest("[data-close]"))dlg.close()});
+function dl(p,html){$("#dImg").src=img(p.bild);$("#dTyp").textContent=p.sort;$("#dNamn").textContent=p.namn;$("#dBody").innerHTML=html;dlg.showModal()}
+function res(p){dl(p,`<form id="rf"><p style="margin:0;color:var(--mut)">Vi kollar lagret och lägger undan den åt dig. Du betalar när du hämtar i butiken.</p>
+ <label for="rAnt">Antal</label><select id="rAnt"><option>1</option><option>2</option></select>
+ <label for="rNamn">Namn</label><input id="rNamn" autocomplete="name" required>
+ <label for="rMejl">E-post</label><input id="rMejl" type="email" autocomplete="email" required>
+ <label for="rTel">Mobilnummer</label><input id="rTel" type="tel" autocomplete="tel" required>
+ <label for="rDag">När vill du hämta?</label><select id="rDag"><option>I dag</option><option>I morgon</option><option>Inom 3 dagar</option></select>
+ <p style="margin:16px 0 0"><button class="btn red" type="submit" style="width:100%">Skicka reservation</button></p><p class="note" id="rOk" hidden></p></form>`);
+ $("#rf").addEventListener("submit",e=>{e.preventDefault();const n=$("#rOk");n.hidden=false;n.classList.add("ok");n.innerHTML="<b>Förhandsvisning:</b> reservationen mejlas till MDcards. De kollar lagret och mejlar dig när den är undanlagd."})}
+function bev(p){dl(p,`<form id="bf"><p style="margin:0;color:var(--mut)">Den är slut just nu. Lämna din e-post så hör vi av oss när den är tillbaka.</p><label for="bM">E-post</label><input id="bM" type="email" required><p style="margin:16px 0 0"><button class="btn" type="submit" style="width:100%">Bevaka</button></p><p class="note" id="bOk" hidden>Förhandsvisning: på den riktiga sidan får du ett mejl när den är tillbaka.</p></form>`);$("#bf").addEventListener("submit",e=>{e.preventDefault();$("#bOk").hidden=false})}
+// varukorg (bara webbshop)
+let C=[];
+function add(id){const r=C.find(x=>x.id===id);if(r){if(r.n<MAX)r.n++}else C.push({id,n:1});uppd();korg(0)}
+function uppd(){const n=C.reduce((s,x)=>s+x.n,0);document.querySelectorAll(".cartN").forEach(e=>e.textContent=n)}
+const sum=()=>C.reduce((s,x)=>s+x.n*fp(x.id).pris,0);
+let gc=0;
+function korg(steg){if(!SHOP)return;const d=$("#drawer");d.classList.add("on");$("#shade").classList.add("on");
+ const st=`<div class="steps">${[0,1,2].map(i=>`<span class="${i<=steg?"on":""}"></span>`).join("")}</div>`;
+ if(!C.length){$("#drB").innerHTML=st+'<p class="empty">Varukorgen är tom.</p>';$("#drF").innerHTML="";return}
+ if(steg===0){$("#drB").innerHTML=st+C.map(x=>{const p=fp(x.id);return `<div class="ci"><img src="${img(p.bild)}" alt=""><div><b style="font-size:14px">${esc(p.namn)}</b><br><small>${esc(p.sort)} · ${kr(p.pris)}</small></div><div class="q"><button type="button" data-q="-1" data-id="${x.id}" aria-label="Färre">−</button><b>${x.n}</b><button type="button" data-q="1" data-id="${x.id}" aria-label="Fler">+</button></div></div>`}).join("")+`<p style="color:var(--mut);font-size:13px">Max ${MAX} av varje, så att fler hinner få.</p>`;
+  $("#drF").innerHTML=`<div class="sum"><span>Delsumma</span><span>${kr(sum())}</span></div><button class="btn red" type="button" data-steg="1" style="width:100%">Till kassan</button>`}
+ if(steg===1){$("#drB").innerHTML=st+`<h3 style="margin:6px 0 4px">Dina uppgifter</h3><form id="kf"><label for="kNamn">Namn</label><input id="kNamn" autocomplete="name" required><label for="kMejl">E-post</label><input id="kMejl" type="email" autocomplete="email" required><label for="kTel">Mobilnummer</label><input id="kTel" type="tel" autocomplete="tel" required>
+  <h3 style="margin:18px 0 8px">Leverans</h3><label class="opt"><input type="radio" checked name="lev"><span><b>Hämta i butiken · 0 kr</b><small>Norra Stapeltorgsgatan 11, Gävle. Vi mejlar när ordern är redo.</small></span></label></form>`;
+  $("#drF").innerHTML=`<div class="sum"><span>Totalt</span><span>${kr(sum())}</span></div><button class="btn red" type="button" data-steg="2" style="width:100%">Fortsätt till betalning</button>`}
+ if(steg===2){const t=Math.max(0,sum()-gc);$("#drB").innerHTML=st+`<h3 style="margin:6px 0 4px">Betalning</h3>
+  <label for="gcode">Presentkort eller rabattkod</label><div style="display:flex;gap:8px"><input id="gcode" placeholder="t.ex. MD7K 2Q9X PLMN" autocomplete="off"><button class="btn sm ghost" type="button" id="gUse">Lös in</button></div><p class="note" id="gMsg" hidden></p>
+  <div class="dbl" style="margin-top:14px"><p><b style="color:#fff">Kortet dras först när lagret är bekräftat.</b> Beloppet reserveras nu. MDcards kollar att allt finns och drar sedan beloppet. Finns något inte, dras inget för det.</p></div>
+  <div class="pay"><span>Visa</span><span>Mastercard</span><span>Apple Pay</span><span>Google Pay</span></div>`;
+  $("#drF").innerHTML=`<div class="sum"><span>Att betala</span><span>${kr(t)}</span></div><button class="btn red" type="button" data-steg="3" style="width:100%">Betala ${kr(t)}</button>`}
+ if(steg===3){$("#drB").innerHTML=st+`<div class="note ok" style="margin-top:20px"><b>Förhandsvisning:</b> här öppnas Shopifys säkra kassa. Ordern mejlas till MDcards, som bekräftar lagret och drar beloppet. Kunden får ett mejl när ordern är redo att hämtas.</div>`;$("#drF").innerHTML=`<button class="btn ghost" type="button" data-stang style="width:100%">Stäng</button>`}}
+function stang(){$("#drawer")?.classList.remove("on");$("#shade")?.classList.remove("on")}
+if(SHOP){document.querySelectorAll(".cartb").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();korg(0)}));$("#shade").addEventListener("click",stang);
+ $("#drawer").addEventListener("click",e=>{if(e.target.closest("[data-x],[data-stang]"))return stang();const q=e.target.closest("[data-q]");if(q){const r=C.find(x=>x.id===q.dataset.id);r.n=Math.min(MAX,r.n+ +q.dataset.q);if(r.n<1)C=C.filter(x=>x!==r);uppd();return korg(0)}
+  const s=e.target.closest("[data-steg]");if(s){if(s.dataset.steg==="2"){const f=$("#kf");if(f&&!f.reportValidity())return}return korg(+s.dataset.steg)}
+  if(e.target.id==="gUse"){const m=$("#gMsg");m.hidden=false;m.textContent="Förhandsvisning: Shopify kontrollerar koden och drar av saldot direkt. Resten av saldot finns kvar till nästa köp, och samma kod fungerar i butikens kassa."}});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape")stang()})}
+// presentkort
+const A=[200,500,1000];let val=500;
+$("#amts").innerHTML=A.map(a=>`<button type="button" data-a="${a}" aria-pressed="${a===val}">${a} kr</button>`).join("")+`<button type="button" data-a="eget" aria-pressed="false">Eget belopp</button>`;
+$("#amts").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("#amts").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#egetW").hidden=b.dataset.a!=="eget";if(b.dataset.a!=="eget")val=+b.dataset.a;$("#gcAmt").textContent=val.toLocaleString("sv-SE")+" kr"});
+$("#eget").addEventListener("input",e=>{const v=parseInt(e.target.value,10);if(v>0){val=v;$("#gcAmt").textContent=val.toLocaleString("sv-SE")+" kr"}});
+$("#giftBtn").addEventListener("click",()=>{$("#giftNote").hidden=false});
+// event
+$("#ev").innerHTML=EV.map(e=>`<article class="e"><div class="d"><small>${e.ex?"Exempel":""}</small><b>★</b></div><div>${e.ex?'<span class="tag">Exempel</span>':""}<h3>${esc(e.t)}</h3><p>${esc(e.x)}</p></div></article>`).join("")||`<p class="empty">Inga event just nu. Följ oss på Instagram så missar du inget.</p>`;
+$("#igBtn").addEventListener("click",e=>{e.preventDefault();$("#igNote").hidden=false});
+})();
