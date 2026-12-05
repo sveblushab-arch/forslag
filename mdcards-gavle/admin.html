@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MDcards – Personalens lagerflik (förhandsvisning)</title>
+<meta name="robots" content="noindex, nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14205a;--y:#ffc61a;--r:#e8352d;--line:#e3e6f3;--mut:#5b6386}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f6f7fc;color:#0f1533}
+.prev{background:#000;color:#fff;text-align:center;font-size:13px;padding:8px}
+header{background:var(--navy);color:#fff;padding:16px}header b{font-family:"Lilita One";font-size:24px}header b span{color:var(--y)}
+.wrap{width:min(860px,100% - 24px);margin:0 auto}
+.card{background:#fff;border-radius:18px;border:1px solid var(--line);padding:18px;margin:16px 0}
+h1{font-family:"Lilita One";font-weight:400;font-size:30px;margin:0 0 6px}p{color:var(--mut)}
+.row{display:grid;grid-template-columns:56px 1fr 150px 110px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.row img{width:56px;height:56px;border-radius:10px;object-fit:cover}.row b{font-size:14px}
+select,input{width:100%;min-height:44px;border:2px solid var(--line);border-radius:12px;padding:6px 10px;font:inherit;font-size:16px;background:#fff}
+@media(max-width:600px){.row{grid-template-columns:48px 1fr;}.row img{width:48px;height:48px}.row select,.row input{grid-column:2}}
+.btn{min-height:48px;padding:0 20px;border-radius:999px;border:0;background:var(--y);font-weight:800;font-size:16px;cursor:pointer}.btn.g{background:#eef0f8}
+.bar{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px;display:flex;gap:10px;justify-content:center}
+.note{background:#fff8e1;border:1px solid #ffe08a;border-radius:12px;padding:12px;font-size:14px;color:#5a4300}
+#lock{max-width:360px;margin:40px auto;text-align:center}
+.ok{color:#18a058;font-weight:700}
+</style>
+</head>
+<body>
+<div class="prev"><b>Förhandsvisning</b> av personalens lagerflik – byggd av SveBlush åt MDcards.</div>
+<header><div class="wrap"><b>MD<span>cards</span></b> · Personal</div></header>
+<main class="wrap">
+<div id="lock" class="card"><h1>Logga in</h1><p>Bara personalen kommer hit. I förhandsvisningen är koden <b>1234</b>.</p>
+ <form id="lf"><input id="pin" type="password" inputmode="numeric" autocomplete="off" aria-label="Kod" placeholder="Kod"><p><button class="btn" style="width:100%">Logga in</button></p><p id="fel" hidden style="color:#e8352d">Fel kod.</p></form></div>
+<div id="app" hidden>
+ <div class="card"><h1>Lager i butiken</h1><p>Ändra status när något säljs i butiken eller kommer in. Kunderna ser det direkt på sidan, och reservationer kan bara göras på det som finns.</p>
+ <div class="note">Förhandsvisning: här sparas ändringarna bara i den här mobilen. På den riktiga sidan sparas de i molnet, syns direkt för alla kunder och kräver personlig inloggning.</div>
+ <div id="list"></div></div>
+ <div class="card"><h1>Reservationer</h1><p>Nya reservationer hamnar här och skickas som sms eller mejl till butiken. Bekräfta, lägg undan boxen och markera som hämtad.</p><div class="note">Inga reservationer i förhandsvisningen.</div></div>
+ <div class="card"><h1>Event</h1><p>Lägg till release-dagar och träffar. De visas på startsidan i datumordning och försvinner av sig själva när dagen passerat.</p></div>
+</div>
+</main>
+<div class="bar" id="bar" hidden><button class="btn" id="spara">Spara</button><a class="btn g" href="./" style="display:inline-grid;place-items:center;text-decoration:none;color:inherit">Visa sidan</a><span id="sparat" class="ok" hidden style="align-self:center">Sparat ✓</span></div>
+<script>
+const P=[["prismatic","Prismatic Evolutions ETB","prismatic",1899],["ascended","Ascended Heroes ETB","ascended",1799],["surging","Surging Sparks ETB","surging",1799],["phantasmal","Phantasmal Flames ETB","phantasmal",1599],["destined","Destined Rivals ETB","destined",1499],["chaos","Chaos Rising ETB","chaos-rising",1399],["30","30-årsjubileum ETB","30-ars",1499],["crown","Crown Zenith ETB","crown-zenith",4500],["paldean","Paldean Fates ETB","paldean-fates",4500],["darksylveon","Dark Sylveon V Collection","dark-sylveon",1599],["pikachuv","Pikachu V Collection","pikachu-v",899],["fp1","First Partner Series 1","fp-s1",899],["fp2","First Partner Series 2","fp-s2",399],["fp3","First Partner Series 3","fp-s3",299],["pin","Deluxe Pin Collection","deluxe-pin",799],["jp","Japanska boosterboxar","japanska",null],["los","Lösa boosterpaket","lospaket",null]];
+const S=[["i","I butiken"],["f","Få kvar"],["s","Slut"],["k","Kommer snart"]];
+let o={};try{o=JSON.parse(localStorage.getItem("mdcards_lager")||"{}")}catch(e){}
+document.getElementById("lf").addEventListener("submit",e=>{e.preventDefault();if(document.getElementById("pin").value==="1234"){document.getElementById("lock").hidden=true;document.getElementById("app").hidden=false;document.getElementById("bar").hidden=false;rita()}else document.getElementById("fel").hidden=false});
+function rita(){document.getElementById("list").innerHTML=P.map(([id,n,b,pr])=>{const v=o[id]||{};return `<div class="row"><img src="bilder/${b}.webp" alt=""><b>${n}</b><select data-id="${id}" data-k="status" aria-label="Status för ${n}">${S.map(([k,t])=>`<option value="${k}"${(v.status||"i")===k?" selected":""}>${t}</option>`).join("")}</select><input data-id="${id}" data-k="pris" type="number" inputmode="numeric" aria-label="Pris för ${n}" value="${v.pris??pr??""}" placeholder="Pris"></div>`}).join("")}
+document.getElementById("spara").addEventListener("click",()=>{document.querySelectorAll("[data-id]").forEach(el=>{const id=el.dataset.id;o[id]=o[id]||{};o[id][el.dataset.k]=el.dataset.k==="pris"?(el.value?+el.value:null):el.value});try{localStorage.setItem("mdcards_lager",JSON.stringify(o))}catch(e){}const s=document.getElementById("sparat");s.hidden=false;setTimeout(()=>s.hidden=true,2000)});
+</script>
+</body>
+</html>
