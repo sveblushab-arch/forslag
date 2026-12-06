@@ -38,7 +38,9 @@ p{margin:0}
 
 /* Förhandsvisningsbanner */
 .demo{position:relative;z-index:31;background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.demo .dk{display:none}
 .demo button{background:none;border:0;color:var(--hi);font:600 13px Inter,sans-serif;text-decoration:underline;cursor:pointer;padding:6px 6px;min-height:44px}
+@media(max-width:700px){.demo{display:flex;align-items:center;justify-content:center;gap:4px;padding:0 10px;font-size:12.5px;white-space:nowrap}.demo .dl{display:none}.demo .dk{display:inline}.demo button{font-size:12.5px;padding:0 4px}}
 
 /* Flytande glasmeny */
 .nav{position:sticky;top:10px;z-index:30;margin:10px auto 0;max-width:1200px;padding:0 max(2vw,10px)}
@@ -284,7 +286,7 @@ html[data-bransch=hantverk] .hero h1{letter-spacing:-.04em}
 <body>
 <div class="prog" aria-hidden="true"></div>
 <a class="skip" href="#main">Hoppa till innehållet</a>
-<div class="demo"><b>Förhandsvisning</b> – ett förslag till <span data-f="namn"></span>, inte företagets officiella webbplats. <button type="button" id="openP2">Se förslaget →</button></div>
+<div class="demo"><b>Förhandsvisning</b><span class="dl"> – ett förslag till <span data-f="namn"></span>, inte företagets officiella webbplats.</span><span class="dk"> · inte officiell webbplats</span> <button type="button" id="openP2">Se förslaget →</button></div>
 
 <header class="nav" id="nav">
   <div class="bar">

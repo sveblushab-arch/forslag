@@ -243,11 +243,9 @@ Titta gärna på mobilen – det är där de flesta av era kunder kommer att se 
 '''
     m2 = f'''Hej igen {m["hej"]},
 
-Jag vet att det är mycket att göra på dagarna, så jag gör det kort.
-
 Sidan jag byggt åt er ligger kvar här: {lank}
 
-Två sätt att gå vidare, välj det som passar bäst:
+Två sätt att gå vidare:
 1. Svara "ja, testa" – så lägger jag in era egna bilder, utan kostnad, innan ni bestämmer er.
 2. Svara med en tid – så ringer jag er eller {m["kontaktVal"]} i tio minuter.
 
