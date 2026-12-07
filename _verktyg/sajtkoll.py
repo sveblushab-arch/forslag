@@ -18,7 +18,7 @@ med viewport räknas sällan som kandidater – hoppa över dem om inget starkt 
 """
 import json, re, sys, datetime
 
-STARKA = {"ej_mobil", "osaker", "gammal_teknik"}
+STARKA = {"ej_mobil", "osaker", "gammal_teknik", "noindex"}
 
 
 def koll(url, html, idag=None):
@@ -72,6 +72,21 @@ def koll(url, html, idag=None):
         add("tel_ej_klick", 1,
             "Telefonnumret går inte att trycka på i mobilen, så den som vill ringa får skriva av det.",
             f"nummer {tel_text.group(0)} utan tel:-länk")
+
+    # Lärdom 7 dec: Rafals Bygg och Putsade Fönster hade "noindex" i en robots-meta (ofta två
+    # SEO-tillägg som krockar). Google följer den mest restriktiva taggen = sidan visas inte.
+    # Stark brist: syns i koden och kostar alla som söker på dem.
+    robots = re.findall(r'<meta[^>]+name=["\'](?:robots|googlebot)["\'][^>]+content=["\']([^"\']+)', h)
+    robots += re.findall(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\'](?:robots|googlebot)["\']', h)
+    if any("noindex" in r for r in robots):
+        add("noindex", 3,
+            "Er startsida har en rad i koden som ber Google att inte visa den i sökresultaten.",
+            "meta robots: " + " | ".join(robots))
+    # format-detection telephone=no gör att iPhone inte gör nummer i texten tryckbara.
+    if re.search(r'<meta[^>]+name=["\']format-detection["\'][^>]+telephone=no', h) and 'href="tel:' not in h and "href='tel:" not in h:
+        add("tel_blockerad", 1,
+            "Telefonnumret går inte att trycka på i mobilen, så den som vill ringa får skriva av det.",
+            "format-detection telephone=no och ingen tel:-länk")
 
     if not re.search(r'<meta[^>]+name=["\']description["\']', h):
         add("ingen_beskrivning", 1,
