@@ -25,6 +25,22 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 7 dec (Dagens lista, places_search – betyget BELAGT)
+Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform (bara AB/HB/KB får mejl).
+- Ruts Hem & Städtjänst, Gävle – städ, Google 4,8/63, 026-280 68 58, mån–fre 07–16
+- Klara Städ, Gävle – städ, Google 4,7/32, 026-495 05 10, mån–fre 08–16
+- Städtjänst Westlund AB, Gävle – städ/fönsterputs, Google 4,5/17, 026-65 20 00, mån–fre 07–16
+- Hair Company Sandviken – frisör, Google 4,5/53, 026-27 18 80, mån/ons 08–18, tis/tor 09–18, fre 08–15, lör 09–14
+- Nordic Touch Salon, Sandviken – frisör, Google 5,0/31, 076-227 01 30, mån–fre 09–18/19, lör 09–15
+- Lekri AB, Sandviken – frisör, Google 4,6/71, 026-27 42 80, mån–tor 08.30–17.30, fre 08–16
+- Studio A Salong (barbershop), Sandviken – barberare, Google 4,7/65, 072-009 84 10, mån–tor 09.30–18, fre 09.30–19, lör 10–16
+- SamSax, Sandviken – frisör/barberare, Google 4,4/194, 026-25 30 31, mån–fre 09–18, lör 10–14
+- Ragnar El AB, Hudiksvall – el, Google 5,0/17, 0650-49 10 20 (Google visar 06–22 alla dagar – trolig felaktig tid)
+- Stenarö El & Konsult AB, Hudiksvall – el/badrum/solceller, Google 5,0/24, 0650-270 70, mån–fre 07–16
+- Tjallez El AB, Hudiksvall – el, Google 5,0/10, 070-243 11 95, mån–fre 07–18, lör–sön 10–14
+- Brogrens Måleri & Lackering, Borlänge – måleri, Google 4,9/32, 0243-22 57 83 (Google visar öppet dygnet runt – trolig felaktig tid)
+Konkurrentfakta: Gävle städ – Ruts 4,8/63 flest bland lokala (HomeMaid-kedjan 4,3/55). Sandviken frisör – SamSax 4,4/194 flest. Hudiksvall el – Bravida (kedja) och Stenarö båda 24. Borlänge måleri – Brogrens 4,9/32 flest (Miljönären 3,4/13).
+
 ## Google Maps-kandidater 4 dec (Dagens lista, places_search – betyget BELAGT)
 - **Nya Motala Cykelaffär AB: Google 4,4/41 (places_search 4 dec)** – betyget nu belagt, se "Nästan klara 4 dec" ovan. BYGG (Lyft på innehåll).
 - VVS Design Niclas Johannesson AB, Karlstad – VVS/badrum, Google 4,9/145, 054-51 09 09, mån–fre 07–16
