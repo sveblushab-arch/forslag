@@ -52,7 +52,17 @@ s.fillStyle="#ffffff";s.font="600 28px Inter";s.fillText("Kartan",320,1950);
 rr(24,2140,672,300,40,"#f1f3f8");s.fillStyle="#16181d";s.font="700 44px SG";s.fillText("Boka tid",64,2230);rr(64,2280,592,100,50,TH.acc);s.fillStyle="#111";s.font="800 32px Inter";s.fillText("Ring oss nu",250,2343);
 s.fillStyle="#999";s.font="600 22px Inter";s.fillText("Exempel – påhittat företag",40,2700);
 const stex=new THREE.CanvasTexture(sc);stex.colorSpace=THREE.SRGBColorSpace;stex.anisotropy=8;
-function drawScreen(scroll,blank){sx.fillStyle=blank?"#e9ecf2":"#fff";sx.fillRect(0,0,720,1560);if(blank){sx.fillStyle="#9aa1ad";sx.font="700 56px Inter";sx.textAlign="center";sx.fillText("Ingen hemsida",360,760);sx.font="600 34px Inter";sx.fillText("hittades",360,820);sx.textAlign="left"}else sx.drawImage(site,0,-scroll);stex.needsUpdate=true}
+// gammal datorsida, krympt i mobilen (Exempel)
+const old=document.createElement("canvas");old.width=720;old.height=1560;const o=old.getContext("2d");
+o.fillStyle="#fff";o.fillRect(0,0,720,1560);o.fillStyle="#2d3a4a";o.fillRect(0,40,720,46);o.fillStyle="#fff";o.font="600 13px Inter";o.fillText("EXEMPELVERKSTADEN   Hem   Tjänster   Om oss   Nyheter   Kontakt   Länkar",14,69);
+o.fillStyle="#c9d3df";o.fillRect(14,100,692,150);o.fillStyle="#2d3a4a";o.font="700 18px Inter";o.fillText("Välkommen till vår hemsida!",30,180);
+for(let c=0;c<3;c++){for(let r=0;r<26;r++){o.fillStyle=r%7==0?"#2d3a4a":"#9aa3ae";o.fillRect(14+c*236,272+r*15,r%7==0?120:200-(r*37%60),r%7==0?7:4)}}
+o.fillStyle="#2d3a4a";o.font="600 11px Inter";o.fillText("Tel: 026-00 00 00   Öppet: se Nyheter",14,700);
+for(let r=0;r<30;r++){o.fillStyle="#b4bcc6";o.fillRect(14,730+r*14,500+(r*53%190),4)}
+o.fillStyle="rgba(17,18,20,.82)";o.beginPath();o.roundRect(110,1180,500,150,75);o.fill();o.fillStyle="#fff";o.font="700 40px Inter";o.textAlign="center";o.fillText("Nyp för att zooma …",360,1272);o.textAlign="left";
+o.fillStyle="#999";o.font="600 22px Inter";o.fillText("Exempel – påhittat företag",40,1500);
+let tapK=0;
+function drawScreen(scroll,blank){sx.fillStyle="#fff";sx.fillRect(0,0,720,1560);if(blank)sx.drawImage(old,0,0);else{sx.drawImage(site,0,-scroll);if(tapK>0&&tapK<1){const y=600-scroll;sx.strokeStyle=TH.acc;sx.lineWidth=10*(1-tapK);sx.globalAlpha=1-tapK;sx.beginPath();sx.arc(230,y,40+160*tapK,0,7);sx.stroke();sx.globalAlpha=.35*(1-tapK);sx.fillStyle=TH.acc;sx.beginPath();sx.arc(230,y,46,0,7);sx.fill();sx.globalAlpha=1}}stex.needsUpdate=true}
 // telefon
 const phone=new THREE.Group();S.add(phone);
 const body=new THREE.Mesh(new RoundedBoxGeometry(3.3,6.8,.38,8,.42),new THREE.MeshPhysicalMaterial({color:0x111216,metalness:.7,roughness:.25,clearcoat:1}));phone.add(body);
@@ -60,20 +70,26 @@ const scr=new THREE.Mesh(new THREE.PlaneGeometry(3.04,6.54),new THREE.MeshBasicM
 const cam=new THREE.Mesh(new THREE.CapsuleGeometry(.09,.5,4,12),new THREE.MeshBasicMaterial({color:0x000000}));cam.rotation.z=Math.PI/2;cam.position.set(0,3.02,.2);phone.add(cam);
 // svävande glasformer
 const shapes=[];const gm=new THREE.MeshPhysicalMaterial({color:new THREE.Color(TH.shape),metalness:.1,roughness:.08,transmission:.6,thickness:1,clearcoat:1,iridescence:.6});
-[[new THREE.TorusGeometry(.8,.28,32,64),-3.1,1.2,-2],[new THREE.IcosahedronGeometry(.7,1),3.1,-2.6,-1.5],[new THREE.SphereGeometry(.45,48,48),3.2,2.2,-3],[new THREE.TorusKnotGeometry(.5,.16,128,16),-3.0,-4.6,-2.5]].forEach(([geo,x,y,z])=>{const m=new THREE.Mesh(geo,gm);m.position.set(x,y,z);S.add(m);shapes.push(m)});
+[[new THREE.TorusGeometry(.8,.28,32,64),-3.3,-0.4,-2],[new THREE.IcosahedronGeometry(.7,1),3.1,-2.6,-1.5],[new THREE.SphereGeometry(.45,48,48),3.2,2.2,-3],[new THREE.TorusKnotGeometry(.5,.16,128,16),-3.0,-4.6,-2.5]].forEach(([geo,x,y,z])=>{const m=new THREE.Mesh(geo,gm);m.position.set(x,y,z);S.add(m);shapes.push(m)});
+const pulse=new THREE.Mesh(new THREE.TorusGeometry(1,.06,24,96),new THREE.MeshPhysicalMaterial({color:new THREE.Color(TH.acc),roughness:.15,metalness:.2,clearcoat:1,transparent:true}));S.add(pulse);
 const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));const seg=(t,a,b)=>cl((t-a)/(b-a));
 function cap(el,html,t,a,b){const k=seg(t,a,a+.35),o=1-seg(t,b-.3,b);const v=Math.min(k,o);el.innerHTML=v>0?html:"";el.style.opacity=v;el.style.transform=`translateY(${(1-ease(k))*60}px) scale(${.96+.04*ease(k)})`}
-window.renderAt=(t)=>{ // t i sekunder, 0..12
-  const blank=t<3.2;const scroll=blank?0:ease(seg(t,4.2,9.2))*(SITE_H-1560);drawScreen(scroll,blank);
-  const intro=ease(seg(t,0,1.4));phone.position.set(0,-1.75+(1-intro)*-10,0);
+window.renderAt=(t)=>{ // t i sekunder, 0..12,5 – video 2: mobilen först
+  const blank=t<3.2;const scroll=blank?0:ease(seg(t,6.0,9.2))*(SITE_H-1560);
+  tapK=seg(t,4.6,5.6);drawScreen(scroll,blank);
+  const intro=ease(seg(t,0,1.2));phone.position.set(0,-1.75+(1-intro)*-10,0);
   const spin=ease(seg(t,2.9,3.9));phone.rotation.set(-.12+.08*Math.sin(t*1.1),(1-intro)*1.2+spin*Math.PI*2+.18*Math.sin(t*.8),.05*Math.sin(t*.7));
   const zoom=ease(seg(t,9.4,10.4));phone.scale.setScalar(.8-.14*zoom);phone.position.y+=zoom*.15;
+  // kamera: långsam bana runt telefonen
+  const orb=Math.sin(t*.55)*.9;C.position.set(orb*3.2,.6*Math.sin(t*.4),17-1.2*ease(seg(t,3.8,5.2))+1.2*zoom);C.lookAt(0,-.4,0);
+  // pulsring vid tryck på Ring-knappen
+  const pk=seg(t,4.7,5.9);pulse.visible=pk>0&&pk<1;pulse.position.set(phone.position.x-.7,phone.position.y+.9,.6);pulse.scale.setScalar(.3+3.2*ease(pk));pulse.material.opacity=1-pk;pulse.rotation.x=.35;
   shapes.forEach((m,i)=>{m.rotation.x=t*.5+i;m.rotation.y=t*.7+i;m.position.y+=Math.sin(t*1.3+i)*.004});
   R.render(S,C);
   const t1=document.getElementById("t1"),t2=document.getElementById("t2");
-  if(t<3.3)cap(t1,"Din kund googlar dig.<br><b>Vad hittar de?</b>",t,.3,3.3);
-  else if(t<9.3)cap(t1,"Så här i stället.<br><span class='sm'>Klar på 7 dagar. Du ser den först.</span>",t,3.6,9.3);
-  else cap(t1,"<b>4 900 kr</b> exkl. moms.<br><span class='sm'>Betala när du är nöjd.</span>",t,9.5,13);
+  if(t<3.3)cap(t1,"Din sida i mobilen:<br><b>nyp, zooma, gå.</b>",t,0,3.3);
+  else if(t<9.3)cap(t1,"Byggd för tummen.<br><span class='sm'>Ring, hitta hit, se öppettider. Ett tryck.</span>",t,3.6,9.3);
+  else cap(t1,"Hemsida <b>4 900 kr</b><br><span class='sm'>exkl. moms + 249 kr/mån. Betala när du är nöjd.</span>",t,9.5,13);
   if(t>=10)cap(t2,"<span class='pill'>sveblush.shop/hemsidor</span>",t,10.1,13);else{t2.innerHTML="";}
 };
 document.fonts.ready.then(()=>{window.ready=true});

@@ -100,6 +100,22 @@ def assets(k):
       <div class="card" style="position:absolute;left:80px;right:80px;top:640px;padding:46px 50px;font-size:40px;line-height:1.9">
       <div>1. Telefon som går att trycka på</div><div>2. Rätt öppettider</div><div>3. Dina omdömen</div><div>4. Vad du gör och vad det kostar</div><div>5. Karta och adress</div></div>
       <div class="url acc" style="position:absolute;left:80px;bottom:90px;font-size:32px">sveblush.shop/pages/sajtkoll</div>""")
+    A["inlagg_mobil"] = (1080,1350, f"""<div style="position:absolute;left:84px;top:100px;right:84px">
+      <div class="mu" style="font-size:34px;font-weight:600">Mobiltest på 10 sekunder</div>
+      <div class="h" style="font-size:132px;margin-top:18px">Tummen <span class="acc">bestämmer.</span></div></div>
+      <div class="card" style="position:absolute;left:84px;right:84px;top:470px;padding:44px 46px;font-size:42px;line-height:1.3">
+      <div style="display:flex;gap:22px;padding:24px 0;border-bottom:1px solid {t['bd']}"><b class="acc">1</b><span>Går numret att <b>trycka</b> på?</span></div>
+      <div style="display:flex;gap:22px;padding:24px 0;border-bottom:1px solid {t['bd']}"><b class="acc">2</b><span>Syns öppettiderna utan att zooma?</span></div>
+      <div style="display:flex;gap:22px;padding:24px 0;border-bottom:1px solid {t['bd']}"><b class="acc">3</b><span>Hittar kunden dit med ett tryck?</span></div>
+      <div style="display:flex;gap:22px;padding:24px 0"><b class="acc">4</b><span>Går texten att läsa utan att nypa?</span></div></div>
+      <div style="position:absolute;left:84px;right:84px;bottom:92px;font-size:36px;line-height:1.35">
+      <b>Ett nej?</b> Vi bygger en sida för mobilen på 7 dagar.<br><span class="mu">4 900 kr exkl. moms · betala när du är nöjd</span></div>""")
+    A["pin_mobil"] = (1000,1500, f"""<div style="position:absolute;left:80px;top:96px;right:80px">
+      <div class="mu" style="font-size:32px;font-weight:600">Hemsida för småföretag</div>
+      <div class="h" style="font-size:112px;margin-top:20px">Klarar din sida <span class="acc">mobiltestet?</span></div>
+      <div class="mu" style="font-size:34px;margin-top:22px;font-weight:600;line-height:1.35">Tryckbart nummer · öppettider utan zoom · vägbeskrivning med ett tryck</div></div>
+      <div class="card" style="position:absolute;left:80px;right:80px;top:575px;padding:30px 40px;font-size:36px;line-height:1.35"><b>Nej på någon punkt?</b> Ny sida på 7 dagar.<br><span class="acc" style="font-weight:600">4 900 kr exkl. moms · betala när du är nöjd</span></div>
+      <div style="position:absolute;left:50%;bottom:-190px;transform:translateX(-50%)">{phone(t,380,-4)}</div>""")
     return A
 
 def render(keys):
