@@ -191,7 +191,6 @@
     ],
     "prisJamforelse": "ungefär 400 kr i månaden under första året",
     "kontaktVal": "tar ett kort videosamtal",
-    "psDatum": "9 december",
     "variant": "A",
     "test": "lank-2"
   },
@@ -200,10 +199,16 @@
     "https://kundernas.se/tristar-bilverkstad-tvatt – Google-betyg 4,6 (52), adress, telefon 0278-101 10, öppettider mån–fre 07:30–17:00, ingen webbplats, kundcitat",
     "https://www.hitta.se/verksamhet/tristart-bilverkstad-ab-hlppxiilc – bolagsform aktiebolag, adress, ingen webbplats",
     "https://www.hitta.se/verksamhet/tristar-bilverkstad-och-tvatt-jactdjccm – separat post (enskild firma) med samma adress",
-    "Shopify domänkoll 2026-11-25: tristartbilverkstad.se ledig"
+    "Shopify domänkoll 2026-11-25: tristartbilverkstad.se ledig",
+    "https://www.meca.se/hitta-verkstad/bollnas/tristart-bilverkstad-ab (Firecrawl 7 dec) – tjänster: El-Hybridbils certifierad, Elektronik (felsökning), Godkänd Bilverkstad, Rekond, Service; onlinebokning boka.meca.se",
+    "https://kundernas.se/tristar-bilverkstad-tvatt (Firecrawl 7 dec) – företagsbeskrivning: laga hellre än byta, däck, punktering, bromsskivor, styrled; omdömen Nadja (1 dec 2025) och Patrick Weber (31 mars 2025, husbil, hjullager)"
   ],
   "status": {
     "byggd": "2026-11-25",
-    "variant": "A"
-  }
+    "variant": "A",
+    "stage": "Svar",
+    "positiv": "2026-12-07",
+    "v2": "2026-12-07 egen utförlig sida (Elliots order efter samtal)"
+  },
+  "egenSida": true
 }
