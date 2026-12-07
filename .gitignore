@@ -1,2 +1,6 @@
 *.png
 __pycache__/
+_verktyg/some/node_modules/
+_verktyg/some/frames_*/
+_verktyg/some/ut/
+_verktyg/some/package*.json
