@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HobbyShopen – Webbshop för hobby, pyssel och spel i Gävle</title>
+<meta name="description" content="Förhandsvisning: HobbyShopens webbshop. Pärlplattor, smycken, scrapbooking, konstnärsmaterial och spel. Handla online eller hämta i butiken vid Rådhuset i Gävle.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:light-dark(#fbfaf8,#0f0e10);--clay:light-dark(#fdf1ee,#1c1214);--ink:light-dark(#141216,#f4f1ef);--muted:light-dark(#57525a,#bdb6b9);--acc:#c62828;--acc2:light-dark(#c62828,#ffd54a);--hi:#ffd54a;--line:light-dark(#e7e1dc,#2c282c);--card:light-dark(#fff,#161418);--ok:light-dark(#18794e,#6fd3a0);--hf:"Baloo 2",Inter,system-ui,sans-serif;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{max-width:100%;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--hf);line-height:1.08;margin:0 0 10px;letter-spacing:-.01em}
+h1{font-size:clamp(38px,7vw,72px)}h2{font-size:clamp(28px,4.4vw,44px)}h3{font-size:20px}
+h2 span,h1 span{color:var(--acc2)}
+.sub{color:var(--muted);max-width:60ch;margin:0}
+.pv{background:#141216;color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+.pv b{color:var(--hi)}
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:18px;height:68px}
+.logo{font-family:var(--hf);font-size:26px;font-weight:800;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--acc)}
+.nav{display:flex;gap:18px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--muted)}.nav a:hover{color:var(--ink)}
+.open{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;background:#999}.dot.on{background:#22a35a;box-shadow:0 0 0 4px color-mix(in srgb,#22a35a 25%,transparent)}
+.cartb{border:0;background:var(--acc);color:#fff;font:700 15px Inter;padding:10px 14px;border-radius:999px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.cartb b{background:#fff;color:var(--acc);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;background:var(--acc);color:#fff;font:700 16px Inter;padding:14px 22px;border-radius:999px;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}.btn.sm{padding:9px 14px;font-size:14px}
+section{padding:72px 0}
+.hero{padding:56px 0 40px;background:radial-gradient(1200px 400px at 80% -10%,color-mix(in srgb,var(--hi) 35%,transparent),transparent),var(--bg)}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.kick{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2);margin-bottom:10px}
+.lead{font-size:19px;color:var(--muted);max-width:52ch;margin:0 0 22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.perks{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:22px;font-weight:600;font-size:14px}
+.rate{display:inline-flex;gap:8px;align-items:center;margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px}
+.rate b{color:#f5a623;letter-spacing:2px}
+.board{aspect-ratio:1;border-radius:28px;background:var(--card);border:1px solid var(--line);padding:22px;display:grid;grid-template-columns:repeat(12,1fr);gap:6px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);transform:rotate(-3deg)}
+.board i{border-radius:50%;aspect-ratio:1;display:block;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18);position:relative;animation:pop .5s both}
+.board i::after{content:"";position:absolute;inset:32%;border-radius:50%;background:var(--card)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:26px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 14px;text-align:left;cursor:pointer;font:inherit;color:inherit;transition:transform .15s,border-color .15s}
+.cat:hover,.cat[aria-pressed=true]{transform:translateY(-3px);border-color:var(--acc)}
+.cat .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:10px}
+.cat b{display:block;font-size:15px}.cat small{color:var(--muted);font-size:12.5px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:28px 0 18px}
+.tools input{flex:1;min-width:200px;font:inherit;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter;padding:9px 14px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pr{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.pr:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(0,0,0,.4)}
+.pi{aspect-ratio:4/3;display:grid;place-items:center;position:relative}
+.pi .ex{position:absolute;top:10px;left:10px;background:#141216;color:#fff;font-size:11px;font-weight:700;padding:4px 8px;border-radius:999px;letter-spacing:.04em}
+.pb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pb small{color:var(--muted);font-size:12.5px}.pb h3{font:700 16px/1.3 Inter;margin:0}
+.pf{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px}
+.price{font-weight:800;font-size:17px}.price small{font-weight:500}
+.stock{font-size:12.5px;font-weight:600;color:var(--ok)}.stock.low{color:#d97706}
+.add{border:0;background:var(--acc);color:#fff;width:38px;height:38px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer}
+.empty{color:var(--muted);padding:30px 0}
+.gift{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;background:var(--clay);border-radius:28px;padding:44px}
+.amts{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.amts button{border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 16px Inter;padding:12px 18px;border-radius:14px;cursor:pointer}
+.amts button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+.gc{aspect-ratio:1.6;border-radius:22px;background:linear-gradient(135deg,#c62828,#8e1b1b);color:#fff;padding:26px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 60px -30px rgba(198,40,40,.6);transform:rotate(3deg)}
+.gc .l{font-family:var(--hf);font-size:28px}.gc b{font-family:var(--hf);font-size:46px;color:var(--hi)}
+.note{font-size:14px;background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:12px 14px;color:var(--muted)}
+.evs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;gap:16px}
+.evd{min-width:62px;text-align:center;background:var(--clay);border-radius:14px;padding:10px 6px;height:fit-content}
+.evd b{display:block;font-family:var(--hf);font-size:30px;line-height:1}.evd span{font-weight:700;text-transform:uppercase;font-size:12px}.evd small{display:block;font-size:12px;color:var(--muted)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#141216;color:#fff;margin-right:4px}.tag.t2{background:var(--clay);color:var(--ink)}
+.ev h3{font:700 17px/1.3 Inter;margin:8px 0 4px}.ev p{margin:0 0 12px;color:var(--muted);font-size:14.5px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.hrs{list-style:none;margin:12px 0 0;padding:0}.hrs li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}.hrs li.td{font-weight:700;color:var(--acc2)}
+footer{padding:40px 0 110px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.dock{display:none}
+/* korg */
+.dr{position:fixed;inset:0;z-index:60;display:none}.dr.on{display:block}
+.dr .bg{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.dr .pn{position:absolute;right:0;top:0;bottom:0;width:min(440px,100%);background:var(--bg);padding:22px;overflow:auto;display:flex;flex-direction:column;gap:14px;animation:in .25s}
+@keyframes in{from{transform:translateX(30px);opacity:0}}
+.ln{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
+.ln .sw{width:46px;height:46px;border-radius:12px;flex:none}
+.ln div{flex:1}.ln small{color:var(--muted)}
+.q{display:flex;align-items:center;gap:6px}.q button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.opt{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:19px}
+dialog{border:0;border-radius:24px;padding:0;max-width:560px;width:calc(100% - 28px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.dl{padding:24px}.dl .pi{border-radius:16px;margin-bottom:16px}
+.sws{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.sws button{width:34px;height:34px;border-radius:50%;border:3px solid transparent;cursor:pointer;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.sws button[aria-pressed=true]{border-color:var(--ink)}
+.x{position:absolute;right:14px;top:14px;border:0;background:var(--card);color:var(--ink);width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#141216;color:#fff;padding:12px 18px;border-radius:999px;font-weight:600;font-size:14px;z-index:70;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:980px){.cats{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(3,1fr)}.evs{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.nav,.open{display:none}.hd{justify-content:space-between}.hg,.gift,.info{grid-template-columns:1fr}.board{width:100%;max-width:340px;margin:10px auto 0}.gift{padding:26px}.grid{grid-template-columns:1fr 1fr;gap:12px}.evs{grid-template-columns:1fr}.pb{padding:12px}.pb h3{font-size:14.5px}section{padding:52px 0}
+.dock{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;background:#141216;border-radius:999px;padding:6px;justify-content:space-around}
+.dock a,.dock button{flex:1;text-align:center;color:#fff;text-decoration:none;font:600 14px Inter;padding:11px 6px;border-radius:999px;border:0;background:none}.dock .m{background:var(--acc)}}
+@media (max-width:420px){.cats{grid-template-columns:1fr 1fr}.price{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="pv"><b>Förhandsvisning</b> av SveBlush: så kan HobbyShopens webbshop se ut. Produkter och priser är <b>exempel</b> och byts mot era riktiga.</div>
+<header><div class="wrap hd">
+<a class="logo" href="#top">Hobby<span>Shopen</span></a>
+<nav class="nav" aria-label="Huvudmeny"><a href="#sortiment">Sortiment</a><a href="#presentkort">Presentkort</a><a href="#event">Event</a><a href="#hitta">Hitta hit</a></nav>
+<span class="open"><span class="dot" id="odot"></span><span id="otext"></span></span>
+<button class="cartb" type="button" data-cart aria-label="Varukorg">Varukorg <b class="cn">0</b></button>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hg">
+<div>
+<span class="kick">Hobby, pyssel och spel i Gävle sedan 1996</span>
+<h1>Allt för ditt nästa <span>projekt</span>, nu online.</h1>
+<p class="lead">Pärlplattor, smyckestillverkning, scrapbooking, konstnärsmaterial och spel. Beställ här och hämta i butiken bredvid Rådhuset, eller få det hemskickat.</p>
+<div class="btns"><a class="btn" href="#sortiment">Handla nu →</a><a class="btn ghost" href="#hitta">Hitta till butiken</a></div>
+<div class="perks"><span>✓ Handla online</span><span>✓ Hämta i butiken</span><span>✓ Presentkort</span><span>✓ Säker betalning</span></div>
+<div class="rate"><b>★★★★★</b> 4,6 på Google · 155 omdömen</div>
+</div>
+<div class="board" id="board" aria-hidden="true"></div>
+</div></section>
+
+<section id="sortiment"><div class="wrap">
+<div class="rv"><h2>Handla efter <span>kategori</span></h2><p class="sub">Välj en kategori eller sök direkt. Lagersaldot visas på varje produkt.</p></div>
+<div class="cats rv" id="cats"></div>
+<div class="tools"><input id="q" type="search" placeholder="Sök, t.ex. Hama, öronkrokar, akrylfärg…" aria-label="Sök produkt"><div id="sort" style="display:flex;gap:8px"></div></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="presentkort" style="padding-top:20px"><div class="wrap"><div class="gift rv">
+<div><h2>Ge bort ett <span>presentkort</span></h2><p class="sub">Perfekt när du inte vet vilken färg eller vilket spel de saknar. Mottagaren får en kod i mejlen som löses in här i webbshoppen eller i butiken.</p>
+<div class="amts" id="amts" role="group" aria-label="Välj belopp"></div>
+<button class="btn" id="giftBtn" type="button">Lägg presentkortet i varukorgen</button></div>
+<div class="gc" aria-hidden="true"><span class="l">HobbyShopen</span><b id="gcA">300 kr</b><small>Presentkort · online och i butiken</small></div>
+</div></div></section>
+
+<section id="event"><div class="wrap">
+<div class="rv"><h2>Event <span>i butiken</span></h2><p class="sub">Målarkvällar, spelkvällar och pyssel för barn. Lägg in dem i kalendern direkt.</p></div>
+<div class="evs" id="ev"></div>
+</div></section>
+
+<section id="hitta" style="padding-top:20px"><div class="wrap info">
+<div class="box rv"><h2>Öppettider</h2><p class="sub" id="ostat"></p><ul class="hrs" id="hrs"></ul><p class="sub" style="margin-top:14px;font-size:14px">Jul- och helgtider läggs upp här i god tid.</p></div>
+<div class="box rv"><h2>Hitta <span>hit</span></h2>
+<p style="font-size:18px;margin:0 0 4px"><b>Norra Rådmansgatan 2, Gävle</b></p><p class="sub">Bredvid Rådhuset.</p>
+<div class="btns" style="margin-top:18px"><a class="btn" href="tel:+4626186299">Ring 026-18 62 99</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=HobbyShopen+Norra+R%C3%A5dmansgatan+2+G%C3%A4vle" target="_blank" rel="noopener">Vägbeskrivning</a></div>
+<p class="sub" style="margin-top:18px">Frågor om en beställning? Ring oss eller skriv på Facebook och Instagram.</p></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">HobbyShopen · Norra Rådmansgatan 2, Gävle · 026-18 62 99<br>Förhandsvisning byggd av SveBlush. Produkter, priser, lagersaldon och event är exempel.</div></footer>
+
+<nav class="dock" aria-label="Snabbval"><a class="m" href="#sortiment">Sortiment</a><a href="#event">Event</a><button type="button" data-cart>Korg (<span class="cn">0</span>)</button></nav>
+
+<div class="dr" id="dr" aria-hidden="true"><div class="bg" data-close></div><aside class="pn" aria-label="Varukorg">
+<div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">Varukorg</h2><button class="x" style="position:static" data-close aria-label="Stäng">✕</button></div>
+<div id="lines"></div>
+<div id="ship"></div>
+<div class="tot"><span>Totalt</span><span id="tot">0 kr</span></div>
+<button class="btn" id="checkout" type="button" style="justify-content:center">Till kassan →</button>
+<p class="note" id="conote" hidden><b>Förhandsvisning:</b> här tar Shopifys kassa över. Kunden betalar med kort (och Swish eller Klarna om ni aktiverar det), och ni får ordern i Shopify direkt.</p>
+</aside></div>
+
+<dialog id="dlg"><div class="dl" id="dlb"></div><button class="x" type="button" data-dx aria-label="Stäng">✕</button></dialog>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const kr=n=>n.toLocaleString("sv-SE")+" kr";
+const HAMA=[["Vit","#f7f7f2"],["Svart","#1b1b1b"],["Röd","#d62828"],["Gul","#ffd23f"],["Blå","#1e66d0"],["Grön","#2a9d4b"],["Rosa","#f48fb1"],["Lila","#7b4fbf"],["Orange","#f57c1f"],["Ljusblå","#7cc6f2"],["Brun","#7a4a2a"],["Turkos","#1fb5a8"]];
+const CAT=[
+ {id:"parlor",n:"Pärlplattor",s:"Hama Midi och Mini",c:"#ffd23f"},
+ {id:"smycken",n:"Smycken",s:"Pärlor, lås, krokar",c:"#f48fb1"},
+ {id:"scrap",n:"Scrapbooking",s:"Papper och dekor",c:"#7cc6f2"},
+ {id:"konst",n:"Konstnärsmaterial",s:"Färg, penslar, block",c:"#2a9d4b"},
+ {id:"pyssel",n:"Pyssel",s:"Lim, saxar, piprensare",c:"#f57c1f"},
+ {id:"spel",n:"Spel",s:"Sällskap, kort, Warhammer",c:"#7b4fbf"}];
+const P=[
+ {id:"hama-midi",cat:"parlor",t:"Hama Midi-pärlor 1 000 st",s:"Välj färg",p:39,st:24,var:HAMA,sh:"beads"},
+ {id:"hama-mini",cat:"parlor",t:"Hama Mini-pärlor 2 000 st",s:"Välj färg",p:49,st:9,var:HAMA,sh:"beads"},
+ {id:"hama-platta",cat:"parlor",t:"Pärlplatta stor kvadrat",s:"Midi, 29 × 29 pärlor",p:45,st:15,sh:"board"},
+ {id:"strykpapper",cat:"parlor",t:"Strykpapper 4-pack",s:"Till pärlplattor",p:29,st:30,sh:"sheet"},
+ {id:"oronkrokar",cat:"smycken",t:"Öronkrokar 20 st",s:"Silverfärgade",p:35,st:18,sh:"hook"},
+ {id:"lasar",cat:"smycken",t:"Smyckeslås 10 st",s:"Karbinhake",p:29,st:4,sh:"ring"},
+ {id:"glaspar",cat:"smycken",t:"Glaspärlor mix 100 g",s:"Blandade färger",p:59,st:12,sh:"beads2"},
+ {id:"scrap-papper",cat:"scrap",t:"Mönstrat papper 30,5 × 30,5 cm",s:"Block med 24 ark",p:119,st:7,sh:"sheet"},
+ {id:"scrap-dekor",cat:"scrap",t:"Klistermärken och dekor",s:"Säsongsmotiv",p:49,st:20,sh:"star"},
+ {id:"akryl",cat:"konst",t:"Akrylfärg 12 tuber",s:"Startset",p:149,st:10,sh:"tubes"},
+ {id:"penslar",cat:"konst",t:"Penselset 10 st",s:"Syntet, olika storlekar",p:89,st:14,sh:"brush"},
+ {id:"skissblock",cat:"konst",t:"Skissblock A4",s:"50 ark, 120 g",p:69,st:3,sh:"sheet"},
+ {id:"pyssellim",cat:"pyssel",t:"Pyssellim 100 ml",s:"Torkar genomskinligt",p:25,st:40,sh:"tube"},
+ {id:"piprensare",cat:"pyssel",t:"Piprensare 100 st",s:"Blandade färger",p:35,st:16,sh:"lines"},
+ {id:"sallskap",cat:"spel",t:"Sällskapsspel för familjen",s:"Exempel på spel",p:299,st:5,sh:"dice"},
+ {id:"kortspel",cat:"spel",t:"Samlarkort, boosterpaket",s:"Magic, Pokémon, Yu-Gi-Oh",p:59,st:30,sh:"cards"},
+ {id:"miniatyrfarg",cat:"spel",t:"Färg för miniatyrer",s:"Till Warhammer och figurer",p:45,st:22,sh:"tube"}];
+const EV=[
+ {typ:"Målarkväll",t:"Måla miniatyrer tillsammans",h:"17:30",x:"Ta med egna figurer eller köp på plats. Vi bjuder på tips för nybörjare."},
+ {typ:"Spelkväll",t:"Kortspelskväll i butiken",h:"18:00",x:"Spela, byt och träffa andra spelare. Alla nivåer är välkomna."},
+ {typ:"Barnpyssel",t:"Pärlplattor för barn",h:"12:00",x:"Lördagspyssel med pärlor och plattor. Vi stryker klart medan ni väntar."}];
+const H=[null,[11,18],[11,18],[11,18],[11,18],[11,18],[11,15]]; // sön=0
+const DAG=["Söndag","Måndag","Tisdag","Onsdag","Torsdag","Fredag","Lördag"];
+const MAN=["jan","feb","mar","apr","maj","jun","jul","aug","sep","okt","nov","dec"];
+
+function art(sh,c,big){const s=big?1.4:1;const col=c||"#c62828";
+ const bead=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/><circle cx="${x}" cy="${y}" r="${r*.38}" fill="var(--card)"/>`;
+ let g="";
+ if(sh==="beads"){for(let i=0;i<14;i++)g+=bead(40+(i%7)*22,52+Math.floor(i/7)*24+(i%2)*4,9,col)}
+ else if(sh==="beads2"){const cs=["#d62828","#1e66d0","#ffd23f","#2a9d4b","#7b4fbf","#f57c1f","#f48fb1"];for(let i=0;i<16;i++)g+=`<circle cx="${36+(i%8)*20}" cy="${54+Math.floor(i/8)*26}" r="8" fill="${cs[i%7]}" opacity=".9"/>`}
+ else if(sh==="board"){for(let y=0;y<6;y++)for(let x=0;x<9;x++)g+=`<circle cx="${40+x*16}" cy="${34+y*16}" r="3" fill="currentColor" opacity=".35"/>`;g=`<rect x="28" y="22" width="144" height="104" rx="10" fill="none" stroke="currentColor" opacity=".3" stroke-width="2"/>`+g}
+ else if(sh==="sheet"){g=`<rect x="56" y="24" width="88" height="104" rx="6" fill="${col}" opacity=".25" transform="rotate(-8 100 76)"/><rect x="56" y="24" width="88" height="104" rx="6" fill="${col}" opacity=".6"/><path d="M68 50h64M68 66h64M68 82h40" stroke="var(--card)" stroke-width="5" stroke-linecap="round"/>`}
+ else if(sh==="hook"){for(let i=0;i<4;i++)g+=`<path d="M${58+i*26} 40q12-12 12 8t-8 30" fill="none" stroke="${col}" stroke-width="4" stroke-linecap="round"/><circle cx="${62+i*26}" cy="86" r="6" fill="${col}"/>`}
+ else if(sh==="ring"){for(let i=0;i<3;i++)g+=`<ellipse cx="${70+i*30}" cy="76" rx="14" ry="20" fill="none" stroke="${col}" stroke-width="6"/>`}
+ else if(sh==="star"){g=`<path d="M100 30l13 27 30 4-22 21 5 30-26-14-26 14 5-30-22-21 30-4z" fill="${col}"/><circle cx="52" cy="110" r="10" fill="#ffd23f"/><circle cx="150" cy="104" r="7" fill="#1e66d0"/>`}
+ else if(sh==="tubes"){const cs=["#d62828","#ffd23f","#1e66d0","#2a9d4b","#7b4fbf","#f57c1f"];cs.forEach((c,i)=>g+=`<rect x="${40+i*21}" y="${44+(i%2)*8}" width="16" height="60" rx="5" fill="${c}"/><rect x="${43+i*21}" y="${36+(i%2)*8}" width="10" height="10" rx="2" fill="currentColor" opacity=".5"/>`)}
+ else if(sh==="tube"){g=`<rect x="80" y="40" width="40" height="80" rx="10" fill="${col}"/><rect x="88" y="28" width="24" height="16" rx="4" fill="currentColor" opacity=".5"/>`}
+ else if(sh==="brush"){for(let i=0;i<5;i++)g+=`<g transform="rotate(${-20+i*10} 100 120)"><rect x="96" y="30" width="8" height="70" rx="4" fill="${col}"/><path d="M96 100h8l-2 18h-4z" fill="currentColor" opacity=".55"/></g>`}
+ else if(sh==="lines"){const cs=["#d62828","#ffd23f","#1e66d0","#2a9d4b","#f57c1f"];cs.forEach((c,i)=>g+=`<path d="M40 ${44+i*16}q30-14 60 0t60 0" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round"/>`)}
+ else if(sh==="dice"){g=`<rect x="54" y="44" width="52" height="52" rx="10" fill="${col}" transform="rotate(-12 80 70)"/><rect x="104" y="58" width="48" height="48" rx="10" fill="#ffd23f" transform="rotate(10 128 82)"/>`+[[70,60],[90,80],[80,70]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#fff"/>`).join("")+`<circle cx="128" cy="82" r="5" fill="#141216"/>`}
+ else if(sh==="cards"){g=[0,1,2].map(i=>`<rect x="${64+i*14}" y="${30+i*6}" width="56" height="80" rx="8" fill="${["#1e66d0","#7b4fbf",col][i]}" stroke="var(--card)" stroke-width="3" transform="rotate(${-10+i*10} 100 80)"/>`).join("")}
+ return `<svg viewBox="0 0 200 150" width="${Math.round(200*s)}" style="max-width:86%;color:var(--ink)" aria-hidden="true">${g}</svg>`}
+
+const catOf=id=>CAT.find(c=>c.id===id);
+let filt="alla",sok="",cart=[],gift=300,ship="hamta";
+// pärlplatta i hero
+(function(){const pat=["....RRRR....","..RRYYYYRR..",".RYYYYYYYYR.",".RYKYYYYKYR.","RYYYYYYYYYYR","RYYYYYYYYYYR","RYKYYYYYYKYR","RYYKKKKKKYYR",".RYYYYYYYYR.",".RYYYYYYYYR.","..RRYYYYRR..","....RRRR...."],m={R:"#d62828",Y:"#ffd23f",K:"#1b1b1b",".":"color-mix(in srgb,var(--ink) 10%,transparent)"};let h="",k=0;pat.forEach(r=>[...r].forEach(c=>{h+=`<i style="background:${m[c]};animation-delay:${(k++)*6}ms"></i>`}));$("#board").innerHTML=h})();
+
+$("#cats").innerHTML=CAT.map(c=>`<button class="cat" type="button" data-c="${c.id}" aria-pressed="false"><span class="ic" style="background:${c.c}33">${art(c.id==="parlor"?"beads":c.id==="smycken"?"ring":c.id==="scrap"?"star":c.id==="konst"?"tubes":c.id==="pyssel"?"lines":"dice",c.c).replace('width="200"','width="40"')}</span><b>${c.n}</b><small>${c.s}</small></button>`).join("");
+$("#sort").innerHTML=`<button class="chip" data-c="alla" aria-pressed="true">Alla</button>`;
+function grid(){const q=sok.trim().toLowerCase();const L=P.filter(p=>(filt==="alla"||p.cat===filt)&&(!q||(p.t+" "+p.s+" "+catOf(p.cat).n).toLowerCase().includes(q)));
+ $("#grid").innerHTML=L.length?L.map(p=>{const c=catOf(p.cat);return `<article class="pr rv in" data-open="${p.id}"><div class="pi" style="background:${c.c}22"><span class="ex">EXEMPEL</span>${art(p.sh,p.var?p.var[2][1]:c.c)}</div><div class="pb"><small>${c.n}</small><h3>${esc(p.t)}</h3><small>${esc(p.s)}</small><div class="pf"><div><div class="price">${kr(p.p)}</div><div class="stock${p.st<6?" low":""}">${p.st<6?"Bara "+p.st+" kvar":"I lager"}</div></div><button class="add" type="button" data-add="${p.id}" aria-label="Lägg ${esc(p.t)} i varukorgen">+</button></div></div></article>`}).join(""):`<p class="empty">Inga träffar. Ring oss, vi har mycket mer i butiken än på webben.</p>`}
+document.addEventListener("click",e=>{
+ const c=e.target.closest("[data-c]");if(c){filt=filt===c.dataset.c?"alla":c.dataset.c;$$("[data-c]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===filt));grid();$("#grid").scrollIntoView({block:"start"});return}
+ const a=e.target.closest("[data-add]");if(a){const p=P.find(x=>x.id===a.dataset.add);if(p.var)return visa(p);lagg(p,null,1);return}
+ const o=e.target.closest("[data-open]");if(o){visa(P.find(x=>x.id===o.dataset.open));return}
+ if(e.target.closest("[data-cart]"))korg(true);
+ if(e.target.closest("[data-close]"))korg(false);
+ if(e.target.closest("[data-dx]"))$("#dlg").close();
+});
+$("#q").addEventListener("input",e=>{sok=e.target.value;grid()});
+function visa(p){const c=catOf(p.cat);let v=p.var?p.var[0]:null,n=1;
+ const r=()=>{$("#dlb").innerHTML=`<div class="pi" style="background:${c.c}22"><span class="ex">EXEMPEL</span>${art(p.sh,v?v[1]:c.c,1)}</div><small style="color:var(--muted)">${c.n}</small><h2 style="font-size:28px">${esc(p.t)}</h2><p class="sub">${esc(p.s)}. ${p.st<6?"Bara "+p.st+" kvar i lager.":"Finns i lager."} Hämta i butiken eller få det hemskickat.</p>${p.var?`<p style="margin:16px 0 0;font-weight:700">Färg: <span id="vn">${v[0]}</span></p><div class="sws">${p.var.map(x=>`<button type="button" style="background:${x[1]}" data-v="${x[0]}" aria-label="${x[0]}" aria-pressed="${x[0]===v[0]}"></button>`).join("")}</div>`:""}<div style="display:flex;gap:14px;align-items:center;margin-top:16px"><div class="price" style="font-size:24px">${kr(p.p)}</div><div class="q"><button type="button" data-n="-1">−</button><b id="nn">${n}</b><button type="button" data-n="1">+</button></div><button class="btn" id="dadd" type="button" style="margin-left:auto">Lägg i varukorg</button></div>`;
+ $$("#dlb [data-v]").forEach(b=>b.onclick=()=>{v=p.var.find(x=>x[0]===b.dataset.v);r()});
+ $$("#dlb [data-n]").forEach(b=>b.onclick=()=>{n=Math.max(1,Math.min(p.st,n+ +b.dataset.n));$("#nn").textContent=n});
+ $("#dadd").onclick=()=>{lagg(p,v,n);$("#dlg").close()}};r();$("#dlg").showModal()}
+function lagg(p,v,n){const key=p.id+(v?"|"+v[0]:"");const f=cart.find(x=>x.key===key);if(f)f.n=Math.min(p.st||99,f.n+n);else cart.push({key,id:p.id,t:p.t+(v?", "+v[0]:""),p:p.p,n,c:v?v[1]:catOf(p.cat||"parlor")?.c||"#c62828",max:p.st||99});rk();toast("Tillagd i varukorgen")}
+function rk(){const n=cart.reduce((s,x)=>s+x.n,0);$$(".cn").forEach(e=>e.textContent=n);
+ const sum=cart.reduce((s,x)=>s+x.n*x.p,0),fr=ship==="frakt"?(sum>=499?0:59):0;
+ $("#lines").innerHTML=cart.length?cart.map((x,i)=>`<div class="ln"><span class="sw" style="background:${x.c}"></span><div><b>${esc(x.t)}</b><br><small>${kr(x.p)} st</small></div><div class="q"><button type="button" data-q="${i}" data-d="-1">−</button><b>${x.n}</b><button type="button" data-q="${i}" data-d="1">+</button></div></div>`).join(""):`<p class="empty">Varukorgen är tom.</p>`;
+ $("#ship").innerHTML=cart.length?`<label class="opt"><input type="radio" name="sh" value="hamta" ${ship==="hamta"?"checked":""}> <span><b>Hämta i butiken</b> · gratis<br><small style="color:var(--muted)">Vi mejlar när den är klar att hämta</small></span></label><label class="opt"><input type="radio" name="sh" value="frakt" ${ship==="frakt"?"checked":""}> <span><b>Hemleverans</b> · ${sum>=499?"fri frakt":"59 kr (exempel), fri frakt från 499 kr"}</span></label>`:"";
+ $("#tot").textContent=kr(sum+fr);
+ $$("[data-q]").forEach(b=>b.onclick=()=>{const x=cart[b.dataset.q];x.n+= +b.dataset.d;if(x.n<1)cart.splice(b.dataset.q,1);else x.n=Math.min(x.max,x.n);rk()});
+ $$("input[name=sh]").forEach(r=>r.onchange=()=>{ship=r.value;rk()})}
+function korg(on){$("#dr").classList.toggle("on",on);$("#dr").setAttribute("aria-hidden",!on);if(on){$("#conote").hidden=true;rk()}}
+$("#checkout").onclick=()=>{$("#conote").hidden=false};
+let tt;function toast(m){$("#toast").textContent=m;$("#toast").classList.add("on");clearTimeout(tt);tt=setTimeout(()=>$("#toast").classList.remove("on"),1600)}
+// presentkort
+const A=[200,300,500,1000];$("#amts").innerHTML=A.map(a=>`<button type="button" data-a="${a}" aria-pressed="${a===gift}">${a} kr</button>`).join("");
+$("#amts").onclick=e=>{const b=e.target.closest("[data-a]");if(!b)return;gift=+b.dataset.a;$$("#amts button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#gcA").textContent=kr(gift)};
+$("#giftBtn").onclick=()=>{cart.push({key:"gift"+Date.now(),t:"Presentkort "+kr(gift),p:gift,n:1,c:"#c62828",max:5});rk();toast("Presentkort tillagt")};
+// event (exempel, rullande datum)
+function ics(e,d){const f=x=>x.toISOString().replace(/[-:]/g,"").split(".")[0]+"Z",t=new Date(d.getTime()+2*36e5);return "data:text/calendar;charset=utf-8,"+encodeURIComponent(`BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nDTSTART:${f(d)}\nDTEND:${f(t)}\nSUMMARY:HobbyShopen: ${e.t}\nLOCATION:HobbyShopen, Norra Rådmansgatan 2, Gävle\nDESCRIPTION:${e.x}\nEND:VEVENT\nEND:VCALENDAR`)}
+$("#ev").innerHTML=EV.map((e,k)=>{const d=new Date();d.setDate(d.getDate()+[4,10,16][k]);const [hh,mm]=e.h.split(":");d.setHours(+hh,+mm,0,0);return `<article class="ev rv"><div class="evd"><b>${d.getDate()}</b><span>${MAN[d.getMonth()]}</span><small>kl ${e.h}</small></div><div><span class="tag">Exempel</span><span class="tag t2">${esc(e.typ)}</span><h3>${esc(e.t)}</h3><p>${esc(e.x)}</p><a class="btn sm ghost" href="${ics(e,d)}" download="hobbyshopen-event.ics">+ Lägg i kalendern</a></div></article>`}).join("");
+// öppettider
+(function(){const n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,t=H[d],on=t&&h>=t[0]&&h<t[1];
+ $("#odot").classList.toggle("on",!!on);$("#otext").textContent=on?`Öppet till ${t[1]}:00`:"Stängt nu";
+ $("#ostat").textContent=on?`Vi har öppet nu, till ${t[1]}:00.`:"Stängt just nu. Webbshoppen har alltid öppet.";
+ $("#hrs").innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="${i===d?"td":""}"><span>${DAG[i]}</span><span>${H[i]?H[i][0]+"–"+H[i][1]:"Stängt"}</span></li>`).join("")})();
+grid();rk();
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});$$(".rv").forEach(el=>io.observe(el));
+</script>
+<script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){navigator.sendBeacon('https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'phc_wP9WM2RCqjbhnnLc5vghUwTms4P7swYvSCBHRWLp5Wxh',event:'forslag_visning',distinct_id:'anon-'+Math.random().toString(36).slice(2),properties:{slug:'hobbyshopen-gavle',version:'shop'}}))}}catch(e){}</script>
+</body>
+</html>
