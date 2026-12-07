@@ -1,0 +1,80 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:DMS;font-weight:400;src:url(node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:SG;font-weight:700;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#1b2440}
+canvas#c{position:absolute;inset:0}
+.cap{position:absolute;left:70px;right:70px;font:700 104px/1.02 SG,Inter,sans-serif;color:#fbf7f3;letter-spacing:-.02em;text-shadow:0 8px 40px rgba(0,0,0,.35)}
+.cap b{color:var(--acc)}
+.sm{font:600 40px Inter;color:rgba(251,247,243,.8);letter-spacing:0}
+.pill{display:inline-block;background:var(--acc);color:#1b1411;font:800 44px Inter;padding:22px 34px;border-radius:999px}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="t1" class="cap" style="top:170px"></div>
+<div id="t2" class="cap" style="bottom:110px;text-align:center"></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import {RoundedBoxGeometry} from "three/addons/geometries/RoundedBoxGeometry.js";
+import {RoomEnvironment} from "three/addons/environments/RoomEnvironment.js";
+await Promise.all(["700 34px SG","600 26px Inter","800 30px Inter","700 34px Inter","400 100px DMS"].map(f=>document.fonts.load(f)));
+const P=new URLSearchParams(location.search);
+const TH={A:{bg:["#1b2440","#5b4a66","#e0835a","#f2a865"],acc:"#ff8a3d",shape:"#ffb27a"},B:{bg:["#f6f4ef","#efece4","#e6e2d8","#dcd7cb"],acc:"#2b50ff",shape:"#2b50ff",ink:"#111214"},C:{bg:["#12062b","#2a0d5e","#5b22c9","#7a3cff"],acc:"#c6ff3d",shape:"#7a3cff"}}[P.get("t")||"A"];
+document.documentElement.style.setProperty("--acc",TH.acc);
+if(TH.ink){document.querySelectorAll(".cap").forEach(e=>{e.style.color=TH.ink;e.style.textShadow="none";e.style.fontFamily="DMS,serif";e.style.fontWeight="400";e.style.fontSize="116px"});const st=document.createElement("style");st.textContent=".sm{color:#55585f!important}.pill{color:#fff!important}";document.head.appendChild(st)}
+const R=new THREE.WebGLRenderer({canvas:document.getElementById("c"),antialias:true,preserveDrawingBuffer:true});
+R.setSize(1080,1920,false);R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;
+const S=new THREE.Scene();
+// bakgrund: gradient
+const bgc=document.createElement("canvas");bgc.width=8;bgc.height=512;const bx=bgc.getContext("2d");const g=bx.createLinearGradient(0,0,0,512);TH.bg.forEach((c,i)=>g.addColorStop(i/(TH.bg.length-1),c));bx.fillStyle=g;bx.fillRect(0,0,8,512);
+const bgt=new THREE.CanvasTexture(bgc);bgt.colorSpace=THREE.SRGBColorSpace;S.background=bgt;
+const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;
+const C=new THREE.PerspectiveCamera(32,1080/1920,.1,100);C.position.set(0,0,17);
+S.add(new THREE.AmbientLight(0xffffff,.4));const dl=new THREE.DirectionalLight(0xffffff,2.2);dl.position.set(3,5,6);S.add(dl);
+const rim=new THREE.PointLight(new THREE.Color(TH.acc),40,20);rim.position.set(-3,-2,3);S.add(rim);
+// skärm: ritad hemsida
+const sc=document.createElement("canvas");sc.width=720;sc.height=1560;const sx=sc.getContext("2d");
+const SITE_H=2800;const site=document.createElement("canvas");site.width=720;site.height=SITE_H;const s=site.getContext("2d");
+function rr(x,y,w,h,r,f){s.beginPath();s.roundRect(x,y,w,h,r);s.fillStyle=f;s.fill()}
+s.fillStyle="#fff";s.fillRect(0,0,720,SITE_H);
+s.fillStyle="#16181d";s.font="700 34px Inter";s.fillText("Exempelverkstaden",40,110);s.fillRect(620,88,50,6);s.fillRect(620,104,50,6);
+const hg=s.createLinearGradient(0,150,720,650);hg.addColorStop(0,"#14213d");hg.addColorStop(1,"#274690");rr(24,150,672,560,40,hg);
+s.fillStyle="rgba(255,255,255,.75)";s.font="600 26px Inter";s.fillText("Bilverkstad i Gävle",64,230);
+s.fillStyle="#fff";s.font="700 64px SG";["Service som","håller hela","vägen."].forEach((l,i)=>s.fillText(l,64,320+i*72));
+rr(64,560,330,80,40,TH.acc);s.fillStyle="#111";s.font="800 30px Inter";s.fillText("Ring 026-00 00 00",92,612);
+s.fillStyle="#f5a400";s.font="700 34px Inter";s.fillText("★★★★★",40,790);s.fillStyle="#555";s.font="600 28px Inter";s.fillText("4,8 · 112 omdömen",210,790);
+["Service","Däck","AC","Bromsar","Besiktning","Hjulinställning"].forEach((t,i)=>{const x=24+(i%2)*344,y=840+Math.floor(i/2)*190;rr(x,y,328,170,28,"#f1f3f8");s.fillStyle="#16181d";s.font="700 32px Inter";s.fillText(t,x+28,y+100)});
+rr(24,1440,672,200,28,"#f1f3f8");s.fillStyle="#16181d";s.font="600 30px Inter";s.fillText("Öppettider",56,1500);s.font="700 34px Inter";s.fillText("Mån–fre 07–17",56,1570);
+rr(24,1680,672,420,40,"#14213d");s.fillStyle="#fff";s.font="700 48px SG";s.fillText("Så hittar du hit",64,1770);rr(64,1810,592,250,24,"#274690");
+s.fillStyle="#ffffff";s.font="600 28px Inter";s.fillText("Kartan",320,1950);
+rr(24,2140,672,300,40,"#f1f3f8");s.fillStyle="#16181d";s.font="700 44px SG";s.fillText("Boka tid",64,2230);rr(64,2280,592,100,50,TH.acc);s.fillStyle="#111";s.font="800 32px Inter";s.fillText("Ring oss nu",250,2343);
+s.fillStyle="#999";s.font="600 22px Inter";s.fillText("Exempel – påhittat företag",40,2700);
+const stex=new THREE.CanvasTexture(sc);stex.colorSpace=THREE.SRGBColorSpace;stex.anisotropy=8;
+function drawScreen(scroll,blank){sx.fillStyle=blank?"#e9ecf2":"#fff";sx.fillRect(0,0,720,1560);if(blank){sx.fillStyle="#9aa1ad";sx.font="700 56px Inter";sx.textAlign="center";sx.fillText("Ingen hemsida",360,760);sx.font="600 34px Inter";sx.fillText("hittades",360,820);sx.textAlign="left"}else sx.drawImage(site,0,-scroll);stex.needsUpdate=true}
+// telefon
+const phone=new THREE.Group();S.add(phone);
+const body=new THREE.Mesh(new RoundedBoxGeometry(3.3,6.8,.38,8,.42),new THREE.MeshPhysicalMaterial({color:0x111216,metalness:.7,roughness:.25,clearcoat:1}));phone.add(body);
+const scr=new THREE.Mesh(new THREE.PlaneGeometry(3.04,6.54),new THREE.MeshBasicMaterial({map:stex,toneMapped:false}));scr.position.z=.195;phone.add(scr);
+const cam=new THREE.Mesh(new THREE.CapsuleGeometry(.09,.5,4,12),new THREE.MeshBasicMaterial({color:0x000000}));cam.rotation.z=Math.PI/2;cam.position.set(0,3.02,.2);phone.add(cam);
+// svävande glasformer
+const shapes=[];const gm=new THREE.MeshPhysicalMaterial({color:new THREE.Color(TH.shape),metalness:.1,roughness:.08,transmission:.6,thickness:1,clearcoat:1,iridescence:.6});
+[[new THREE.TorusGeometry(.8,.28,32,64),-3.1,1.2,-2],[new THREE.IcosahedronGeometry(.7,1),3.1,-2.6,-1.5],[new THREE.SphereGeometry(.45,48,48),3.2,2.2,-3],[new THREE.TorusKnotGeometry(.5,.16,128,16),-3.0,-4.6,-2.5]].forEach(([geo,x,y,z])=>{const m=new THREE.Mesh(geo,gm);m.position.set(x,y,z);S.add(m);shapes.push(m)});
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));const seg=(t,a,b)=>cl((t-a)/(b-a));
+function cap(el,html,t,a,b){const k=seg(t,a,a+.35),o=1-seg(t,b-.3,b);const v=Math.min(k,o);el.innerHTML=v>0?html:"";el.style.opacity=v;el.style.transform=`translateY(${(1-ease(k))*60}px) scale(${.96+.04*ease(k)})`}
+window.renderAt=(t)=>{ // t i sekunder, 0..12
+  const blank=t<3.2;const scroll=blank?0:ease(seg(t,4.2,9.2))*(SITE_H-1560);drawScreen(scroll,blank);
+  const intro=ease(seg(t,0,1.4));phone.position.set(0,-1.75+(1-intro)*-10,0);
+  const spin=ease(seg(t,2.9,3.9));phone.rotation.set(-.12+.08*Math.sin(t*1.1),(1-intro)*1.2+spin*Math.PI*2+.18*Math.sin(t*.8),.05*Math.sin(t*.7));
+  const zoom=ease(seg(t,9.4,10.4));phone.scale.setScalar(.8-.14*zoom);phone.position.y+=zoom*.15;
+  shapes.forEach((m,i)=>{m.rotation.x=t*.5+i;m.rotation.y=t*.7+i;m.position.y+=Math.sin(t*1.3+i)*.004});
+  R.render(S,C);
+  const t1=document.getElementById("t1"),t2=document.getElementById("t2");
+  if(t<3.3)cap(t1,"Din kund googlar dig.<br><b>Vad hittar de?</b>",t,.3,3.3);
+  else if(t<9.3)cap(t1,"Så här i stället.<br><span class='sm'>Klar på 7 dagar. Du ser den först.</span>",t,3.6,9.3);
+  else cap(t1,"<b>4 900 kr</b> exkl. moms.<br><span class='sm'>Betala när du är nöjd.</span>",t,9.5,13);
+  if(t>=10)cap(t2,"<span class='pill'>sveblush.shop/hemsidor</span>",t,10.1,13);else{t2.innerHTML="";}
+};
+document.fonts.ready.then(()=>{window.ready=true});
+</script></body></html>

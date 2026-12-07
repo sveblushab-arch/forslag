@@ -1,0 +1,115 @@
+import pathlib, sys
+from playwright.sync_api import sync_playwright
+R = pathlib.Path(__file__).resolve().parent; F = (R/"node_modules/@fontsource").as_uri()
+OUT = R/"ut"; OUT.mkdir(exist_ok=True)
+
+FONTS = f"""
+@font-face{{font-family:Inter;font-weight:400;src:url({F}/inter/files/inter-latin-400-normal.woff2)}}
+@font-face{{font-family:Inter;font-weight:600;src:url({F}/inter/files/inter-latin-600-normal.woff2)}}
+@font-face{{font-family:Inter;font-weight:800;src:url({F}/inter/files/inter-latin-800-normal.woff2)}}
+@font-face{{font-family:SG;font-weight:700;src:url({F}/space-grotesk/files/space-grotesk-latin-700-normal.woff2)}}
+@font-face{{font-family:SG;font-weight:500;src:url({F}/space-grotesk/files/space-grotesk-latin-500-normal.woff2)}}
+@font-face{{font-family:DMS;font-weight:400;src:url({F}/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2)}}
+@font-face{{font-family:Mono;font-weight:500;src:url({F}/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}}
+"""
+
+T = {
+ "A": dict(namn="Skymning", bg="radial-gradient(120% 90% at 75% 85%,#f2a865 0%,#e0835a 18%,#5b4a66 45%,#1b2440 80%)", ink="#fbf7f3", mu="rgba(251,247,243,.72)",
+           acc="#ff8a3d", card="rgba(24,18,16,.42)", bd="rgba(255,255,255,.2)", hf="SG", hw=700, glass=True, logo_bg="#fbf7f3", logo_tx="#1b1411"),
+ "B": dict(namn="Ren redaktion", bg="#f6f4ef", ink="#111214", mu="#55585f", acc="#2b50ff", card="#ffffff", bd="#e3e1da", hf="DMS", hw=400, glass=False, logo_bg="#111214", logo_tx="#f6f4ef"),
+ "C": dict(namn="Elektrisk", bg="radial-gradient(70% 60% at 85% 15%,#7a3cff 0%,transparent 60%),radial-gradient(60% 60% at 10% 95%,#00c2ff55 0%,transparent 60%),#12062b", ink="#ffffff", mu="rgba(255,255,255,.72)",
+           acc="#c6ff3d", card="rgba(255,255,255,.07)", bd="rgba(255,255,255,.16)", hf="SG", hw=700, glass=True, logo_bg="#c6ff3d", logo_tx="#12062b"),
+}
+
+def phone(t, w=300, rot=0):
+    h = int(w*2.05)
+    return f"""<div class="ph" style="width:{w}px;height:{h}px;transform:rotate({rot}deg)"><div class="scr">
+      <div class="nav"><b>Exempelverkstaden</b><i></i></div>
+      <div class="hero"><small>Bilverkstad i Gävle</small><h4>Service som håller hela vägen.</h4><span class="cta">Ring 026-00 00 00</span></div>
+      <div class="rate">★★★★★ <span>4,8 · 112 omdömen</span></div>
+      <div class="tiles"><i>Service</i><i>Däck</i><i>AC</i><i>Bromsar</i></div>
+      <div class="hrs"><span>Mån–fre</span><b>07–17</b></div>
+    </div><em class="tagx">Exempel</em></div>"""
+
+def css(t):
+    hf = f'"{t["hf"]}",Inter,sans-serif'
+    return FONTS + f"""
+*{{box-sizing:border-box;margin:0}}
+body{{width:var(--w);height:var(--h);background:{t['bg']};color:{t['ink']};font-family:Inter,sans-serif;overflow:hidden;position:relative}}
+.h{{font-family:{hf};font-weight:{t['hw']};letter-spacing:-.02em;line-height:1.02}}
+.acc{{color:{t['acc']}}}
+.mu{{color:{t['mu']}}}
+.card{{background:{t['card']};border:1px solid {t['bd']};border-radius:28px;{'backdrop-filter:blur(20px);' if t['glass'] else 'box-shadow:0 20px 50px rgba(0,0,0,.08);'}}}
+.logo{{display:inline-grid;place-items:center;background:{t['logo_bg']};color:{t['logo_tx']};font-family:SG;font-weight:700;border-radius:22%}}
+.ph{{position:relative;border-radius:46px;background:#0c0c0f;padding:12px;box-shadow:0 40px 80px rgba(0,0,0,.35),inset 0 0 0 2px #2a2a30}}
+.scr{{width:100%;height:100%;border-radius:36px;overflow:hidden;background:#fff;color:#16181d;font-family:Inter;display:flex;flex-direction:column}}
+.nav{{display:flex;justify-content:space-between;align-items:center;padding:34px 18px 10px;font-size:13px}}.nav i{{width:22px;height:3px;background:#16181d;box-shadow:0 6px 0 #16181d}}
+.hero{{margin:6px 12px;padding:22px 16px;border-radius:20px;background:linear-gradient(140deg,#14213d,#274690);color:#fff}}
+.hero small{{opacity:.75;font-size:11px}}.hero h4{{font-family:SG;font-size:24px;line-height:1.05;margin:8px 0 14px}}
+.cta{{display:inline-block;background:{t['acc'] if t['acc']!='#c6ff3d' else '#c6ff3d'};color:#111;font-weight:800;font-size:12px;padding:9px 12px;border-radius:999px}}
+.rate{{margin:12px 16px 0;color:#f5a400;font-size:14px}}.rate span{{color:#555;font-size:12px}}
+.tiles{{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px}}.tiles i{{font-style:normal;background:#f1f3f8;border-radius:12px;padding:16px 10px;font-weight:600;font-size:13px}}
+.hrs{{margin:4px 12px;display:flex;justify-content:space-between;background:#f1f3f8;border-radius:12px;padding:12px;font-size:13px}}
+.tagx{{position:absolute;top:-14px;right:-14px;background:#fff;color:#111;font:600 13px Inter;padding:5px 10px;border-radius:999px;font-style:normal;box-shadow:0 6px 16px rgba(0,0,0,.2)}}
+.pill{{display:inline-block;border:1px solid {t['bd']};border-radius:999px;padding:10px 18px;font-weight:600}}
+.url{{font-family:Mono;font-weight:500}}
+"""
+
+def page(t, w, h, body):
+    return f"<!doctype html><html><head><meta charset=utf-8><style>:root{{--w:{w}px;--h:{h}px}}{css(t)}</style></head><body>{body}</body></html>"
+
+def assets(k):
+    t = T[k]; A = {}
+    A["profil"] = (1080,1080, f"""<div style="position:absolute;inset:0;display:grid;place-items:center"><div class="logo" style="width:620px;height:620px;font-size:430px;box-shadow:0 40px 120px rgba(0,0,0,.35)">S</div></div>""")
+    A["banner"] = (1640,624, f"""<div style="position:absolute;left:110px;top:120px;width:860px">
+      <div class="mu" style="font-weight:600;font-size:28px;margin-bottom:18px">SveBlush · hemsidor för företag</div>
+      <div class="h" style="font-size:92px">Hemsidor som ger <span class="acc">fler kunder.</span></div>
+      <div style="margin-top:30px;display:flex;gap:14px;align-items:center;font-size:26px"><span class="pill">Klar på 7 dagar</span><span class="pill">Betala när du är nöjd</span></div></div>
+      <div style="position:absolute;right:150px;top:70px">{phone(t,260,6)}</div>""")
+    A["inlagg1"] = (1080,1350, f"""<div style="position:absolute;left:84px;top:110px;right:84px">
+      <div class="mu" style="font-size:34px;font-weight:600">Fråga dig själv</div>
+      <div class="h" style="font-size:124px;margin-top:20px">Din kund googlar dig.<br><span class="acc">Vad hittar de?</span></div></div>
+      <div class="card" style="position:absolute;left:84px;right:84px;top:640px;padding:30px 36px;font-size:30px">
+      <div style="display:flex;gap:16px;align-items:center;border:2px solid {t['bd']};border-radius:999px;padding:16px 24px" class="mu">⌕&nbsp; exempelverkstaden gävle</div>
+      <div style="margin-top:22px;font-weight:600">Exempelverkstaden</div><div class="mu" style="font-size:26px">★ 4,8 · Bilverkstad</div>
+      <div style="margin-top:8px;color:#ff6b5f;font-weight:600">Stängt · Öppnar 14:00 <span class="mu" style="font-weight:400">(fel tid)</span></div>
+      <div class="mu" style="font-size:26px;margin-top:6px">Ingen webbplats</div></div>
+      <div class="card" style="position:absolute;left:84px;right:84px;bottom:90px;padding:40px;font-size:36px;line-height:1.35">
+      Fel öppettider i en katalog. Ett nummer som inte går att trycka på. Ingen egen sida.<br><b>Varje sak kostar kunder.</b></div>""")
+    A["inlagg2"] = (1080,1350, f"""<div style="position:absolute;left:84px;top:110px;right:84px">
+      <div class="h" style="font-size:150px">7 dagar.</div>
+      <div class="h acc" style="font-size:150px">4 900 kr.</div>
+      <div class="mu" style="font-size:36px;margin-top:26px;font-weight:600">exkl. moms · 249 kr/mån för drift</div></div>
+      <div style="position:absolute;right:90px;bottom:-140px">{phone(t,330,-8)}</div>
+      <div style="position:absolute;left:84px;bottom:120px;font-size:40px;font-weight:600;width:460px;line-height:1.3">Du ser sidan först.<br>Du betalar när du är nöjd.</div>""")
+    A["inlagg3"] = (1080,1350, f"""<div style="position:absolute;left:84px;top:110px;right:84px">
+      <div class="mu" style="font-size:34px;font-weight:600">Gratis på 30 sekunder</div>
+      <div class="h" style="font-size:118px;margin-top:20px">Hur ser din sida ut <span class="acc">i mobilen?</span></div></div>
+      <div style="position:absolute;left:0;right:0;top:600px;display:flex;justify-content:center"><div class="card" style="width:420px;height:420px;border-radius:50%;display:grid;place-items:center;border-width:18px;border-color:{t['acc']}"><div style="text-align:center"><div class="h" style="font-size:130px">38</div><div class="mu" style="font-size:30px;font-weight:600">mobilbetyg</div></div></div></div>
+      <div class="card" style="position:absolute;left:84px;right:84px;bottom:90px;padding:40px">
+      <div style="font-size:36px;line-height:1.35">Testa din hemsida gratis. Du får Googles mobilbetyg direkt.</div>
+      <div class="url acc" style="font-size:34px;margin-top:22px">sveblush.shop/pages/sajtkoll</div></div>""")
+    A["pin1"] = (1000,1500, f"""<div style="position:absolute;left:80px;top:100px;right:80px">
+      <div class="mu" style="font-size:32px;font-weight:600">SveBlush · hemsidor för företag</div>
+      <div class="h" style="font-size:120px;margin-top:22px">Hemsida klar på <span class="acc">7 dagar.</span></div>
+      <div class="mu" style="font-size:36px;margin-top:24px;font-weight:600">4 900 kr exkl. moms · betala när du är nöjd</div></div>
+      <div style="position:absolute;left:50%;bottom:-180px;transform:translateX(-50%)">{phone(t,380,0)}</div>""")
+    A["pin2"] = (1000,1500, f"""<div style="position:absolute;left:80px;top:100px;right:80px">
+      <div class="mu" style="font-size:32px;font-weight:600">Checklista för småföretag</div>
+      <div class="h" style="font-size:104px;margin-top:22px">5 saker din hemsida <span class="acc">måste ha</span></div></div>
+      <div class="card" style="position:absolute;left:80px;right:80px;top:640px;padding:46px 50px;font-size:40px;line-height:1.9">
+      <div>1. Telefon som går att trycka på</div><div>2. Rätt öppettider</div><div>3. Dina omdömen</div><div>4. Vad du gör och vad det kostar</div><div>5. Karta och adress</div></div>
+      <div class="url acc" style="position:absolute;left:80px;bottom:90px;font-size:32px">sveblush.shop/pages/sajtkoll</div>""")
+    return A
+
+def render(keys):
+    with sync_playwright() as pw:
+        b = pw.chromium.launch()
+        for k in keys:
+            for n,(w,h,body) in assets(k).items():
+                pg = b.new_page(viewport={"width":w,"height":h}); f=OUT/"_t.html"; f.write_text(page(T[k],w,h,body)); pg.goto(f.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
+                pg.screenshot(path=str(OUT/f"{k}_{n}.png")); pg.close()
+        b.close()
+
+if __name__ == "__main__":
+    render(sys.argv[1:] or list(T))
