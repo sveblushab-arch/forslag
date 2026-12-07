@@ -1,0 +1,252 @@
+{
+  "slug": "rafals-bygg-sundsvall",
+  "namn": "Rafals Bygg",
+  "bolag": "Rafals Bygg i Sundsvall AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Rafals",
+    "Bygg"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "HomeAndConstructionBusiness",
+  "adress": "Granbacken 3",
+  "postnr": "856 34",
+  "stad": "Sundsvall",
+  "telefon": "073-566 10 33",
+  "telefonIntl": "+46735661033",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/rafalsbygg/",
+  "facebook": "https://www.facebook.com/RafalsBygg",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,8",
+      "antal": "40 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Bygga nytt": [
+      [
+        "Nya hus",
+        "Från platta till nyckelfärdigt",
+        "Offert"
+      ],
+      [
+        "Fasad, altan och tak",
+        "Takbyte och renovering",
+        "Offert"
+      ],
+      [
+        "Fönster",
+        "Byte av fönster",
+        "Offert"
+      ]
+    ],
+    "Renovera": [
+      [
+        "Kök",
+        "Byte av kök",
+        "Offert"
+      ],
+      [
+        "Badrum",
+        "Renovering",
+        "Offert"
+      ],
+      [
+        "Lägenheter",
+        "Helrenovering",
+        "Offert"
+      ],
+      [
+        "Målning",
+        "Inne och ute",
+        "Offert"
+      ],
+      [
+        "Snickeri",
+        "Mindre och större jobb",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "40",
+      "titel": "omdömen på Reco",
+      "text": "Nöjda kunder i Sundsvall med omnejd."
+    },
+    {
+      "big": "2005",
+      "titel": "började vi bygga",
+      "text": "Under namnet Rafals Bygg sedan 2014."
+    }
+  ],
+  "faq": [
+    [
+      "Bygger ni hela hus?",
+      "Ja, vi bygger nya hus – också nyckelfärdiga."
+    ],
+    [
+      "Renoverar ni kök och badrum?",
+      "Ja, vi byter kök och renoverar badrum och lägenheter."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring 073-566 10 33 eller mejla, så kommer vi ut och tittar."
+    ],
+    [
+      "Gör ni tak och fasad?",
+      "Ja, vi byter och renoverar tak, fasader och altaner."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–fredag 08–17."
+    ]
+  ],
+  "seo": {
+    "title": "Rafals Bygg – byggfirma i Sundsvall",
+    "description": "Nya hus, kök, badrum, fasad, tak och målning i Sundsvall. 4,8 på Reco med 40 omdömen. Bygger sedan 2005. Ring 073-566 10 33."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska byggas?",
+    "prisNot": "Varje jobb får en egen offert – vi kommer ut och tittar först.",
+    "tjanstCta": "Ring för offert",
+    "varforKicker": "Därför väljer Sundsvall oss",
+    "varforRubrik": "Noggrant byggt sedan 2005",
+    "kontaktRubrik": "Dags att bygga?",
+    "kontaktText": "Ring eller mejla oss, så bokar vi ett besök och lämnar en offert.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Byggfirman i Sundsvall",
+    "ingress": "Nya hus, kök, badrum, fasad och tak – från Sundsvall. 4,8 på Reco med 40 omdömen. Ring för offert.",
+    "pitchRubrik": "Rafals Bygg, 40 nöjda omdömen – men Google ombeds att inte visa er sida",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 40000,
+    "doman": "rafalsbygg.se",
+    "idag": [
+      "En rad i koden ber Google att inte visa startsidan",
+      "Knapparna Kontakta oss, Våra projekt och Boka leder ingenstans",
+      "Sidfoten säger © 2024",
+      "Tjänsterna i sidfoten går alla till samma sida"
+    ],
+    "medSida": [
+      "Gjord för att synas på Google",
+      "Varje knapp går rätt",
+      "Aktuell och uppdaterad",
+      "Varje tjänst med egen beskrivning"
+    ]
+  },
+  "mejl": {
+    "till": "info@rafalsbygg.se",
+    "amne": "Rafals Bygg, jag har byggt en hemsida åt er",
+    "hej": "Rafal",
+    "ert": "firman",
+    "iakttagelse": "Rafals Bygg har 4,8 på Reco med 40 omdömen.",
+    "problem": "Men er hemsida har två saker som kostar er kunder.",
+    "svagheter": [
+      {
+        "brist": "Koden på startsidan ber Google att inte visa den",
+        "forbattring": "Den nya är gjord för att synas",
+        "kalla": "startsidans kod 7 dec (meta robots 'noindex, follow')"
+      },
+      {
+        "brist": "Knapparna \"Kontakta oss\" och \"Boka\" leder ingenstans",
+        "forbattring": "På den nya går de rätt",
+        "kalla": "er hemsida 7 dec (länkarna går till '#')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Syns på Google",
+        "Inget i koden som stoppar sökningar."
+      ],
+      [
+        "Fler förfrågningar",
+        "Varje knapp leder till ett samtal eller mejl."
+      ],
+      [
+        "Omdömena först",
+        "Era 40 omdömen syns direkt."
+      ],
+      [
+        "Samma adress",
+        "Ni behåller rafalsbygg.se och e-posten."
+      ]
+    ],
+    "prisJamforelse": "mindre än en procent av ett köksbyte",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "21 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://rafalsbygg.se/ (Firecrawl 7 dec 2026) – 073-566 10 33, info@rafalsbygg.se, mån–fre 08–17, Granbacken 3, 856 34 Sundsvall; 'verksamt … sedan 2005, och under namnet Rafals Bygg sedan 2014'; tjänster kök, hus, målning, fasad/altan/tak, snickeri, fönster; meta robots 'noindex, follow'; knappar 'Våra projekt', 'Kontakta oss', 'BOKA ETT TID', 'Läs mer' och FAQ går till '#'; 'Copyright © 2024'; Reco-widget 4,8 (40)",
+    "https://www.reco.se/rafals-bygg-i-sundsvall (agent 7 dec 2026) – 4,8 (40); nya villor, nyckelfärdiga hus, fasad, takbyte, fönsterbyte, lägenhetsrenovering, kök, badrum, målning",
+    "allabolag (agent 7 dec 2026) – AB reg. 2018, oms. 10 271 tkr, årets resultat 38 tkr (2025-12)"
+  ],
+  "status": {
+    "byggd": "2026-12-07",
+    "kopsignal": 4,
+    "signaler": "Lyft: noindex + döda knappar +2, oms. 10,3 Mkr med vinst +1, hantverk +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://rafalsbygg.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-07",
+    "brister": [
+      "noindex (meta robots 'noindex, follow' på startsidan)",
+      "doda_lankar ('Kontakta oss', 'Våra projekt', 'BOKA ETT TID', FAQ går till '#')",
+      "gammalt_ar ('Copyright © 2024')"
+    ]
+  }
+}

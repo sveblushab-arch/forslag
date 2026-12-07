@@ -1,0 +1,247 @@
+{
+  "slug": "wallons-motor-kungsor",
+  "namn": "Wallons Motor",
+  "bolag": "Wallons Motor",
+  "bolagsform": "HB",
+  "logo": [
+    "Wallons",
+    "Motor"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Kungsgatan 1",
+  "postnr": "736 36",
+  "stad": "Kungsör",
+  "telefon": "0227-121 50",
+  "telefonIntl": "+4622712150",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "44 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      15
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Från bromsar till motor",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och mer": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ],
+      [
+        "Hyrbil",
+        "Medan bilen står hos oss",
+        "Ring för pris"
+      ],
+      [
+        "Försäkringsskador",
+        "Vi hjälper till med skadan",
+        "Ring för pris"
+      ],
+      [
+        "Assistansförsäkring",
+        "Hjälp på vägen",
+        "Fråga oss"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Kungsör."
+    },
+    {
+      "big": "44",
+      "titel": "omdömen på Google",
+      "text": "Nöjda kunder på Kungsgatan."
+    },
+    {
+      "big": "5",
+      "titel": "dagar i veckan",
+      "text": "Måndag–torsdag 08–17, fredag 08–15."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0227-121 50 under öppettiderna."
+    ],
+    [
+      "Kan jag få hyrbil?",
+      "Ja, vi har hyrbil medan er bil står hos oss."
+    ],
+    [
+      "Byter ni däck?",
+      "Ja, vi byter och säljer däck och fälgar."
+    ],
+    [
+      "Var ligger ni?",
+      "Kungsgatan 1 i Kungsör."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 08–17, fredag 08–15, lunch 12–13. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Wallons Motor – bilverkstad i Kungsör",
+    "description": "Service, reparation, däck och hyrbil på Kungsgatan 1 i Kungsör. 4,8 på Google med 44 omdömen. Ring 0227-121 50."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Kungsör oss",
+    "varforRubrik": "Allt för bilen på ett ställe",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Kungsör",
+    "ingress": "Service, reparation, däck och hyrbil på Kungsgatan 1. 4,8 på Google med 44 omdömen. Ring så hjälper vi er.",
+    "pitchRubrik": "Wallons Motor, 4,8 på Google – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Det som saknas är en egen plats på nätet med rätt tider. Den här sidan är redan byggd och kan vara live på wallonsmotor.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "wallonsmotor.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Kundernas säger 07.45–16 på fredagar, AD 08–15",
+      "Pelarns Bilverkstad i Kungsör har 224 omdömen",
+      "44 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "Egen adress, wallonsmotor.se, som ni äger",
+      "Rätt öppettider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Era omdömen syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "wallonsmotor@adbilverkstad.se",
+    "amne": "Wallons Motor, jag har byggt en hemsida åt er",
+    "hej": "Wallons Motor",
+    "ert": "verkstaden",
+    "iakttagelse": "Ni har 4,8 på Google med 44 omdömen.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Kundernas säger att ni stänger 16 på fredagar, AD säger 15",
+        "forbattring": "Den nya visar rätt tid",
+        "kalla": "Kundernas och AD:s verkstadssida 7 dec"
+      },
+      {
+        "brist": "Pelarns i Kungsör har 224 omdömen, ni har ingen sida att klicka till",
+        "forbattring": "Den nya visar era tjänster direkt",
+        "kalla": "Kundernas (Google-betyg, ortslistan Kungsör)"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "En plats där öppettiderna alltid stämmer."
+      ],
+      [
+        "Allt på ett ställe",
+        "Service, däck och hyrbil synliga direkt."
+      ],
+      [
+        "Den är er",
+        "Er egen adress, wallonsmotor.se, som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "kommer förbi",
+    "psDatum": "21 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-arboga/verkstaeder/wallons-motor/ (Firecrawl 7 dec 2026) – Wallons Motor, Kungsgatan 1, 736 36 Kungsör, 0227-121 50, wallonsmotor@adbilverkstad.se, mån–tor 08–17, fre 08–15, lunch 12–13, helger stängt; elektronik, service, reparation, assistansförsäkring, diesel, AD AutoClub, däck och fälg, hyrbil, försäkringsskador",
+    "https://kundernas.se/wallons-motor-ad-bilverkstad (agent 7 dec 2026) – 4,8 (44 Google + 1 Trustpilot), mån–tor 07:45–17, fre 07:45–16; webbplats = AD-sidan",
+    "https://kundernas.se/stad/kungsor (agent 7 dec 2026) – Pelarns Bilverkstad 4,7 (224)",
+    "merinfo (agent 7 dec 2026) – 'AD Bilverkstad Wallóns Motor' = Handelsbolag Wallons Motor; allabolag: närstående AB Wallon Motor, 4 anst., oms. 8 456 tkr 2025 (vilket bolag som driver verkstaden i dag är inte bekräftat – båda är juridiska personer)"
+  ],
+  "status": {
+    "byggd": "2026-12-07",
+    "kopsignal": 4,
+    "signaler": "fel info (fredagstider skiljer) +2, konkurrent med fler omdömen +1, verkstad +1",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "wallonsmotor.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 7 dec: wallonsmotor.se saknar DNS; agentens domänsökning 7 dec [wallonsmotor.se, wallons.se, wallonsmotor.com]: 0 träffar; Kundernas webbplatsfält = AD-sidan"
+  }
+}

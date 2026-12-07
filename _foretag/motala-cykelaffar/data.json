@@ -1,0 +1,242 @@
+{
+  "slug": "motala-cykelaffar",
+  "namn": "Motala Cykelaffär",
+  "bolag": "Nya Motala Cykelaffär AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Motala",
+    "Cykel"
+  ],
+  "tema": "butik",
+  "schemaTyp": "BikeStore",
+  "adress": "Drottninggatan 18",
+  "postnr": "591 35",
+  "stad": "Motala",
+  "telefon": "0141-21 18 89",
+  "telefonIntl": "+46141211889",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,4",
+      "antal": "41 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      10,
+      18
+    ],
+    [
+      "Tisdag",
+      10,
+      18
+    ],
+    [
+      "Onsdag",
+      10,
+      18
+    ],
+    [
+      "Torsdag",
+      10,
+      18
+    ],
+    [
+      "Fredag",
+      10,
+      18
+    ],
+    [
+      "Lördag",
+      10,
+      13
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Cyklar": [
+      [
+        "Barncyklar",
+        "De första cyklarna",
+        "Se butiken"
+      ],
+      [
+        "Elcyklar",
+        "För vardag och pendling",
+        "Se butiken"
+      ],
+      [
+        "Vuxencyklar",
+        "Till stad och landsväg",
+        "Se butiken"
+      ]
+    ],
+    "Allt runt cykeln": [
+      [
+        "Tillbehör",
+        "Allt cykeln behöver",
+        "Se butiken"
+      ],
+      [
+        "Kläder",
+        "För dig som cyklar",
+        "Se butiken"
+      ],
+      [
+        "Beställning",
+        "Vi tar hem det mesta",
+        "Fråga oss"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "1943",
+      "titel": "öppnade butiken",
+      "text": "Cykelbutik på Drottninggatan i över 80 år."
+    },
+    {
+      "big": "4,4",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Motala."
+    },
+    {
+      "big": "41",
+      "titel": "omdömen på Google",
+      "text": "Nöjda kunder i butiken."
+    }
+  ],
+  "faq": [
+    [
+      "Har ni elcyklar?",
+      "Ja, vi har cyklar från barncyklar till elcyklar."
+    ],
+    [
+      "Kan ni beställa hem något ni inte har?",
+      "Ja, lagret innehåller inte allt men vi tar hem det mesta."
+    ],
+    [
+      "Var ligger butiken?",
+      "Drottninggatan 18 i Motala."
+    ],
+    [
+      "När har ni öppet?",
+      "Vardagar 10–18 (lunch 12.30–13.30), lördag 10–13."
+    ],
+    [
+      "Hur når jag er?",
+      "Ring 0141-21 18 89 under öppettiderna."
+    ]
+  ],
+  "seo": {
+    "title": "Motala Cykelaffär – cykelbutik i Motala sedan 1943",
+    "description": "Cyklar från barncyklar till elcyklar, tillbehör och kläder på Drottninggatan 18 i Motala. 4,4 på Google. Ring 0141-21 18 89."
+  },
+  "text": {
+    "navTjanster": "Sortiment",
+    "tjanstRubrik": "Vad letar du efter?",
+    "prisNot": "Priser och modeller i butiken – ring om du vill veta om något finns inne.",
+    "tjanstCta": "Ring butiken",
+    "varforKicker": "Därför väljer Motala oss",
+    "varforRubrik": "Cyklar i Motala sedan 1943",
+    "kontaktRubrik": "Dags för ny cykel?",
+    "kontaktText": "Kom in i butiken på Drottninggatan eller ring oss.",
+    "enhet": "köp",
+    "enhetPlural": "köp",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Cykelbutiken mitt i Motala",
+    "ingress": "Cyklar från barncyklar till elcyklar, tillbehör och kläder på Drottninggatan 18 – sedan 1943.",
+    "pitchRubrik": "Motala Cykelaffär, sedan 1943 – nu är den nya sidan klar",
+    "pitchIngress": "Ni har redan det svåraste: en butik som funnits sedan 1943 och nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 3000,
+    "doman": "motalacykelaffar.se",
+    "idag": [
+      "Startsidan säger att sidan och webbshoppen inte är uppdaterade",
+      "Den utlovade nya sidan 'under våren 2021' kom aldrig",
+      "Kunderna får mejla för att veta vad som finns",
+      "Era omdömen syns inte"
+    ],
+    "medSida": [
+      "En sida som visar butiken i dag",
+      "Klar nu – ni betalar först när ni är nöjda",
+      "Ring eller kom förbi med ett tryck",
+      "Era omdömen syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "butik@motalacykelaffar.se",
+    "amne": "Motala Cykelaffär, jag har byggt en hemsida åt er",
+    "hej": "Mats",
+    "ert": "butiken",
+    "iakttagelse": "Motala Cykelaffär har funnits sedan 1943 och har 4,4 på Google.",
+    "problem": "Men er startsida säger själv att den inte är uppdaterad.",
+    "svagheter": [
+      {
+        "brist": "Startsidan säger att sidan och webbshoppen inte är uppdaterade",
+        "forbattring": "Den nya visar butiken i dag",
+        "kalla": "er hemsida 7 dec (startsidan)"
+      },
+      {
+        "brist": "Där står att en ny sida kommer \"under våren 2021\"",
+        "forbattring": "Den här är redan byggd",
+        "kalla": "er hemsida 7 dec (startsidan)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Aktuell sida",
+        "Visar butiken som den är i dag."
+      ],
+      [
+        "Fler besök",
+        "Vägbeskrivning och tider med ett tryck."
+      ],
+      [
+        "Omdömena syns",
+        "Era 41 omdömen på Google syns direkt."
+      ],
+      [
+        "Samma adress",
+        "Ni behåller motalacykelaffar.se och e-posten."
+      ]
+    ],
+    "prisJamforelse": "ungefär 550 kr i månaden under första året",
+    "kontaktVal": "kommer förbi",
+    "psDatum": "21 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.motalacykelaffar.se/ (Firecrawl 7 dec 2026) – 'Just nu är vår hemsida och webbshop ej uppdaterad på en längre tid', 'Vi kommer under våren 2021 få en uppdaterad och aktuell sida', butik@motalacykelaffar.se, Drottninggatan 18 i Motala, sedan 1943, barncyklar till elcyklar, tillbehör och kläder, beställning; vardagar 10–18, lunch 12.30–13.30, lördagar 10–13; 'Mats med personal'",
+    "Google Maps (places_search 4 dec 2026, kandidatkön) – 4,4 (41 omdömen), 0141-21 18 89",
+    "https://www.gazellebikes.com/sv-se/cykelbutik/motala/nya-motala-cykelaffar-ab-591-35 (sökträff 7 dec 2026) – postnummer 591 35",
+    "allabolag (agent 4 och 7 dec 2026) – AB reg. 2013, oms. 2 332 tkr, res. e. fin. 30 tkr"
+  ],
+  "status": {
+    "byggd": "2026-12-07",
+    "kopsignal": 3,
+    "signaler": "Lyft på innehåll: 'ej uppdaterad' + 'våren 2021' +2, oms. 2,3 Mkr med vinst +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.motalacykelaffar.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-07",
+    "brister": [
+      "ej_uppdaterad ('Just nu är vår hemsida och webbshop ej uppdaterad på en längre tid')",
+      "passerat_datum ('Vi kommer under våren 2021 få en uppdaterad och aktuell sida')"
+    ]
+  }
+}

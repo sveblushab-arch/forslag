@@ -1,0 +1,262 @@
+{
+  "slug": "norrkopings-cykel-motorcentrum",
+  "namn": "Norrköpings Cykel & Motorcentrum",
+  "bolag": "AB Norrköpings Cykel- & Motorcentrum",
+  "bolagsform": "AB",
+  "logo": [
+    "Norrköpings",
+    "Cykel"
+  ],
+  "tema": "butik",
+  "schemaTyp": "BikeStore",
+  "adress": "Koppargatan 6",
+  "postnr": "602 23",
+  "stad": "Norrköping",
+  "telefon": "011-31 18 34",
+  "telefonIntl": "+4611311834",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/norrkopingscykel/",
+  "facebook": "https://www.facebook.com/norrkopingscykel/",
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,5",
+      "antal": "84 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      10,
+      18
+    ],
+    [
+      "Tisdag",
+      10,
+      18
+    ],
+    [
+      "Onsdag",
+      10,
+      18
+    ],
+    [
+      "Torsdag",
+      10,
+      18
+    ],
+    [
+      "Fredag",
+      10,
+      18
+    ],
+    [
+      "Lördag",
+      10,
+      14
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Cyklar": [
+      [
+        "Elcyklar",
+        "Till jobbet och vardagen",
+        "Se butiken"
+      ],
+      [
+        "Mountainbikes",
+        "För skog och stig",
+        "Se butiken"
+      ],
+      [
+        "Racer och gravel",
+        "För landsväg och grus",
+        "Se butiken"
+      ],
+      [
+        "Dam- och barncyklar",
+        "Till hela familjen",
+        "Se butiken"
+      ],
+      [
+        "Lådcyklar",
+        "För barn och last",
+        "Se butiken"
+      ],
+      [
+        "Förmånscyklar",
+        "Cykel via jobbet",
+        "Fråga i butiken"
+      ]
+    ],
+    "Moped och verkstad": [
+      [
+        "Mopeder",
+        "Bensin och el",
+        "Se butiken"
+      ],
+      [
+        "Verkstad",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Försäkringsskador",
+        "Vi hjälper till med skadan",
+        "Ring för pris"
+      ],
+      [
+        "Tillbehör",
+        "Till cykel och moped",
+        "Se butiken"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,5",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Norrköping."
+    },
+    {
+      "big": "84",
+      "titel": "omdömen på Google",
+      "text": "Nöjda kunder på Koppargatan."
+    },
+    {
+      "big": "1977",
+      "titel": "öppnade vi",
+      "text": "Över 40 år med cyklar och mopeder i Norrköping."
+    }
+  ],
+  "faq": [
+    [
+      "Lagar ni cyklar?",
+      "Ja, vi har egen verkstad för service och reparation. Ring 011-31 18 34 och boka."
+    ],
+    [
+      "Säljer ni mopeder?",
+      "Ja, både bensinmopeder och elmopeder."
+    ],
+    [
+      "Kan jag få förmånscykel?",
+      "Ja, vi jobbar med förmånscyklar – fråga i butiken."
+    ],
+    [
+      "Var ligger ni?",
+      "Koppargatan 6 i Norrköping."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 10–18, lördag 10–14. Söndag stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Norrköpings Cykel & Motorcentrum – cyklar och mopeder i Norrköping",
+    "description": "Elcyklar, mountainbikes, mopeder och egen verkstad på Koppargatan 6 i Norrköping. 4,5 på Google med 84 omdömen. Ring 011-31 18 34."
+  },
+  "text": {
+    "navTjanster": "Sortiment",
+    "tjanstRubrik": "Vad letar du efter?",
+    "prisNot": "Priser och modeller i butiken – ring om du vill veta om något finns inne.",
+    "tjanstCta": "Ring butiken",
+    "varforKicker": "Därför väljer Norrköping oss",
+    "varforRubrik": "Cyklar och mopeder sedan 1977",
+    "kontaktRubrik": "Dags för ny cykel?",
+    "kontaktText": "Kom in i butiken på Koppargatan eller ring oss.",
+    "enhet": "köp",
+    "enhetPlural": "köp",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Cyklar och mopeder i Norrköping",
+    "ingress": "Elcyklar, mountainbikes, mopeder och egen verkstad på Koppargatan 6. 4,5 på Google med 84 omdömen.",
+    "pitchRubrik": "Norrköpings Cykel & Motorcentrum, 84 omdömen – men startsidan visar gamla kampanjer",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och snart 50 år i Norrköping. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 3000,
+    "doman": "norrkopings-cykel.se",
+    "idag": [
+      "Novemberkampanjerna (Black Nov) ligger kvar i december",
+      "Två kampanjrutor säger 'Kampanj på G – Something will happens'",
+      "Verkstaden syns först långt ned",
+      "84 omdömen syns inte på sidan"
+    ],
+    "medSida": [
+      "Bara erbjudanden som gäller i dag",
+      "Inga tomma rutor",
+      "Verkstad och sortiment direkt",
+      "Era 84 omdömen syns först"
+    ]
+  },
+  "mejl": {
+    "till": "info@norrkopings-cykel.se",
+    "amne": "Norrköpings Cykel & Motorcentrum, jag har byggt en hemsida åt er",
+    "hej": "Norrköpings Cykel & Motorcentrum",
+    "ert": "butiken",
+    "iakttagelse": "Ni har 4,5 på Google med 84 omdömen.",
+    "problem": "Men er startsida visar kampanjer som inte gäller längre.",
+    "svagheter": [
+      {
+        "brist": "Startsidan visar novemberkampanjerna (Black Nov) i december",
+        "forbattring": "Den nya visar bara det som gäller",
+        "kalla": "er hemsida 7 dec (startsidan, Firecrawl)"
+      },
+      {
+        "brist": "Två rutor säger \"Kampanj på G – Something will happens\"",
+        "forbattring": "Den nya har inga tomma rutor",
+        "kalla": "er hemsida 7 dec (startsidan, Firecrawl)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt erbjudanden",
+        "Bara kampanjer som gäller i dag."
+      ],
+      [
+        "Verkstaden syns",
+        "Boka service med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Era 84 omdömen på Google syns direkt."
+      ],
+      [
+        "Samma adress",
+        "Ni behåller norrkopings-cykel.se och e-posten."
+      ]
+    ],
+    "prisJamforelse": "ungefär 550 kr i månaden under första året",
+    "kontaktVal": "kommer förbi",
+    "psDatum": "21 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.norrkopings-cykel.se/ (Firecrawl 7 dec 2026) – mån–fre 10–18, lör 10–14, sön stängt; sortiment elcyklar, mountainbikes, damcyklar, racer/gravel, barncyklar, mopeder (bensin, el), tillbehör, lådcyklar, XL Cykel, försäkringsskador, förmånscyklar, verkstad; 'År 1977 slog vi upp portarna'; kampanjer 'BLACK NOV …' och 'Kampanj på G – Something will happens' / 'Klart vi kommer fylla på.' kvar 7 dec",
+    "https://www.norrkopings-cykel.se/kontakt (Firecrawl 7 dec 2026) – 011-311834, info@norrkopings-cykel.se, Koppargatan 6, 602 23 Norrköping",
+    "Google Maps (places_search 4 dec 2026, kandidatkön) – 4,5 (84 omdömen), 011-31 18 34, samma tider",
+    "allabolag (agent 7 dec 2026) – AB reg. 1986, oms. 6,6 Mkr, res. e. fin. 648 tkr (2025)"
+  ],
+  "status": {
+    "byggd": "2026-12-07",
+    "kopsignal": 5,
+    "signaler": "Lyft på innehåll: passerade kampanjer + platshållare +2, 84 omdömen +2, oms. 6,6 Mkr med vinst +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.norrkopings-cykel.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-07",
+    "brister": [
+      "passerat_datum (BLACK NOV-kampanjer kvar i december)",
+      "platshallare ('Kampanj på G – Something will happens', 'Klart vi kommer fylla på.')"
+    ]
+  }
+}

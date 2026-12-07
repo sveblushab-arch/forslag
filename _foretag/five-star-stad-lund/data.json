@@ -1,0 +1,256 @@
+{
+  "slug": "five-star-stad-lund",
+  "namn": "Five Star Städ",
+  "bolag": "Five Star Städ i Skåne AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Five Star",
+    "Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Scheelevägen 17",
+  "postnr": "223 63",
+  "stad": "Lund",
+  "telefon": "073-595 42 51",
+  "telefonIntl": "+46735954251",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,6",
+      "antal": "42 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      16.5
+    ],
+    [
+      "Tisdag",
+      8,
+      16.5
+    ],
+    [
+      "Onsdag",
+      8,
+      16.5
+    ],
+    [
+      "Torsdag",
+      8,
+      16.5
+    ],
+    [
+      "Fredag",
+      8,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hemma": [
+      [
+        "Hemstädning",
+        "Varje vecka eller varannan",
+        "RUT-avdrag"
+      ],
+      [
+        "Flyttstädning",
+        "Alla typer av bostäder",
+        "RUT-avdrag"
+      ],
+      [
+        "Storstädning",
+        "Från tak till golv",
+        "RUT-avdrag"
+      ],
+      [
+        "Visningsstädning",
+        "Inför visning",
+        "RUT-avdrag"
+      ],
+      [
+        "Fönsterputsning",
+        "Rena fönster",
+        "RUT-avdrag"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Regelbundet",
+        "Offert"
+      ],
+      [
+        "Byggstädning",
+        "Stora och små uppdrag",
+        "Offert"
+      ],
+      [
+        "Skolstädning",
+        "Skolor och förskolor",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "Föreningar och fastigheter",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "42",
+      "titel": "omdömen på Reco",
+      "text": "Nöjda kunder i Lund och Skåne."
+    },
+    {
+      "big": "2012",
+      "titel": "startade vi",
+      "text": "Familjeföretag, aktiebolag sedan 2015."
+    }
+  ],
+  "faq": [
+    [
+      "Kan jag få RUT-avdrag?",
+      "Ja, privatkunder får RUT-avdrag direkt på fakturan."
+    ],
+    [
+      "Städar ni hos företag?",
+      "Ja, vi städar kontor, skolor, trapphus och byggen."
+    ],
+    [
+      "Var städar ni?",
+      "Lund, Malmö, Eslöv, Lomma, Staffanstorp, Bjärred och fler orter i Skåne."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring 073-595 42 51 eller mejla, så återkommer vi inom 24 timmar."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–fredag 08.00–16.30."
+    ]
+  ],
+  "seo": {
+    "title": "Five Star Städ – städfirma i Lund",
+    "description": "Hemstädning, flyttstädning, fönsterputs och kontorsstädning i Lund och Skåne. 4,6 på Reco med 42 omdömen. RUT-avdrag. Ring 073-595 42 51."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring eller skriv så får ni en offert inom 24 timmar.",
+    "tjanstCta": "Ring för offert",
+    "varforKicker": "Därför väljer Lund oss",
+    "varforRubrik": "Rent är bara förnamnet",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring oss så får ni en offert inom ett dygn.",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Städfirman i Lund",
+    "ingress": "Hemstädning, flyttstädning, fönsterputs och kontorsstädning i Lund och Skåne. 4,6 på Reco med 42 omdömen.",
+    "pitchRubrik": "Five Star Städ, 42 nöjda omdömen – men startsidan nämner en annan städfirma",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett familjeföretag sedan 2012. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "5starstad.se",
+    "idag": [
+      "Fönsterputstexten säger 'Låta Stormtrivs ta ansvar'",
+      "Öppettiderna blandar engelska och svenska",
+      "Menyn 'Våra tjänster' går inte att klicka",
+      "Era 42 omdömen syns inte"
+    ],
+    "medSida": [
+      "Bara ert namn och era tjänster",
+      "Svenska rakt igenom",
+      "Tjänsterna med ett tryck",
+      "Era omdömen syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@5starstad.se",
+    "amne": "Five Star Städ, jag har byggt en hemsida åt er",
+    "hej": "Five Star Städ",
+    "ert": "firman",
+    "iakttagelse": "Ni har 4,6 på Reco med 42 omdömen.",
+    "problem": "Men er startsida har två saker som kostar er kunder.",
+    "svagheter": [
+      {
+        "brist": "Fönsterputstexten säger \"Låta Stormtrivs ta ansvar\" – en annan firmas namn",
+        "forbattring": "Den nya har bara ert namn",
+        "kalla": "er hemsida 7 dec (startsidan)"
+      },
+      {
+        "brist": "Öppettiderna är på engelska måndag–onsdag",
+        "forbattring": "Den nya är på svenska",
+        "kalla": "er hemsida 7 dec (startsidan)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Ert namn",
+        "Bara ni och era tjänster."
+      ],
+      [
+        "Fler förfrågningar",
+        "Ring eller begär offert med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Era 42 omdömen syns direkt."
+      ],
+      [
+        "Samma adress",
+        "Ni behåller er adress och e-posten."
+      ]
+    ],
+    "prisJamforelse": "ungefär 550 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "21 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.5starstad.se/ (Firecrawl 7 dec 2026) – Five Star Städ i Skåne AB, Scheelevägen 17, 223 63 Lund, 073 5954251 / 076 0501192, info@5starstad.se, mån–fre 08.00–16.30, lör–sön stängt; startade 2012, aktiebolag 2015; tjänster hemstädning, flyttstädning, storstädning, visningsstädning, fönsterputsning, byggstädning, kontorsstädning, skolstädning, företagsstädning, trappstädning; RUT; offert inom 24 timmar; texten 'Låta Stormtrivs ta ansvar för fönsterputsningen'; tider 'Monday/Tuesday/Wednesday' och 'Torsdag/Fredag/Lördag/Söndag'; menyn 'Våra tjänster' = '#'; © Copyright 2025",
+    "https://www.reco.se/five-star-stad-i-skane-ab (agent 7 dec 2026) – 4,6 (42)",
+    "allabolag (agent 7 dec 2026) – AB reg. 2015, oms. 3 394 tkr, res. −95 tkr (2025)"
+  ],
+  "status": {
+    "byggd": "2026-12-07",
+    "kopsignal": 3,
+    "signaler": "Lyft: konkurrentnamn i texten + blandade språk +2, städ +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.5starstad.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-07",
+    "brister": [
+      "fel_innehall ('Låta Stormtrivs ta ansvar för fönsterputsningen' – annan firmas namn)",
+      "blandat_sprak (öppettider Monday–Wednesday / Torsdag–Söndag)"
+    ]
+  }
+}

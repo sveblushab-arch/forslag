@@ -1,0 +1,242 @@
+{
+  "slug": "putsade-fonster-lund",
+  "namn": "Putsade Fönster",
+  "bolag": "Putsade Fönster Lund AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Putsade",
+    "Fönster"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Allégatan 3",
+  "postnr": "247 54",
+  "stad": "Dalby",
+  "telefon": "046-20 22 44",
+  "telefonIntl": "+4646202244",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/putsadefonster",
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,8",
+      "antal": "367 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      16
+    ],
+    [
+      "Tisdag",
+      8,
+      16
+    ],
+    [
+      "Onsdag",
+      null,
+      null
+    ],
+    [
+      "Torsdag",
+      8,
+      16
+    ],
+    [
+      "Fredag",
+      8,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Fönsterputs": [
+      [
+        "Villor och lägenheter",
+        "Fönsterputs med RUT-avdrag",
+        "Från 349 kr efter RUT"
+      ],
+      [
+        "Företag och skyltfönster",
+        "Regelbundet eller en gång",
+        "Offert"
+      ],
+      [
+        "Bostadsrättsföreningar",
+        "Rabatt för flera boenden",
+        "Offert"
+      ],
+      [
+        "Rent vatten-teknik",
+        "Utan rengöringsmedel",
+        "Offert"
+      ]
+    ],
+    "Mer än fönster": [
+      [
+        "Alger och påväxt",
+        "Grön-Fri på tak och fasad",
+        "Offert"
+      ],
+      [
+        "Inflyttningsstädning",
+        "Inför flytt och visning",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "367",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Lund, Dalby och Staffanstorp."
+    },
+    {
+      "big": "2012",
+      "titel": "började Thom putsa",
+      "text": "Familjeföretag som drivs av Thom och Alma."
+    }
+  ],
+  "faq": [
+    [
+      "Vad kostar det?",
+      "Det beror på antal fönster. Lägsta debitering är 349 kr inkl. moms efter RUT – vi ger gärna en kostnadsfri offert."
+    ],
+    [
+      "Kan jag få RUT-avdrag?",
+      "Ja, privatkunder får RUT-avdrag."
+    ],
+    [
+      "Var putsar ni?",
+      "Lund, Dalby, Staffanstorp och närliggande områden."
+    ],
+    [
+      "Tar ni bort alger på taket?",
+      "Ja, vi är Grön-Fri-certifierade och tar bort alger och påväxt på tak och fasad."
+    ],
+    [
+      "När når jag er?",
+      "Måndag, tisdag, torsdag och fredag 08–16 på 046-20 22 44."
+    ]
+  ],
+  "seo": {
+    "title": "Putsade Fönster – fönsterputs i Lund och Dalby",
+    "description": "Fönsterputs för villor, företag och föreningar i Lund, Dalby och Staffanstorp. 4,8 på Reco med 367 omdömen. RUT-avdrag. Ring 046-20 22 44."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska putsas?",
+    "prisNot": "Priset beror på antal fönster – ring eller skriv så får ni en kostnadsfri offert.",
+    "tjanstCta": "Ring för offert",
+    "varforKicker": "Därför väljer Lund oss",
+    "varforRubrik": "Skinande fönster, personlig service",
+    "kontaktRubrik": "Dags att putsa fönstren?",
+    "kontaktText": "Ring oss så får ni en kostnadsfri offert.",
+    "enhet": "putsning",
+    "enhetPlural": "putsningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Fönsterputs i Lund och Dalby",
+    "ingress": "Fönsterputs för villor, företag och föreningar – med RUT-avdrag. 4,8 på Reco med 367 omdömen.",
+    "pitchRubrik": "Putsade Fönster, 367 omdömen – men två olika nummer på er sida",
+    "pitchIngress": "Ni har redan det svåraste: väldigt många nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 900,
+    "doman": "putsadefonster.se",
+    "idag": [
+      "Startsidan och 'Hej och välkommen' har olika telefonnummer",
+      "En rad i koden ber Google att inte visa sidan",
+      "Ingen adress eller tider på sidan",
+      "Priserna syns först långt in"
+    ],
+    "medSida": [
+      "Ett nummer, samma överallt",
+      "Gjord för att synas på Google",
+      "Tider och adress direkt",
+      "Era 367 omdömen syns först"
+    ]
+  },
+  "mejl": {
+    "till": "jagvillha@putsadefonster.se",
+    "amne": "Putsade Fönster, jag har byggt en hemsida åt er",
+    "hej": "Thom",
+    "ert": "företaget",
+    "iakttagelse": "Putsade Fönster har 4,8 på Reco med 367 omdömen.",
+    "problem": "Men er hemsida har två saker som kostar er kunder.",
+    "svagheter": [
+      {
+        "brist": "Startsidan säger 046-20 22 44, en annan sida 0729-88 77 22",
+        "forbattring": "Den nya har ett nummer",
+        "kalla": "er hemsida 7 dec (startsidan och /putsadefonster/)"
+      },
+      {
+        "brist": "Koden ber Google att inte visa sidorna",
+        "forbattring": "Den nya är gjord för att synas",
+        "kalla": "sidornas kod 7 dec (meta robots 'noindex, follow')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt nummer",
+        "Ett telefonnummer, samma överallt."
+      ],
+      [
+        "Syns på Google",
+        "Inget i koden som stoppar sökningar."
+      ],
+      [
+        "Omdömena först",
+        "Era 367 omdömen syns direkt."
+      ],
+      [
+        "Samma adress",
+        "Ni behåller putsadefonster.se och e-posten."
+      ]
+    ],
+    "prisJamforelse": "ungefär 550 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "21 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.putsadefonster.se/ (Firecrawl 7 dec 2026) – 'Telefon: 046 – 20 22 44'; Thom och Alma, sedan 2012; Lund, Staffanstorp, Dalby; RUT; meta robots innehåller både 'index, follow' och 'noindex, follow'",
+    "https://www.putsadefonster.se/putsadefonster/ (Firecrawl 7 dec 2026) – '0729 – 88 77 22', jagvillha@putsadefonster.se, lägsta debitering 349 kr inkl. moms efter RUT; meta robots 'noindex, follow'",
+    "https://www.reco.se/putsade-fonster-lund-ab (WebFetch 7 dec 2026) – 4,8 (367), mån–tis 08–16, ons stängt, tor–fre 08–16, helg stängt, 046-20 22 44, Allégatan 3, 247 54 Dalby; rent vatten-teknik, föreningsrabatt, Grön-Fri",
+    "hitta.se (agent 7 dec 2026) – AB reg. 2021, oms. 2 970 tkr (2025)"
+  ],
+  "status": {
+    "byggd": "2026-12-07",
+    "kopsignal": 5,
+    "signaler": "Lyft: olika telefonnummer + noindex +2, 367 omdömen +2, städ/fönsterputs +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.putsadefonster.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-07",
+    "brister": [
+      "olika_telefon (046-20 22 44 på startsidan, 0729-88 77 22 på /putsadefonster/)",
+      "noindex (meta robots 'noindex, follow' på startsidan och /putsadefonster/)"
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "slug": "amg-bilservice-tygelsjo",
+  "namn": "AMG Bilservice",
+  "bolag": "AMG Bilservice AB",
+  "bolagsform": "AB",
+  "logo": [
+    "AMG",
+    "Bilservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Tygelsjövägen 74 B",
+  "postnr": "218 74",
+  "stad": "Tygelsjö",
+  "telefon": "040-46 60 10",
+  "telefonIntl": "+4640466010",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "121 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      10,
+      15
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Från bromsar till motor",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Trygghet": [
+      [
+        "Assistansförsäkring",
+        "Hjälp på vägen",
+        "Fråga oss"
+      ],
+      [
+        "AD AutoClub",
+        "Förmåner för bilägare",
+        "Fråga oss"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från kunder i Tygelsjö och Malmö."
+    },
+    {
+      "big": "121",
+      "titel": "omdömen på Google",
+      "text": "Nöjda kunder på Tygelsjövägen."
+    },
+    {
+      "big": "6",
+      "titel": "dagar i veckan",
+      "text": "Vardagar 08–17, lördag 10–15."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 040-46 60 10 under öppettiderna."
+    ],
+    [
+      "Har ni öppet på lördagar?",
+      "Ja, lördag 10–15."
+    ],
+    [
+      "Tar ni dieselbilar?",
+      "Ja, vi gör service och reparationer på dieselbilar."
+    ],
+    [
+      "Var ligger ni?",
+      "Tygelsjövägen 74 B i Tygelsjö, söder om Malmö."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 08–17, lördag 10–15. Söndag stängt."
+    ]
+  ],
+  "seo": {
+    "title": "AMG Bilservice – bilverkstad i Tygelsjö, Malmö",
+    "description": "Service, reparation, felsökning och diesel på Tygelsjövägen 74 B. 4,7 på Google med 121 omdömen. Öppet även lördagar. Ring 040-46 60 10."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Tygelsjö oss",
+    "varforRubrik": "Öppet även på lördagar",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Tygelsjö",
+    "ingress": "Service, reparation och felsökning på Tygelsjövägen 74 B. 4,7 på Google med 121 omdömen. Öppet även lördagar.",
+    "pitchRubrik": "AMG Bilservice, 121 nöjda omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Det som saknas är en egen plats på nätet med rätt tider. Den här sidan är redan byggd och kan vara live på er egen adress inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "amgbilservicetygelsjo.se",
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Webbadressen hos Kundernas leder till en annan sajt",
+      "Kundernas säger stängt på lördagar, AD 10–15",
+      "121 omdömen men ingen sida att landa på"
+    ],
+    "medSida": [
+      "En egen adress som ni äger",
+      "Rätt lördagstider på ett ställe",
+      "Ring med ett tryck från mobilen",
+      "Era 121 omdömen syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "amgbilservice@adbilverkstad.se",
+    "amne": "AMG Bilservice, jag har byggt en hemsida åt er",
+    "hej": "AMG Bilservice",
+    "ert": "verkstaden",
+    "iakttagelse": "Ni har 4,7 på Google med 121 omdömen.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Er webbadress hos Kundernas leder till en annan sajt",
+        "forbattring": "Den nya blir er egen adress",
+        "kalla": "Kundernas + Firecrawl 7 dec (adressen skickas vidare till en recensionssajt)"
+      },
+      {
+        "brist": "Kundernas säger stängt på lördagar, AD säger 10–15",
+        "forbattring": "Den nya visar rätt tid",
+        "kalla": "Kundernas och AD:s verkstadssida 7 dec"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era 121 omdömen ringer med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "Lördagsöppet syns där kunderna letar."
+      ],
+      [
+        "Allt på ett ställe",
+        "Service, reparation och diesel synliga direkt."
+      ],
+      [
+        "Den är er",
+        "En egen adress som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "21 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-malmo/verkstaeder/amg-bilservice-ab/ (Firecrawl 7 dec 2026) – AMG Bilservice AB, Tygelsjövägen 74 B, 218 74 Tygelsjö, 040-466010, amgbilservice@adbilverkstad.se, mån–fre 08–17, lör 10–15, sön stängt; elektronik, service, reparation, assistansförsäkring, diesel, AD AutoClub",
+    "https://kundernas.se/amg-bilservice (agent 7 dec 2026) – 'Amg bilservice AB' 4,7 (121, Google), mån–fre 08–17, lör–sön stängt, webbplats amgbilservice.se",
+    "amgbilservice.se (Firecrawl 7 dec 2026) – skickas vidare till thingsreview.com ('Öppettider: Inte angivna'), inte företagets sida"
+  ],
+  "status": {
+    "byggd": "2026-12-07",
+    "kopsignal": 5,
+    "signaler": "fel info (webbadress leder fel + lördagstider skiljer) +2, 121 omdömen +2, verkstad +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "amgbilservice.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 7 dec: amgbilservice.se skickas vidare till thingsreview.com (utländsk recensionssajt, inte företagets sida); agentens domänsökning [amgbilservice.se, amgbilservice.com] 0 träffar; Kundernas har ingen annan webbplats"
+  }
+}
