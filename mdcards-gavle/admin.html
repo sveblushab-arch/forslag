@@ -37,6 +37,8 @@ ol{color:var(--mut);padding-left:20px;margin:8px 0}li{margin:4px 0}
 .chg{background:#fffbea}
 input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}input[type=number]{-moz-appearance:textfield}
 .pr{position:relative}.pr::after{content:"kr";position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--mut);font-weight:700;pointer-events:none}.pr input{padding-right:34px}
+.tools{position:sticky;top:0;z-index:5;background:#fff;padding:10px 0;display:grid;gap:8px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chips button{min-height:38px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:#fff;font-weight:700;cursor:pointer}.chips button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.step button[data-d="-1"]{background:#fde8e7;color:var(--r)}.step button[data-d="1"]{background:#e7f7ee;color:var(--g)}.sold{min-height:46px;padding:0 16px;border-radius:14px;border:0;background:var(--r);color:#fff;font-weight:800;cursor:pointer}
 </style>
 </head>
 <body>
@@ -48,11 +50,11 @@ input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-
 
 <div id="app" hidden>
  <div class="card"><h1>Lager i butiken</h1>
-  <p>Skriv hur många ni har av varje produkt. Sidan visar själv rätt läge för kunderna:</p>
+  <p><b>Sålde ni något? Tryck −1. Fick ni in nytt? Tryck +1.</b> Allt sparas direkt, ingen spara-knapp behövs. Sidan visar själv rätt läge för kunderna:</p>
   <p><span class="pill">I butiken</span> 4 eller fler &nbsp; <span class="pill f">Få kvar</span> 1–3 &nbsp; <span class="pill s">Slut</span> 0 &nbsp; <span class="pill k">Kommer snart</span> 0 och "kommer snart" ikryssat</p>
   <p>Kunder kan aldrig reservera eller köpa fler än ni har inne (och högst 2 per kund). Lämnar ni ett antal tomt ändras inget för den produkten.</p>
   <div class="note" id="demonote" hidden>Förhandsvisning: ändringarna sparas bara i den här webbläsaren. När lagret är kopplat sparas de i molnet och syns direkt för alla kunder.</div>
-  <p style="margin-top:14px"><input id="sok" type="search" placeholder="Sök produkt…" aria-label="Sök produkt"></p>
+  <div class="tools"><input id="sok" type="search" placeholder="Sök produkt…" aria-label="Sök produkt"><div class="chips" id="chips" role="group" aria-label="Visa"><button type="button" data-v="alla" aria-pressed="true">Alla</button><button type="button" data-v="lag" aria-pressed="false">Få kvar / slut</button><button type="button" data-v="kort" aria-pressed="false">Lösa kort</button></div></div>
   <div id="list"></div>
  </div>
 
@@ -67,7 +69,7 @@ input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-
  </div>
 </div>
 </main>
-<div class="bar" id="bar" hidden><button class="btn" id="spara">Spara lagret</button><a class="btn g" href="./" target="_blank" rel="noopener">Visa sidan</a><span id="status" aria-live="polite"></span></div>
+<div class="bar" id="bar" hidden><span id="status" aria-live="polite">Allt är sparat</span><button class="btn g" id="spara" hidden>Spara</button><a class="btn g" href="webbshop/" target="_blank" rel="noopener">Visa sidan</a></div>
 
 <script src="assets/produkter.js"></script>
 <script src="assets/lager-config.js"></script>
@@ -97,16 +99,20 @@ $("#lf").addEventListener("submit",async e=>{e.preventDefault();const pin=$("#pi
 });
 
 function pill(p){const v=o[p.id]||{};const s=LS(v)||p.status||"i";const[t,c]=ST[s];return `<span class="pill ${c}">${t}${LS(v)==null?" (ej inlagt)":""}</span>`}
+let V="alla";
+$("#chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;V=b.dataset.v;$("#chips").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));rita()});
+const lag=p=>{const s=LS(o[p.id]||{})||p.status;return s==="f"||s==="s"};
 function rita(){const q=($("#sok").value||"").toLowerCase();
- $("#list").innerHTML=P.filter(p=>!q||(p.namn+" "+p.sort).toLowerCase().includes(q)).map(p=>{const v=o[p.id]||{};const antal=v.antal??"";const pris=v.pris??p.pris??"";
- return `<div class="row" data-id="${p.id}"><img src="bilder/${esc(p.bild)}.webp" alt=""><div class="nm"><b>${esc(p.namn)}</b><small>${esc(p.sort)}</small><br><span data-pill>${pill(p)}</span></div>
+ $("#list").innerHTML=P.filter(p=>(!q||(p.namn+" "+p.sort).toLowerCase().includes(q))&&(V==="alla"||(V==="kort"?p.typ==="kort":lag(p)))).map(p=>{const v=o[p.id]||{};const antal=v.antal??"";const pris=v.pris??p.pris??"";
+ return `<div class="row" data-id="${p.id}"><img src="bilder/${esc(p.bild)}${p.bild.includes(".")?"":".webp"}" alt=""><div class="nm"><b>${esc(p.namn)}</b><small>${esc(p.sort)}</small><br><span data-pill>${pill(p)}</span></div>
  <div class="ctl"><div class="step"><button type="button" data-d="-1" aria-label="En färre ${esc(p.namn)}">−</button><input type="number" inputmode="numeric" min="0" max="9999" data-k="antal" value="${antal}" placeholder="–" aria-label="Antal ${esc(p.namn)}"><button type="button" data-d="1" aria-label="En till ${esc(p.namn)}">+</button></div>
  <div class="pr"><input type="number" inputmode="numeric" min="0" data-k="pris" value="${pris}" placeholder="Pris" aria-label="Pris i kronor för ${esc(p.namn)}"></div>
  <label class="k"><input type="checkbox" data-k="kommer"${v.kommer?" checked":""}>Kommer snart</label></div></div>`}).join("")||"<p>Ingen produkt matchar.</p>"}
 
 function las(row){const id=row.dataset.id,a=row.querySelector("[data-k=antal]").value,pr=row.querySelector("[data-k=pris]").value;
  o[id]={antal:a===""?"":Math.max(0,parseInt(a,10)||0),pris:pr===""?null:Math.max(0,parseInt(pr,10)||0),kommer:row.querySelector("[data-k=kommer]").checked};
- row.querySelector("[data-pill]").innerHTML=pill(P.find(x=>x.id===id));row.classList.add("chg");andrat=true;$("#status").textContent="";}
+ row.querySelector("[data-pill]").innerHTML=pill(P.find(x=>x.id===id));row.classList.add("chg");andrat=true;autospara();}
+let T;function autospara(){clearTimeout(T);const st=$("#status");st.className="";st.textContent="Sparar strax…";T=setTimeout(()=>$("#spara").click(),1200)}
 $("#list").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;const row=b.closest(".row"),inp=row.querySelector("[data-k=antal]");inp.value=Math.max(0,(parseInt(inp.value,10)||0)+ +b.dataset.d);las(row)});
 $("#list").addEventListener("input",e=>{const row=e.target.closest(".row");if(row)las(row)});
 $("#sok").addEventListener("input",rita);
@@ -116,8 +122,8 @@ $("#spara").addEventListener("click",async()=>{const s=$("#status"),btn=$("#spar
  try{
   if(DEMO){localStorage.setItem("mdcards_lager",JSON.stringify(ut))}
   else{const d=await post({pin:PIN,lager:ut});if(!d.ok)throw new Error(d.fel||"Kunde inte spara.")}
-  andrat=false;document.querySelectorAll(".chg").forEach(r=>r.classList.remove("chg"));s.className="ok";s.textContent="Sparat ✓ Kunderna ser det nu.";
- }catch(err){s.className="err";s.textContent=(err.message||"Kunde inte spara")+" Försök igen."}
+  andrat=false;document.querySelectorAll(".chg").forEach(r=>r.classList.remove("chg"));s.className="ok";s.textContent="Sparat ✓ "+new Date().toLocaleTimeString("sv-SE",{hour:"2-digit",minute:"2-digit"})+(DEMO?" (bara i den här webbläsaren)":" – kunderna ser det nu");
+ }catch(err){s.className="err";s.textContent=(err.message||"Kunde inte spara")+" Kolla internet, försöker igen…";setTimeout(()=>$("#spara").click(),8000)}
  btn.disabled=false});
 addEventListener("beforeunload",e=>{if(andrat){e.preventDefault();e.returnValue=""}});
 })();
