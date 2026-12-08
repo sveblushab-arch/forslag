@@ -1,0 +1,261 @@
+{
+  "slug": "norrkoping-allstad",
+  "namn": "Norrköping Allstäd",
+  "bolag": "Norrköping Allstäd AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Norrköping",
+    "Allstäd"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Linnégatan 17",
+  "postnr": "602 23",
+  "stad": "Norrköping",
+  "telefon": "0761-162 162",
+  "telefonIntl": "+46761162162",
+  "bokning": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "107 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      18
+    ],
+    [
+      "Tisdag",
+      7,
+      18
+    ],
+    [
+      "Onsdag",
+      7,
+      18
+    ],
+    [
+      "Torsdag",
+      7,
+      18
+    ],
+    [
+      "Fredag",
+      7,
+      18
+    ],
+    [
+      "Lördag",
+      10,
+      17
+    ],
+    [
+      "Söndag",
+      10,
+      17
+    ]
+  ],
+  "tjanster": {
+    "Hemma": [
+      [
+        "Hemstädning",
+        "Varje vecka eller när det passar",
+        "RUT-avdrag"
+      ],
+      [
+        "Flyttstädning",
+        "Inför flytten",
+        "RUT-avdrag"
+      ],
+      [
+        "Storstädning",
+        "När det behövs en riktig genomgång",
+        "RUT-avdrag"
+      ],
+      [
+        "Fönsterputsning",
+        "Rena fönster",
+        "RUT-avdrag"
+      ],
+      [
+        "Visningsstädning",
+        "Inför visning",
+        "RUT-avdrag"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Regelbundet",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "Föreningar och fastigheter",
+        "Offert"
+      ],
+      [
+        "Byggstädning",
+        "Ren byggarbetsplats",
+        "Offert"
+      ],
+      [
+        "Bodstädning",
+        "Byggbodar",
+        "Offert"
+      ],
+      [
+        "Lagerstädning",
+        "Lager och lokaler",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "107",
+      "titel": "omdömen på Reco",
+      "text": "Hem och företag i Norrköping."
+    },
+    {
+      "big": "7",
+      "titel": "dagar i veckan",
+      "text": "Vardagar 07–18, helger 10–17."
+    }
+  ],
+  "faq": [
+    [
+      "Städar ni både hem och företag?",
+      "Ja, hemstäd, flyttstäd och storstäd för privatpersoner och kontor, trappor och byggen för företag."
+    ],
+    [
+      "Har ni städgaranti?",
+      "Ja. Blir något inte rätt åtgärdar vi det."
+    ],
+    [
+      "Får jag RUT-avdrag?",
+      "Ja, vi sköter avdraget åt dig på fakturan."
+    ],
+    [
+      "Har ni försäkring och kollektivavtal?",
+      "Ja, vi har ansvarsförsäkring och är anslutna till kollektivavtal."
+    ],
+    [
+      "När når jag er?",
+      "Vardagar 07–18 och helger 10–17 på 0761-162 162."
+    ]
+  ],
+  "seo": {
+    "title": "Norrköping Allstäd – städfirma i Norrköping",
+    "description": "Hemstäd, flyttstäd, kontors-, trapp- och byggstädning i Norrköping. 4,7 på Reco med 107 omdömen. Ring 0761-162 162."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring kontoret så får ni en offert.",
+    "tjanstCta": "Ring för offert",
+    "varforKicker": "Därför väljer Norrköping oss",
+    "varforRubrik": "Städgaranti och kollektivavtal",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring oss alla dagar, så får ni en offert.",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Städfirman i Norrköping",
+    "ingress": "Hemstäd, flyttstäd och företagsstädning i Norrköping. 4,7 på Reco med 107 omdömen.",
+    "pitchRubrik": "Norrköping Allstäd, 107 nöjda omdömen – och tjänster med fel text",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "norrkopingallstad.se",
+    "idag": [
+      "Bodstäd och Städavtal beskrivs med texter om fönster och trappor",
+      "\"Läs mer\" under Fönstertvätt leder ingenstans",
+      "Kontaktsidan säger Linnégatan 17, Reco Mathilda Jungstedts gata 13",
+      "Ett erbjudande utan pris eller slutdatum"
+    ],
+    "medSida": [
+      "Rätt text till varje tjänst",
+      "Varje knapp går rätt",
+      "En adress, samma överallt",
+      "Era 107 omdömen syns först"
+    ]
+  },
+  "mejl": {
+    "till": "info@norrkopingallstad.se",
+    "amne": "Norrköping Allstäd, jag har byggt en hemsida åt er",
+    "hej": "Norrköping Allstäd",
+    "ert": "företaget",
+    "iakttagelse": "Ni har 4,7 på Reco med 107 omdömen.",
+    "problem": "Men er hemsida har två fel.",
+    "svagheter": [
+      {
+        "brist": "Rutorna Bodstäd och Städavtal har texter om fönster och trappor",
+        "forbattring": "Den nya har rätt text",
+        "kalla": "er hemsida 8 dec (startsidan)"
+      },
+      {
+        "brist": "Kontaktsidan säger Linnégatan 17, Reco säger Mathilda Jungstedts gata",
+        "forbattring": "Den nya har en adress",
+        "kalla": "er kontaktsida och Reco 8 dec"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler förfrågningar",
+        "Varje tjänst förklarad, varje knapp går rätt."
+      ],
+      [
+        "Rätt adress",
+        "Samma uppgifter på sidan och på Reco."
+      ],
+      [
+        "Ring med ett tryck",
+        "Alla dagar, direkt från mobilen."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "22 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://norrkopingallstad.se/",
+    "poang": 7,
+    "kontrollerad": "2026-12-08",
+    "brister": [
+      "fel_innehall ('Bodstäd – Vi gör dina fönster skinande rena.', 'Städavtal – Vill du få dina trappor rena…')",
+      "dod_lank (Fönstertvätt 'Läs mer' → '#')",
+      "fel_info (kontaktsidan Linnégatan 17, 602 23; Reco och bolaget Mathilda Jungstedts gata 13, 603 76)"
+    ]
+  },
+  "kallor": [
+    "https://norrkopingallstad.se/ (Firecrawl 8 dec 2026) – tjänster (storstäd, flyttstäd, hemstäd, kontorsstäd, trappstäd, visningsstäd, företagsstäd, fönsterputs, byggstäd, lagerstäd, bodstäd), 100 % städgaranti, ansvarsförsäkring, kollektivavtal; 'Bodstäd – Vi gör dina fönster skinande rena.'; 'Städavtal – Vill du få dina trappor rena, fina och välkomnande?'; Fönstertvätt 'Läs mer' → #",
+    "https://norrkopingallstad.se/kontakta-oss (Firecrawl 8 dec 2026) – Linnégatan 17, 602 23 Norrköping, info@norrkopingallstad.se, 0761-162 162, mån–fre 07–18, lör–sön 10–17",
+    "https://www.reco.se/norrkoping-allstad-ab (WebFetch 8 dec 2026) – 4,7 (107 omdömen), Mathilda Jungstedsgatan 13, 603 76 Norrköping",
+    "https://www.allabolag.se/foretag/norrk%C3%B6ping-allst%C3%A4d-ab/norrk%C3%B6ping/st%C3%A4dservice/2KHAC3WI5YH6T (8 dec 2026) – AB, oms. 2025 4 764 tkr, 10 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-08",
+    "kopsignal": 5,
+    "signaler": "Lyft: fel tjänstetexter + två adresser +2, 107 omdömen +2, städ +1 (10 anställda)",
+    "variant": "B"
+  }
+}
