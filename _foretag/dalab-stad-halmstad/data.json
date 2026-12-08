@@ -1,0 +1,235 @@
+{
+  "slug": "dalab-stad-halmstad",
+  "namn": "Dalab Städ",
+  "bolag": "Dalab Städ AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Dalab",
+    "Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Månstensvägen 26",
+  "postnr": "269 41",
+  "stad": "Östra Karup",
+  "telefon": "070-295 24 10",
+  "telefonIntl": "+46702952410",
+  "bokning": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,6",
+      "antal": "70 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      18
+    ],
+    [
+      "Tisdag",
+      7,
+      18
+    ],
+    [
+      "Onsdag",
+      7,
+      18
+    ],
+    [
+      "Torsdag",
+      7,
+      18
+    ],
+    [
+      "Fredag",
+      7,
+      18
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hemma": [
+      [
+        "Hemstädning",
+        "Varannan vecka eller månadsvis",
+        "RUT-avdrag"
+      ],
+      [
+        "Flyttstädning",
+        "Med städgaranti",
+        "RUT-avdrag"
+      ],
+      [
+        "Fönsterputs",
+        "In- och utvändigt",
+        "RUT-avdrag"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstäd",
+        "Flexibla tider",
+        "Offert"
+      ],
+      [
+        "Byggstäd",
+        "Efter renovering och bygge",
+        "Offert"
+      ],
+      [
+        "Garage och källare",
+        "Inget uppdrag för litet",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Reco",
+      "text": "Rekommenderade av Reco tre år i rad."
+    },
+    {
+      "big": "70",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Halmstad med omnejd."
+    },
+    {
+      "big": "2021",
+      "titel": "startade vi",
+      "text": "Samma personal vid varje städtillfälle."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "I Halmstad med omnejd."
+    ],
+    [
+      "Kommer samma person varje gång?",
+      "Det är vår målsättning – samma personal vid varje städtillfälle."
+    ],
+    [
+      "Får jag RUT-avdrag?",
+      "Ja, på hemstädning, flyttstädning och fönsterputs."
+    ],
+    [
+      "Har ni städgaranti?",
+      "Ja, flyttstädningen görs alltid med städgaranti."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–fredag 07–18 på 070-295 24 10."
+    ]
+  ],
+  "seo": {
+    "title": "Dalab Städ – städfirma i Halmstad",
+    "description": "Hemstädning, flyttstädning med garanti, fönsterputs och kontorsstäd i Halmstad med omnejd. 4,6 på Reco med 70 omdömen. Ring 070-295 24 10."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring kontoret så får ni en offert.",
+    "tjanstCta": "Ring för offert",
+    "varforKicker": "Därför väljer Halmstad oss",
+    "varforRubrik": "Samma personal, varje gång",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni ett prisförslag inom 24 timmar.",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Städfirman i Halmstad",
+    "ingress": "Hemstädning, flyttstädning, fönsterputs och kontorsstäd i Halmstad med omnejd. 4,6 på Reco med 70 omdömen.",
+    "pitchRubrik": "Dalab Städ, 70 nöjda omdömen – men startsidan presenterar ett annat företag",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och samma personal varje gång. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "dalabstad.se",
+    "idag": [
+      "Startsidan har en text om SeaMarine och arbete i vatten",
+      "Stavfel i texten om er (\"önsemål\")",
+      "Ingen adress på sidan",
+      "Erbjudandet saknar slutdatum"
+    ],
+    "medSida": [
+      "Bara er och era tjänster",
+      "Genomläst text",
+      "Var ni finns, direkt",
+      "Era 70 omdömen syns först"
+    ]
+  },
+  "mejl": {
+    "till": "jeanette@dalabstad.se",
+    "amne": "Dalab Städ, jag har byggt en hemsida åt er",
+    "hej": "Jeanette",
+    "ert": "företaget",
+    "iakttagelse": "Dalab Städ har 4,6 på Reco med 70 omdömen – och rekommenderats tre år i rad.",
+    "problem": "Men på er startsida finns något som kan förvirra.",
+    "svagheter": [
+      {
+        "brist": "Mitt på startsidan står en text om SeaMarine och arbete i vatten",
+        "forbattring": "Den nya handlar bara om er",
+        "kalla": "er hemsida 8 dec (startsidan: 'SeaMarine levererar kompletta lösningar för arbete i och intill vatten…')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Förtroende direkt",
+        "Bara ert namn och era tjänster på sidan."
+      ],
+      [
+        "Fler förfrågningar",
+        "Prisförslag och samtal med ett tryck."
+      ],
+      [
+        "Era omdömen först",
+        "Rekommenderade tre år i rad syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "22 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.dalabstad.se/",
+    "poang": 5,
+    "kontrollerad": "2026-12-08",
+    "brister": [
+      "fel_innehall ('SeaMarine levererar kompletta lösningar för arbete i och intill vatten – från planering och koordinering till utförande med högsta säkerhet.')",
+      "stavfel ('önsemål')",
+      "saknar_adress (ingen gatuadress på startsidan)"
+    ]
+  },
+  "kallor": [
+    "https://www.dalabstad.se/ (Firecrawl 8 dec 2026) – 4.6/5 från 70+ kunder, Mån-Fre 07:00-18:00, jeanette@dalabstad.se, 070-295 24 10, etablerade 2021, Halmstad med omnejd, tjänster kontorsstäd/hemstädning/fönsterputs/flyttstädning + byggstäd, garage, källare; 'SeaMarine levererar kompletta lösningar…'; 'önsemål'; 20 % rabatt på första städet vid löpande hemstäd",
+    "https://www.reco.se/dalab-fonsterputs-stad (WebFetch 8 dec 2026) – 4,6 (70 omdömen), Månstensvägen 26, 269 41 Östra Karup",
+    "https://www.allabolag.se/foretag/dalab-st%C3%A4d-ab/%C3%B6stra-karup/st%C3%A4dservice/2KHWKP1I5YH6T (8 dec 2026) – AB, oms. 2025 1 881 tkr, 5–9 anställda, ledamot Jeanette Hansson"
+  ],
+  "status": {
+    "byggd": "2026-12-08",
+    "kopsignal": 4,
+    "signaler": "Lyft: annat företags text på startsidan +2, 70 omdömen +2 (oms. 1,9 Mkr, reg. 2021)",
+    "variant": "B"
+  }
+}
