@@ -60,6 +60,7 @@ section{padding:84px 0}
 .card h3{font-size:22px}.card p{color:var(--mut);margin:8px 0 0}
 .card .tag{position:absolute;top:22px;right:22px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#fbe9e7;color:var(--r);padding:5px 10px;border-radius:999px}
 .card.big{grid-column:span 2;background:var(--g);color:#e9f2ee;border:0}.card.big h3{color:#fff;font-size:28px}.card.big p{color:#cfe0d8}.card.big .ic{background:rgba(255,255,255,.12);color:var(--y)}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:center}.card.wide .ic{grid-row:span 2;margin:0}.card.wide p{margin:4px 0 0}
 .brands{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.brands span{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;color:#fff}
 @media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.card.big{grid-column:span 2}}
 @media(max-width:600px){.grid{grid-template-columns:1fr}.card.big{grid-column:auto}}
@@ -175,7 +176,7 @@ footer{background:#0d2a21;color:#b8ccc3;padding:44px 0 110px;font-size:15px}foot
   <article class="card rvl"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/><path d="M7 17l3-6h4l3 6M12 11V7h3"/></svg></div><h3>Barncyklar</h3><p>Den första cykeln och alla storlekar efter den. Vi hjälper dig välja rätt storlek.</p></article>
   <article class="card rvl"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l5-9 4 6 3-4 6 7"/></svg></div><h3>Träning och landsväg</h3><p>För dig som tränar inför Vätternrundan eller bara vill längre och fortare.</p></article>
   <article class="card rvl"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0-6 6v3h12V9a6 6 0 0 0-6-6zM4 12h16v3H4z"/></svg></div><h3>Tillbehör och kläder</h3><p>Hjälmar, lås, belysning, väskor, däck, slang och kläder – allt du och cykeln behöver.</p></article>
-  <article class="card rvl"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h13l5 5v5H3z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Beställning</h3><p>Finns det inte inne tar vi hem det. Ring eller mejla vad du letar efter.</p></article>
+  <article class="card wide rvl"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h13l5 5v5H3z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Beställning</h3><p>Finns det inte inne tar vi hem det. Ring eller mejla vad du letar efter.</p></article>
  </div>
 </div></section>
 
