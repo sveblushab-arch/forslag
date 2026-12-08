@@ -44,6 +44,16 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 8 dec (Dagens lista, places_search – betyget BELAGT)
+Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform (bara AB/HB/KB får mejl).
+- Björn Montins Rör i Falun AB, Falun – rör/VVS, Google 5,0/25, 070-342 73 93, mån–fre 07–17
+- Optimålare AB, Hudiksvall – måleri, Google 5,0/30, 0650-722 22 (Google visar öppet dygnet runt – trolig felaktig tid)
+- House Of Beauty Nyköping – skönhet, Google 4,9/38, 0155-28 87 20, mån–tor 09–18, fre 09–15
+- MediSqin Clinic, Nyköping – hudvård, Google 4,8/28, 076-185 84 54, mån–tor 09–19, fre 09–16
+- PMU Klinik i Nyköping – PMU/hudvård, Google 5,0/25, 072-025 00 76, tis–ons 08–18 (övriga dagar stängt enligt Google)
+- D&N Beauty Skönhetsklinik, Nyköping – skönhet, Google 4,6/21, 073-031 36 98 (Google visar 09–20 alla dagar)
+Konkurrentfakta: Falun rör – Montins 5,0/25 flest, Gamla Bergets VVS 2,8/22. Hudiksvall måleri – Optimålare 5,0/30 flest, övriga högst 6. Nyköping skönhet – House Of Beauty 4,9/38 flest, MediSqin 4,8/28. Skövde el – inget lokalt företag med 10+ omdömen utom Th's Electric 3,7/66 (bortvalt, under 4,0).
+
 ## Google Maps-kandidater 7 dec (Dagens lista, places_search – betyget BELAGT)
 Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform (bara AB/HB/KB får mejl).
 - Ruts Hem & Städtjänst, Gävle – städ, Google 4,8/63, 026-280 68 58, mån–fre 07–16
