@@ -1,6 +1,11 @@
 // MDcards – sortiment. Priser från butikens hyllor 4 dec 2026. Innehåll kontrollerat mot återförsäljares produktbeskrivningar.
+// kort:true = lösa kort (bara i webbshopen): Köp nu + Föreslå pris. ex:true = exempel tills butikens bilder kommer.
 // status: i = i butiken, f = få kvar, s = slut, k = kommer snart
 window.MD_P = [
+ {id:"k1",kort:true,ex:true,namn:"Exempel: Special Illustration Rare",sort:"Lösa kort · Near Mint",typ:"kort",pris:1200,bild:"kort-exempel.svg",status:"i",antal:1},
+ {id:"k2",kort:true,ex:true,namn:"Exempel: Full Art Trainer",sort:"Lösa kort · Near Mint",typ:"kort",pris:450,bild:"kort-exempel.svg",status:"i",antal:1},
+ {id:"k3",kort:true,ex:true,namn:"Exempel: Graderat kort (PSA 10)",sort:"Lösa kort · graderat",typ:"kort",pris:2500,bild:"kort-exempel.svg",status:"i",antal:1},
+ {id:"k4",kort:true,ex:true,namn:"Exempel: Vintage holo",sort:"Lösa kort · Light Played",typ:"kort",pris:900,bild:"kort-exempel.svg",status:"i",antal:1},
  {id:"prismatic",kod:"PRE",namn:"Prismatic Evolutions",sort:"Elite Trainer Box",typ:"etb",pris:1899,bild:"prismatic",status:"i",
   inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","Eevee, full-art foil"],["sleeve",65,"Korthylsor"],["bolt",45,"Energy-kort"],["dice",null,"Tärningar och markörer"],["box",1,"Samlarbox","med avdelare"]],
   set:{serie:"Scarlet & Violet",release:"17 januari 2025",paket:"10 kort + 1 Basic Energy",om:"Eevee och alla dess utvecklingar i glittrande Stellar Tera-form.",chase:["Eevee","Eevees utvecklingar","Stellar Tera Pokémon ex"]}},
