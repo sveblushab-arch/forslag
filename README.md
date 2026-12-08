@@ -41,3 +41,10 @@ Mappar som börjar med `_` publiceras inte av GitHub Pages.
 - Räkna dagens förstamejl i Gmail med `in:sent after:<idag> subject:"jag har byggt en hemsida åt er"` (view METADATA_ONLY): räkna bara trådar med `messageCount` 1 vars första meddelande är från i dag – påminnelser i gamla trådar har samma ämne och ska inte räknas.
 - Studsar/Google-varningar: `after:<idag> (from:mailer-daemon OR from:postmaster OR subject:"Delivery Status Notification")` och `after:<idag> from:google.com (begränsat OR limited OR suspended)`.
 - 13:23 med 0 leads i "Klar att skicka" och bara `_verktyg/kandidater.md`/README ändrade sedan Del A (`git show --stat`) → inget kontroll.py/sista_kontroll behövs: logga `runs/<idag>` (klar: true) och avsluta. Hela körningen tar då ca 5 min.
+
+## Källor som fungerar 8 dec (utan Maps, få krediter)
+- **Kundernas ortssidor via Firecrawl:** `https://kundernas.se/bilverkstad/<ort>` (1 kredit) visar alla verkstäder i orten med Googles snitt + antal. Profilsidan `kundernas.se/<slug>` visar "Besök hemsidan". Kategorin finns för bilverkstad men är tunn för städ.
+- **AD:s regionsidor:** `https://adbildelar.se/butik-verkstad/bilverkstad-<ort>/` listar ca 10 AD-verkstäder i närheten med länk till varje verkstadssida (e-post, tider, tjänster).
+- **Reco-listor (gratis):** WebSearch `reco städhjälp <län> omdömen kategori` (allowed_domains reco.se) → WebFetch listan och profilerna (profilen visar webbplats och ofta öppettider). Slug för städ = `städhjälp`.
+- **Bolagsform på 1 kredit:** Firecrawl `https://www.allabolag.se/what/<namn>` – AB visar omsättning; "Registrerad verksamhet" med ÅÅMMDD-XXXX = enskild firma (hoppa över).
+- **VARNING:** Firecrawls `metadata.robots` och rawHtml innehåller inbäddade iframes (Recos widget har `noindex`). Lita bara på sajtkoll.py (läser sidans egen `<head>` sedan 8 dec).
