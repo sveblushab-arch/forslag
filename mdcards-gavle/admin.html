@@ -39,6 +39,7 @@ input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-
 .pr{position:relative}.pr::after{content:"kr";position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--mut);font-weight:700;pointer-events:none}.pr input{padding-right:34px}
 .tools{position:sticky;top:0;z-index:5;background:#fff;padding:10px 0;display:grid;gap:8px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chips button{min-height:38px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:#fff;font-weight:700;cursor:pointer}.chips button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
 .step button[data-d="-1"]{background:#fde8e7;color:var(--r)}.step button[data-d="1"]{background:#e7f7ee;color:var(--g)}.sold{min-height:46px;padding:0 16px;border-radius:14px;border:0;background:var(--r);color:#fff;font-weight:800;cursor:pointer}
+.evf{display:grid;gap:12px;margin-top:12px}.evf label{display:grid;gap:6px;font-weight:700;font-size:14px}.evf input,.evf select,.evf textarea{width:100%;min-width:0;box-sizing:border-box;font:inherit;font-weight:400;padding:12px;border:2px solid var(--line);border-radius:12px;background:#fff;min-height:46px}.evrad{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:10px}.evbtn{display:flex;gap:10px;flex-wrap:wrap}.evlist{list-style:none;padding:0;margin:0;display:grid;gap:8px}.evlist li{display:flex;justify-content:space-between;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px}.evlist small{color:#667}.evlist a{font-weight:700;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -58,6 +59,22 @@ input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-
   <div id="list"></div>
  </div>
 
+
+ <div class="card" id="eventkort"><h1>Nytt event?</h1>
+  <p>Fyll i eventet och tryck Skicka. Det går till Elliot på SveBlush, som lägger upp det på sidan, oftast samma dag. Exempel-eventen på sidan försvinner när era riktiga ligger uppe.</p>
+  <form id="evf" class="evf">
+   <label>Typ av event<select id="evTyp"><option>Release</option><option>Turnering</option><option>Byteskväll</option><option>Öppna paket</option><option>Prerelease</option><option>Annat</option></select></label>
+   <label>Namn på eventet<input id="evNamn" required placeholder="t.ex. Release: Ascended Heroes"></label>
+   <div class="evrad"><label>Datum<input id="evDag" type="date" required></label><label>Start<input id="evStart" type="time" required value="11:00"></label><label>Slut (valfritt)<input id="evSlut" type="time"></label></div>
+   <div class="evrad"><label>Pris / inträde<input id="evPris" placeholder="t.ex. Fri entré, 150 kr"></label><label>Max platser (valfritt)<input id="evPlats" inputmode="numeric" placeholder="t.ex. 16"></label></div>
+   <label>Anmälan<select id="evAnm"><option>Ingen anmälan, bara kom</option><option>Anmälan i butiken</option><option>Anmälan på sidan</option></select></label>
+   <label>Beskrivning (det kunderna ska veta)<textarea id="evText" rows="3" required placeholder="t.ex. Max 2 boxar per kund. Kom tidigt."></textarea></label>
+   <div class="evbtn"><button class="btn" type="submit">Skicka till Elliot (mejl)</button><a class="btn g" id="evSms" href="#">Skicka som sms</a></div>
+   <p class="note" id="evOk" hidden></p>
+  </form>
+  <h2 style="font-size:18px;margin:22px 0 8px">Event på sidan nu</h2>
+  <ul class="evlist" id="evList"></ul>
+ </div>
  <div class="card"><h1>Ny produkt?</h1>
   <p>Fick ni in något nytt som inte finns i listan? Skicka det till SveBlush, så lägger vi upp det på sidan.</p>
   <ol>
@@ -127,6 +144,16 @@ $("#spara").addEventListener("click",async()=>{const s=$("#status"),btn=$("#spar
  btn.disabled=false});
 addEventListener("beforeunload",e=>{if(andrat){e.preventDefault();e.returnValue=""}});
 })();
+
+/* event till Elliot */
+(function(){const E="sveblushab@gmail.com",T="+46793415737",v=id=>(document.getElementById(id).value||"").trim();
+ const text=()=>{const dag=v("evDag")?new Date(v("evDag")+"T12:00").toLocaleDateString("sv-SE",{weekday:"long",day:"numeric",month:"long",year:"numeric"}):"";
+  return ["NYTT EVENT – MDcards","","Typ: "+v("evTyp"),"Namn: "+v("evNamn"),"Datum: "+dag+" ("+v("evDag")+")","Tid: "+v("evStart")+(v("evSlut")?"–"+v("evSlut"):""),"Pris/inträde: "+(v("evPris")||"–"),"Max platser: "+(v("evPlats")||"–"),"Anmälan: "+v("evAnm"),"","Beskrivning:",v("evText"),"","Skickat från personalfliken."].join("\n")};
+ const f=document.getElementById("evf");
+ f.addEventListener("submit",e=>{e.preventDefault();location.href="mailto:"+E+"?subject="+encodeURIComponent("MDcards – nytt event: "+v("evNamn"))+"&body="+encodeURIComponent(text());const o=document.getElementById("evOk");o.hidden=false;o.className="note ok";o.textContent="Mejlet öppnas nu – tryck Skicka i mejlappen. Elliot lägger upp eventet och hör av sig om något saknas."});
+ document.getElementById("evSms").addEventListener("click",e=>{e.preventDefault();if(!f.reportValidity())return;location.href="sms:"+T+(/iPhone|iPad/.test(navigator.userAgent)?"&":"?")+"body="+encodeURIComponent(text())});
+ const L=document.getElementById("evList"),ev=(window.MD_EV||[]).filter(x=>new Date(x.d)>new Date()||x.ex);
+ L.innerHTML=ev.length?ev.map(x=>{const d=new Date(x.d);const n=(x.ex?"[Exempel] ":"")+x.t;return `<li><span><b>${n.replace(/</g,"&lt;")}</b><br><small>${d.toLocaleDateString("sv-SE",{weekday:"short",day:"numeric",month:"short"})} kl ${d.toTimeString().slice(0,5)}</small></span><a href="mailto:${E}?subject=${encodeURIComponent("MDcards – ändra/ställ in event: "+x.t)}&body=${encodeURIComponent("Eventet \""+x.t+"\" ("+x.d+") ska:\n[ ] ställas in\n[ ] ändras så här: \n")}">Ändra / ställ in</a></li>`}).join(""):"<li>Inga event uppe just nu.</li>"})();
 </script>
 </body>
 </html>
