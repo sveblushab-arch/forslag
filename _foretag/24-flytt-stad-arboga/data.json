@@ -1,0 +1,114 @@
+{
+  "slug": "24-flytt-stad-arboga",
+  "namn": "24 Flytt & Städ",
+  "bolag": "24 Flytt & Städ AB",
+  "bolagsform": "AB",
+  "logo": ["24", "Flytt & Städ"],
+  "tema": "stad",
+  "schemaTyp": "MovingCompany",
+  "adress": "Nygatan 55 A",
+  "postnr": "732 30",
+  "stad": "Arboga",
+  "telefon": "010-214 66 69",
+  "telefonIntl": "+46102146669",
+  "bokning": null,
+  "facebook": "https://www.facebook.com/24flyttfirma",
+  "betyg": [{"kalla": "Reco", "snitt": "4,7", "antal": "207 omdömen"}],
+  "oppettider": [["Måndag", 8, 22], ["Tisdag", 8, 22], ["Onsdag", 8, 22], ["Torsdag", 8, 22], ["Fredag", 8, 22], ["Lördag", 8, 22], ["Söndag", 8, 22]],
+  "tjanster": {
+    "Flytt": [
+      ["Flyttning", "För privatpersoner och företag", "Gratis offert"],
+      ["Flyttning utomlands", "Vi ordnar hela flytten", "Gratis offert"],
+      ["Magasinering", "Extra utrymme i vår lokal", "Gratis offert"],
+      ["Bortforsling", "Vi hämtar, återvinner och slänger", "Gratis offert"]
+    ],
+    "Städ": [
+      ["Flyttstädning", "Inför besiktningen", "RUT-avdrag"],
+      ["Städning", "För privatpersoner och företag", "RUT-avdrag"]
+    ]
+  },
+  "varfor": [
+    {"big": "207", "titel": "omdömen på Reco", "text": "Verifierade kunder i Mälardalen."},
+    {"big": "4,7", "titel": "av 5 på Reco", "text": "Snittbetyg från verifierade kunder."},
+    {"big": "7", "titel": "dagar i veckan", "text": "Vi svarar 08–22, även helger."}
+  ],
+  "faq": [
+    ["Gör ni både flytt och städ?", "Ja, vi flyttar och flyttstädar – ni kan boka båda på en gång."],
+    ["Var jobbar ni?", "I Örebro, Västmanlands och Södermanlands län – hör av er om ni ska längre bort."],
+    ["Flyttar ni utomlands?", "Ja, vi hjälper till med flyttning utomlands."],
+    ["Får jag RUT-avdrag?", "Ja, på städningen."],
+    ["När når jag er?", "Alla dagar 08–22 på 010-214 66 69."]
+  ],
+  "seo": {"title": "24 Flytt & Städ – flyttfirma och flyttstäd i Arboga", "description": "Flytt, flyttstädning, magasinering och bortforsling i Mälardalen. 4,7 på Reco med 207 omdömen. Ring 010-214 66 69, alla dagar 08–22."},
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska vi hjälpa till med?",
+    "prisNot": "Priset beror på flytten – ring eller skriv så får ni en gratis offert.",
+    "tjanstCta": "Ring för offert",
+    "varforKicker": "Därför väljer Mälardalen oss",
+    "varforRubrik": "Flytt och städ i ett samtal",
+    "kontaktRubrik": "Ska ni flytta?",
+    "kontaktText": "Ring oss alla dagar 08–22, så får ni en gratis offert.",
+    "enhet": "flytt",
+    "enhetPlural": "flyttar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Flytt och flyttstäd i Arboga",
+    "ingress": "Flyttning, flyttstädning, magasinering och bortforsling i Mälardalen. 4,7 på Reco med 207 omdömen.",
+    "pitchRubrik": "24 Flytt & Städ, 207 nöjda omdömen – och ett erbjudande som säger två saker",
+    "pitchIngress": "Ni har redan det svåraste: många nöjda kunder och ett snitt på 4,7. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 4000,
+    "doman": "24flyttfirma.se",
+    "idag": [
+      "Startsidan lovar 20 % rabatt, knapparna under säger 10 %",
+      "Kontaktsidan säger Kungsör, Reco och bolaget Arboga",
+      "Google-rubriken på startsidan är \"Home -\"",
+      "207 omdömen på Reco syns inte – sidan visar 65"
+    ],
+    "medSida": [
+      "Ett tydligt erbjudande",
+      "En adress, samma överallt",
+      "Rätt rubrik i Google",
+      "Era 207 omdömen syns först"
+    ]
+  },
+  "mejl": {
+    "till": "info@24flyttfirma.se",
+    "amne": "24 Flytt & Städ, jag har byggt en hemsida åt er",
+    "hej": "24 Flytt & Städ",
+    "ert": "företaget",
+    "iakttagelse": "Ni har 4,7 på Reco med 207 omdömen.",
+    "problem": "Men er hemsida säger emot sig själv.",
+    "svagheter": [
+      {"brist": "Startsidan lovar 20 % rabatt, knapparna under säger 10 %", "forbattring": "Den nya har ett erbjudande", "kalla": "er hemsida 8 dec (startsidan)"},
+      {"brist": "Kontaktsidan säger Kungsör, Reco säger Arboga", "forbattring": "Den nya har en adress", "kalla": "er kontaktsida och Reco 8 dec"}
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      ["Fler bokningar", "Ett tydligt pris och erbjudande, inga frågetecken."],
+      ["Rätt adress", "Samma uppgifter på sidan och på Reco."],
+      ["Ring med ett tryck", "Alla dagar 08–22, direkt från mobilen."],
+      ["Ni behåller adressen", "Samma adress och e-post som i dag."]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "22 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.24flyttfirma.se/",
+    "poang": 7,
+    "kontrollerad": "2026-12-08",
+    "brister": ["motstridigt_erbjudande ('Eller boka online och få 20% rabbat' / 'Boka flytt 10% rabbat', 'Boka flyttstäd 10% rabbat')", "fel_info (kontaktsidan Drottninggatan 13B, 736 31 Kungsör; Reco och bolaget Nygatan 55 A, 732 30 Arboga)", "titel ('Home -')"]
+  },
+  "kallor": [
+    "https://www.24flyttfirma.se/ (Firecrawl 8 dec 2026) – titel 'Home -'; 'Eller boka online och få 20% rabbat' + 'Boka flytt 10% rabbat' / 'Boka flyttstäd 10% rabbat'; tjänster städning, flyttning utomlands, flyttning, magasinering, bortforsling; serviceområde Örebro, Västmanlands och Södermanlands län; 'Baserat på 65 recensioner'; 010 214 6669",
+    "https://www.24flyttfirma.se/kontakta-oss/ (Firecrawl 8 dec 2026) – 010 214 6669, info@24flyttfirma.se, Drottninggatan 13B, 736 31 Kungsör",
+    "https://www.reco.se/24-flytt-stad-ab (WebFetch 8 dec 2026) – 4,7 (207 omdömen), 0102-14 66 69, Nygatan 55 A, 732 30 Arboga, mån–sön 08–22",
+    "https://www.allabolag.se/foretag/24-flytt-st%C3%A4d-ab/arboga/transportf%C3%B6rmedling/2KIBTTFI5YI2J (8 dec 2026) – AB, Nygatan 55 a, Arboga, omsättning 6 475 tkr, 2 anställda"
+  ],
+  "status": {"byggd": "2026-12-08", "kopsignal": 5, "signaler": "Lyft: motstridig rabatt + två adresser +2, 207 omdömen +2, oms. 6,5 Mkr (resultat ej kontrollerat), städ/flytt +1", "variant": "A"}
+}

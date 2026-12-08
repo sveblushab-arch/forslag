@@ -1,0 +1,121 @@
+{
+  "slug": "bjorns-autoservice-markaryd",
+  "namn": "Björns Autoservice",
+  "bolag": "Björns Autoservice AB",
+  "bolagsform": "AB",
+  "logo": ["Björns", "Autoservice"],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Anders Anderssons väg 4",
+  "postnr": "285 35",
+  "stad": "Markaryd",
+  "telefon": "0433-125 30",
+  "telefonIntl": "+4643312530",
+  "bokning": null,
+  "facebook": "https://www.facebook.com/419190324894660",
+  "betyg": [{"kalla": "Google", "snitt": "4,8", "antal": "79 omdömen"}],
+  "oppettider": [["Måndag", 7, 16.5], ["Tisdag", 7, 16.5], ["Onsdag", 7, 16.5], ["Torsdag", 7, 16.5], ["Fredag", 7, 16.5], ["Lördag", null, null], ["Söndag", null, null]],
+  "tjanster": {
+    "Service och reparation": [
+      ["Service", "Alla bilmärken", "Ring för pris"],
+      ["Reparationer", "Från bromsar till motor", "Ring för pris"],
+      ["Felsökning elektronik", "När en varningslampa tänds", "Ring för pris"],
+      ["Husbilar", "Service och reparation av bildelen", "Ring för pris"],
+      ["AC-service", "Läcksökning, fyllning, reparation", "Ring för pris"]
+    ],
+    "Däck och hjul": [
+      ["Däck", "Försäljning och montering", "Ring för pris"],
+      ["Balansering", "Med modern utrustning", "Ring för pris"],
+      ["Hjulinställning", "Fram- och bakvagn", "Ring för pris"]
+    ],
+    "Butik": [
+      ["Reservdelar", "Hela AD:s sortiment", "Fråga oss"],
+      ["SAAB-originaldelar", "Finns hos oss", "Fråga oss"]
+    ]
+  },
+  "varfor": [
+    {"big": "4,8", "titel": "av 5 på Google", "text": "Snittbetyg från kunder i Markaryd med omnejd."},
+    {"big": "79", "titel": "omdömen på Google", "text": "Nöjda kunder vid Bilprovningen."},
+    {"big": "2009", "titel": "startade vi", "text": "Komplett bilverkstad i Markaryd sedan dess."}
+  ],
+  "faq": [
+    ["Servar ni alla bilmärken?", "Ja, vi gör service och reparationer på alla märken."],
+    ["Tar ni husbilar?", "Ja, vi har liftar för husbilar och transportfordon upp till 5 ton."],
+    ["Byter ni däck och gör hjulinställning?", "Ja, vi säljer, monterar och balanserar däck och ställer in fram- och bakvagn."],
+    ["Var ligger ni?", "Anders Anderssons väg 4 i Markaryd, vid Bilprovningen."],
+    ["När har ni öppet?", "Måndag–fredag 07–16.30, lunchstängt 12–13."]
+  ],
+  "seo": {"title": "Björns Autoservice – bilverkstad i Markaryd", "description": "Service, reparationer, husbilar, däck och hjulinställning vid Bilprovningen i Markaryd. 4,8 på Google med 79 omdömen. Ring 0433-125 30."},
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar. Lunchstängt 12–13.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Markaryd oss",
+    "varforRubrik": "Bil, husbil och däck på ett ställe",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi kundmottagningen vid Bilprovningen.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Markaryd",
+    "ingress": "Service, reparationer, husbilar och däck vid Bilprovningen. 4,8 på Google med 79 omdömen.",
+    "pitchRubrik": "Björns Autoservice, 79 nöjda omdömen – och en sida som kan ringa åt er",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Den här versionen av er sida är redan byggd, gjord för mobilen, och kan ligga på er nuvarande adress inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "bjornsautoservice.se",
+    "idag": [
+      "Ett tryck på numret öppnar en felsida",
+      "Texten Google läser säger MekoPartner, ni är AD",
+      "Sidan är byggd i ett verktyg som lades ned 2018",
+      "79 omdömen syns inte på sidan"
+    ],
+    "medSida": [
+      "Ring med ett tryck från mobilen",
+      "Rätt kedja och rätt text i Google",
+      "Modern sida gjord för mobilen",
+      "Era 79 omdömen syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@bjornsautoservice.se",
+    "amne": "Björns Autoservice, jag har byggt en hemsida åt er",
+    "hej": "Björns Autoservice",
+    "ert": "verkstaden",
+    "iakttagelse": "Ni har 4,8 på Google med 79 omdömen.",
+    "problem": "Men er hemsida har ett par fel som kostar samtal.",
+    "svagheter": [
+      {"brist": "Trycker man på ert nummer på sidan öppnas en felsida", "forbattring": "På den nya ringer ett tryck direkt", "kalla": "er hemsida 8 dec (Firecrawl: telefonlänken går till en sida som ger 404)"},
+      {"brist": "Texten Google läser om er säger MekoPartner, inte AD", "forbattring": "Den nya säger rätt", "kalla": "er hemsida 8 dec (meta description och keywords: MekoPartner)"}
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      ["Fler samtal", "Den som läser era 79 omdömen ringer med ett tryck."],
+      ["Rätt i Google", "AD, tjänster och tider där kunderna letar."],
+      ["Allt på ett ställe", "Bil, husbil, däck och hjulinställning direkt."],
+      ["Ni behåller adressen", "Samma adress och e-post som i dag."]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "22 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://bjornsautoservice.se/",
+    "poang": 8,
+    "kontrollerad": "2026-12-08",
+    "brister": ["tel_trasig (telefonlänken går till bjornsautoservice.se/0433-12530 = 404)", "gammal_teknik (Adobe Muse 2018, jQuery 1.8)", "fel_info (meta description/keywords säger MekoPartner, sidan säger AD Bilverkstad)"]
+  },
+  "kallor": [
+    "https://bjornsautoservice.se/ (Firecrawl 8 dec 2026) – 'verksamma sedan 2009 och AD Bilverkstad', tjänster (service, reparation, husbilar, däck, balansering, AC, hjulinställning, SAAB-originaldelar, AD-sortiment), Anders Anderssons väg 4, 285 35 Markaryd (vid Bilprovningen), MÅND-FRE 07-16.30 Lunch 12-13, 0433-125 30, info@bjornsautoservice.se, ©Jerry Gladh AB 2021, generator 2018.1.1.386, meta description '…och MekoPartner.'",
+    "https://bjornsautoservice.se/0433-12530 (Firecrawl 8 dec 2026) – 404 Not Found (dit leder telefonlänken)",
+    "https://adbildelar.se/butik-verkstad/ad-butik-varnamo/verkstaeder/bjorns-autoservice-ab/ (Firecrawl 8 dec 2026) – samma adress och tider, bjornsautoservice@adbilverkstad.se, elektronik, diesel, släpvagn, hyrbil, lätta lastbilar",
+    "https://kundernas.se/bilverkstad/markaryd (Firecrawl 8 dec 2026) – Björns Autoservice AB - AD Bilverkstad 4,8 (79 omdömen, Google); MECA AT Däck 4,8/54",
+    "https://www.allabolag.se/foretag/bj%C3%B6rns-autoservice-ab/markaryd/bilar/2K3VAZJI5YCZW (8 dec 2026) – AB, omsättning 2025 5 749 tkr, 3 anställda"
+  ],
+  "status": {"byggd": "2026-12-08", "kopsignal": 5, "signaler": "Lyft: trasig telefonlänk + fel kedja i Google-texten +2, 79 omdömen +2, verkstad +1", "variant": "B"}
+}

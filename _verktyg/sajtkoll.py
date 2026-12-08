@@ -24,15 +24,21 @@ STARKA = {"ej_mobil", "osaker", "gammal_teknik", "noindex"}
 def koll(url, html, idag=None):
     idag = idag or datetime.date.today().year
     h = html.lower()
+    # Lärdom 8 dec: Firecrawl lägger in innehållet i inbäddade iframes (t.ex. Recos omdömeswidget) i rawHtml.
+    # Widgetens egen <meta name="robots" content="noindex"> lästes som företagets – falska noindex-larm
+    # på Rafals Bygg och Putsade Fönster 7 dec. Ta bort inbäddade dokument och läs meta bara i sidans <head>.
+    h = re.sub(r'(<[^>]*data-original-tag=["\']iframe["\'][^>]*>)\s*<!doctype html.*?</html>', r'\1', h, flags=re.S)
+    slut = h.find("</head>")
+    head = h[:slut] if slut > 0 else h
     brister = []
 
     def add(kod, p, mejl, bevis):
         brister.append({"kod": kod, "poang": p, "mejl": mejl, "bevis": bevis})
 
-    gen = re.search(r'<meta[^>]+name=["\']generator["\'][^>]+content=["\']([^"\']+)', h)
+    gen = re.search(r'<meta[^>]+name=["\']generator["\'][^>]+content=["\']([^"\']+)', head)
     generator = gen.group(1) if gen else ""
     modern = any(x in h for x in ("wix.com", "static.parastorage", "squarespace", "webflow", "cdn.shopify", "framer.com"))
-    viewport = re.search(r'<meta[^>]+name=["\']viewport["\']', h) is not None
+    viewport = re.search(r'<meta[^>]+name=["\']viewport["\']', head) is not None
 
     if not viewport:
         add("ej_mobil", 3,
@@ -76,19 +82,27 @@ def koll(url, html, idag=None):
     # Lärdom 7 dec: Rafals Bygg och Putsade Fönster hade "noindex" i en robots-meta (ofta två
     # SEO-tillägg som krockar). Google följer den mest restriktiva taggen = sidan visas inte.
     # Stark brist: syns i koden och kostar alla som söker på dem.
-    robots = re.findall(r'<meta[^>]+name=["\'](?:robots|googlebot)["\'][^>]+content=["\']([^"\']+)', h)
-    robots += re.findall(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\'](?:robots|googlebot)["\']', h)
+    robots = re.findall(r'<meta[^>]+name=["\'](?:robots|googlebot)["\'][^>]+content=["\']([^"\']+)', head)
+    robots += re.findall(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\'](?:robots|googlebot)["\']', head)
     if any("noindex" in r for r in robots):
         add("noindex", 3,
             "Er startsida har en rad i koden som ber Google att inte visa den i sökresultaten.",
             "meta robots: " + " | ".join(robots))
     # format-detection telephone=no gör att iPhone inte gör nummer i texten tryckbara.
-    if re.search(r'<meta[^>]+name=["\']format-detection["\'][^>]+telephone=no', h) and 'href="tel:' not in h and "href='tel:" not in h:
+    if re.search(r'<meta[^>]+name=["\']format-detection["\'][^>]+telephone=no', head) and 'href="tel:' not in h and "href='tel:" not in h:
         add("tel_blockerad", 1,
             "Telefonnumret går inte att trycka på i mobilen, så den som vill ringa får skriva av det.",
             "format-detection telephone=no och ingen tel:-länk")
 
-    if not re.search(r'<meta[^>]+name=["\']description["\']', h):
+    # Lärdom 8 dec (Björns Autoservice): telefonnumret var länkat som en vanlig webbadress
+    # (href="0433-12530" → bjornsautoservice.se/0433-12530 = 404). Ett tryck ger en felsida i stället för ett samtal.
+    trasig = re.search(r'href=["\']((?!tel:|mailto:|sms:)[^"\']*?\b0\d{1,3}[- ]?\d{2,3}[ ]?\d{2}[ ]?\d{1,2}\b)["\']', h)
+    if trasig:
+        add("tel_trasig", 2,
+            "Trycker man på telefonnumret på er sida öppnas en webbadress i stället för ett samtal.",
+            f"telefonlänk utan tel: – href=\"{trasig.group(1)}\" (öppna adressen och kontrollera att den ger fel innan det skrivs i mejlet)")
+
+    if not re.search(r'<meta[^>]+name=["\']description["\']', head):
         add("ingen_beskrivning", 1,
             "Sidan saknar en beskrivning för Google, så sökresultatet visar slumpmässig text.",
             "ingen <meta name=description>")

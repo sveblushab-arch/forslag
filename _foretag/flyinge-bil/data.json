@@ -1,0 +1,274 @@
+{
+  "slug": "flyinge-bil",
+  "namn": "Flyinge Bil",
+  "bolag": "Flyinge Bil AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Flyinge",
+    "Bil"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Holmbyvägen 71",
+  "postnr": "247 47",
+  "stad": "Flyinge",
+  "telefon": "046-521 11",
+  "telefonIntl": "+464652111",
+  "bokning": null,
+  "facebook": "https://web.facebook.com/p/Flyinge-Bil-AB-100063782311006/",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,9",
+      "antal": "136 omdömen"
+    },
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "91 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Verkstad": [
+      [
+        "Service och underhåll",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning och diagnos",
+        "Elektronik och varningslampor",
+        "Ring för pris"
+      ],
+      [
+        "Bromsservice",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Förbesiktning",
+        "Inför besiktningen",
+        "Ring för pris"
+      ],
+      [
+        "Motorreparation",
+        "Reparation och underhåll",
+        "Ring för pris"
+      ],
+      [
+        "Koppling och växellåda",
+        "Reparationer",
+        "Ring för pris"
+      ],
+      [
+        "Däckbyte",
+        "Byte och balansering",
+        "Ring för pris"
+      ]
+    ],
+    "Bilhallen": [
+      [
+        "Begagnade bilar",
+        "Testade och genomgångna",
+        "Se lagret"
+      ],
+      [
+        "Vi köper din bil",
+        "Kostnadsfri värdering",
+        "Fråga oss"
+      ],
+      [
+        "Garanti",
+        "1–36 månader på lagerbilar",
+        "Fråga oss"
+      ],
+      [
+        "Finansiering",
+        "Via välkända finansbolag",
+        "Fråga oss"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "136",
+      "titel": "omdömen på Reco",
+      "text": "Nöjda kunder i Flyinge och Lund med omnejd."
+    },
+    {
+      "big": "60",
+      "titel": "år i bilbranschen",
+      "text": "Verkstad och bilhall på Holmbyvägen."
+    }
+  ],
+  "faq": [
+    [
+      "Servar ni alla bilmärken?",
+      "Ja, vi gör service, felsökning och reparationer på alla märken."
+    ],
+    [
+      "Gör ni förbesiktning?",
+      "Ja, ring 046-521 11 och boka en tid."
+    ],
+    [
+      "Köper ni bilar?",
+      "Ja, vi värderar kostnadsfritt och köper bilar oavsett märke och skick."
+    ],
+    [
+      "Var ligger ni?",
+      "Holmbyvägen 71 i Flyinge."
+    ],
+    [
+      "När har verkstaden öppet?",
+      "Måndag–fredag 07–16. Ring gärna för tid utanför de tiderna."
+    ]
+  ],
+  "seo": {
+    "title": "Flyinge Bil – bilverkstad och bilhall i Flyinge",
+    "description": "Service, felsökning, förbesiktning och däckbyte på Holmbyvägen 71 i Flyinge. 4,9 på Reco med 136 omdömen. Ring 046-521 11."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Flyinge oss",
+    "varforRubrik": "Verkstad och bilhall på ett ställe",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring verkstaden eller kom förbi på Holmbyvägen 71.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Flyinge",
+    "ingress": "Service, felsökning, förbesiktning och däckbyte – och en bilhall med testade bilar. 4,9 på Reco med 136 omdömen.",
+    "pitchRubrik": "Flyinge Bil, 136 nöjda omdömen – och en sida där numret syns direkt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,9. Den här versionen av er sida är redan byggd och kan ligga på er nuvarande adress inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "flyingebil.se",
+    "idag": [
+      "Kontaktsidan säger 08–18 och helger, AD säger verkstaden 07–16",
+      "Startsidan visar varken telefon eller öppettider",
+      "Verkstadens tjänster syns först på en undersida",
+      "136 omdömen men inget nummer att ringa på första sidan"
+    ],
+    "medSida": [
+      "Verkstadens och bilhallens tider var för sig",
+      "Ring med ett tryck från första sidan",
+      "Alla verkstadstjänster direkt",
+      "Era 136 omdömen syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@flyingebil.com",
+    "amne": "Flyinge Bil, jag har byggt en hemsida åt er",
+    "hej": "Flyinge Bil",
+    "ert": "verkstaden",
+    "iakttagelse": "Ni har 4,9 på Reco med 136 omdömen.",
+    "problem": "Men er hemsida har två saker som kostar samtal.",
+    "svagheter": [
+      {
+        "brist": "Er sida säger öppet 08–18, AD säger verkstaden 07–16",
+        "forbattring": "Den nya visar rätt tider",
+        "kalla": "er kontaktsida och AD:s verkstadssida 8 dec"
+      },
+      {
+        "brist": "Startsidan visar varken ert nummer eller era tider",
+        "forbattring": "Den nya har båda överst",
+        "kalla": "er hemsida 8 dec (startsidan: ingen tel-länk, inget nummer, inga tider)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Numret och tiderna syns direkt på första sidan."
+      ],
+      [
+        "Rätt tider",
+        "Verkstad och bilhall var för sig, inga frågor."
+      ],
+      [
+        "Rätt i Google",
+        "Tjänster, tider och omdömen där kunderna letar."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "22 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.flyingebil.se/",
+    "poang": 5,
+    "kontrollerad": "2026-12-08",
+    "brister": [
+      "fel_info (kontaktsidan 08–18 + helger 10–14, AD: verkstaden 07–16, lör–sön stängt)",
+      "saknar_kontakt (startsidan: ingen tel-länk, inget telefonnummer, inga öppettider)",
+      "ingen_beskrivning"
+    ]
+  },
+  "kallor": [
+    "https://www.flyingebil.se/ (Firecrawl 8 dec 2026) – ingen meta description, ingen tel:-länk och inga öppettider på startsidan; 'Över 60 års stolthet i bilbranschen'; Reco-widget 4,9/5, 136 omdömen; lagerbilar, vi köper din bil, garanti 1–36 mån, finansiering; Holmbyvägen 71, 247 47 Flyinge; Copyright © 2026",
+    "https://www.flyingebil.se/workshop (Firecrawl 8 dec 2026) – service och underhåll, felsökning och diagnos, bromsservice, förbesiktning, motorreparation, däckbyte och balansering, kopplings- och växellådsreparationer (bara 'Läs mer här...')",
+    "https://www.flyingebil.se/contact-us (Firecrawl 8 dec 2026) – info@flyingebil.com, 046-521 11, mån–fre 08–18, lör–sön 10–14",
+    "https://adbildelar.se/butik-verkstad/ad-butik-eslov/verkstaeder/flyinge-bil-ab/ (Firecrawl 8 dec 2026) – verkstad mån–fre 07–16, lör–sön stängt; bilförsäljningen vardagar 10–18, helger 10–14; 046-521 11; flyingebil@adbilverkstad.se",
+    "https://kundernas.se/bilverkstad/flyinge (Firecrawl 8 dec 2026) – Flyinge Bil AB - AD Bilverkstad 4,6 (91 omdömen, Google)",
+    "https://www.allabolag.se/foretag/flyinge-bil-ab/flyinge/bilar/2K3FD8GI5YCZW (8 dec 2026) – AB, omsättning 2025 14 862 tkr, 5 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-08",
+    "kopsignal": 6,
+    "signaler": "Lyft: motstridiga tider + inget nummer/tider på startsidan +2, 136 omdömen +2, oms. 14,9 Mkr (resultat ej kontrollerat – räknas ej), verkstad +1, digitalt aktiv (Reco-insamling) +1",
+    "variant": "A"
+  }
+}

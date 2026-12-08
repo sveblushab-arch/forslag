@@ -1,0 +1,231 @@
+{
+  "slug": "clean-and-sweep-karlstad",
+  "namn": "Clean And Sweep",
+  "bolag": "Clean And Sweep Karlstad AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Clean",
+    "& Sweep"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Råtorpsvägen 53",
+  "postnr": "653 49",
+  "stad": "Karlstad",
+  "telefon": "054-85 33 55",
+  "telefonIntl": "+4654853355",
+  "bokning": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,3",
+      "antal": "191 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hemma": [
+      [
+        "Hemstädning",
+        "Börjar med ett gratis hembesök",
+        "RUT-avdrag"
+      ],
+      [
+        "Flyttstädning",
+        "Med städgaranti inför besiktningen",
+        "RUT-avdrag"
+      ]
+    ],
+    "Företag": [
+      [
+        "Lokalvård",
+        "Samma personal varje gång",
+        "Offert"
+      ],
+      [
+        "Företagsstädning",
+        "Kontor och lokaler",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "191",
+      "titel": "omdömen på Reco",
+      "text": "Verifierade kunder i Karlstad och Värmland."
+    },
+    {
+      "big": "4,3",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "19",
+      "titel": "i teamet",
+      "text": "Städare, teamleader, utbildare och ledning."
+    }
+  ],
+  "faq": [
+    [
+      "Hur börjar hemstädningen?",
+      "Med ett gratis hembesök där vi går igenom era önskemål."
+    ],
+    [
+      "Har ni städgaranti på flyttstädning?",
+      "Ja. En städansvarig godkänner flyttstädningen, och blir det en anmärkning åtgärdar vi den direkt."
+    ],
+    [
+      "Städar ni hos företag?",
+      "Ja, lokalvård och företagsstädning – och vi strävar efter att samma personal kommer varje gång."
+    ],
+    [
+      "Var finns ni?",
+      "I Karlstad, och vi städar i hela Värmland."
+    ],
+    [
+      "Hur når jag er?",
+      "Ring kontoret på 054-85 33 55, vardagar 07–16."
+    ]
+  ],
+  "seo": {
+    "title": "Clean And Sweep – städfirma i Karlstad",
+    "description": "Hemstädning, flyttstädning med städgaranti och lokalvård i Karlstad och Värmland. 4,3 på Reco med 191 omdömen. Ring 054-85 33 55."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring kontoret så får ni en offert.",
+    "tjanstCta": "Ring för offert",
+    "varforKicker": "Därför väljer Karlstad oss",
+    "varforRubrik": "Samma personal, varje gång",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring kontoret, så bokar vi ett gratis hembesök.",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Städfirman i Karlstad",
+    "ingress": "Hemstädning, flyttstädning med städgaranti och lokalvård i Karlstad och Värmland. 191 omdömen på Reco.",
+    "pitchRubrik": "Clean And Sweep, 191 omdömen – men e-postlänken går till fel adress",
+    "pitchIngress": "Ni har redan det svåraste: ett stort team och många nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "cleanandsweepab.com",
+    "idag": [
+      "E-postlänken i sidfoten går till en felstavad adress",
+      "Sidan säger Råtorpsvägen 53, Reco Gräsdalsgatan 10",
+      "Sidfoten säger 2021",
+      "Inga öppettider på sidan"
+    ],
+    "medSida": [
+      "Mejl som faktiskt kommer fram",
+      "En adress, samma överallt",
+      "Öppettider och nummer direkt",
+      "Era 191 omdömen syns först"
+    ]
+  },
+  "mejl": {
+    "till": "kontakt@cleanandsweep.se",
+    "amne": "Clean And Sweep, jag har byggt en hemsida åt er",
+    "hej": "Clean And Sweep",
+    "ert": "företaget",
+    "iakttagelse": "Ni har 191 omdömen på Reco.",
+    "problem": "Men er hemsida har två fel.",
+    "svagheter": [
+      {
+        "brist": "E-postlänken i er sidfot går till en felstavad adress",
+        "forbattring": "Den nya mejlar rätt",
+        "kalla": "er hemsida 8 dec (sidfoten: mailto:kontakt@cleandandsweep.se)"
+      },
+      {
+        "brist": "Er sida säger Råtorpsvägen 53, Reco säger Gräsdalsgatan 10",
+        "forbattring": "Den nya har en adress",
+        "kalla": "er kontaktsida och Reco 8 dec"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler förfrågningar",
+        "Mejl och samtal som faktiskt kommer fram."
+      ],
+      [
+        "Rätt adress",
+        "Samma uppgifter på sidan och på Reco."
+      ],
+      [
+        "Gratis hembesök",
+        "Bokas med ett tryck från mobilen."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "22 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.cleanandsweepab.com/",
+    "poang": 7,
+    "kontrollerad": "2026-12-08",
+    "brister": [
+      "trasig_epostlank (sidfotens mailto: kontakt@cleandandsweep.se, visad text kontakt@cleanandsweep.se)",
+      "fel_info (sidan: Råtorpsvägen 53, 653 49; Reco: Gräsdalsgatan 10, 653 36)",
+      "gammalt_ar ('Clean And Sweep AB 2021. Alla rättigheter reserverade.')"
+    ]
+  },
+  "kallor": [
+    "https://www.cleanandsweepab.com/ (Firecrawl 8 dec 2026) – hemstäd (hembesök först), flyttstäd (städansvarig, städgaranti), lokalvård (samma personal), team om 19 personer; sidfot 'Clean And Sweep AB 2021. Alla rättigheter reserverade.', mailto:kontakt@cleandandsweep.se med text kontakt@cleanandsweep.se, 070-254 55 40; Reco-widget 4,3/191",
+    "https://www.cleanandsweepab.com/kontaktaoss (Firecrawl 8 dec 2026) – Mail: kontakt@cleanandsweep.se, Telefon till kontoret 054-85 33 55, Besöksadress Råtorpsvägen 53, 653 49 Karlstad",
+    "https://www.reco.se/clean-and-sweep-karlstad-ab (WebFetch 8 dec 2026) – 4,3 (191 omdömen), 054-85 33 55, Gräsdalsgatan 10, 653 36 Karlstad, mån–fre 07–16, lör–sön stängt, webbplats cleanandsweepab.com",
+    "https://www.reco.se/kategori/st%C3%A4dhj%C3%A4lp/karlstad/1 (WebFetch 8 dec 2026) – Clean And Sweep Karlstad AB 4,3/191; Lux Städ 4,5/101"
+  ],
+  "status": {
+    "byggd": "2026-12-08",
+    "kopsignal": 5,
+    "signaler": "Lyft: felstavad e-postlänk + två adresser +2, 191 omdömen +2, städ +1 (19 personer i teamet)",
+    "variant": "B"
+  }
+}
