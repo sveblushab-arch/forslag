@@ -180,5 +180,5 @@ label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}input,selec
 
 .setl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.setl a{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1px solid var(--bd);background:var(--glass);font-weight:700;font-size:14px;text-decoration:none}.setl a:hover{background:#fff;color:#0b1030}
 
-.igrow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:16px;padding-bottom:6px;-webkit-overflow-scrolling:touch}.igp{flex:0 0 min(340px,86%);scroll-snap-align:start}.igp .instagram-media{margin:0!important;min-width:0!important;width:100%!important;border-radius:14px!important}.igp blockquote>a{display:block;padding:40px 16px;text-align:center;color:#fff;font-weight:700}
+.igrow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:16px;padding-bottom:6px;max-width:100%}.igp{flex:0 0 300px;scroll-snap-align:start;border-radius:14px;overflow:hidden;background:#fff}.igp iframe{display:block;width:100%;height:540px;border:0}.ig{overflow:hidden}
 .p .act{flex-wrap:wrap}.p .act .btn{min-width:110px}
