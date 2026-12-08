@@ -1,5 +1,24 @@
 # Kandidatkö – leads som bara saknar 1–3 kontroller
 
+## Del A 8 dec 03:23 – 7 byggda (alla Lyft), 4 agenter ca 155 WebSearch (nästan allt bortvalt), ca 90 Firecrawl-krediter
+**Lärdom 8 dec (VIKTIG):** Firecrawl lägger in innehållet i inbäddade iframes i rawHtml/metadata. Recos omdömeswidget har `<meta name="robots" content="noindex">` – därför såg nästan varje sajt med Reco-widget ut att ha noindex (Flyinge, Lux Städ, Clean & Sweep, Tjallez, Putsarkungen, Abode …) och Rafals Bygg + Putsade Fönster fick 7 dec mejl med ett FALSKT påstående. sajtkoll.py läser nu bara sidans egen <head>. Lita aldrig på `metadata.robots` från Firecrawl.
+**Det som gav leads (billigt):** (1) Firecrawl-scrape av `kundernas.se/bilverkstad/<ort>` (1 kredit, alla verkstäder i orten med Googles betyg + antal) + AD:s regionsida `adbildelar.se/butik-verkstad/bilverkstad-<ort>/` (10 AD-verkstäder med länkar) + AD-verkstadssidan (e-post, tider) → egen sajt → brister. (2) Reco-listor: WebSearch `reco städhjälp <län> omdömen kategori` (allowed_domains reco.se) → WebFetch listan och profilerna (gratis; profilen visar webbplats och ofta öppettider) → Firecrawl markdown på sajten (1 kredit) → `allabolag.se/what/<namn>` via Firecrawl (1 kredit, bolagsform + omsättning; EF syns som "Registrerad verksamhet").
+Byggda: Björns Autoservice (Markaryd, AD), Flyinge Bil (AD + bilhall), Clean And Sweep Karlstad, 24 Flytt & Städ (Arboga), Norrköping Allstäd, RAMmakaren Städservice (Borensberg), Dalab Städ (Halmstad/Östra Karup).
+### Nästan klara 8 dec
+- **Alingsås Bilskadecenter AB** (Google 4,6/71 via kundernas, info@alingsasbilskadecenter.se, 0322-61 19 20, Ängsvaktaregatan 9A; brister: sidtiteln "Home Page", numret ej klickbart (sajtkoll), inga öppettider på sajten) – SAKNAR öppettider (kundernas visar bara "öppnar 07:00").
+- **Städkraften i Mälardalen AB** (Reco 4,6/99, Fallhammargatan 1 Västerås, 073-642 11 01) – Recos webbplats stadkraften.se saknar DNS (brist!) – saknar e-post och tider.
+- **Daniels Service Sverige AB, Kungsbacka** (Reco 4,8/108, 0300-100 71, Kabelgatan 2b) – Recos webbplats danielsstad.eu saknar DNS – saknar e-post och tider.
+- **Peters Städ i Mjölby AB / Peters Städ och Puts AB** (Reco 4,2/44, info@petersstadoputs.se, 070-233 58 03, Vasavägen 15 Mjölby; brist: "Vi hjälper dig nyttja ROT avdrag" för städning, "inte skapt") – SAKNAR öppettider.
+- **Tjallez El AB, Hudiksvall** (Reco 4,8/69, Google 5,0/10) – modern ny sajt, ingen brist (noindex var widgeten). Bortvald som Lyft.
+- **Atlas Servicetjänster, Norrköping** (Reco 4,7/100, atlasservicetjanster.se, 011-10 42 33) – ej öppnad.
+- **PB-bil / Peterssons Bilverkstad i Nässjö AB** (9,2 Mkr; pb-bil@outlook.com; ©2021; "AC: Text"-platshållare enligt agent) – Google-betyg saknas (kundernas.se/bilverkstad/nassjo ej läst).
+- **JL Bygg Kalmar AB** (Reco 4,6/55, info@jlbyggkalmar.se; fel ROT/RUT-tak på /rotavdrag/, "Takreperation") – SAKNAR öppettider.
+- **Ruts Hem & Städtjänst Gävle AB** (Google 4,8/63, 5,2 Mkr, ingen sajt hittad) och **Lekri AB Sandviken** (Google 4,6/71, ingen sajt) – saknar offentlig e-post.
+- **Gerth:s Elinstallationer Växjö AB** (Reco 4,9/10, 7,9 Mkr, ingen sajt) – saknar e-post + domänkoll.
+### Bortvalda 8 dec (sök inte igen)
+Finspångs Bil & Däck Service (enskild firma), Varbergs HemService (EF), Klara Städ (koncern 140 Mkr), Stenarö El (förlust −3,9 Mkr), Ragnar El (0,3 Mkr), Städtjänst Westlund (50 anst., aktuell sajt), Alingsås Bil & Husbil (ingen brist, samma adress som Autoexperten), Bilteknik Katrineholm (modern), Allégatan 17 Borås (modern, 4,9/5988), Lux Städ, Abode Städ, Putsarkungen (moderna), MH El-Idé (känsligt innehåll), Sjöbo Bilverkstad + Blomqvist Höör (inget betyg), Ernstgården Perstorp (6 omdömen), Österlenvulk + sjobogummi.se (TLS-fel).
+
+
 ## Del A 7 dec 03:23 – 7 byggda (5 Lyft på innehåll, 2 utan sida), 5 agenter ca 165 WebSearch, ca 28 Firecrawl-scrapes
 **Lärdom:** Reco-listor via WebSearch (sökträffens URL går att hämta, egenbyggda reco-URL:er nekas) + Firecrawl markdown (1 kredit) för att själv verifiera bristen gav 5 Lyft-leads i nya branscher (cykel, fönsterputs, bygg, städ). Bästa bristerna syns i metadata: `robots: noindex` (Rafals, Putsade) – sajtkoll.py fångar det nu. Agenternas påståenden måste alltid kontrolleras: lorem ipsum och "två Maps-länkar" stod inte där, Almilajis hade bara en brist.
 Byggda (flyttade härifrån): Norrköpings Cykel & Motorcentrum, AMG Bilservice (Tygelsjö, AD – amgbilservice.se leder till recensionssajt), Putsade Fönster Lund, Rafals Bygg Sundsvall, Wallons Motor (Kungsör, AD, wallonsmotor.se utan DNS), Nya Motala Cykelaffär, Five Star Städ Lund.
