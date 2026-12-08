@@ -162,13 +162,13 @@
     "doman": "putsadefonster.se",
     "idag": [
       "Startsidan och 'Hej och välkommen' har olika telefonnummer",
-      "En rad i koden ber Google att inte visa sidan",
+      "Kunden vet inte vilket nummer som gäller",
       "Ingen adress eller tider på sidan",
       "Priserna syns först långt in"
     ],
     "medSida": [
       "Ett nummer, samma överallt",
-      "Gjord för att synas på Google",
+      "Ring med ett tryck från mobilen",
       "Tider och adress direkt",
       "Era 367 omdömen syns först"
     ]
@@ -199,8 +199,8 @@
         "Ett telefonnummer, samma överallt."
       ],
       [
-        "Syns på Google",
-        "Inget i koden som stoppar sökningar."
+        "Fler förfrågningar",
+        "Pris, tider och kontakt med ett tryck."
       ],
       [
         "Omdömena först",
@@ -232,11 +232,12 @@
   "typ": "lyft",
   "befintligSajt": {
     "url": "https://www.putsadefonster.se/",
-    "poang": 6,
+    "poang": 4,
     "kontrollerad": "2026-12-07",
     "brister": [
       "olika_telefon (046-20 22 44 på startsidan, 0729-88 77 22 på /putsadefonster/)",
-      "noindex (meta robots 'noindex, follow' på startsidan och /putsadefonster/)"
-    ]
+      "saknar_kontakt (ingen adress eller öppettider på sidan, enligt granskningen 7 dec)"
+    ],
+    "rattelse": "8 dec: noindex var falskt larm (Recos widget) – borttaget ur sidan; mejl1 skickat 7 dec innehöll påståendet (tasks/rattelse-noindex-2026-12-08)"
   }
 }

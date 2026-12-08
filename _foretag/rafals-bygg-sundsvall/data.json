@@ -164,20 +164,20 @@
     "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
     "rubrik": "Byggfirman i Sundsvall",
     "ingress": "Nya hus, kök, badrum, fasad och tak – från Sundsvall. 4,8 på Reco med 40 omdömen. Ring för offert.",
-    "pitchRubrik": "Rafals Bygg, 40 nöjda omdömen – men Google ombeds att inte visa er sida",
+    "pitchRubrik": "Rafals Bygg, 40 nöjda omdömen – men knapparna på er sida leder ingenstans",
     "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
   },
   "pitch": {
     "snittpris": 40000,
     "doman": "rafalsbygg.se",
     "idag": [
-      "En rad i koden ber Google att inte visa startsidan",
+      "Knappen \"BOKA ETT TID\" går ingenstans",
       "Knapparna Kontakta oss, Våra projekt och Boka leder ingenstans",
       "Sidfoten säger © 2024",
       "Tjänsterna i sidfoten går alla till samma sida"
     ],
     "medSida": [
-      "Gjord för att synas på Google",
+      "Boka eller ring med ett tryck",
       "Varje knapp går rätt",
       "Aktuell och uppdaterad",
       "Varje tjänst med egen beskrivning"
@@ -205,8 +205,8 @@
     "adressKalla": "er egen hemsida",
     "fordelar": [
       [
-        "Syns på Google",
-        "Inget i koden som stoppar sökningar."
+        "Fler förfrågningar",
+        "Boka eller ring direkt från första sidan."
       ],
       [
         "Fler förfrågningar",
@@ -244,9 +244,9 @@
     "poang": 6,
     "kontrollerad": "2026-12-07",
     "brister": [
-      "noindex (meta robots 'noindex, follow' på startsidan)",
       "doda_lankar ('Kontakta oss', 'Våra projekt', 'BOKA ETT TID', FAQ går till '#')",
       "gammalt_ar ('Copyright © 2024')"
-    ]
+    ],
+    "rattelse": "8 dec: noindex var falskt larm (Recos widget) – borttaget ur sidan; mejl1 skickat 7 dec innehöll påståendet (tasks/rattelse-noindex-2026-12-08)"
   }
 }
