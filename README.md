@@ -39,6 +39,7 @@ Mappar som börjar med `_` publiceras inte av GitHub Pages.
 ## Del B – snabbväg och takräkning (lärdom 2026-12-04)
 - Taket är **15 förstamejl per dag** (Elliots order 3 dec, `claude/kallor-och-svagheter.md` går före automation.md:s gamla 30).
 - Räkna dagens förstamejl i Gmail med `in:sent after:<idag> subject:"jag har byggt en hemsida åt er"` (view METADATA_ONLY): räkna bara trådar med `messageCount` 1 vars första meddelande är från i dag – påminnelser i gamla trådar har samma ämne och ska inte räknas.
+- **En sökning räcker (9 dec):** samma sökning med view `THREAD_VIEW_SUMMARY` ger både `messageCount` och `addressDisplayNames` – takräkning och avsändarkontroll ("Elliot Bergström · SveBlush") i ett anrop. Svar/rättelser i gamla trådar ("Sv: …", messageCount 2+) dyker upp i samma träfflista – räkna dem inte.
 - Studsar/Google-varningar: `after:<idag> (from:mailer-daemon OR from:postmaster OR subject:"Delivery Status Notification")` och `after:<idag> from:google.com (begränsat OR limited OR suspended)`.
 - 13:23 med 0 leads i "Klar att skicka" och bara `_verktyg/kandidater.md`/README ändrade sedan Del A (`git show --stat`) → inget kontroll.py/sista_kontroll behövs: logga `runs/<idag>` (klar: true) och avsluta. Hela körningen tar då ca 5 min.
 
