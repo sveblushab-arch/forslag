@@ -66,9 +66,8 @@ Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsf
 - Centrum Hårsalong i Sala – frisör, Google 4,4/83, 0224-108 10, mån–fre 09–17.30
 - Studio Tre, Sala – frisör, Google 5,0/13, 0224-300 06, mån–tor 09–18, fre 08–15
 - Ludvika Elinstallation AB, Ludvika – el (även butik), Google 4,6/44, 0240-180 20, mån–fre 07–16
-- Västerviks Rör AB, Västervik – rör/VVS, Google 4,8/17, 0490-220 80, tider saknas på Google
 - Vatten & Värme AB, Västervik – rör/VVS, Google 4,5/10, 0490-309 62, mån–fre 07–17, lör 10.30–13.30
-Konkurrentfakta: Sala frisör – Salong Struktura 4,8/148 flest, Centrum Hårsalong 4,4/83. Ludvika el – Ludvika Elinstallation 4,6/44 flest, Jimmys El & VVS 3,4/10. Västervik VVS – Västerviks Rör 4,8/17 flest. Kristinehamn måleri – inget företag med 10+ omdömen (bortvalt).
+Konkurrentfakta: Sala frisör – Salong Struktura 4,8/148 flest, Centrum Hårsalong 4,4/83. Ludvika el – Ludvika Elinstallation 4,6/44 flest, Jimmys El & VVS 3,4/10. Västervik VVS – Västerviks Rör 4,8/17 flest (har egen sida, bortvald tidigare). Kristinehamn måleri – inget företag med 10+ omdömen (bortvalt).
 
 ## Google Maps-kandidater 8 dec (Dagens lista, places_search – betyget BELAGT)
 Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform (bara AB/HB/KB får mejl).
