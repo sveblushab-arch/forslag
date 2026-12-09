@@ -1,7 +1,7 @@
 import sys,subprocess,threading,http.server,functools,pathlib,shutil
 from playwright.sync_api import sync_playwright
 th=sys.argv[1]; mode=sys.argv[2] if len(sys.argv)>2 else "full"
-R=pathlib.Path(__file__).resolve().parent;fr=R/f"frames_{th}";shutil.rmtree(fr,ignore_errors=True);fr.mkdir()
+R=pathlib.Path(__file__).resolve().parent;(R/"ut").mkdir(exist_ok=True);fr=R/f"frames_{th}";shutil.rmtree(fr,ignore_errors=True);fr.mkdir()
 srv=http.server.ThreadingHTTPServer(("127.0.0.1",8799),functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(R)))
 threading.Thread(target=srv.serve_forever,daemon=True).start()
 with sync_playwright() as pw:
