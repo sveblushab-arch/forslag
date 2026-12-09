@@ -48,3 +48,8 @@ Mappar som börjar med `_` publiceras inte av GitHub Pages.
 - **Reco-listor (gratis):** WebSearch `reco städhjälp <län> omdömen kategori` (allowed_domains reco.se) → WebFetch listan och profilerna (profilen visar webbplats och ofta öppettider). Slug för städ = `städhjälp`.
 - **Bolagsform på 1 kredit:** Firecrawl `https://www.allabolag.se/what/<namn>` – AB visar omsättning; "Registrerad verksamhet" med ÅÅMMDD-XXXX = enskild firma (hoppa över).
 - **VARNING:** Firecrawls `metadata.robots` och rawHtml innehåller inbäddade iframes (Recos widget har `noindex`). Lita bara på sajtkoll.py (läser sidans egen `<head>` sedan 8 dec).
+
+## AD-regionsidor som finns (lärdom 2026-12-09 – spara krediter)
+- Finns: `bilverkstad-vaxjo`, `bilverkstad-jonkoping` (även Värnamo, Skövde/Hjo, Tranås, Anderstorp), `bilverkstad-falun` (Hofors, Ludvika, Rättvik), `bilverkstad-sundsvall` (Sala, Östhammar, Vilhelmina), `bilverkstad-skovde` (Lidköping, Ulricehamn, Stenstorp, Tibro). 404: `bilverkstad-gavle`, `bilverkstad-uppsala`, `bilverkstad-linkoping`. Hämta med `formats: ["links"]` (kort svar).
+- Snabbaste vägen till ett AD-lead (ca 5 krediter, 1 WebSearch): AD-verkstadssidan (e-post + tider) → `kundernas.se/bilverkstad/<ort>` (Google-betyg; profilens "Besök hemsidan" = AD-sidan betyder ingen egen sida) → `allabolag.se/what/<namn>` → namndomänen + EN domänsökning med allowed_domains. Svaghet som alltid är sann för dem: konkurrent i orten med fler Google-omdömen + "Kundernas länk till er hemsida går till AD:s lista".
+- Google Maps-kandidater (salonger/hantverkare) från Dagens lista: kolla bolagsform, tider och e-post FÖRST – 9 dec föll 16 av 17 på det eller på en modern sajt.
