@@ -192,3 +192,17 @@ label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}input,selec
 .th{display:flex;flex-direction:column;align-items:center;gap:4px;background:rgba(7,11,36,.55);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:6px 6px 5px;color:#fff;cursor:pointer;transition:border-color .2s,transform .2s}
 .th img{width:64px;height:64px;object-fit:cover;border-radius:9px;box-shadow:none;max-width:none;aspect-ratio:auto}.th span{font-size:11px;opacity:.8}.th.on{border-color:#ffc61a}.th:hover{transform:translateY(-2px)}
 @media(max-width:860px){.th img{width:52px;height:52px}}
+
+/* sortiment 10 dec: gradering, språk, sök */
+.p .im .gb{position:absolute;left:10px;bottom:10px;background:#fff;color:#c8102e;font:800 11px/1 Inter,system-ui,sans-serif;letter-spacing:.04em;padding:5px 8px;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.p .im .lb{position:absolute;right:10px;bottom:10px;background:rgba(7,11,36,.8);color:#ffd84d;font:700 11px/1 Inter,system-ui,sans-serif;padding:5px 8px;border-radius:6px;border:1px solid rgba(255,216,77,.4)}
+.p .kset{display:block;font-size:12.5px;color:var(--mut);margin:-4px 0 6px}
+.fil .ant{display:inline-block;min-width:20px;padding:1px 6px;margin-left:4px;border-radius:99px;background:rgba(255,255,255,.14);font-size:11px;font-weight:700}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.tools input,.tools select{flex:1 1 220px;min-width:0;background:rgba(7,11,36,.55);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:12px;padding:11px 14px;font:inherit;font-size:15px}
+.tools select{flex:0 0 auto}.tools #antal{color:var(--mut);font-size:13px;margin-left:auto}
+.tools input{width:auto}.tools select{width:auto}
+.grid .gh{grid-column:1/-1;display:flex;align-items:baseline;gap:10px;margin:22px 0 2px;font-family:var(--hf);font-size:30px;font-weight:400;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:8px}
+.grid .gh:first-child{margin-top:0}.grid .gh small{font:700 12px Inter,system-ui,sans-serif;color:var(--mut)}.grid .gh .link{margin-left:auto;font-size:14px}
+@media(max-width:780px){.grid .gh{font-size:21px}.tools select{flex:1 1 100%}}
+@media(max-width:780px){.p .im:has(.nyb) .st{display:none}}
