@@ -70,12 +70,6 @@ window.MD_P = [
  {id:"k-ivysaur",kort:true,typ:"kort",namn:"Ivysaur",sort:"Lösa kort · Illustration Rare",kset:"151",nr:"167/165",sall:"Illustration Rare",sprak:"Engelska",pris:400,bild:"sort/k-ivysaur",bilder:["sort/k-ivysaur","sort/k-ivysaur-bak"],status:"i",antal:1},
  {id:"k-mega-gengar",kort:true,typ:"kort",namn:"Mega Gengar ex",sort:"Lösa kort · Special Illustration Rare",kset:"Ascended Heroes",nr:"284/217",sall:"Special Illustration Rare",sprak:"Engelska",pris:null,bild:"sort/k-mega-gengar",bilder:["sort/k-mega-gengar","sort/k-mega-gengar-bak"],status:"i",antal:1},
  {id:"k-oshawott",kort:true,typ:"kort",namn:"Oshawott",sort:"Lösa kort · Illustration Rare",kset:"White Flare",nr:"105/086",sall:"Illustration Rare",sprak:"Engelska",pris:null,bild:"sort/k-oshawott",bilder:["sort/k-oshawott","sort/k-oshawott-bak"],status:"i",antal:1},
- {id:"prismatic",kod:"PRE",namn:"Prismatic Evolutions",sort:"Elite Trainer Box",typ:"etb",pris:1899,bild:"prismatic",status:"i",
-  inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","Eevee, full-art foil"],["sleeve",65,"Korthylsor"],["bolt",45,"Energy-kort"],["dice",null,"Tärningar och markörer"],["box",1,"Samlarbox","med avdelare"]],
-  set:{serie:"Scarlet & Violet",release:"17 januari 2025",paket:"10 kort + 1 Basic Energy",om:"Eevee och alla dess utvecklingar i glittrande Stellar Tera-form.",chase:["Eevee","Eevees utvecklingar","Stellar Tera Pokémon ex"]}},
- {id:"ascended",nytt:true,kod:"ASC",namn:"Ascended Heroes",sort:"Elite Trainer Box",typ:"etb",pris:1799,bild:"ascended",status:"i",
-  inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","N's Zekrom, full-art foil"],["sleeve",65,"Korthylsor","Mega Dragonite"],["bolt",40,"Energy-kort"],["dice",8,"Tärningar och mynt","6 tärningar, 1 mynttärning, 1 mynt"],["box",1,"Samlarbox","med avdelare"]],
-  set:{serie:"Mega Evolution",release:"2026",paket:"10 kort + 1 Basic Energy",om:"Mega Dragonite ex leder en samling stjärn-Pokémon från Scarlet & Violet när Mega Evolution-eran drar igång.",chase:["Mega Dragonite ex","N's Zekrom-promot"]}},
  {id:"surging",kod:"SSP",namn:"Surging Sparks",sort:"Elite Trainer Box",typ:"etb",pris:1799,bild:"sort/surging",bilder:["sort/surging","sort/surging-bak"],status:"i",
   inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","Magneton, full-art foil"],["sleeve",65,"Korthylsor"],["bolt",45,"Energy-kort"],["box",1,"Samlarbox","med avdelare"]],
   set:{serie:"Scarlet & Violet",release:"november 2024",paket:"10 kort + 1 Basic Energy",om:"Ett set från Scarlet & Violet-eran, med Pikachu på boxen.",chase:["Magneton-promot"]}},
@@ -85,18 +79,7 @@ window.MD_P = [
  {id:"destined",kod:"DRI",namn:"Destined Rivals",sort:"Elite Trainer Box",typ:"etb",pris:1499,bild:"destined-foto",bilder:["destined-foto","destined-bak"],status:"i",
   inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","Team Rocket's Wobbuffet"],["sleeve",65,"Korthylsor"],["bolt",45,"Energy-kort"],["dice",9,"Tärningar och markörer","6 tärningar, 1 mynttärning, 2 markörer"],["box",1,"Samlarbox","med avdelare"]],
   set:{serie:"Scarlet & Violet",release:"30 maj 2025",paket:"10 kort + 1 Basic Energy",om:"Team Rocket är tillbaka. Välj sida och bygg en lek med Team Rockets Pokémon eller deras rivaler.",chase:["Team Rocket's Mewtwo ex (SIR 231/182)","Team Rocket's Pokémon","Wobbuffet-promot"]}},
- {id:"chaos",nytt:true,kod:"CRI",namn:"Chaos Rising",sort:"Elite Trainer Box",typ:"etb",pris:1399,bild:"chaos-rising",status:"i",
-  inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","Fennekin, full-art foil"],["sleeve",65,"Korthylsor"],["bolt",40,"Energy-kort"],["dice",8,"Tärningar och mynt","6 tärningar, 1 mynttärning, 1 mynt"],["box",1,"Samlarbox","med 6 avdelare"]],
-  set:{serie:"Mega Evolution",release:"22 maj 2026",paket:"10 kort + 1 Basic Energy",om:"Kaos i Lumiose City. Över 120 kort, och Mega Greninja ex gör debut. Sex Special Illustration Rares att jaga.",chase:["Mega Greninja ex","Mega Floette ex","Special Illustration Rares"]}},
- {id:"30",kod:"30C",namn:"Pokémon 30-årsjubileum",sort:"Elite Trainer Box",typ:"etb",pris:1499,bild:"30-ars",status:"i"},
- {id:"crown",samlar:true,kod:"CRZ",namn:"Crown Zenith",sort:"Elite Trainer Box · i skyddsbox",typ:"etb",pris:4500,bild:"crown-zenith",status:"i"},
- {id:"paldean",samlar:true,kod:"PAF",namn:"Paldean Fates",sort:"Elite Trainer Box · i skyddsbox",typ:"etb",pris:4500,bild:"paldean-fates",status:"i"},
- {id:"darksylveon",kod:"CEL",namn:"Dark Sylveon V",sort:"Celebrations Collection",typ:"kol",pris:1599,bild:"dark-sylveon",status:"i"},
- {id:"pikachuv",kod:"SHF",namn:"Pikachu V",sort:"Shining Fates Collection",typ:"kol",pris:899,bild:"pikachu-v",status:"i"},
  {id:"fp1",namn:"First Partner – Series 1",sort:"Illustration Collection",typ:"kol",pris:649,bild:"sort/fp1",status:"i",inn:[["pack",null,"Boosterpaket"],["star",3,"Promokort","i illustration rare-stil"]]},
- {id:"fp2",namn:"First Partner – Series 2",sort:"Illustration Collection",typ:"kol",pris:399,bild:"fp-s2",status:"i",inn:[["pack",null,"Boosterpaket"],["star",3,"Promokort","i illustration rare-stil"]]},
- {id:"fp3",namn:"First Partner – Series 3",sort:"Illustration Collection",typ:"kol",pris:299,bild:"fp-s3",status:"i",inn:[["pack",null,"Boosterpaket"],["star",3,"Promokort","i illustration rare-stil"]]},
- {id:"pin",kod:"ASC",namn:"First Partners Deluxe Pin",sort:"Ascended Heroes Collection",typ:"kol",pris:799,bild:"deluxe-pin",status:"i"},
  {id:"x-151-cn",namn:"Collect 151 (kinesisk boosterbox)",sort:"Boosterbox · kinesiska",typ:"boo",pris:1800,bild:"sort/x-151-cn",bilder:["sort/x-151-cn","sort/x-151-cn-bak"],status:"i",inn:[["pack", 6, "Boosterpaket"], ["star", 20, "Kort per paket"]],info:"Kinesisk utgåva, säljs officiellt bara i Kina."},
  {id:"x-gem5",namn:"Gem Pack Vol. 5",sort:"Boosterbox · kinesiska",typ:"boo",pris:549,bild:"sort/x-gem5",bilder:["sort/x-gem5","sort/x-gem5-bak"],status:"i",inn:[["pack", 18, "Boosterpaket"], ["star", 4, "Kort per paket", "alla glansiga"]],info:"Kinesisk Gem Pack. Varje paket har fyra glansiga kort."},
  {id:"x-gem4",namn:"Gem Pack Vol. 4",sort:"Boosterbox · kinesiska",typ:"boo",pris:499,bild:"sort/x-gem4",bilder:["sort/x-gem4","sort/x-gem4-bak"],status:"i",inn:[["pack", 18, "Boosterpaket"], ["star", 4, "Kort per paket", "alla glansiga"]],info:"Kinesisk Gem Pack med Ponyta på kartongen."},
@@ -110,9 +93,7 @@ window.MD_P = [
  {id:"x-prism-poster",kod:"PRE",namn:"Prismatic Evolutions Poster Collection",sort:"Kollektion",typ:"kol",pris:699,bild:"sort/x-prism-poster",bilder:["sort/x-prism-poster","sort/x-prism-poster-bak"],status:"i",inn:[["star", 3, "Foil-promokort", "Flareon, Vaporeon, Jolteon"], ["pack", 3, "Boosterpaket"], ["box", 1, "Poster"]]},
  {id:"x-victini",namn:"Victini Illustration Collection",sort:"Kollektion · Black Bolt & White Flare",typ:"kol",pris:799,bild:"sort/x-victini",bilder:["sort/x-victini","sort/x-victini-bak"],status:"i",inn:[["star", 2, "Promokort", "full art + premium parallel"], ["box", 1, "Stort displaykort"], ["pack", 4, "Boosterpaket", "2 Black Bolt, 2 White Flare"]]},
  {id:"x-polteageist",namn:"Mad Party Pin Collection – Polteageist",sort:"Kollektion · Shining Fates",typ:"kol",pris:649,bild:"sort/x-polteageist",bilder:["sort/x-polteageist","sort/x-polteageist-bak"],status:"i",inn:[["star", 1, "Foil-promokort"], ["box", 1, "Emaljpin"], ["pack", 3, "Boosterpaket", "Shining Fates"]]},
- {id:"x-bunnelby",namn:"Mad Party Pin Collection – Bunnelby",sort:"Kollektion · Shining Fates",typ:"kol",pris:649,bild:"sort/x-bunnelby",bilder:["sort/x-bunnelby","sort/x-bunnelby-bak"],status:"i",inn:[["star", 1, "Foil-promokort"], ["box", 1, "Emaljpin"], ["pack", 3, "Boosterpaket", "Shining Fates"]]},
- {id:"jp",jp:true,namn:"Japanska boosterboxar",sort:"Booster box · japanska",typ:"boo",pris:null,bild:"japanska",status:"i"},
- {id:"los",flera:["PRE","ASC","SSP","PFL","DRI","CRI","30C"],namn:"Lösa boosterpaket",sort:"Booster",typ:"boo",pris:null,bild:"lospaket",status:"i"}
+ {id:"x-bunnelby",namn:"Mad Party Pin Collection – Bunnelby",sort:"Kollektion · Shining Fates",typ:"kol",pris:649,bild:"sort/x-bunnelby",bilder:["sort/x-bunnelby","sort/x-bunnelby-bak"],status:"i",inn:[["star", 1, "Foil-promokort"], ["box", 1, "Emaljpin"], ["pack", 3, "Boosterpaket", "Shining Fates"]]}
 ];
 window.MD_H = [["Måndag",11,19],["Tisdag",11,19],["Onsdag",11,19],["Torsdag",11,19],["Fredag",11,19],["Lördag",10,19],["Söndag",10,16]];
 window.MD_EV = [

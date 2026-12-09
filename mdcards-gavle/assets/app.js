@@ -116,7 +116,7 @@ if(SHOP){document.querySelectorAll(".cartb").forEach(b=>b.addEventListener("clic
 if($("#rip")){const rp=$("#rip"),lines=["Kan det vara en Special Illustration Rare?","Mega ex? Det finns bara ett sätt att ta reda på det.","Hit eller bulk – det avgörs i butiken.","Nästa stora dragning kan vara din."];let n=0;
  rp.addEventListener("click",()=>{if(rp.classList.contains("open")){rp.classList.remove("open");return}rp.classList.add("open");$("#ripTxt").textContent=lines[n++%lines.length]})}
 // hitta din box
-const Q1=[["eevee","Eevee och söta Pokémon",["prismatic","fp1","fp2","fp3"]],["drake","Drakar och eld",["ascended","phantasmal"]],["mega","Nya Mega Evolution",["chaos","ascended","phantasmal"]],["rocket","Team Rocket",["destined"]],["pika","Pikachu",["surging","pikachuv","30"]]];
+const Q1=[["eevee","Eevee och söta Pokémon",["x-prism-bb","x-prism-poster","fp1","k-sylveon","k-flareon","k-eevee"]],["drake","Drakar och eld",["phantasmal","g-charizard-074","k-charizard-223","k-charizard-349-jp","x-inferno-x"]],["mega","Nya Mega Evolution",["x-mega-display","phantasmal","k-mega-lucario","k-mega-greninja"]],["rocket","Team Rocket",["destined","x-dri-display","k-mewtwo-a","g-houndoom"]],["pika","Pikachu",["surging","k-pikachu-238","g-pikachu-vmax-cn","x-151-bb"]]];
 const Q2=[["lag","Under 1 000 kr",x=>x.pris&&x.pris<1000],["mel","1 000–2 000 kr",x=>x.pris>=1000&&x.pris<=2000],["hog","Samlarobjekt",x=>x.pris>2000]];
 let v1=null;
 if($("#quiz")){const qa=$("#qa");
