@@ -1,0 +1,149 @@
+{
+  "slug": "house-of-beauty-nykoping",
+  "namn": "House of Beauty",
+  "bolag": "House of Beauty i Nyköping AB",
+  "bolagsform": "AB",
+  "logo": ["House of", "Beauty"],
+  "tema": "salong",
+  "schemaTyp": "BeautySalon",
+  "adress": "Bagaregatan 37",
+  "postnr": "611 30",
+  "stad": "Nyköping",
+  "telefon": "0155-28 87 20",
+  "telefonIntl": "+46155288720",
+  "bokning": "https://www.bokadirekt.se/places/house-of-beauty-nykoping-38707",
+  "instagram": "https://www.instagram.com/houseofbeautynyk",
+  "betyg": [
+    {"kalla": "Google", "snitt": "4,9", "antal": "38 omdömen"}
+  ],
+  "oppettider": [
+    ["Måndag", 10, 18],
+    ["Tisdag", 10, 18],
+    ["Onsdag", 10, 18],
+    ["Torsdag", 10, 18],
+    ["Fredag", 10, 15],
+    ["Lördag", null, null],
+    ["Söndag", null, null]
+  ],
+  "tjanster": {
+    "Hår": [
+      ["Klippning", "60 minuter", "740 kr"],
+      ["Putsning herr", "45 minuter", "540 kr"],
+      ["Helfärgning", "120 minuter", "från 1 980 kr"],
+      ["Balayage", "210 minuter", "från 2 990 kr"]
+    ],
+    "Naglar och fötter": [
+      ["Gelelackning", "60 minuter", "från 605 kr"],
+      ["Klassisk pedikyr", "45 minuter, utan lack", "från 700 kr"]
+    ],
+    "Fransar, bryn och hud": [
+      ["Lashlift", "60 minuter", "från 750 kr"],
+      ["Browlift", "60 minuter", "från 750 kr"],
+      ["Microneedling ansikte", "45 minuter", "2 295 kr"]
+    ]
+  },
+  "varfor": [
+    {"big": "4,9", "titel": "av 5 på Google", "text": "Snittbetyg från 38 omdömen."},
+    {"big": "200", "titel": "kvadratmeter", "text": "En salong mitt i centrala Nyköping."},
+    {"big": "8", "titel": "kollegor", "text": "Hår, naglar, fransar, bryn och hud under samma tak."}
+  ],
+  "faq": [
+    ["Hur bokar jag?", "Enklast via Bokadirekt – knappen Boka på sidan tar dig rätt."],
+    ["Har ni öppet på lördagar?", "Lördagar efter överenskommelse. Ring 0155-28 87 20."],
+    ["Var ligger salongen?", "På Bagaregatan 37 i centrala Nyköping."],
+    ["Vad kan jag göra hos er?", "Klippning, färg och balayage, gelelack och pedikyr, lashlift, browlift och hudbehandlingar."]
+  ],
+  "seo": {
+    "title": "House of Beauty – hår, naglar och hud i Nyköping",
+    "description": "Klippning, färg, gelelack, lashlift och hudbehandlingar på Bagaregatan 37 i Nyköping. 4,9 på Google. Boka via Bokadirekt eller ring 0155-28 87 20."
+  },
+  "text": {
+    "navTjanster": "Behandlingar",
+    "tjanstRubrik": "Vad vill du boka?",
+    "prisNot": "Priserna kommer från Bokadirekt och kan skilja mellan behandlare.",
+    "tjanstCta": "Boka tid",
+    "varforKicker": "Därför väljer Nyköping oss",
+    "varforRubrik": "Allt under samma tak",
+    "kontaktRubrik": "Dags att boka?",
+    "kontaktText": "Boka direkt via Bokadirekt eller ring salongen.",
+    "enhet": "besök",
+    "enhetPlural": "besök",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Hår, naglar och hud i Nyköping",
+    "ingress": "Klippning, färg, gelelack, lashlift och hudbehandlingar på Bagaregatan 37. 4,9 på Google.",
+    "pitchRubrik": "House of Beauty, 4,9 på Google – men tre olika öppettider",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och en full salong. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 800,
+    "doman": "h-o-b.se",
+    "idag": [
+      "Google säger att ni öppnar 9, er sida säger 10",
+      "Fredag: sidan säger 15, Bokadirekt 16",
+      "Startsidan visar inget nummer och inga priser",
+      "Öppettidssidan är på engelska"
+    ],
+    "medSida": [
+      "En öppettid, samma överallt",
+      "Nummer och Boka-knapp direkt",
+      "Behandlingar och priser på startsidan",
+      "Allt på svenska"
+    ]
+  },
+  "mejl": {
+    "till": "jenny.amcoff@h-o-b.se",
+    "amne": "House of Beauty, jag har byggt en hemsida åt er",
+    "hej": "Jenny",
+    "ert": "salongen",
+    "iakttagelse": "House of Beauty har 4,9 på Google.",
+    "problem": "Men nätet ger kunderna olika besked.",
+    "svagheter": [
+      {
+        "brist": "Google säger att ni öppnar 9, er sida säger 10",
+        "forbattring": "Den nya visar en tid",
+        "kalla": "Google (places 8 dec) mån–tor 09–18 fre 09–15; h-o-b.se öppettidssida 9 dec: Monday–Thursday 10–18, Fridays 10–15; Bokadirekt fre 10–16"
+      },
+      {
+        "brist": "Startsidan visar varken telefonnummer eller priser",
+        "forbattring": "Den nya visar båda direkt",
+        "kalla": "h-o-b.se startsida 9 dec (Firecrawl): bara menylänkar, Boka-länk och 'Rum uthyres'"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      ["Fler bokningar", "Behandlingar och priser syns direkt i mobilen."],
+      ["Rätt öppettider", "Samma tid på sidan, Google och Bokadirekt."],
+      ["Ett tryck", "Ring eller boka direkt från startsidan."],
+      ["Ni behåller adressen", "Samma adress och e-post som i dag."]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "23 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.h-o-b.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-09",
+    "brister": [
+      "fel_info (öppettider: Google mån–tor 09–18, fre 09–15; sidan mån–tor 10–18, fre 10–15; Bokadirekt fre 10–16)",
+      "saknar_kontakt (startsidan visar inget telefonnummer, inga behandlingar eller priser; format-detection telephone=no)",
+      "engelska (öppettidssidan på engelska: 'Monday – Thursday 10 am – 6 pm'; menysidorna ligger under /vi-bygger-om/)"
+    ]
+  },
+  "kallor": [
+    "https://www.h-o-b.se/ (Firecrawl 9 dec 2026) – startsida: meny, 'Boka behandling här' (Bokadirekt), 'Rum uthyres på Salongen', 'team på åtta härliga kollegor', 'salong på 200 kvm mitt i centrala Nyköping', mailto jenny.amcoff@h-o-b.se, inget telefonnummer",
+    "https://www.h-o-b.se/vi-bygger-om/vara-oppentider/ (Firecrawl 9 dec 2026) – 'Monday – Thursday 10 am – 6 pm', 'Fridays 10 – 15', 'Saturdays by appointment', 0155-28 87 20",
+    "https://www.bokadirekt.se/places/house-of-beauty-nykoping-38707 (WebFetch 9 dec 2026) – Bagaregatan 37, 611 30 Nyköping, mån–tor 10–18, fre 10–16, behandlingar och priser",
+    "Google Maps (places_search i Elliots chatt 8 dec 2026, kandidater.md) – 4,9 (38 omdömen), 0155-28 87 20, mån–tor 09–18, fre 09–15",
+    "https://www.allabolag.se/what/house%20of%20beauty%20nyk%C3%B6ping (Firecrawl 9 dec 2026) – House of Beauty i Nyköping AB, Bagaregatan 37, omsättning 2025 1 059 tkr, ledamot Jenny Amcoff"
+  ],
+  "status": {
+    "byggd": "2026-12-09",
+    "kopsignal": 7,
+    "signaler": "Lyft: tre olika öppettider + startsida utan nummer/priser +2, starkt kundflöde (Bokadirekt 3 620 betyg) +2, salong +1, onlinebokning/Instagram +1, oms. ca 1 Mkr +1",
+    "variant": "A"
+  }
+}

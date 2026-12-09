@@ -1,0 +1,232 @@
+{
+  "slug": "bilverkstan-i-varnamo",
+  "namn": "Bilverkstan i Värnamo",
+  "bolag": "Bilverkstan i Värnamo AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Bilverkstan",
+    "Värnamo"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Lundbyvägen 12",
+  "postnr": "331 53",
+  "stad": "Värnamo",
+  "telefon": "0370-100 09",
+  "telefonIntl": "+4637010009",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "46 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Från bromsar till motor",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Trygghet": [
+      [
+        "Assistansförsäkring",
+        "Hjälp på vägen",
+        "Fråga oss"
+      ],
+      [
+        "Boka på webben",
+        "Via AD:s bokning",
+        "Boka"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från 46 omdömen."
+    },
+    {
+      "big": "46",
+      "titel": "omdömen på Google",
+      "text": "Kunderna lyfter bemötande och bra priser."
+    },
+    {
+      "big": "5",
+      "titel": "dagar i veckan",
+      "text": "Vardagar 08–17, lunch 12.30–13."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0370-100 09 under öppettiderna."
+    ],
+    [
+      "Vilka bilar servar ni?",
+      "Alla bilmärken, även diesel."
+    ],
+    [
+      "Var ligger ni?",
+      "Lundbyvägen 12 i Värnamo."
+    ],
+    [
+      "När har ni öppet?",
+      "Vardagar 08–17, lunchstängt 12.30–13. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Bilverkstan i Värnamo – service och reparation",
+    "description": "Service, reparation och felsökning för alla bilmärken på Lundbyvägen 12 i Värnamo. 4,8 på Google. Ring 0370-100 09."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Värnamo oss",
+    "varforRubrik": "Snabb felsökning, bra priser",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Värnamo",
+    "ingress": "Service, reparation och felsökning för alla bilmärken på Lundbyvägen 12. 4,8 på Google. Ring så hjälper vi er.",
+    "pitchRubrik": "Bilverkstan i Värnamo, 4,8 på Google – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på er egen adress inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "KM Bilverkstad har 119 omdömen, ni 46",
+      "Kundernas länkar till AD:s lista",
+      "Ert 4,8 syns bara i listor"
+    ],
+    "medSida": [
+      "En egen adress som ni äger",
+      "Ert betyg syns direkt",
+      "Ring med ett tryck från mobilen",
+      "Rätt tider, även lunch"
+    ]
+  },
+  "mejl": {
+    "till": "bilverkstan.vmo@adbilverkstad.se",
+    "amne": "Bilverkstan i Värnamo, jag har byggt en hemsida åt er",
+    "hej": "Jonas",
+    "ert": "verkstaden",
+    "iakttagelse": "Bilverkstan i Värnamo har 4,8 på Google, och kunderna lyfter bra priser.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "KM Bilverkstad har 119 omdömen på Google, ni har 46",
+        "forbattring": "Den nya visar ert högre betyg",
+        "kalla": "Kundernas ortslista Värnamo 9 dec (Google-betyg 4,5 vs 4,8)"
+      },
+      {
+        "brist": "Kundernas länk till er hemsida går till AD:s lista",
+        "forbattring": "Den nya blir er egen",
+        "kalla": "Kundernas profil 9 dec: Besök hemsidan = adbildelar.se-verkstadssidan"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer med ett tryck."
+      ],
+      [
+        "Ert betyg syns",
+        "4,8 på Google direkt överst."
+      ],
+      [
+        "Rätt tider",
+        "Även lunchstängt, på ett ställe."
+      ],
+      [
+        "Den är er",
+        "En egen adress som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "kommer förbi",
+    "psDatum": "23 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-varnamo/verkstaeder/bilverkstan-i-varnamo-ab/ (Firecrawl 9 dec 2026) – Lundbyvägen 12, 331 53 Värnamo, 0370-100 09, bilverkstan.vmo@adbilverkstad.se, vardagar 08–17, lunch 12:30–13:00, tjänster, ansvarig Jonas Lundquist",
+    "https://kundernas.se/bilverkstan-i-varnamo-ab-ad-bilverkstad (Firecrawl 9 dec 2026) – Google 4,8 (46), Besök hemsidan = AD-sidan, kunder lyfter bemötande, felsökning, priser",
+    "https://kundernas.se/bilverkstad/varnamo (Firecrawl 9 dec 2026) – KM Bilverkstad 4,5 (119), MECA Värnamo Bil & MC 4,7 (67)",
+    "https://www.allabolag.se/what/bilverkstan%20i%20v%C3%A4rnamo (Firecrawl 9 dec 2026) – Bilverkstan i Värnamo AB, omsättning 2025 4 514 tkr, 4 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-09",
+    "kopsignal": 3,
+    "signaler": "konkurrent KM Bilverkstad 119 omdömen +1, oms. 4,5 Mkr +1, verkstad +1",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "bilverkstanivarnamo.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 9 dec: bilverkstanivarnamo.se saknar DNS; domänsökning 9 dec [bilverkstanivarnamo.se, bilverkstanvarnamo.se, bilverkstan-varnamo.se, bilverkstan.se]: 0 träffar; Kundernas \"Besök hemsidan\" = AD:s verkstadssida"
+  }
+}

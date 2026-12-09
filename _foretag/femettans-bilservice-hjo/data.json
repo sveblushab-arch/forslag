@@ -1,0 +1,246 @@
+{
+  "slug": "femettans-bilservice-hjo",
+  "namn": "Femettans Bilservice",
+  "bolag": "Femettans Bilservice Aktiebolag",
+  "bolagsform": "AB",
+  "logo": [
+    "Femettans",
+    "Bilservice"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Industrigatan 36",
+  "postnr": "544 50",
+  "stad": "Hjo",
+  "telefon": "0503-311 11",
+  "telefonIntl": "+4650331111",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "28 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Från bromsar till motor",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ]
+    ],
+    "Däck, tvätt och mer": [
+      [
+        "Däck och fälg",
+        "Byte och däckhotell",
+        "Ring för pris"
+      ],
+      [
+        "Tvätt och rekond",
+        "Egen tvätthall",
+        "Ring för pris"
+      ],
+      [
+        "Husvagn och släp",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Hyrbil",
+        "Medan bilen står hos oss",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från 28 omdömen."
+    },
+    {
+      "big": "7",
+      "titel": "i personalen",
+      "text": "Verkstad, butik och tvätthall på Industrigatan."
+    },
+    {
+      "big": "07",
+      "titel": "öppnar vi",
+      "text": "Vardagar 07–17, butiken till 18."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag tid?",
+      "Ring 0503-311 11 under öppettiderna."
+    ],
+    [
+      "Har ni tvätthall?",
+      "Ja, vi har egen tvätt och rekond."
+    ],
+    [
+      "Servar ni husvagnar och släp?",
+      "Ja, och lätta lastbilar."
+    ],
+    [
+      "Var ligger ni?",
+      "Industrigatan 36 i Hjo."
+    ],
+    [
+      "När har ni öppet?",
+      "Verkstaden vardagar 07–17, butiken vardagar 07–18. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Femettans Bilservice – bilverkstad i Hjo",
+    "description": "Service, reparation, däck, husvagn och egen tvätthall på Industrigatan 36 i Hjo. 4,6 på Google. Ring 0503-311 11."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Hjo oss",
+    "varforRubrik": "Verkstad, butik och tvätthall",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Hjo",
+    "ingress": "Service, reparation, däck, husvagn och egen tvätthall på Industrigatan 36. 4,6 på Google. Ring så hjälper vi er.",
+    "pitchRubrik": "Femettans Bilservice, 4,6 på Google – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder, egen butik och tvätthall. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på er egen adress inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Hjo Bilteknik har 96 omdömen, ni 28",
+      "Kundernas länkar till AD:s lista",
+      "Tvätthallen syns inte för den som söker"
+    ],
+    "medSida": [
+      "En egen adress som ni äger",
+      "Era omdömen syns direkt",
+      "Ring med ett tryck från mobilen",
+      "Tvätt, butik och verkstad på ett ställe"
+    ]
+  },
+  "mejl": {
+    "till": "femettan@adbilverkstad.se",
+    "amne": "Femettans Bilservice, jag har byggt en hemsida åt er",
+    "hej": "Roland",
+    "ert": "verkstaden",
+    "iakttagelse": "Femettans Bilservice har 4,6 på Google, och kunderna nämner er tvätthall.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Hjo Bilteknik har 96 omdömen på Google, ni har 28",
+        "forbattring": "Den nya samlar era omdömen",
+        "kalla": "Kundernas ortslista Hjo 9 dec (Google-betyg)"
+      },
+      {
+        "brist": "Kundernas länk till er hemsida går till AD:s lista",
+        "forbattring": "Den nya blir er egen",
+        "kalla": "Kundernas profil 9 dec: Besök hemsidan = adbildelar.se-verkstadssidan"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer med ett tryck."
+      ],
+      [
+        "Tvätthallen syns",
+        "Tvätt, rekond och husvagn direkt på sidan."
+      ],
+      [
+        "Rätt tider",
+        "Verkstad och butik på ett ställe."
+      ],
+      [
+        "Den är er",
+        "En egen adress som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "kommer förbi",
+    "psDatum": "23 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-skovde/verkstaeder/femettans-bilservice-ab/ (Firecrawl 9 dec 2026) – Industrigatan 36, 544 50 Hjo, 0503-311 11, femettan@adbilverkstad.se, vardagar 07–17, butiken vardagar 07–18, tjänster",
+    "https://kundernas.se/femettans-bilservice-ad-bilverkstad (Firecrawl 9 dec 2026) – Google 4,6 (28), Besök hemsidan = AD-sidan, kunder lyfter tvätthall",
+    "https://kundernas.se/bilverkstad/hjo (Firecrawl 9 dec 2026) – Hjo Bilteknik - Bosch Car Service 4,9 (96), Thor's 4,9 (17)",
+    "https://www.allabolag.se/what/femettans%20bilservice (Firecrawl 9 dec 2026) – Femettans Bilservice Aktiebolag, omsättning 2025 10 118 tkr, 7 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-09",
+    "kopsignal": 3,
+    "signaler": "konkurrent Hjo Bilteknik 96 omdömen +1, oms. 10 Mkr +1, verkstad +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "femettan.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 9 dec: femettan.se = \"femettan.se is hosted by one.com\" (platshållare); domänsökning 9 dec [femettan.se, femettans.se, femettansbilservice.se, femettanhjo.se]: 0 träffar; Kundernas \"Besök hemsidan\" = AD:s verkstadssida"
+  }
+}
