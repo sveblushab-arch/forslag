@@ -116,6 +116,24 @@ def assets(k):
       <div class="mu" style="font-size:34px;margin-top:22px;font-weight:600;line-height:1.35">Tryckbart nummer · öppettider utan zoom · vägbeskrivning med ett tryck</div></div>
       <div class="card" style="position:absolute;left:80px;right:80px;top:575px;padding:30px 40px;font-size:36px;line-height:1.35"><b>Nej på någon punkt?</b> Ny sida på 7 dagar.<br><span class="acc" style="font-weight:600">4 900 kr exkl. moms · betala när du är nöjd</span></div>
       <div style="position:absolute;left:50%;bottom:-190px;transform:translateX(-50%)">{phone(t,380,-4)}</div>""")
+    A["inlagg_tider"] = (1080,1350, f"""<div style="position:absolute;left:84px;top:100px;right:84px">
+      <div class="mu" style="font-size:34px;font-weight:600">Samma företag. Olika svar.</div>
+      <div class="h" style="font-size:128px;margin-top:18px">Vilken tid <span class="acc">stämmer?</span></div></div>
+      <div class="card" style="position:absolute;left:84px;right:84px;top:460px;padding:24px 46px;font-size:42px">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:28px 0;border-bottom:1px solid {t['bd']}"><span class="mu">Kartan</span><b style="color:#e5483b">Stängt · öppnar 10</b></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:28px 0;border-bottom:1px solid {t['bd']}"><span class="mu">Katalogen</span><b style="color:#e5483b">08–16</b></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:28px 0;border-bottom:1px solid {t['bd']}"><span class="mu">Sociala sidan</span><b style="color:#e5483b">Till 18?</b></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:34px 0 24px"><b>Din egen sida</b><b class="acc">07–17 ✓</b></div>
+      <div class="mu" style="font-size:24px;text-align:right;padding-bottom:12px">Exempel – påhittat företag</div></div>
+      <div style="position:absolute;left:84px;right:84px;bottom:92px;font-size:38px;line-height:1.35">
+      <b>Kunden chansar inte.</b> En egen sida visar rätt tider på ett ställe.<br><span class="acc" style="font-weight:600">4 900 kr exkl. moms · betala när du är nöjd</span></div>""")
+    A["pin_tider"] = (1000,1500, f"""<div style="position:absolute;left:80px;top:96px;right:80px">
+      <div class="mu" style="font-size:32px;font-weight:600">Checklista inför jul och nyår</div>
+      <div class="h" style="font-size:108px;margin-top:20px">Stämmer dina <span class="acc">öppettider?</span></div>
+      <div class="mu" style="font-size:34px;margin-top:22px;font-weight:600">Kolla de här fem ställena innan kunden gör det</div></div>
+      <div class="card" style="position:absolute;left:80px;right:80px;top:540px;padding:50px 54px;font-size:46px;line-height:2.1">
+      <div><b class="acc">1</b>&nbsp; Kartan och din företagsprofil</div><div><b class="acc">2</b>&nbsp; Företagskataloger</div><div><b class="acc">3</b>&nbsp; Dina sociala sidor</div><div><b class="acc">4</b>&nbsp; Din egen hemsida</div><div><b class="acc">5</b>&nbsp; Avvikande tider i helgerna</div></div>
+      <div style="position:absolute;left:80px;right:80px;bottom:100px;font-size:40px;line-height:1.4"><b>Ingen egen sida?</b> Klar på 7 dagar.<br><span class="acc" style="font-weight:600">4 900 kr exkl. moms · betala när du är nöjd</span></div>""")
     return A
 
 def render(keys):
