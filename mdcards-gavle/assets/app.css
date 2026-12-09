@@ -184,3 +184,11 @@ label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}input,selec
 .p .act{flex-wrap:wrap}.p .act .btn{min-width:110px}
 .igl{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;min-height:220px;padding:18px;background:rgba(7,11,36,.35)!important;border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;position:relative}.igl .igi{position:absolute;top:50%;left:50%;transform:translate(-50%,-70%);width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.9);color:#e1306c;display:grid;place-items:center;font-size:22px}.igl small{opacity:.85}.igl:hover{background:rgba(7,11,36,.55)!important}
 .iggrid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:16px}.igt{position:relative;display:block;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:rgba(7,11,36,.3)}.igt img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.igt:hover img{transform:scale(1.05)}.igv{position:absolute;right:8px;top:8px;width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;font-size:12px}@media(max-width:780px){.iggrid{grid-template-columns:repeat(3,1fr)}}
+
+/* galleri: fram/bak (9 dec) */
+.p .im .alt{position:absolute;inset:0;opacity:0;transition:opacity .45s,transform .5s}.p:hover .im.har2 .alt,.p:focus-visible .im.har2 .alt{opacity:1}
+@media(hover:none){.p .im .alt{display:none}}
+.psl{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px}.thumbs{position:relative;display:flex;gap:10px;justify-content:center}
+.th{display:flex;flex-direction:column;align-items:center;gap:4px;background:rgba(7,11,36,.55);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:6px 6px 5px;color:#fff;cursor:pointer;transition:border-color .2s,transform .2s}
+.th img{width:64px;height:64px;object-fit:cover;border-radius:9px;box-shadow:none;max-width:none;aspect-ratio:auto}.th span{font-size:11px;opacity:.8}.th.on{border-color:#ffc61a}.th:hover{transform:translateY(-2px)}
+@media(max-width:860px){.th img{width:52px;height:52px}}

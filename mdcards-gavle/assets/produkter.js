@@ -1,11 +1,8 @@
 // MDcards – sortiment. Priser från butikens hyllor 4 dec 2026. Innehåll kontrollerat mot återförsäljares produktbeskrivningar.
-// kort:true = lösa kort (bara i webbshopen): Köp nu + Föreslå pris. ex:true = exempel tills butikens bilder kommer.
+// kort:true = lösa kort (bara i webbshopen): Köp nu + Föreslå pris. kset/nr/skick visas under "Om kortet". bilder:[...] = galleri (fram, bak).
 // status: i = i butiken, f = få kvar, s = slut, k = kommer snart
 window.MD_P = [
- {id:"k1",kort:true,ex:true,namn:"Exempel: Special Illustration Rare",sort:"Lösa kort · Near Mint",typ:"kort",pris:1200,bild:"kort-exempel.svg",status:"i",antal:1},
- {id:"k2",kort:true,ex:true,namn:"Exempel: Full Art Trainer",sort:"Lösa kort · Near Mint",typ:"kort",pris:450,bild:"kort-exempel.svg",status:"i",antal:1},
- {id:"k3",kort:true,ex:true,namn:"Exempel: Graderat kort (PSA 10)",sort:"Lösa kort · graderat",typ:"kort",pris:2500,bild:"kort-exempel.svg",status:"i",antal:1},
- {id:"k4",kort:true,ex:true,namn:"Exempel: Vintage holo",sort:"Lösa kort · Light Played",typ:"kort",pris:900,bild:"kort-exempel.svg",status:"i",antal:1},
+ {id:"k-mewtwo-231",kort:true,namn:"Team Rocket's Mewtwo ex",sort:"Lösa kort · Special Illustration Rare",kset:"Destined Rivals",nr:"231/182",skick:"Se bilderna",typ:"kort",pris:4995,bild:"kort-mewtwo",bilder:["kort-mewtwo","kort-mewtwo-bak"],status:"i",antal:1},
  {id:"prismatic",kod:"PRE",namn:"Prismatic Evolutions",sort:"Elite Trainer Box",typ:"etb",pris:1899,bild:"prismatic",status:"i",
   inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","Eevee, full-art foil"],["sleeve",65,"Korthylsor"],["bolt",45,"Energy-kort"],["dice",null,"Tärningar och markörer"],["box",1,"Samlarbox","med avdelare"]],
   set:{serie:"Scarlet & Violet",release:"17 januari 2025",paket:"10 kort + 1 Basic Energy",om:"Eevee och alla dess utvecklingar i glittrande Stellar Tera-form.",chase:["Eevee","Eevees utvecklingar","Stellar Tera Pokémon ex"]}},
@@ -18,9 +15,9 @@ window.MD_P = [
  {id:"phantasmal",kod:"PFL",namn:"Phantasmal Flames",sort:"Elite Trainer Box",typ:"etb",pris:1599,bild:"phantasmal",status:"i",
   inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","Charcadet, full-art foil"],["sleeve",65,"Korthylsor"],["dice",null,"Tärningar och markörer"],["box",1,"Samlarbox","med 6 avdelare"]],
   set:{serie:"Mega Evolution",release:"14 november 2025",paket:"10 kort + 1 Basic Energy eller TCG Live-kod",om:"Blå flammor över slagfältet. Över 120 kort med nya Mega Evolution Pokémon ex.",chase:["Mega Charizard X ex","Mega Gengar ex"]}},
- {id:"destined",kod:"DRI",namn:"Destined Rivals",sort:"Elite Trainer Box",typ:"etb",pris:1499,bild:"destined",status:"i",
+ {id:"destined",kod:"DRI",namn:"Destined Rivals",sort:"Elite Trainer Box",typ:"etb",pris:1499,bild:"destined-foto",bilder:["destined-foto","destined-bak"],status:"i",
   inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","Team Rocket's Wobbuffet"],["sleeve",65,"Korthylsor"],["bolt",45,"Energy-kort"],["dice",9,"Tärningar och markörer","6 tärningar, 1 mynttärning, 2 markörer"],["box",1,"Samlarbox","med avdelare"]],
-  set:{serie:"Scarlet & Violet",release:null,paket:"10 kort + 1 Basic Energy",om:"Team Rocket är tillbaka. Välj sida och bygg en lek med Team Rockets Pokémon eller deras rivaler.",chase:["Team Rocket's Pokémon","Wobbuffet-promot"]}},
+  set:{serie:"Scarlet & Violet",release:"30 maj 2025",paket:"10 kort + 1 Basic Energy",om:"Team Rocket är tillbaka. Välj sida och bygg en lek med Team Rockets Pokémon eller deras rivaler.",chase:["Team Rocket's Mewtwo ex (SIR 231/182)","Team Rocket's Pokémon","Wobbuffet-promot"]}},
  {id:"chaos",nytt:true,kod:"CRI",namn:"Chaos Rising",sort:"Elite Trainer Box",typ:"etb",pris:1399,bild:"chaos-rising",status:"i",
   inn:[["pack",9,"Boosterpaket"],["star",1,"Promokort","Fennekin, full-art foil"],["sleeve",65,"Korthylsor"],["bolt",40,"Energy-kort"],["dice",8,"Tärningar och mynt","6 tärningar, 1 mynttärning, 1 mynt"],["box",1,"Samlarbox","med 6 avdelare"]],
   set:{serie:"Mega Evolution",release:"22 maj 2026",paket:"10 kort + 1 Basic Energy",om:"Kaos i Lumiose City. Över 120 kort, och Mega Greninja ex gör debut. Sex Special Illustration Rares att jaga.",chase:["Mega Greninja ex","Mega Floette ex","Special Illustration Rares"]}},
