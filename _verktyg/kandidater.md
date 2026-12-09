@@ -59,6 +59,17 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 9 dec (Dagens lista, places_search – betyget BELAGT)
+Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform (bara AB/HB/KB får mejl).
+- Salong Struktura (Google: "salon structure"), Sala – frisör, Google 4,8/148, 0224-100 21, tider saknas på Google
+- Hårverkstan, Sala – frisör (även naglar), Google 4,8/46, 0224-191 80, mån–fre 09–18, lör 10–14
+- Centrum Hårsalong i Sala – frisör, Google 4,4/83, 0224-108 10, mån–fre 09–17.30
+- Studio Tre, Sala – frisör, Google 5,0/13, 0224-300 06, mån–tor 09–18, fre 08–15
+- Ludvika Elinstallation AB, Ludvika – el (även butik), Google 4,6/44, 0240-180 20, mån–fre 07–16
+- Västerviks Rör AB, Västervik – rör/VVS, Google 4,8/17, 0490-220 80, tider saknas på Google
+- Vatten & Värme AB, Västervik – rör/VVS, Google 4,5/10, 0490-309 62, mån–fre 07–17, lör 10.30–13.30
+Konkurrentfakta: Sala frisör – Salong Struktura 4,8/148 flest, Centrum Hårsalong 4,4/83. Ludvika el – Ludvika Elinstallation 4,6/44 flest, Jimmys El & VVS 3,4/10. Västervik VVS – Västerviks Rör 4,8/17 flest. Kristinehamn måleri – inget företag med 10+ omdömen (bortvalt).
+
 ## Google Maps-kandidater 8 dec (Dagens lista, places_search – betyget BELAGT)
 Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform (bara AB/HB/KB får mejl).
 - Björn Montins Rör i Falun AB, Falun – rör/VVS, Google 5,0/25, 070-342 73 93, mån–fre 07–17
