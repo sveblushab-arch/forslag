@@ -1,0 +1,230 @@
+{
+  "slug": "ludvika-gummiverkstad",
+  "namn": "Ludvika Gummiverkstad",
+  "bolag": "Ludvika Gummiverkstad AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Ludvika",
+    "Gummiverkstad"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Verkstadsvägen 4",
+  "postnr": "771 53",
+  "stad": "Ludvika",
+  "telefon": "0240-100 20",
+  "telefonIntl": "+4624010020",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,7",
+      "antal": "55 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck": [
+      [
+        "Bildäck",
+        "Byte, försäljning och balansering",
+        "Ring för pris"
+      ],
+      [
+        "Motorcykeldäck",
+        "Till MC",
+        "Ring för pris"
+      ],
+      [
+        "Lätt lastbil",
+        "Däck för yrkesfordon",
+        "Ring för pris"
+      ],
+      [
+        "Lastbilsdäck",
+        "För tunga fordon",
+        "Ring för pris"
+      ],
+      [
+        "Lantbruksdäck",
+        "Traktor och maskin",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från 55 omdömen."
+    },
+    {
+      "big": "55",
+      "titel": "omdömen på Google",
+      "text": "Kunderna lyfter effektiv däckservice."
+    },
+    {
+      "big": "07",
+      "titel": "öppnar vi",
+      "text": "Vardagar 07–16 på Verkstadsvägen 4."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag däckbyte?",
+      "Ring 0240-100 20 under öppettiderna."
+    ],
+    [
+      "Har ni däck till lastbil och traktor?",
+      "Ja, lätt lastbil, lastbil och lantbruk."
+    ],
+    [
+      "Byter ni MC-däck?",
+      "Ja, vi har motorcykeldäck."
+    ],
+    [
+      "Var ligger ni?",
+      "Verkstadsvägen 4 i Ludvika."
+    ],
+    [
+      "När har ni öppet?",
+      "Vardagar 07–16. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Ludvika Gummiverkstad – däckverkstad i Ludvika",
+    "description": "Bildäck, MC-däck, lastbils- och lantbruksdäck på Verkstadsvägen 4 i Ludvika. 4,7 på Google med 55 omdömen. Ring 0240-100 20."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Ludvika oss",
+    "varforRubrik": "Det kunderna lyfter",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däckverkstaden i Ludvika",
+    "ingress": "Bildäck, MC-däck, lastbils- och lantbruksdäck på Verkstadsvägen 4. 4,7 på Google med 55 omdömen.",
+    "pitchRubrik": "Ludvika Gummiverkstad, 4,7 på Google – men ingen egen sida",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,7. I dag leder er egen adress till kedjans sida. Den här sidan är redan byggd och kan ligga på er egen adress inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "idag": [
+      "Er adress leder till kedjans sida",
+      "Där står två olika lunchtider",
+      "Point S och Däckteam – två namn",
+      "Ert 4,7 syns bara i listor"
+    ],
+    "medSida": [
+      "En egen sida på er egen adress",
+      "En tydlig öppettid",
+      "Ett namn: Ludvika Gummiverkstad",
+      "Ring med ett tryck från mobilen"
+    ]
+  },
+  "mejl": {
+    "till": "lud.gv@telia.com",
+    "amne": "Ludvika Gummiverkstad, jag har byggt en hemsida åt er",
+    "hej": "Ludvika Gummiverkstad",
+    "ert": "verkstaden",
+    "iakttagelse": "Ludvika Gummiverkstad har 4,7 på Google med 55 omdömen.",
+    "problem": "Men er egen adress leder till kedjans sida.",
+    "svagheter": [
+      {
+        "brist": "Er egen webbadress går till Däckteams kedjesida",
+        "forbattring": "Den nya blir er egen sida",
+        "kalla": "Firecrawl 10 dec: ludvikagummiverkstad.se vidarebefordras till dackteam.se/ludvika-gummiverkstad/"
+      },
+      {
+        "brist": "Där står både lunch 12–13 och stängt 12.50–13.30",
+        "forbattring": "Den nya visar en tid",
+        "kalla": "dackteam.se/ludvika-gummiverkstad/ 10 dec: 'Stängt 09:00 - 09:20 Samt 12:50 - 13:30' och 'Lunchstängt 12.00-13.00'"
+      }
+    ],
+    "adressKalla": "Point S verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer med ett tryck."
+      ],
+      [
+        "Ett namn",
+        "Ludvika Gummiverkstad, inte två kedjenamn."
+      ],
+      [
+        "Rätt tider",
+        "Samma öppettider överallt."
+      ],
+      [
+        "Den är er",
+        "En egen adress som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "24 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.point-s.se/hitta-verkstad/ludvika-gummiverkstad-ab (Firecrawl 10 dec 2026) – Ludvika Gummiverkstad AB, Verkstadsvägen 4, 771 53 Ludvika, 0240-10020, lud.gv@telia.com, mån–fre 07–16, tjänster",
+    "https://dackplatsen.se/ludvika/dackteam-9 (Firecrawl 10 dec 2026) – Däckteam, Verkstadsvägen 4, 4,7 (55 på Google)",
+    "https://kundernas.se/bilverkstad/ludvika (Firecrawl 10 dec 2026) – Ludvika Gummiverkstad 4,8 (13), Tun-X 4,7 (314)",
+    "https://ludvikagummiverkstad.se → https://www.dackteam.se/ludvika-gummiverkstad/ (Firecrawl 10 dec 2026) – mån–fre 7–16, två lunchtider, mailto lud.gv@telia.com",
+    "https://www.allabolag.se/what/ludvika%20gummiverkstad (Firecrawl 10 dec 2026) – Ludvika Gummiverkstad Aktiebolag, omsättning 2025 7 058 tkr, 3 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-10",
+    "kopsignal": 6,
+    "signaler": "55 omdömen +2, egen adress leder till kedjesida med två lunchtider +2, oms. 7 Mkr +1, däck +1",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "ludvikagummiverkstad.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 10 dec: ludvikagummiverkstad.se vidarebefordras till Däckteams kedjesida (dackteam.se/ludvika-gummiverkstad/); domänsökning 10 dec [ludvikagummiverkstad.se, ludvikagummi.se, lud-gv.se, ludvikagummiverkstad.com, ludvikadack.se]: 0 träffar; Point S-sidan anger ingen egen webbplats"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "slug": "soders-bil-kristianstad",
+  "namn": "Söders Bil",
+  "bolag": "Belton Autopartner Kristianstad AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Söders",
+    "Bil"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Hedentorpsvägen 9",
+  "postnr": "291 62",
+  "stad": "Kristianstad",
+  "telefon": "044-12 23 14",
+  "telefonIntl": "+4644122314",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,6",
+      "antal": "44 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      15
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Från bromsar till motor",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Hjulinställning",
+        "Rakt och jämnt slitage",
+        "Ring för pris"
+      ],
+      [
+        "AC-service",
+        "Luftkonditionering",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och rekond": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era hjul",
+        "Ring för pris"
+      ],
+      [
+        "Rekond och polering",
+        "Tvätt, polering och städning",
+        "Ring för pris"
+      ],
+      [
+        "Brilliant Care",
+        "Lackskydd",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från 44 omdömen."
+    },
+    {
+      "big": "2011",
+      "titel": "sedan",
+      "text": "Bilverkstad på Hedentorpsvägen i Kristianstad."
+    },
+    {
+      "big": "07",
+      "titel": "öppnar vi",
+      "text": "Mån–tor 07–17, fre 07–15. Lunch 12–13."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag service?",
+      "Ring 044-12 23 14 under öppettiderna."
+    ],
+    [
+      "Servar ni alla bilmärken?",
+      "Ja, service och reparation för alla märken."
+    ],
+    [
+      "Gör ni hjulinställning?",
+      "Ja, och däckbyte och däckhotell."
+    ],
+    [
+      "Gör ni rekond?",
+      "Ja, vi tvättar, polerar och städar bilar."
+    ],
+    [
+      "När har ni lunch?",
+      "Lunchstängt 12–13."
+    ]
+  ],
+  "seo": {
+    "title": "Söders Bil – bilverkstad i Kristianstad",
+    "description": "Service, reparation, hjulinställning, däck och rekond på Hedentorpsvägen 9 i Kristianstad. 4,6 på Google. Ring 044-12 23 14."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Kristianstad oss",
+    "varforRubrik": "Det kunderna lyfter",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Kristianstad",
+    "ingress": "Service, reparation, hjulinställning, däck och rekond på Hedentorpsvägen 9. 4,6 på Google.",
+    "pitchRubrik": "Söders Bil, 4,6 på Google – men sidan går inte att läsa i mobilen",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och en verkstad som gör allt från service till rekond. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "södersbil.se",
+    "idag": [
+      "Sidan är inte anpassad för mobil",
+      "Sidan säger 17, AD:s sida 16.30",
+      "Numret går inte att trycka på",
+      "Ingen beskrivning för Google"
+    ],
+    "medSida": [
+      "Byggd för mobilen",
+      "En tid, samma överallt",
+      "Ring med ett tryck",
+      "Alla tjänster på startsidan"
+    ]
+  },
+  "mejl": {
+    "till": "sodersbil@adbilverkstad.se",
+    "amne": "Söders Bil, jag har byggt en hemsida åt er",
+    "hej": "Stefan",
+    "ert": "verkstaden",
+    "iakttagelse": "Söders Bil har 4,6 på Google.",
+    "problem": "Men er hemsida är svår att använda i mobilen.",
+    "svagheter": [
+      {
+        "brist": "Er sida går inte att läsa i mobilen utan att zooma",
+        "forbattring": "Den nya är byggd för mobilen",
+        "kalla": "sajtkoll.py 10 dec: ej_mobil (ingen meta viewport på södersbil.se)"
+      },
+      {
+        "brist": "Er sida säger att ni stänger 17, AD:s sida 16.30",
+        "forbattring": "Den nya visar en tid",
+        "kalla": "södersbil.se 10 dec: 'Mån-Tor 07.00-17.00'; adbildelar.se Söders Bil AB 10 dec: mån–tor 07:00–16:30"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Ring med ett tryck från mobilen."
+      ],
+      [
+        "Rätt tider",
+        "Samma tid på sidan, Google och AD."
+      ],
+      [
+        "Allt syns",
+        "Service, däck och rekond på startsidan."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär 550 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "24 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://xn--sdersbil-n4a.se/",
+    "poang": 8,
+    "kontrollerad": "2026-12-10",
+    "brister": [
+      "ej_mobil (ingen meta viewport)",
+      "tel_ej_klick (044-122314 utan tel:-länk)",
+      "ingen_beskrivning",
+      "fel_info (öppettider: sidan mån–tor 07–17, AD mån–tor 07–16.30)"
+    ]
+  },
+  "kallor": [
+    "https://xn--sdersbil-n4a.se/ (Firecrawl rawHtml 10 dec 2026) – 'Söders Bilservice i Kristianstad AB', Hedentorpsvägen 9, 044-122314, sodersbil@adbilverkstad.se, Mån-Tor 07.00-17.00, Fre 07.00-15.00, Lunchstängt 12.00–13.00, AD Bilverkstad + Brilliantcare-center, rekond, hjulinställning, © 2011-2026, ingen viewport",
+    "https://adbildelar.se/butik-verkstad/ad-butik-kristianstad/verkstaeder/soders-bil-ab/ (Firecrawl 10 dec 2026) – Verkstadsansvarig Stefan Hedvind, mån–tor 07:00–16:30, fre 07:00–15:00, lunch 12–13, tjänster",
+    "https://kundernas.se/soders-bil-ab-ad-bilverkstad (Firecrawl 10 dec 2026) – 4,6 (44, Google), Besök hemsidan = södersbil.se",
+    "https://www.allabolag.se/what/s%C3%B6ders%20bil (Firecrawl 10 dec 2026) – Belton Autopartner Kristianstad AB, särskilt företagsnamn Söders Bil & Service, Hedentorpsvägen 9, omsättning 2026 11 372 tkr, 4 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-10",
+    "kopsignal": 4,
+    "signaler": "Lyft: ej mobil + olika stängningstid sidan/AD +2, oms. 11 Mkr +1, verkstad +1",
+    "variant": "B"
+  }
+}

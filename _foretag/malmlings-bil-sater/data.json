@@ -1,0 +1,245 @@
+{
+  "slug": "malmlings-bil-sater",
+  "namn": "Malmlings Bil",
+  "bolag": "Malmlings Bil AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Malmlings",
+    "Bil"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Ovangårdsvägen 20",
+  "postnr": "783 34",
+  "stad": "Säter",
+  "telefon": "0225-517 40",
+  "telefonIntl": "+4622551740",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,8",
+      "antal": "69 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      13
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Från kylarslang till motor",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "AC-service",
+        "Luftkonditionering",
+        "Ring för pris"
+      ]
+    ],
+    "Mer": [
+      [
+        "Lätta lastbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era hjul",
+        "Ring för pris"
+      ],
+      [
+        "Assistansförsäkring",
+        "Hjälp på vägen",
+        "Fråga oss"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från 69 omdömen."
+    },
+    {
+      "big": "69",
+      "titel": "omdömen på Google",
+      "text": "Kunderna lyfter snabb hjälp och kunniga reparationer."
+    },
+    {
+      "big": "5",
+      "titel": "dagar i veckan",
+      "text": "Mån–tor 07–17, fre 07–13. Lunch 12.30–13.30."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag service?",
+      "Ring 0225-517 40 under öppettiderna."
+    ],
+    [
+      "Servar ni alla bilmärken?",
+      "Ja, service och reparation för alla märken, även diesel."
+    ],
+    [
+      "Har ni däckhotell?",
+      "Ja, vi förvarar era hjul."
+    ],
+    [
+      "När har ni lunch?",
+      "Lunchstängt 12.30–13.30."
+    ],
+    [
+      "Var ligger ni?",
+      "Ovangårdsvägen 20 i Säter."
+    ]
+  ],
+  "seo": {
+    "title": "Malmlings Bil – bilverkstad i Säter",
+    "description": "Service, reparation, felsökning och AC för alla bilmärken på Ovangårdsvägen 20 i Säter. 4,8 på Google med 69 omdömen. Ring 0225-517 40."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Säter oss",
+    "varforRubrik": "Det kunderna lyfter",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Säter",
+    "ingress": "Service, reparation och felsökning för alla bilmärken på Ovangårdsvägen 20. 4,8 på Google med 69 omdömen.",
+    "pitchRubrik": "Malmlings Bil, 69 omdömen – men ingen egen sida att landa på",
+    "pitchIngress": "Ni har redan det svåraste: flest omdömen bland verkstäderna i Säter och ett snitt på 4,8. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på er egen adress inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Kundernas länkar till AD:s lista",
+      "69 omdömen utan egen sida att landa på",
+      "Ert 4,8 syns bara i listor"
+    ],
+    "medSida": [
+      "En egen adress som ni äger",
+      "Ert betyg syns direkt",
+      "Ring med ett tryck från mobilen",
+      "Rätt tider, även lunch"
+    ]
+  },
+  "mejl": {
+    "till": "malmlings@adbilverkstad.se",
+    "amne": "Malmlings Bil, jag har byggt en hemsida åt er",
+    "hej": "Pär",
+    "ert": "verkstaden",
+    "iakttagelse": "Malmlings Bil har 4,8 på Google, och kunderna lyfter snabb hjälp.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Ni har flest omdömen i Säter men ingen egen sida",
+        "forbattring": "Den nya visar betyget direkt",
+        "kalla": "Kundernas profil 10 dec: Malmlings 4,8 (69); MECA Säter / R-Sport 4,2 (49)"
+      },
+      {
+        "brist": "Kundernas länk till er hemsida går till AD:s lista",
+        "forbattring": "Den nya blir er egen",
+        "kalla": "Kundernas profil 10 dec: Besök hemsidan = adbildelar.se-verkstadssidan"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer med ett tryck."
+      ],
+      [
+        "Ert betyg syns",
+        "Betyget direkt överst."
+      ],
+      [
+        "Rätt tider",
+        "Även lunchstängt, på ett ställe."
+      ],
+      [
+        "Den är er",
+        "En egen adress som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "24 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-falun/verkstaeder/malmlings-bil-ab/ (Firecrawl 10 dec 2026) – Verkstadsansvarig Pär Malmling, Ovangårdsvägen 20, 783 34 Säter, 0225-517 40, malmlings@adbilverkstad.se, mån–tor 07–17, fre 07–13, lunch 12:30–13:30, tjänster",
+    "https://kundernas.se/malmlings-bil-ab-ad-bilverkstad (Firecrawl 10 dec 2026) – 4,8 (69, Google), Besök hemsidan = AD-sidan; MECA Säter / R-Sport 4,2 (49)",
+    "https://www.allabolag.se/what/malmlings%20bil (Firecrawl 10 dec 2026) – Malmlings Bil AB, omsättning 2025 8 242 tkr, 5 anställda, ledamot Pär Malmling"
+  ],
+  "status": {
+    "byggd": "2026-12-10",
+    "kopsignal": 4,
+    "signaler": "69 omdömen +2 (flest i Säter), oms. 8,2 Mkr +1, verkstad +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "malmlingsbil.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 10 dec: malmlingsbil.se saknar DNS; domänsökning 10 dec [malmlingsbil.se, malmlings.se, malmlingsbilab.se, malmlingsbil.com]: 0 träffar; Kundernas 'Besök hemsidan' = AD:s verkstadssida"
+  }
+}

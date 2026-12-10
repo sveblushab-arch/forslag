@@ -1,0 +1,245 @@
+{
+  "slug": "vasterdala-dack-dala-jarna",
+  "namn": "Västerdala Däck & Service",
+  "bolag": "Västerdala Däck & Service AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Västerdala",
+    "Däck"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Propellervägen 13",
+  "postnr": "786 71",
+  "stad": "Dala-Järna",
+  "telefon": "0281-130 90",
+  "telefonIntl": "+4628113090",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,5",
+      "antal": "39 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Däck": [
+      [
+        "Bildäck",
+        "Byte, försäljning och balansering",
+        "Ring för pris"
+      ],
+      [
+        "Motorcykeldäck",
+        "Till MC",
+        "Ring för pris"
+      ],
+      [
+        "Lätt lastbil och lastbil",
+        "Däck för yrkesfordon",
+        "Ring för pris"
+      ],
+      [
+        "Lantbruksdäck",
+        "Traktor och maskin",
+        "Ring för pris"
+      ]
+    ],
+    "Bilen": [
+      [
+        "Bromsar",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Stötdämpare",
+        "Kontroll och byte",
+        "Ring för pris"
+      ],
+      [
+        "Oljebyte",
+        "Snabbt och enkelt",
+        "Ring för pris"
+      ],
+      [
+        "Luftkonditionering",
+        "Service av AC",
+        "Ring för pris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,5",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från 39 omdömen."
+    },
+    {
+      "big": "39",
+      "titel": "omdömen på Google",
+      "text": "Däck och service på samma ställe."
+    },
+    {
+      "big": "07",
+      "titel": "öppnar vi",
+      "text": "Vardagar 07–16 på Propellervägen 13."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag däckbyte?",
+      "Ring 0281-130 90 under öppettiderna."
+    ],
+    [
+      "Har ni däck till lastbil och traktor?",
+      "Ja, lätt lastbil, lastbil och lantbruk."
+    ],
+    [
+      "Gör ni mer än däck?",
+      "Ja, bromsar, stötdämpare, oljebyte och AC."
+    ],
+    [
+      "Var ligger ni?",
+      "Propellervägen 13 i Dala-Järna."
+    ],
+    [
+      "När har ni öppet?",
+      "Vardagar 07–16. Helger stängt."
+    ]
+  ],
+  "seo": {
+    "title": "Västerdala Däck & Service – däck i Dala-Järna",
+    "description": "Bildäck, lastbils- och lantbruksdäck, bromsar och oljebyte på Propellervägen 13 i Dala-Järna. 4,5 på Google. Ring 0281-130 90."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Västerdalarna oss",
+    "varforRubrik": "Det kunderna lyfter",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Däck och service i Dala-Järna",
+    "ingress": "Bildäck, lastbils- och lantbruksdäck, bromsar och oljebyte på Propellervägen 13. 4,5 på Google.",
+    "pitchRubrik": "Västerdala Däck, 4,5 på Google – men två namn på nätet",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder i hela Västerdalarna. Det som saknas är en egen plats på nätet under ert eget namn. Den här sidan är redan byggd och kan vara live inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "idag": [
+      "Ingen egen hemsida – bara kedjornas sidor",
+      "Point S Dala-Järna på en sida, Däckteam på en annan",
+      "Olika postnummer i olika kataloger",
+      "Ert 4,5 syns bara i listor"
+    ],
+    "medSida": [
+      "En egen adress under ert namn",
+      "Ett namn: Västerdala Däck & Service",
+      "Rätt adress på ett ställe",
+      "Ring med ett tryck från mobilen"
+    ]
+  },
+  "mejl": {
+    "till": "dackteamd-j@live.se",
+    "amne": "Västerdala Däck & Service, jag har byggt en hemsida åt er",
+    "hej": "Västerdala Däck",
+    "ert": "verkstaden",
+    "iakttagelse": "Västerdala Däck & Service har 4,5 på Google med 39 omdömen.",
+    "problem": "Men ni saknar en egen sida.",
+    "svagheter": [
+      {
+        "brist": "Ni heter Point S på en sida och Däckteam på en annan",
+        "forbattring": "Den nya visar ert eget namn",
+        "kalla": "Point S verkstadssida 10 dec: 'Point S Dala-Järna'; Däckplatsen 10 dec: 'Däckteam/Västerdala Däck & Service AB'"
+      },
+      {
+        "brist": "Point S och Däckplatsen visar olika postnummer för er",
+        "forbattring": "Den nya samlar allt på ett ställe",
+        "kalla": "Point S: 780 51 Dala-Järna; Däckplatsen och allabolag: 786 71 Dala-Järna (10 dec)"
+      }
+    ],
+    "adressKalla": "Point S verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer med ett tryck."
+      ],
+      [
+        "Ett namn",
+        "Västerdala Däck, inte två kedjenamn."
+      ],
+      [
+        "Rätt tider",
+        "Samma öppettider överallt."
+      ],
+      [
+        "Den är er",
+        "En egen adress som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "24 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.point-s.se/hitta-verkstad/vasterdala-dack-service-ab (Firecrawl 10 dec 2026) – Point S Dala-Järna, Propellervägen 13, 780 51 Dala-Järna, 0281-13090, dackteamd-j@live.se, mån–fre 07–16, tjänster",
+    "https://dackplatsen.se/dala-jarna/dackteam-vasterdala-dack-service-ab (Firecrawl 10 dec 2026) – Däckteam/Västerdala Däck & Service AB, Propellervägen 13, 786 71, 4,5 (39 på Google)",
+    "https://www.allabolag.se/what/v%C3%A4sterdala%20d%C3%A4ck (Firecrawl 10 dec 2026) – Västerdala Däck & Service AB, Propellervägen 13, 786 71 Dala-Järna, omsättning 2025 6 651 tkr, 2 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-10",
+    "kopsignal": 4,
+    "signaler": "två kedjenamn + olika postnummer +2, oms. 6,7 Mkr +1, däck +1",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "vasterdaladack.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 10 dec: vasterdaladack.se saknar DNS; domänsökning 10 dec [vasterdaladack.se, vasterdaladackservice.se, vasterdaladack.com, dalajarnadack.se, dackteamd-j.se]: 0 träffar; vasterdala.se = annat bolag (Västerdala Service AB, Vansbro); Point S-sidan anger ingen egen webbplats"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "slug": "sala-motorcenter",
+  "namn": "Sala MotorCenter",
+  "bolag": "Sala MotorCenter AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Sala",
+    "MotorCenter"
+  ],
+  "tema": "verkstad",
+  "schemaTyp": "AutoRepair",
+  "adress": "Hyttvägen 15",
+  "postnr": "733 38",
+  "stad": "Sala",
+  "telefon": "0224-330 30",
+  "telefonIntl": "+4622433030",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Google",
+      "snitt": "4,9",
+      "antal": "54 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      15
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Service och reparation": [
+      [
+        "Service",
+        "Alla bilmärken",
+        "Ring för pris"
+      ],
+      [
+        "Reparation",
+        "Från bromsar till motor",
+        "Ring för pris"
+      ],
+      [
+        "Felsökning elektronik",
+        "När en varningslampa tänds",
+        "Ring för pris"
+      ],
+      [
+        "Dieselbilar",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Försäkringsskador",
+        "Vi hjälper till",
+        "Ring för pris"
+      ]
+    ],
+    "Däck och mer": [
+      [
+        "Däck och fälg",
+        "Byte och försäljning",
+        "Ring för pris"
+      ],
+      [
+        "Däckhotell",
+        "Vi förvarar era hjul",
+        "Ring för pris"
+      ],
+      [
+        "Husvagn och släp",
+        "Service och reparation",
+        "Ring för pris"
+      ],
+      [
+        "Hyrbil",
+        "Fråga när du bokar",
+        "Fråga oss"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Google",
+      "text": "Snittbetyg från 54 omdömen."
+    },
+    {
+      "big": "54",
+      "titel": "omdömen på Google",
+      "text": "Kunderna lyfter snabb hjälp och grundlig genomgång."
+    },
+    {
+      "big": "08",
+      "titel": "öppnar vi",
+      "text": "Mån–tor 08–17, fre 08–15 på Hyttvägen 15."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag service?",
+      "Ring 0224-330 30 under öppettiderna."
+    ],
+    [
+      "Servar ni alla bilmärken?",
+      "Ja, service och reparation för alla märken, även diesel."
+    ],
+    [
+      "Byter ni däck?",
+      "Ja, däck och fälg, och vi har däckhotell."
+    ],
+    [
+      "Tar ni husvagn och släp?",
+      "Ja, husvagn och släpvagn."
+    ],
+    [
+      "Var ligger ni?",
+      "Hyttvägen 15 i Sala."
+    ]
+  ],
+  "seo": {
+    "title": "Sala MotorCenter – bilverkstad i Sala",
+    "description": "Service, reparation, däck och felsökning för alla bilmärken på Hyttvägen 15 i Sala. 4,9 på Google med 54 omdömen. Ring 0224-330 30."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver bilen?",
+    "prisNot": "Ring för pris – verkstaden ger besked innan arbetet börjar.",
+    "tjanstCta": "Ring och boka",
+    "varforKicker": "Därför väljer Sala oss",
+    "varforRubrik": "Det kunderna lyfter",
+    "kontaktRubrik": "Behöver bilen hjälp?",
+    "kontaktText": "Ring oss eller kom förbi under öppettiderna.",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "rubrik": "Bilverkstaden i Sala",
+    "ingress": "Service, reparation, däck och felsökning för alla bilmärken på Hyttvägen 15. 4,9 på Google med 54 omdömen.",
+    "pitchRubrik": "Sala MotorCenter, 4,9 på Google – men ingen egen sida",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett av de högsta betygen i Sala. Det som saknas är en egen plats på nätet. Den här sidan är redan byggd och kan vara live på er egen adress inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "idag": [
+      "Ingen egen hemsida – bara kedjans sida",
+      "Lindbloms har 104 omdömen, ni 54",
+      "Kundernas-profilen saknar hemsida",
+      "Ert 4,9 syns bara i listor"
+    ],
+    "medSida": [
+      "En egen adress som ni äger",
+      "Ert 4,9 syns direkt",
+      "Ring med ett tryck från mobilen",
+      "Alla tjänster, även husvagn och släp"
+    ]
+  },
+  "mejl": {
+    "till": "salamotorcenter@adbilverkstad.se",
+    "amne": "Sala MotorCenter, jag har byggt en hemsida åt er",
+    "hej": "Yazen",
+    "ert": "verkstaden",
+    "iakttagelse": "Sala MotorCenter har 4,9 på Google, och kunderna lyfter snabb hjälp.",
+    "problem": "Men ni har ingen egen hemsida.",
+    "svagheter": [
+      {
+        "brist": "Lindbloms har 104 omdömen på Google, ni har 54",
+        "forbattring": "Den nya visar ert högre betyg",
+        "kalla": "Kundernas ortslista Sala 10 dec: Lindbloms Bilservice / BDS 4,7 (104), Sala MotorCenter 4,9 (54)"
+      },
+      {
+        "brist": "Er profil på Kundernas saknar länk till en hemsida",
+        "forbattring": "Den nya ger kunderna en",
+        "kalla": "Kundernas profil 10 dec: bara Ring och Vägbeskrivning, ingen 'Besök hemsidan'"
+      }
+    ],
+    "adressKalla": "AD:s verkstadssida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Den som läser era omdömen ringer med ett tryck."
+      ],
+      [
+        "Ert betyg syns",
+        "Betyget direkt överst."
+      ],
+      [
+        "Rätt tider",
+        "Även lunchstängt, på ett ställe."
+      ],
+      [
+        "Den är er",
+        "En egen adress som ni äger och styr."
+      ]
+    ],
+    "prisJamforelse": "ungefär 400 kr i månaden under första året",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "24 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://adbildelar.se/butik-verkstad/ad-butik-sala/verkstaeder/sala-motorcenter/ (Firecrawl 10 dec 2026) – Verkstadsansvarig Yazen Abou Moughdib, Hyttvägen 15, 733 38 Sala, 0224-330 30, salamotorcenter@adbilverkstad.se, mån–tor 08–17, fre 08–15, tjänster",
+    "https://kundernas.se/sala-motorcenter-ad-bilverkstad (Firecrawl 10 dec 2026) – 4,9 (54, Google), ingen hemsidelänk",
+    "https://kundernas.se/bilverkstad/sala (Firecrawl 10 dec 2026) – Lindbloms Bilservice AB / BDS 4,7 (104)",
+    "https://www.allabolag.se/what/sala%20motorcenter (Firecrawl 10 dec 2026) – Sala MotorCenter AB, Hyttvägen 15, 1–4 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-10",
+    "kopsignal": 4,
+    "signaler": "54 omdömen +2, 4,9 högst i Sala bland verkstäder med 50+, konkurrent med fler omdömen +1, verkstad +1",
+    "variant": "A"
+  },
+  "domankoll": {
+    "namnDoman": "salamotorcenter.se",
+    "status": "parkerad",
+    "bevis": "Firecrawl 10 dec: salamotorcenter.se saknar DNS; domänsökning 10 dec [salamotorcenter.se, salamotorcenter.com, motorcentersala.se, salamotor.se]: 0 träffar; Kundernas-profilen har ingen hemsidelänk"
+  }
+}

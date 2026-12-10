@@ -1,5 +1,21 @@
 # Kandidatkö – leads som bara saknar 1–3 kontroller
 
+## Del A 10 dec 03:23 – 8 byggda (3 Lyft + 5 utan sida), 6 agenter ca 165 WebSearch, ca 72 Firecrawl
+**Lärdom 10 dec:** kedjelistor igen: Point S-sidor (agent via sökträffar) + Däckplatsen-profil (Google-betyg, 1 kredit) + allabolag/what + namndomän. Kundernas AD-profiler där "Besök hemsidan" saknas eller går till AD = ingen egen sida; går den till egen domän = Lyft-kandidat (Söders Bil, Värmlands Bilteknik – båda gamla sidor med fel tider). Däckteam-sidor visar en standardrad "Stängt 09:00 - 09:20 Samt 12:50 - 13:30" på flera verkstäder (mallen) – använd den bara som "där står två lunchtider", aldrig som deras eget fel.
+Byggda: Ludvika Gummiverkstad, Västerdala Däck (Dala-Järna), Däckhuset i Uppsala (Lyft), Malmlings Bil (Säter), Sala MotorCenter, Söders Bil (Kristianstad, Lyft), Värmlands Bilteknik (Karlstad, Lyft), JK Bilexperten (Tranås).
+### Nästan klara 10 dec
+- **Hjultomtens Däckservice AB, Borås** (Däckteam, hjultomten@dackteam.se, 033-41 37 01, Kilsundsgatan 6; Däckteam-sidan: mån–ons 8.30–17, tor 8.30–13.30, fre 8.30–17 + två lunchtider; Däckplatsen enligt agent 4,5/137 och mån–fre 08:30–17) – SAKNAR egen verifiering av betyg + domänkoll; bolaget ingår enligt agent i koncernen Däckcenter i Borås AB – kolla om koncernen har sajt.
+- **Edsbyns Däckservice AB** (Däckteam, Uraforsvägen 22, 0271-226 27, Däckplatsen 4,8/81 enligt agent) – dackteam.se/edsbyns-dackservice/ renderade inte e-post (JS) – prova rawHtml.
+- **Alvesta Regummering AB** (Däckteam, 0472-108 56, Däckplatsen 4,3/55 enligt agent) – saknar e-post.
+- **Frostkåge Fordonsservice AB, Kåge** (AD, Kundernas 4,7/60 enligt agent; konkurrent A&A&H Turbo 4,7/61) – AD-sida https://adbildelar.se/butik-verkstad/ad-butik-skelleftea/verkstaeder/frostkage-fordonsservice-ab/ ej läst.
+- **Bil & Däckservice i Kumla AB** (AD, 4,6/78, egen sida bilodackservice.se) och **Jyma Bil i Nacka AB** (AD, 4,8/84, jymabil.se) – Lyft-kandidater, sajtkolla.
+- **Målerifirma Alfred Holm AB, Uppsala** (Reco 4,4/357, alfredholm.se, 018-15 00 75, Reco-tider mån–fre 07–16) – sajten ej mätt, e-post saknas.
+- **Stenbergs Bilverkstad AB, Anderstorp** (AD, stenbergsbilverkstad@adbilverkstad.se, 4,8/34, oms 4,5 Mkr) – köpsignal 2, ingen bra svaghet.
+- **Grens Bil & Bärgning, Deje** (AD, 4,7/46) – Deje användes 4 dec (Olsäters), vänta till efter 18 dec.
+- Nya AD-regionsidor som finns: bilverkstad-hassleholm, bilverkstad-laholm, bilverkstad-kristianstad. Ej lästa verkstäder därifrån: Newman Bil AB, Skåne Däck i Eslöv, Vulko Eslöv, Enox Bilservice, Kövlinge Bilelektriska, Kronfälts Karosseri, Laholms Bilaffär, Vejby Bilverkstad AB, Z-Servicecenter Genevad AB.
+### Bortvalda 10 dec (sök inte igen)
+Adolfs Bilservice Helsingborg (enskild firma), Ludvika: inga fler. Cykel/butik-Lyft via WebSearch gav 0 (småbutikers sajter syns inte i sökindexet, WebFetch nekas). Reco-målare Uppsala/Västerås: sajter gick inte att öppna utan Firecrawl (Andrés Måleri, Måleriproffsen, Alviks, City Måleri, Målerispectrum – kvar att mäta).
+
 ## Del A 9 dec 03:23 – 4 byggda (1 Lyft + 3 utan sida), 4 agenter ca 136 WebSearch + huvudpasset ca 15 WebSearch, ca 60 Firecrawl
 **Lärdom 9 dec:** agenternas screening av Google Maps-kandidaterna (7–8 dec) gav 0 färdiga leads – nästan alla salonger/hantverkare har en modern sajt (ingen brist) eller saknar e-post/tider/bolagsform. Det som gav leads var igen huvudpassets billiga kedjekällor: AD-regionsida (1 kredit) → AD-verkstadssida (e-post + tider) → Kundernas ortssida/profil (Google-betyg + "Besök hemsidan" = AD-sidan) → allabolag/what (1 kredit) + namndomänen (1 kredit). Domänsökningen (allowed_domains) fångade två till som har egen sida (dackserv.se, dackcentraleniskanninge.se) – kör den ALLTID före bygget.
 Byggda: House of Beauty Nyköping (Lyft: tre olika öppettider + startsida utan nummer/priser), Femettans Bilservice (Hjo, AD), Bilverkstan i Värnamo (AD), Däckplus (Kalix, Point S/Däckteam).
