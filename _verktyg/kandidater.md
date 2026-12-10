@@ -75,6 +75,16 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 10 dec (Dagens lista, places_search – betyget BELAGT)
+Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform (bara AB/HB/KB får mejl).
+- Hair of Lady Lee, Krylbo (Avesta) – frisör (även naglar), Google 4,6/57, 073-043 28 25, mån–tor 08–17, fre 08–14
+- WAU Avesta – frisör, Google 4,8/53, 0226-555 60, tider saknas på Google
+- Avesta Salon – frisör, Google 4,6/53, 0226-506 43, mån–tor 09–18, fre 09–17
+- Beauty Room, Avesta – frisör, Google 4,5/52, 0226-76 99 63, mån–ons 08.30–18, tor 09–16, fre 08.30–17
+- Di Bellezza Salong, Avesta – frisör/barberare, Google 5,0/22, 070-030 01 30, mån–fre 09–19, lör–sön 09–15
+- AB Infjärdens Värme, Köping – rör/VVS, Google 4,3/10, 010-414 40 90, mån–fre 07–16
+Konkurrentfakta: Avesta frisör – Hair of Lady Lee 4,6/57 flest, WAU 4,8/53, Avesta Salon 4,6/53. Köping VVS – K & E Pipe 3,9/54 flest (under 4,0, bortvalt), Infjärdens Värme 4,3/10. Mora el och Nässjö måleri – inget företag med 10+ omdömen (bortvalt).
+
 ## Google Maps-kandidater 9 dec (Dagens lista, places_search – betyget BELAGT)
 Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform (bara AB/HB/KB får mejl).
 - Salong Struktura (Google: "salon structure"), Sala – frisör, Google 4,8/148, 0224-100 21, tider saknas på Google
