@@ -1,0 +1,251 @@
+{
+  "slug": "4-vaggar-stockholm",
+  "namn": "4 Väggar",
+  "bolag": "4 Väggar AB",
+  "bolagsform": "AB",
+  "logo": [
+    "4",
+    "Väggar"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "HomeAndConstructionBusiness",
+  "adress": "Upplandsgatan 66",
+  "postnr": "113 44",
+  "stad": "Stockholm",
+  "telefon": "070-283 10 20",
+  "telefonIntl": "+46702831020",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/4vaggarab/",
+  "facebook": "https://www.facebook.com/4vaggar/",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,9",
+      "antal": "77 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Måleri": [
+      [
+        "Invändig målning",
+        "Väggar, tak och snickerier",
+        "Offert"
+      ],
+      [
+        "Utvändig målning",
+        "Fasad och detaljer",
+        "Offert"
+      ],
+      [
+        "Trapphusmålning",
+        "För föreningar",
+        "Offert"
+      ],
+      [
+        "Tapetsering",
+        "Hela rum eller fondvägg",
+        "Offert"
+      ],
+      [
+        "Ådring och marmorering",
+        "Dekormåleri",
+        "Offert"
+      ]
+    ],
+    "Renovering och inredning": [
+      [
+        "Fönsterrenovering",
+        "Gamla fönster som nya",
+        "Offert"
+      ],
+      [
+        "Golvrenovering",
+        "Slipning och behandling",
+        "Offert"
+      ],
+      [
+        "Inredning",
+        "Certifierade Feng shui-inredare",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "77",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Stockholmsområdet."
+    },
+    {
+      "big": "2",
+      "titel": "yrkesbevis",
+      "text": "Gesällbrev och mästarbrev."
+    }
+  ],
+  "faq": [
+    [
+      "Vad gör ni?",
+      "Invändig och utvändig målning, trapphus, tapetsering, fönster- och golvrenovering och inredning."
+    ],
+    [
+      "Kan jag få ROT-avdrag?",
+      "Ja, som privatkund kan du spara upp till 30 % av arbetskostnaden."
+    ],
+    [
+      "Lämnar ni garanti?",
+      "Ja, vi ger alltid nöjd-kund-garanti på utfört arbete."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring 070-283 10 20 eller mejla – rådgivning och offert är kostnadsfria."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–fredag 07–16."
+    ]
+  ],
+  "seo": {
+    "title": "4 Väggar – målerifirma i Stockholm",
+    "description": "Målning, tapetsering, trapphus, fönster- och golvrenovering i Stockholm. Gesäll- och mästarbrev. 4,9 på Reco med 77 omdömen. Ring 070-283 10 20."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "prisNot": "Varje jobb får en egen offert – ring så kommer vi ut och tittar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "tjanstRubrik": "Vad ska målas?",
+    "varforKicker": "Därför väljer Stockholm oss",
+    "varforRubrik": "Familjeägd målerifirma",
+    "kontaktRubrik": "Dags att måla om?",
+    "kontaktText": "Ring eller mejla, så bokar vi ett första möte och lämnar en kostnadsfri offert.",
+    "rubrik": "Målerifirma i Stockholm",
+    "ingress": "Målning, tapetsering, fönster och golv – med gesäll- och mästarbrev. 4,9 på Reco med 77 omdömen.",
+    "pitchRubrik": "4 Väggar, 4,9 på Reco – men sidan säger både 20 och 17 års erfarenhet",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,9. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 25000,
+    "doman": "4vaggar.se",
+    "idag": [
+      "Startsidan säger både 20 och 17 års erfarenhet",
+      "LinkedIn-knapparna vid medarbetarna leder ingenstans",
+      "Ingen adress eller öppettid på startsidan",
+      "Betyget syns inte högst upp"
+    ],
+    "medSida": [
+      "Samma uppgift överallt",
+      "Varje knapp går rätt",
+      "Adress och tider direkt",
+      "Ert 4,9 högst upp"
+    ]
+  },
+  "mejl": {
+    "till": "info@4vaggar.se",
+    "amne": "4 Väggar, jag har byggt en hemsida åt er",
+    "hej": "Alfredo",
+    "ert": "firman",
+    "iakttagelse": "4 Väggar har 4,9 på Reco med 77 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Startsidan säger 20 års erfarenhet, längre ned över 17",
+        "forbattring": "Den nya säger samma sak",
+        "kalla": "er hemsida 11 dec ('med 20 års erfarenhet' / 'Med över 17 års erfarenhet')"
+      },
+      {
+        "brist": "LinkedIn-knapparna vid medarbetarna leder ingenstans",
+        "forbattring": "På den nya går de rätt",
+        "kalla": "er hemsida 11 dec (Följ på LinkedIn vid Jaime och Alfredo länkar till '#')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Förtroende direkt",
+        "Samma uppgifter överallt."
+      ],
+      [
+        "Fler offertförfrågningar",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Ert 4,9 syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "mindre än att måla om ett rum",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "25 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://4vaggar.se/ (Firecrawl 11 dec 2026) – Info@4vaggar.se, 070 283 10 20, 'med 20 års erfarenhet', 'Med över 17 års erfarenhet', tjänster (måleritjänster, fönsterrenovering, invändig/utvändig målning, trapphus, golvrenovering, inredning Feng shui, ådring, marmorering, tapetsering), ROT 30 %, nöjd-kund-garanti, gesäll- och mästarbrev, LinkedIn vid medarbetare till '#', familjeägd",
+    "https://www.reco.se/4-vaggar-ab-golv-och-maleri (agent WebFetch 11 dec 2026) – 4,9 (77), senaste 2026-12-03, Upplandsgatan 66 113 44 Stockholm, 'Mån-Fre: 07:00-16:00'",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – AB, oms. 2 906 tkr, 2 anställda, VD Alfredo Narciso"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 6,
+    "signaler": "Lyft: motstridiga år + döda LinkedIn-länkar +2, 77 omdömen +2, oms. 2,9 Mkr +1, hantverk +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://4vaggar.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "fel_innehall ('20 års' och 'över 17 års erfarenhet')",
+      "doda_lankar (LinkedIn vid medarbetare till '#')"
+    ]
+  }
+}
