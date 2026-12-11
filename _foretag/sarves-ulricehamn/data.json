@@ -1,0 +1,240 @@
+{
+  "slug": "sarves-ulricehamn",
+  "namn": "Sarves Industrigolv & Måleri",
+  "bolag": "Sarves Industrigolv & Måleri AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Sarves",
+    "Golv"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "HomeAndConstructionBusiness",
+  "adress": "Dalgatan 3",
+  "postnr": "523 37",
+  "stad": "Ulricehamn",
+  "telefon": "079-357 17 32",
+  "telefonIntl": "+46793571732",
+  "bokning": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,9",
+      "antal": "21 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17.5
+    ],
+    [
+      "Tisdag",
+      7,
+      17.5
+    ],
+    [
+      "Onsdag",
+      7,
+      17.5
+    ],
+    [
+      "Torsdag",
+      7,
+      17.5
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Golv": [
+      [
+        "Industrigolv",
+        "Slitstarka epoxigolv",
+        "Offert"
+      ],
+      [
+        "Ytbehandling av betong",
+        "Slipa, laga, måla",
+        "Offert"
+      ],
+      [
+        "Betonglagningar",
+        "Truckgångar och skarvar",
+        "Offert"
+      ],
+      [
+        "Linjemålning",
+        "Ordning och säkerhet",
+        "Offert"
+      ]
+    ],
+    "Måleri": [
+      [
+        "Fasadmålning",
+        "Utvändigt",
+        "Offert"
+      ],
+      [
+        "Takmålning",
+        "Tak och plåt",
+        "Offert"
+      ],
+      [
+        "Sprutmålning",
+        "Stora ytor",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "21",
+      "titel": "omdömen på Reco",
+      "text": "Företag och privatpersoner."
+    },
+    {
+      "big": "2",
+      "titel": "orter i fokus",
+      "text": "Ulricehamn och Borås med omnejd."
+    }
+  ],
+  "faq": [
+    [
+      "Vad gör ni?",
+      "Industrigolv, ytbehandling och lagning av betonggolv, linjemålning och traditionellt måleri."
+    ],
+    [
+      "Kan ni jobba när produktionen går?",
+      "Vi hittar lägen som passar er för att störa så lite som möjligt."
+    ],
+    [
+      "Var jobbar ni?",
+      "I Ulricehamn och Borås med omnejd."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring Samuel på 079-357 17 32 eller mejla – offerten är kostnadsfri."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–torsdag 07–17.30, fredag 07–16."
+    ]
+  ],
+  "seo": {
+    "title": "Sarves – industrigolv och måleri i Ulricehamn",
+    "description": "Industrigolv, betonglagningar, ytbehandling, linjemålning och måleri i Ulricehamn och Borås. 4,9 på Reco. Ring 079-357 17 32."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "prisNot": "Varje jobb får en egen offert – ring så kommer vi ut och tittar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "tjanstRubrik": "Vad ska göras?",
+    "varforKicker": "Därför väljer kunderna oss",
+    "varforRubrik": "Golv som håller",
+    "kontaktRubrik": "Dags för nytt golv?",
+    "kontaktText": "Ring Samuel eller mejla, så tittar vi på ert golv och lämnar en offert.",
+    "rubrik": "Industrigolv i Ulricehamn",
+    "ingress": "Epoxigolv, betonglagningar, linjemålning och måleri i Ulricehamn och Borås. 4,9 på Reco.",
+    "pitchRubrik": "Sarves, 4,9 på Reco – men Reco och er sida visar olika nummer",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,9. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 50000,
+    "doman": "sarves.se",
+    "idag": [
+      "Reco visar ett annat nummer än er sida",
+      "Inga öppettider på sidan",
+      "Startsidan säger Borås, adressen Ulricehamn",
+      "Ingen e-post på startsidan"
+    ],
+    "medSida": [
+      "Ett nummer överallt",
+      "Tider som stämmer",
+      "Tydligt var ni finns",
+      "Mejla med ett tryck"
+    ]
+  },
+  "mejl": {
+    "till": "info@sarves.se",
+    "amne": "Sarves Industrigolv & Måleri, jag har byggt en hemsida åt er",
+    "hej": "Samuel",
+    "ert": "firman",
+    "iakttagelse": "Sarves Industrigolv & Måleri har 4,9 på Reco, och det senaste omdömet kom i november.",
+    "problem": "Men på nätet finns en sak som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Reco visar ett annat telefonnummer än er egen sida",
+        "forbattring": "Den nya har samma nummer",
+        "kalla": "Reco 11 dec (076-005 15 19) mot er hemsida (079-357 17 32)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt samtal",
+        "Ett nummer överallt."
+      ],
+      [
+        "Fler offertförfrågningar",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Ert 4,9 syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "en bråkdel av ett industrigolv",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "25 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://sarves.se/ (Firecrawl 11 dec 2026) – 079-357 17 32, Dalgatan 3 523 37 Ulricehamn, 'Experter på industrigolv i Borås', tjänster industrigolv (epoxi), ytbehandling betonggolv, betonglagningar, linjemålning, tvätt & måleri (fasad, tak, sprutmålning), © 2025, inga öppettider",
+    "https://sarves.se/kontakt/ (Firecrawl 11 dec 2026) – Samuel Sarve, info@sarves.se, 079-357 17 32",
+    "https://www.reco.se/sarve-industrigolv-och-maleri (agent WebFetch 11 dec 2026) – 4,9 (21), senaste 2026-11-04, 076-005 15 19, 'Mån-Tor: 07:00-17:30', 'Fre: 07:00-16:00'",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – AB, oms. 2025 2 311 tkr, 2 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 4,
+    "signaler": "Lyft: olika nummer Reco/sajt +2, oms. 2,3 Mkr +1, hantverk +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://sarves.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "olika_nummer (Reco 076-005 15 19, sajten 079-357 17 32)",
+      "saknar_tider (inga öppettider på sajten)"
+    ]
+  }
+}

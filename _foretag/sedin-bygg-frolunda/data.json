@@ -1,0 +1,244 @@
+{
+  "slug": "sedin-bygg-frolunda",
+  "namn": "Sedin & Co",
+  "bolag": "Sedin & Co AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Sedin",
+    "& Co"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "HomeAndConstructionBusiness",
+  "adress": "Britta Sahlgrens gata 8B",
+  "postnr": "421 31",
+  "stad": "Västra Frölunda",
+  "telefon": "031-352 53 00",
+  "telefonIntl": "+46313525300",
+  "bokning": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "15 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Renovering": [
+      [
+        "Badrumsrenovering",
+        "Över 800 badrum byggda",
+        "Offert"
+      ],
+      [
+        "Köksrenovering",
+        "Nytt kök",
+        "Offert"
+      ],
+      [
+        "Fönster- och dörrbyte",
+        "Hela huset",
+        "Offert"
+      ],
+      [
+        "Fasadrenovering",
+        "Utvändigt",
+        "Offert"
+      ],
+      [
+        "Takomläggning",
+        "Nytt tak",
+        "Offert"
+      ]
+    ],
+    "VVS och värme": [
+      [
+        "Rörläggeri och VVS",
+        "Service och installation",
+        "Offert"
+      ],
+      [
+        "Värmepumpar",
+        "Luft/vatten, luft/luft, berg",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "800",
+      "titel": "badrum byggda",
+      "text": "Vårt främsta område."
+    },
+    {
+      "big": "4,7",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "15",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Göteborg."
+    }
+  ],
+  "faq": [
+    [
+      "Vad är ert främsta område?",
+      "Badrum – vi har byggt över 800."
+    ],
+    [
+      "Vad mer gör ni?",
+      "Kök, fönster och dörrar, fasad, tak, rörläggeri, VVS och värmepumpar."
+    ],
+    [
+      "Är ni certifierade?",
+      "Ja, Sedin & Co är ISO-certifierade."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring 031-352 53 00 eller boka ett hembesök."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–fredag 07–16."
+    ]
+  ],
+  "seo": {
+    "title": "Sedin & Co – bygg och badrum i Göteborg",
+    "description": "Badrumsrenovering, kök, fönster, fasad, tak, VVS och värmepumpar i Göteborg. Över 800 badrum byggda. 4,7 på Reco. Ring 031-352 53 00."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "prisNot": "Varje jobb får en egen offert – ring så kommer vi ut och tittar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "tjanstRubrik": "Vad ska byggas om?",
+    "varforKicker": "Därför väljer Göteborg oss",
+    "varforRubrik": "Badrum är vår specialitet",
+    "kontaktRubrik": "Dags att renovera?",
+    "kontaktText": "Ring eller boka ett hembesök, så får ni en offert.",
+    "rubrik": "Bygg och badrum i Göteborg",
+    "ingress": "Badrum, kök, fasad, tak och VVS från Västra Frölunda. Över 800 badrum byggda.",
+    "pitchRubrik": "Sedin & Co, 800 badrum – men menyn visar \"#1\", \"#2\" och \"#3\"",
+    "pitchIngress": "Ni har redan det svåraste: erfarenhet och nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 120000,
+    "doman": "sedinbygg.se",
+    "idag": [
+      "Menyn visar rubrikerna \"#1\", \"#2\" och \"#3\"",
+      "Facebook och LinkedIn leder ingenstans",
+      "Inga öppettider på sidan",
+      "Betyget syns inte på startsidan"
+    ],
+    "medSida": [
+      "Tydliga rubriker",
+      "Varje länk går rätt",
+      "Tider som stämmer",
+      "Betyget högst upp"
+    ]
+  },
+  "mejl": {
+    "till": "info@sedinbygg.se",
+    "amne": "Sedin & Co, jag har byggt en hemsida åt er",
+    "hej": "Carl-Adam",
+    "ert": "företaget",
+    "iakttagelse": "Sedin & Co har byggt över 800 badrum och har 4,7 på Reco.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Under Tjänster i menyn står rubrikerna \"#1\", \"#2\" och \"#3\"",
+        "forbattring": "Den nya har riktiga rubriker",
+        "kalla": "er hemsida 11 dec (menyn TJÄNSTER/Värmepumpar: '#1', '#2', '#3')"
+      },
+      {
+        "brist": "Knapparna till Facebook och LinkedIn leder ingenstans",
+        "forbattring": "På den nya går de rätt",
+        "kalla": "er hemsida 11 dec (Facebook och LinkedIn länkar till '#')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Förtroende direkt",
+        "Tydlig meny och färdig text."
+      ],
+      [
+        "Fler hembesök",
+        "Ring eller boka med ett tryck."
+      ],
+      [
+        "Erfarenheten först",
+        "800 badrum syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "en liten del av ett badrum",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "25 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://sedinbygg.se/ (Firecrawl 11 dec 2026, cache 10 dec) – info@sedinbygg.se, +46 31 35 25 300, Britta Sahlgrens gata 8B 421 31 Västra Frölunda, 'över 800 styckebadrum', tjänster badrum/rörläggeri och VVS/kök/fönster och dörrbyte/fasad/takomläggning/värmepumpar, ISO-certifierade, menyrubriker '#1', '#2', '#3', Facebook och LinkedIn till '#', inga öppettider",
+    "https://www.reco.se/sedin-co-ab (agent WebFetch 11 dec 2026) – 4,7 (15), senaste 2026-03-03, 031-352 53 00, 'Mån-Fre: 07:00-16:00'",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – AB, oms. 2025 13 696 tkr, 7 anställda, ledamot Carl-Adam Sedin"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 3,
+    "signaler": "Lyft: '#1/#2/#3' i menyn + döda sociala länkar +2, oms. 13,7 Mkr +1, hantverk +1, bara 15 omdömen −1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://sedinbygg.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "mallrester (menyrubriker '#1', '#2', '#3')",
+      "doda_lankar (Facebook, LinkedIn till '#')"
+    ]
+  }
+}

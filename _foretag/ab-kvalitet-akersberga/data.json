@@ -1,0 +1,260 @@
+{
+  "slug": "ab-kvalitet-akersberga",
+  "namn": "A&B Kvalitet",
+  "bolag": "A&B Kvalitet AB",
+  "bolagsform": "AB",
+  "logo": [
+    "A&B",
+    "Kvalitet"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Slungvägen 5B",
+  "postnr": "184 60",
+  "stad": "Åkersberga",
+  "telefon": "073-517 14 51",
+  "telefonIntl": "+46735171451",
+  "bokning": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "73 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      19
+    ],
+    [
+      "Tisdag",
+      7,
+      19
+    ],
+    [
+      "Onsdag",
+      7,
+      19
+    ],
+    [
+      "Torsdag",
+      7,
+      19
+    ],
+    [
+      "Fredag",
+      7,
+      19
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Städ": [
+      [
+        "Hemstädning",
+        "Regelbundet",
+        "RUT-avdrag"
+      ],
+      [
+        "Flyttstädning",
+        "Inför flytten",
+        "RUT-avdrag"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "RUT-avdrag"
+      ],
+      [
+        "Fönsterputs",
+        "In- och utvändigt",
+        "RUT-avdrag"
+      ],
+      [
+        "Kontorsstädning",
+        "Kontor och butik",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "För föreningar",
+        "Offert"
+      ]
+    ],
+    "Flytt och mer": [
+      [
+        "Flytthjälp",
+        "Packning, bär och flytt",
+        "Offert"
+      ],
+      [
+        "Dödsbo",
+        "Tömning, städ, sanering",
+        "Offert"
+      ],
+      [
+        "Hemorganisering",
+        "Garderob, kök, barnrum",
+        "Offert"
+      ],
+      [
+        "Tältuthyrning",
+        "Tält, bord och stolar",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "73",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Åkersberga med omnejd."
+    },
+    {
+      "big": "11",
+      "titel": "års erfarenhet",
+      "text": "Städ, flytt och dödsbo."
+    }
+  ],
+  "faq": [
+    [
+      "Vad hjälper ni till med?",
+      "Städning, flytthjälp, dödsbo, hemorganisering och tältuthyrning."
+    ],
+    [
+      "Vilka medel använder ni?",
+      "Bara ISO-godkända och miljömärkta produkter."
+    ],
+    [
+      "Är ni försäkrade?",
+      "Ja, alla våra tjänster är ansvarsförsäkrade."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 073-517 14 51 eller mejla, så får ni ett prisförslag."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–fredag 07–19."
+    ]
+  ],
+  "seo": {
+    "title": "A&B Kvalitet – städ och flytt i Åkersberga",
+    "description": "Hemstädning, flyttstädning, fönsterputs, flytthjälp, dödsbo och hemorganisering i Åkersberga. 4,7 på Reco med 73 omdömen. Ring 073-517 14 51."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring så får ni ett prisförslag.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Åkersberga oss",
+    "varforRubrik": "Allt inom städ och flytt",
+    "kontaktRubrik": "Dags att städa eller flytta?",
+    "kontaktText": "Ring eller mejla, så får ni ett prisförslag.",
+    "rubrik": "Städ och flytt i Åkersberga",
+    "ingress": "Städning, flytthjälp, dödsbo och hemorganisering. 4,7 på Reco med 73 omdömen.",
+    "pitchRubrik": "A&B Kvalitet, 73 omdömen – men startsidan visar mallrubriken \"Big Title\"",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett brett utbud. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2500,
+    "doman": "abkvalitet.se",
+    "idag": [
+      "Startsidan visar mallrubriken \"Big Title\"",
+      "\"Ansvarsförsäkrat hos\" slutar utan försäkringsbolag",
+      "Inga öppettider på sidan",
+      "Sidans titel slutar på \"Sweden\""
+    ],
+    "medSida": [
+      "Bara färdig text",
+      "Hela meningar",
+      "Tider som stämmer",
+      "Rätt titel i Google"
+    ]
+  },
+  "mejl": {
+    "till": "info@abkvalitet.se",
+    "amne": "A&B Kvalitet, jag har byggt en hemsida åt er",
+    "hej": "Baiba",
+    "ert": "företaget",
+    "iakttagelse": "A&B Kvalitet har 4,7 på Reco med 73 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Mitt på startsidan står mallrubriken \"Big Title\"",
+        "forbattring": "Den nya har bara färdig text",
+        "kalla": "er hemsida 11 dec ('## Big Title' ovanför länkarna längst ned)"
+      },
+      {
+        "brist": "Där står \"Ansvarsförsäkrat hos\" – utan försäkringsbolag",
+        "forbattring": "Den nya har hela meningar",
+        "kalla": "er hemsida 11 dec ('Ansvarsförsäkrat hos' utan fortsättning)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Förtroende direkt",
+        "Bara färdig text på sidan."
+      ],
+      [
+        "Fler förfrågningar",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Era 73 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "25 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.abkvalitet.se/ (Firecrawl 11 dec 2026) – info@abkvalitet.se, 073-517 14 51, tjänster städ (kontor, hem, butik, trappa, storstäd, fönsterputs, flyttstäd, sanitär), flytthjälp, dödsbo, hemorganisering, tältuthyrning, ISO-godkända och miljömärkta produkter, '11 års erfarenhet i branchen', 'Ansvarsförsäkrat hos', '## Big Title', © 2025, Wix, titel '| Sweden'",
+    "https://www.reco.se/a-b-kvalitet-ab (agent WebFetch 11 dec 2026) – 4,7 (73), senaste 2026-12-08, Slungvägen 5B 184 60 Åkersberga, 'Mån-Fre: 07:00-19:00'",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – AB, oms. 2025 4 224 tkr, 7 anställda, VD Baiba Porike"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 6,
+    "signaler": "Lyft: 'Big Title' + ofullständig mening +2, 73 omdömen +2, oms. 4,2 Mkr +1, städ +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.abkvalitet.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "mallrester ('Big Title')",
+      "ofullstandig_text ('Ansvarsförsäkrat hos')",
+      "saknar_tider"
+    ]
+  }
+}
