@@ -134,6 +134,24 @@ def assets(k):
       <div class="card" style="position:absolute;left:80px;right:80px;top:540px;padding:50px 54px;font-size:46px;line-height:2.1">
       <div><b class="acc">1</b>&nbsp; Kartan och din företagsprofil</div><div><b class="acc">2</b>&nbsp; Företagskataloger</div><div><b class="acc">3</b>&nbsp; Dina sociala sidor</div><div><b class="acc">4</b>&nbsp; Din egen hemsida</div><div><b class="acc">5</b>&nbsp; Avvikande tider i helgerna</div></div>
       <div style="position:absolute;left:80px;right:80px;bottom:100px;font-size:40px;line-height:1.4"><b>Ingen egen sida?</b> Klar på 7 dagar.<br><span class="acc" style="font-weight:600">4 900 kr exkl. moms · betala när du är nöjd</span></div>""")
+    A["inlagg_myt"] = (1080,1350, f"""<div style="position:absolute;left:84px;top:100px;right:84px">
+      <div class="mu" style="font-size:34px;font-weight:600">Till dig som har en salong</div>
+      <div class="h" style="font-size:124px;margin-top:18px">Två myter om <span class="acc">hemsidor.</span></div></div>
+      <div class="card" style="position:absolute;left:84px;right:84px;top:470px;padding:34px 46px">
+      <span style="display:inline-block;background:#e5483b;color:#fff;font:800 26px Inter;padding:8px 18px;border-radius:999px">MYT</span>
+      <div class="h" style="font-size:54px;margin-top:14px;text-decoration:line-through;text-decoration-color:#e5483b;text-decoration-thickness:3px">En hemsida kostar en förmögenhet.</div>
+      <div style="font-size:36px;margin-top:16px;line-height:1.3"><b class="acc">Sanning:</b> 4 900 kr exkl. moms + 249 kr/mån.</div></div>
+      <div class="card" style="position:absolute;left:84px;right:84px;top:780px;padding:34px 46px">
+      <span style="display:inline-block;background:#e5483b;color:#fff;font:800 26px Inter;padding:8px 18px;border-radius:999px">MYT</span>
+      <div class="h" style="font-size:54px;margin-top:14px;text-decoration:line-through;text-decoration-color:#e5483b;text-decoration-thickness:3px">Du betalar innan du sett något.</div>
+      <div style="font-size:36px;margin-top:16px;line-height:1.3"><b class="acc">Sanning:</b> Du ser sidan först och betalar när du är nöjd.</div></div>
+      <div style="position:absolute;left:84px;right:84px;bottom:84px;font-size:36px;line-height:1.35"><b>Klar på 7 dagar.</b> Bokning, priser och öppettider på ett ställe.<br><span class="mu">Skicka till en frisör som behöver se det här.</span></div>""")
+    A["pin_frisor"] = (1000,1500, f"""<div style="position:absolute;left:80px;top:96px;right:80px">
+      <div class="mu" style="font-size:32px;font-weight:600">Checklista för salonger</div>
+      <div class="h" style="font-size:104px;margin-top:20px">Hemsida för frisör: <span class="acc">6 saker som ska finnas</span></div></div>
+      <div class="card" style="position:absolute;left:80px;right:80px;top:560px;padding:44px 54px;font-size:42px;line-height:1.95">
+      <div><b class="acc">1</b>&nbsp; Boka tid med ett tryck</div><div><b class="acc">2</b>&nbsp; Priser för klipp och färg</div><div><b class="acc">3</b>&nbsp; Rätt öppettider</div><div><b class="acc">4</b>&nbsp; Nummer som går att trycka på</div><div><b class="acc">5</b>&nbsp; Adress och vägbeskrivning</div><div><b class="acc">6</b>&nbsp; Bilder från salongen</div></div>
+      <div style="position:absolute;left:80px;right:80px;bottom:96px;font-size:38px;line-height:1.4"><b>Saknas något?</b> Ny sida på 7 dagar.<br><span class="acc" style="font-weight:600">4 900 kr exkl. moms · betala när du är nöjd</span></div>""")
     return A
 
 def render(keys):
@@ -141,6 +159,8 @@ def render(keys):
         b = pw.chromium.launch()
         for k in keys:
             for n,(w,h,body) in assets(k).items():
+                import os
+                if os.environ.get("ONLY") and n not in os.environ["ONLY"].split(","): continue
                 pg = b.new_page(viewport={"width":w,"height":h}); f=OUT/"_t.html"; f.write_text(page(T[k],w,h,body)); pg.goto(f.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
                 pg.screenshot(path=str(OUT/f"{k}_{n}.png")); pg.close()
         b.close()

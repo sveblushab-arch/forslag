@@ -1,0 +1,104 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:DMS;font-weight:400;src:url(node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:SG;font-weight:700;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#1b2440}
+canvas#c{position:absolute;inset:0}
+.cap{position:absolute;left:70px;right:70px;font:700 104px/1.02 SG,Inter,sans-serif;color:#fbf7f3;letter-spacing:-.02em;text-shadow:0 8px 40px rgba(0,0,0,.35)}
+.cap b{color:var(--acc)}
+.sm{font:600 40px Inter;color:rgba(251,247,243,.8);letter-spacing:0}
+.pill{display:inline-block;background:var(--acc);color:#1b1411;font:800 44px Inter;padding:22px 34px;border-radius:999px}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="t1" class="cap" style="top:260px"></div>
+<div id="t2" class="cap" style="bottom:380px;text-align:center"></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import {RoundedBoxGeometry} from "three/addons/geometries/RoundedBoxGeometry.js";
+import {RoomEnvironment} from "three/addons/environments/RoomEnvironment.js";
+await Promise.all(["700 34px SG","600 26px Inter","800 30px Inter","700 34px Inter","400 100px DMS"].map(f=>document.fonts.load(f)));
+const P=new URLSearchParams(location.search);
+const TH={A:{bg:["#1b2440","#5b4a66","#e0835a","#f2a865"],acc:"#ff8a3d",shape:"#ffb27a"},B:{bg:["#f6f4ef","#efece4","#e6e2d8","#dcd7cb"],acc:"#2b50ff",shape:"#2b50ff",ink:"#111214"},C:{bg:["#12062b","#2a0d5e","#5b22c9","#7a3cff"],acc:"#c6ff3d",shape:"#7a3cff"}}[P.get("t")||"A"];
+document.documentElement.style.setProperty("--acc",TH.acc);
+if(TH.ink){document.querySelectorAll(".cap").forEach(e=>{e.style.color=TH.ink;e.style.textShadow="none";e.style.fontFamily="DMS,serif";e.style.fontWeight="400";e.style.fontSize="116px"});const st=document.createElement("style");st.textContent=".sm{color:#55585f!important}.pill{color:#fff!important}";document.head.appendChild(st)}
+const R=new THREE.WebGLRenderer({canvas:document.getElementById("c"),antialias:true,preserveDrawingBuffer:true});
+R.setSize(1080,1920,false);R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;
+const S=new THREE.Scene();
+// bakgrund: gradient
+const bgc=document.createElement("canvas");bgc.width=8;bgc.height=512;const bx=bgc.getContext("2d");const g=bx.createLinearGradient(0,0,0,512);TH.bg.forEach((c,i)=>g.addColorStop(i/(TH.bg.length-1),c));bx.fillStyle=g;bx.fillRect(0,0,8,512);
+const bgt=new THREE.CanvasTexture(bgc);bgt.colorSpace=THREE.SRGBColorSpace;S.background=bgt;
+const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;
+const C=new THREE.PerspectiveCamera(32,1080/1920,.1,100);C.position.set(0,0,17);
+S.add(new THREE.AmbientLight(0xffffff,.4));const dl=new THREE.DirectionalLight(0xffffff,2.2);dl.position.set(3,5,6);S.add(dl);
+const rim=new THREE.PointLight(new THREE.Color(TH.acc),40,20);rim.position.set(-3,-2,3);S.add(rim);
+// skärm: ritad salongssida (Exempel)
+const sc=document.createElement("canvas");sc.width=720;sc.height=1560;const sx=sc.getContext("2d");
+const SITE_H=2400;const site=document.createElement("canvas");site.width=720;site.height=SITE_H;const s=site.getContext("2d");
+function rr(x,y,w,h,r,f){s.beginPath();s.roundRect(x,y,w,h,r);s.fillStyle=f;s.fill()}
+s.fillStyle="#fff";s.fillRect(0,0,720,SITE_H);
+s.fillStyle="#16181d";s.font="700 34px Inter";s.fillText("Exempelsalongen",40,110);s.fillRect(620,88,50,6);s.fillRect(620,104,50,6);
+const hg=s.createLinearGradient(0,150,720,650);hg.addColorStop(0,"#3a2430");hg.addColorStop(1,"#8a5a6b");rr(24,150,672,560,40,hg);
+s.fillStyle="rgba(255,255,255,.8)";s.font="600 26px Inter";s.fillText("Frisör i Gävle",64,230);
+s.fillStyle="#fff";s.font="700 64px SG";["Klippt, färgat","och klart –","boka på 1 min."].forEach((l,i)=>s.fillText(l,64,320+i*72));
+rr(64,560,300,80,40,TH.acc);s.fillStyle="#fff";s.font="800 30px Inter";s.fillText("Boka tid",140,612);
+[["Klippning","fr. 450 kr"],["Färg","fr. 900 kr"],["Slingor","fr. 1 100 kr"],["Barnklipp","fr. 300 kr"]].forEach(([t,p],i)=>{const y=750+i*120;rr(24,y,672,104,24,"#f4f1ee");s.fillStyle="#16181d";s.font="700 32px Inter";s.fillText(t,56,y+64);s.fillStyle="#55585f";s.font="600 28px Inter";s.fillText(p,470,y+64)});
+rr(24,1250,672,200,28,"#f4f1ee");s.fillStyle="#16181d";s.font="600 30px Inter";s.fillText("Öppettider",56,1310);s.font="700 34px Inter";s.fillText("Tis–fre 09–18, lör 10–14",56,1380);
+rr(24,1490,672,300,40,"#3a2430");s.fillStyle="#fff";s.font="700 44px SG";s.fillText("Hitta hit",64,1580);s.font="600 28px Inter";s.fillText("Exempelgatan 1, Gävle",64,1640);
+s.fillStyle="#999";s.font="600 22px Inter";s.fillText("Exempel – påhittat företag och priser",40,1880);
+const stex=new THREE.CanvasTexture(sc);stex.colorSpace=THREE.SRGBColorSpace;stex.anisotropy=8;
+function drawScreen(scroll){sx.fillStyle="#fff";sx.fillRect(0,0,720,1560);sx.drawImage(site,0,-scroll);sx.fillStyle="rgba(17,18,20,.9)";sx.beginPath();sx.roundRect(470,1440,220,70,35);sx.fill();sx.fillStyle="#fff";sx.font="700 26px Inter";sx.fillText("Exempel",528,1485);stex.needsUpdate=true}
+const phone=new THREE.Group();S.add(phone);
+const body=new THREE.Mesh(new RoundedBoxGeometry(3.3,6.8,.38,8,.42),new THREE.MeshPhysicalMaterial({color:0x111216,metalness:.7,roughness:.25,clearcoat:1}));phone.add(body);
+const scr=new THREE.Mesh(new THREE.PlaneGeometry(3.04,6.54),new THREE.MeshBasicMaterial({map:stex,toneMapped:false}));scr.position.z=.195;phone.add(scr);
+const cam=new THREE.Mesh(new THREE.CapsuleGeometry(.09,.5,4,12),new THREE.MeshBasicMaterial({color:0x000000}));cam.rotation.z=Math.PI/2;cam.position.set(0,3.02,.2);phone.add(cam);
+const shapes=[];const gm=new THREE.MeshPhysicalMaterial({color:new THREE.Color(TH.shape),metalness:.1,roughness:.08,transmission:.6,thickness:1,clearcoat:1,iridescence:.6});
+[[new THREE.TorusGeometry(.8,.28,32,64),-3.3,-0.4,-2],[new THREE.IcosahedronGeometry(.7,1),3.1,-2.6,-1.5],[new THREE.SphereGeometry(.45,48,48),3.2,2.2,-3],[new THREE.TorusKnotGeometry(.5,.16,128,16),-3.0,-4.6,-2.5]].forEach(([geo,x,y,z])=>{const m=new THREE.Mesh(geo,gm);m.position.set(x,y,z);S.add(m);shapes.push(m)});
+const pulse=new THREE.Mesh(new THREE.TorusGeometry(1,.06,24,96),new THREE.MeshPhysicalMaterial({color:new THREE.Color(TH.acc),roughness:.15,metalness:.2,clearcoat:1,transparent:true}));S.add(pulse);
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));const seg=(t,a,b)=>cl((t-a)/(b-a));
+// Format D: myt mot sanning. Kort: framsida MYT (röd), baksida SANNING (blå)
+function cardTex(lab,lines,col,strike){const c=document.createElement("canvas");c.width=800;c.height=440;const x=c.getContext("2d");
+ x.fillStyle="#ffffff";x.beginPath();x.roundRect(0,0,800,440,48);x.fill();
+ x.fillStyle=col;x.beginPath();x.roundRect(44,40,lab.length*30+70,70,35);x.fill();x.fillStyle="#fff";x.font="800 36px Inter";x.fillText(lab,79,88);
+ x.fillStyle="#111214";x.font="400 74px DMS";lines.forEach((l,i)=>x.fillText(l,44,210+i*86));
+ x.fillStyle="#9a9ca3";x.font="600 24px Inter";x.fillText("Exempel",680,412);
+ const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t}
+const RED="#e5483b";
+const DEF=[["MYT",["En hemsida kostar","en förmögenhet."],"SANNING",["4 900 kr exkl. moms","+ 249 kr/mån."]],
+           ["MYT",["Du betalar innan","du sett något."],"SANNING",["Du ser sidan först.","Betala när du är nöjd."]]];
+const CARDS=DEF.map(([l1,a,l2,b],i)=>{const g=new THREE.Group();
+ const bx=new THREE.Mesh(new RoundedBoxGeometry(3.3,1.82,.1,6,.2),new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:.35,clearcoat:1}));g.add(bx);
+ const front=new THREE.Mesh(new THREE.PlaneGeometry(3.2,1.76),new THREE.MeshBasicMaterial({map:cardTex(l1,a,RED),toneMapped:false,transparent:true}));front.position.z=.056;g.add(front);
+ const back=new THREE.Mesh(new THREE.PlaneGeometry(3.2,1.76),new THREE.MeshBasicMaterial({map:cardTex(l2,b,TH.acc),toneMapped:false,transparent:true}));back.position.z=-.056;back.rotation.y=Math.PI;g.add(back);
+ const strike=new THREE.Mesh(new THREE.BoxGeometry(3.0,.09,.02),new THREE.MeshBasicMaterial({color:new THREE.Color(RED)}));strike.position.set(0,-.08,.09);strike.rotation.z=-.12;g.add(strike);
+ S.add(g);return {g,strike}});
+const POS=[[-.2,-.2,3.4,-.12],[.25,-2.2,3.6,.1]];
+function cap(el,html,t,a,b,instant){const k=instant?1:seg(t,a,a+.3),o=1-seg(t,b-.25,b);const v=Math.min(k,o);el.innerHTML=v>0?html:"";el.style.opacity=v;el.style.transform=`translateY(${(1-ease(k))*50}px)`}
+window.renderAt=(t)=>{ // 0..10 s, loopar
+  const back=ease(seg(t,9.3,10)); // tillbaka till startläget för loop
+  drawScreen(ease(seg(t,5.6,7.6))*520*(1-back));
+  const ph=ease(seg(t,5.0,6.0))*(1-back);
+  phone.position.set(1.45*ph-.2,-2.3+ph*.9,-2.2+ph*1.0);phone.rotation.set(-.1+.05*Math.sin(t*1.1),-.25+.15*Math.sin(t*.8)-.2*ph,.03*Math.sin(t*.7));phone.scale.setScalar(.82);
+  CARDS.forEach((c,i)=>{const [x,y,z,r]=POS[i];
+    const st=ease(seg(t,.9+1.6*i,1.3+1.6*i)); // strykning
+    c.strike.scale.x=Math.max(.001,st*(1-ease(seg(t,3.9,4.3))));c.strike.visible=st>0.01&&t<4.3;
+    const sh=(t>1.3+1.6*i&&t<1.7+1.6*i)?Math.sin(t*60)*.05:0;
+    const fl=ease(seg(t,4.0+.3*i,4.9+.3*i))*(1-back);
+    const mv=ease(seg(t,5.0,6.0))*(1-back);
+    const tx=x+(-1.2-x)*mv, ty=y+((-.2-i*1.55)-y)*mv, tz=z+(2.2-z)*mv;
+    c.g.position.set(tx+sh,ty,tz);c.g.scale.setScalar(.92-.24*mv);
+    c.g.rotation.set(.05*Math.sin(t+i),r*(1-mv)+fl*Math.PI+.18*mv,r*.4*(1-mv)+sh)});
+  const orb=Math.sin(t*2*Math.PI/10)*.5;C.position.set(orb,.3*Math.sin(t*2*Math.PI/10),18);C.lookAt(0,-.3,0);
+  const pk=seg(t,4.3,5.4);pulse.visible=pk>0&&pk<1;pulse.position.set(0,0,3.5);pulse.scale.setScalar(.4+3.6*ease(pk));pulse.material.opacity=1-pk;pulse.rotation.x=.25;
+  shapes.forEach((m,i)=>{m.rotation.x=t*2*Math.PI/10+i;m.rotation.y=t*2*Math.PI/10*1.5+i});
+  R.render(S,C);
+  const t1=document.getElementById("t1"),t2=document.getElementById("t2");
+  if(t<3.9)cap(t1,"Frisör utan hemsida?<br><b>Två myter.</b>",t,0,3.9,true);
+  else if(t<7.6)cap(t1,"Sanningen<br><b>är enklare.</b>",t,4.0,7.6);
+  else cap(t1,"Skicka till en frisör<br><b>som behöver se det här.</b>",t,7.7,9.9);
+  t2.innerHTML="";
+};
+document.fonts.ready.then(()=>{window.ready=true});
+</script></body></html>

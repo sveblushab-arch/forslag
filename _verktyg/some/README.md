@@ -10,3 +10,6 @@ Installera i den här mappen (en gång per session):
 - `python3 rend.py B full` renderar 3D-videon (v3d.html, three.js) till ut/video_B.mp4, 12,5 s, 1080x1920. Texterna står i renderAt() i v3d.html.
 - Reels kräver ljudspår: `ffmpeg -i in.mp4 -f lavfi -i anullsrc=channel_layout=stereo:sample_rate=48000 -shortest -c:v copy -c:a aac out.mp4`
 - Publiceringsfiler läggs i media/some/ i repot (blir https://forslag.sveblush.shop/media/some/<fil>) så att Instagram, Facebook och Pinterest kan hämta dem.
+- 11 dec: `python3 rend.py B full v3d_myt.html 10` renderar format D (myt mot sanning, frisör) till ut/video_B_v3d_myt.mp4 (ca 5 min – kör i bakgrunden, Bash-gränsen är 2 min). Test: `rend.py B test <sida> <sek>` ger 7 bildrutor. Kroken ska synas fullt på bildruta 0 (cap(..., instant=true)).
+- Ljud utan röstklipp: `python3 ljud.py ut/sfx.wav 10 "whoosh:0,thud:.05,scratch:.9,ding:4.35,pop:7.7"` ger syntetiska effekter (inga upphovsrättsskyddade ljud), lägg på med `ffmpeg -i video.mp4 -i sfx.wav -map 0:v -map 1:a -c:v copy -c:a aac -shortest ut.mp4`.
+- gen.py: `ONLY=inlagg_myt,pin_frisor python3 gen.py B` ritar bara de namngivna bilderna.
