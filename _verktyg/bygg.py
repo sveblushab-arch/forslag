@@ -275,6 +275,22 @@ Ni behöver inte göra något själva – texter, bilder, domän och Google-uppg
 Varma hälsningar
 {s["namn"]} · {s["tel"]}
 '''
+    if m.get("nyttVarde"):
+        # Mejlprompt 10 (Elliots ja 12 dec): påminnelse 1 med EN ny verifierad sak som inte stod i
+        # förstamejlet, högst ca 50 ord, ingen skuld, en ja/nej-fråga. Del A skriver mejl.nyttVarde.
+        m2 = f'''Hej igen {m["hej"]},
+
+{m["nyttVarde"].strip()}
+
+Förslaget ligger kvar här: {lank}
+
+Är det värt en titt? Ett kort ja eller nej räcker.
+
+Varma hälsningar
+{s["namn"]} · {s["tel"]}
+'''
+        if len(m["nyttVarde"].split()) > 30:
+            fel("mejl.nyttVarde ska vara högst 30 ord (mejlprompt 10: påminnelsen högst ca 50 ord)")
     m3 = f'''Hej {m["hej"]},
 
 Det här är mitt sista mejl om sidan. Förhandsvisningen tas ned den {m["psDatum"]}.
