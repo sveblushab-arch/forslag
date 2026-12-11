@@ -61,3 +61,9 @@ Mappar som börjar med `_` publiceras inte av GitHub Pages.
 - **AD-regionsidor som också finns:** bilverkstad-hassleholm, bilverkstad-laholm, bilverkstad-kristianstad (hämta med formats ["links"]).
 - **Däckteam-sidor:** visar ofta en standardrad "Stängt 09:00 - 09:20 Samt 12:50 - 13:30" bredvid verkstadens egen lunchtid – det är mallen, inte verkstadens fel.
 - WebSearch-agenter på småbutiker/hantverkare med egen sajt ger ~0 (sajterna syns inte i indexet och WebFetch nekas) – ge dem kedjelistor och Kundernas i stället.
+
+## Källor som gav leads 11 dec (utan verkstäder – order 10 dec)
+- Reco-profiler som visar **öppettider + egen webbplats** är det snabbaste vägen till Lyft-leads i städ, måleri, bygg och VVS. Hitta dem med WebSearch `allowed_domains: ["reco.se"]` på tidsfraser: `"Mån-Fre: 07:00-16:00" målare AB`, `"Mån-Fre: 08:00-17:00" städ AB` osv. (en agent hittade 13–16 profiler på ca 20 sökningar).
+- Reco-profilen går att hämta med WebFetch; egna sajter nekas ofta av WebFetch – öppna dem med Firecrawl `formats: ["markdown"]`, `onlyMainContent: false`, `excludeTags: [img, svg, picture, script, style, iframe]` (1 kredit). Bolagsform + omsättning: Firecrawl `allabolag.se/what/<namn>` (1 kredit). Ca 3 krediter per färdigt lead.
+- Leta efter: kontaktuppgifter som länkar till startsidan eller `#`, mallrester (Big Title, @wix, #1/#2/#3, {vendor_count}), "Ring oss" med annat nummer, pris på startsidan som inte finns i prislistan, gamla tävlingar/kampanjer, olika tider/adress/nummer på sajten mot Reco/allabolag, motstridig ROT/RUT-text.
+- Sajter byggda av webbyrå 2025–2026 (Webflow, nya WordPress) har nästan aldrig brister – hoppa direkt.
