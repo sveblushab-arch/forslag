@@ -253,6 +253,10 @@ Jag heter {s["namn"]} och bygger hemsidor åt lokala företag. {m["iakttagelse"]
 
 P.S. Förslaget ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl från mig räcker det att svara "nej tack".
 '''
+    # Leverans (12 dec, forskning: en enda länk i ett kallt förstamejl ger bäst inkorgsplacering; Gmail gör
+    # signaturens bara domän till en andra länk). Förstamejlet får därför signaturen utan webbadress.
+    if s.get("webb"):
+        m1 = m1.replace(f' · {s["webb"]}', '')
     mlank = f'''Hej {m["hej"]},
 
 Tack! Här är sidan jag har byggt åt {d["namn"]}:
