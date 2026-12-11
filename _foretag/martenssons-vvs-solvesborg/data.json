@@ -1,0 +1,234 @@
+{
+  "slug": "martenssons-vvs-solvesborg",
+  "namn": "Mårtenssons VVS",
+  "bolag": "Mårtenssons VVS i Sölvesborg AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Mårtenssons",
+    "VVS"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "Plumber",
+  "adress": "Gesällvägen 12",
+  "postnr": "294 77",
+  "stad": "Sölvesborg",
+  "telefon": "0733-63 83 97",
+  "telefonIntl": "+46733638397",
+  "bokning": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,8",
+      "antal": "241 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7,
+      16.5
+    ],
+    [
+      "Fredag",
+      7,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Badrum och rör": [
+      [
+        "Badrumsrenovering",
+        "Med alla samarbetspartners",
+        "Offert"
+      ],
+      [
+        "Stambyten",
+        "Vatten och avlopp",
+        "Offert"
+      ],
+      [
+        "Blandare",
+        "Byte och renovering",
+        "Offert"
+      ],
+      [
+        "Toalettstolar",
+        "Byte och service",
+        "Offert"
+      ]
+    ],
+    "Värme": [
+      [
+        "Värmepumpar",
+        "Installation",
+        "Offert"
+      ],
+      [
+        "Värmesystem",
+        "Ombyggnad och komplettering",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "241",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Sölvesborg med omnejd."
+    },
+    {
+      "big": "2015",
+      "titel": "startade vi",
+      "text": "Årets hantverkare 2020/2021."
+    }
+  ],
+  "faq": [
+    [
+      "Vad gör ni?",
+      "Badrumsrenoveringar, stambyten, värmepumpar och service på blandare och toalettstolar."
+    ],
+    [
+      "Vilka märken jobbar ni med?",
+      "Bland annat CTC, Nibe, Panasonic, Mora, FM Mattsson, Geberit och Ifö."
+    ],
+    [
+      "Var jobbar ni?",
+      "I Sölvesborg med omnejd."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring 0733-63 83 97 – offerten för badrum är kostnadsfri."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–fredag 07–16.30."
+    ]
+  ],
+  "seo": {
+    "title": "Mårtenssons VVS – rörmokare i Sölvesborg",
+    "description": "Badrumsrenovering, stambyten, värmepumpar, blandare och toalettstolar i Sölvesborg. 4,8 på Reco med 241 omdömen. Ring 0733-63 83 97."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "prisNot": "Varje jobb får en egen offert – ring så kommer vi ut och tittar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "tjanstRubrik": "Vad behöver ni hjälp med?",
+    "varforKicker": "Därför väljer Sölvesborg oss",
+    "varforRubrik": "VVS som rinnande vatten",
+    "kontaktRubrik": "Dags att ringa rörmokaren?",
+    "kontaktText": "Ring eller mejla, så hjälper vi er – stort som litet.",
+    "rubrik": "Rörmokaren i Sölvesborg",
+    "ingress": "Badrum, stambyten, värmepumpar och service från Sölvesborg. 4,8 på Reco med 241 omdömen.",
+    "pitchRubrik": "Mårtenssons VVS, 241 omdömen – men kunderna hittar tre olika adresser",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och årets hantverkare. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 30000,
+    "doman": "martenssonsvvs.se",
+    "idag": [
+      "Tre olika adresser på er sida, Reco och i registret",
+      "Inga öppettider på sidan",
+      "Olika siffror om nomineringar och omdömen",
+      "Inga priser eller prisexempel på sidan"
+    ],
+    "medSida": [
+      "En adress som stämmer",
+      "Tider som stämmer",
+      "Samma siffror överallt",
+      "Prisexempel som hjälper kunden"
+    ]
+  },
+  "mejl": {
+    "till": "andreas@martenssonsvvs.se",
+    "amne": "Mårtenssons VVS, jag har byggt en hemsida åt er",
+    "hej": "Andreas",
+    "ert": "firman",
+    "iakttagelse": "Mårtenssons VVS har 4,8 på Reco med 241 omdömen – och vann årets hantverkare 2020/2021.",
+    "problem": "Men på nätet finns en sak som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Er sida, Reco och bolagsregistret visar tre olika adresser",
+        "forbattring": "Den nya visar en adress",
+        "kalla": "er hemsida (Gesällvägen 12), Reco (Bernalyckevägen 27), allabolag (Vångagatan 26) 11 dec"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt adress",
+        "Kunderna hittar rätt direkt."
+      ],
+      [
+        "Fler samtal",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Era 241 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "en bråkdel av ett badrum",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "25 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://martenssonsvvs.se/ (Firecrawl 11 dec 2026) – andreas@martenssonsvvs.se, 0733 638 397, Gesällvägen 12 29477 Sölvesborg, 'bildades i slutet av 2015', 'nominerad till årets hantverkare 4 år i rad', 'vann årets hantverkare 2020/2021', räknare '6 Nominerade', tjänster badrum/värmepump/stambyten/blandare/toastolar, märken CTC, Nibe, Panasonic, Mora, FM Mattsson, Geberit, Ifö m.fl., inga öppettider",
+    "https://www.reco.se/martenssons-vvs-i-solvesborg-ab (agent WebFetch 11 dec 2026) – 4,8 (241), Bernalyckevägen 27 294 37 Sölvesborg, 'Mån-Fre: 07:00-16:30'",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – AB, Vångagatan 26 294 34 Sölvesborg, oms. 2025 6 486 tkr, ledamot Andreas Mårtensson"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 6,
+    "signaler": "Lyft: tre adresser +2, 241 omdömen +2, oms. 6,5 Mkr +1, hantverk +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://martenssonsvvs.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "olika_adresser (Gesällvägen 12 / Bernalyckevägen 27 / Vångagatan 26)",
+      "saknar_tider (inga öppettider på sajten)"
+    ]
+  }
+}

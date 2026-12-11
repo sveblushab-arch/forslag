@@ -1,0 +1,262 @@
+{
+  "slug": "rent-i-hoga-kusten-ullanger",
+  "namn": "Rent i Höga Kusten",
+  "bolag": "Rent i Höga Kusten AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Rent i",
+    "Höga Kusten"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Sundbrogatan 21",
+  "postnr": "873 72",
+  "stad": "Ullånger",
+  "telefon": "070-366 43 70",
+  "telefonIntl": "+46703664370",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/rentihogakusten",
+  "facebook": "https://www.facebook.com/hogakustenstad.se",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,5",
+      "antal": "277 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Städ": [
+      [
+        "Flyttstädning",
+        "Med 14 dagars garanti",
+        "RUT-avdrag"
+      ],
+      [
+        "Hemstädning",
+        "Ingen bindningstid",
+        "RUT-avdrag"
+      ],
+      [
+        "Storstädning",
+        "Grundligt, hela hemmet",
+        "RUT-avdrag"
+      ],
+      [
+        "Fönsterputs",
+        "Hem och företag",
+        "RUT-avdrag"
+      ],
+      [
+        "Visningsstädning",
+        "Inför visning",
+        "RUT-avdrag"
+      ],
+      [
+        "Kontorsstädning",
+        "För företag",
+        "Offert"
+      ]
+    ],
+    "Ute och flytt": [
+      [
+        "Trädgård",
+        "Skötsel och städning",
+        "Offert"
+      ],
+      [
+        "Gräsklippning",
+        "Under säsong",
+        "Offert"
+      ],
+      [
+        "Tak- och snöskottning",
+        "På vintern",
+        "Offert"
+      ],
+      [
+        "Flytthjälp",
+        "Bär och kör",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,5",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "277",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i hela Höga Kusten."
+    },
+    {
+      "big": "14",
+      "titel": "dagars garanti",
+      "text": "Vi åtgärdar det som missats, gratis."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "I Kramfors, Örnsköldsvik, Härnösand, Sollefteå, Ullånger, Nordingrå, Timrå och Sundsvall."
+    ],
+    [
+      "Får jag RUT-avdrag?",
+      "Ja, vi drar 50 % RUT direkt på fakturan där det gäller."
+    ],
+    [
+      "Har ni bindningstid?",
+      "Nej, ingen bindningstid och ingen uppsägningstid."
+    ],
+    [
+      "Vad gäller om något missats?",
+      "Ni har 14 dagars garanti – vi åtgärdar det gratis."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 070-366 43 70 eller mejla, så får ni en gratis offert."
+    ]
+  ],
+  "seo": {
+    "title": "Rent i Höga Kusten – städfirma i Ullånger och Höga Kusten",
+    "description": "Flyttstädning, hemstädning, fönsterputs, trädgård och snöskottning i Höga Kusten. 4,5 på Reco med 277 omdömen. Ring 070-366 43 70."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring så får ni ett prisförslag.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Höga Kusten oss",
+    "varforRubrik": "Städ och service, med garanti",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni en gratis offert utan förbindelse.",
+    "rubrik": "Städfirman i Höga Kusten",
+    "ingress": "Flyttstäd, hemstäd, fönsterputs, trädgård och snöskottning från Ullånger. 4,5 på Reco med 277 omdömen.",
+    "pitchRubrik": "Rent i Höga Kusten, 277 omdömen – men sidan säger olika saker om när ni har öppet",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder i hela Höga Kusten. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2500,
+    "doman": "hogakustenstad.se",
+    "idag": [
+      "Er sida säger öppet helger, Reco säger stängt",
+      "Numret och mejlen högst upp går inte att trycka på",
+      "Två olika adresser på er sida och Reco",
+      "Stavfelet \"Möndag\" i öppettiderna"
+    ],
+    "medSida": [
+      "En tid, samma överallt",
+      "Ring eller mejla med ett tryck",
+      "En adress som stämmer",
+      "Genomläst text"
+    ]
+  },
+  "mejl": {
+    "till": "info@hogakustenstad.se",
+    "amne": "Rent i Höga Kusten, jag har byggt en hemsida åt er",
+    "hej": "Mai",
+    "ert": "företaget",
+    "iakttagelse": "Rent i Höga Kusten har 4,5 på Reco med 277 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Er sida säger öppet helger, Reco säger stängt",
+        "forbattring": "Den nya visar samma tid överallt",
+        "kalla": "er hemsida 11 dec ('Lördag - Söndag: 9:00 - 15:00') och Reco ('Lör-Sön: Stängt')"
+      },
+      {
+        "brist": "Numret på startsidan går inte att ringa",
+        "forbattring": "På den nya ringer man direkt",
+        "kalla": "er hemsida 11 dec (☎ 070-366 43 70 och e-posten länkar till startsidan)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Rätt tider",
+        "Samma öppettider som på Reco och Google."
+      ],
+      [
+        "Omdömena först",
+        "Era 277 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "25 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://hogakustenstad.se/ (Firecrawl 11 dec 2026) – info@hogakustenstad.se, 070-366 43 70, Sundbrogatan 21 873 72 Ullånger, 'Möndag - Fredag : 07:00 - 17:00', 'Lördag - Söndag: 9:00 - 15:00', ☎ och ✉ länkar till startsidan, tjänster flyttstäd/hemstäd/storstäd/fönsterputs/kontorstäd/trädgård/gräsklippning/flytthjälp/tak & snöskottning/visningsstädning, 14-dagars-garanti, RUT 50 %, orter",
+    "https://www.reco.se/rent-i-hoga-kusten-ab (WebFetch 11 dec 2026) – 4,5 (277 omdömen), senaste 2026-12-06, ROTED 102 873 95 Ullånger, 'Mån-Fre: 07:00-17:00', 'Lör-Sön: Stängt'",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – AB, oms. 2025 2 617 tkr, 5–9 anställda, ledamot Mai Chuenphirom"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 6,
+    "signaler": "Lyft: olika helgtider sajt/Reco + kontaktuppgifter ej klickbara +2, 277 omdömen +2, oms. 2,6 Mkr +1, städ +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://hogakustenstad.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "fel_innehall (helgtider 9–15 på sajten, Reco: stängt)",
+      "doda_lankar (☎ och ✉ på startsidan länkar till startsidan)",
+      "olika_adresser (Sundbrogatan 21 på sajten, ROTED 102 på Reco)"
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "slug": "operamini-gotene",
+  "namn": "Operamini",
+  "bolag": "Operamini Bygg AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Operamini",
+    "Bygg"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "HomeAndConstructionBusiness",
+  "adress": "Lidköpingsvägen 102",
+  "postnr": "533 33",
+  "stad": "Götene",
+  "telefon": "0511-142 42",
+  "telefonIntl": "+4651114242",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/operaminisverige/",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,4",
+      "antal": "34 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Bygg": [
+      [
+        "Renovering",
+        "Inne och ute",
+        "Offert"
+      ],
+      [
+        "Nybyggnation",
+        "Från grund till tak",
+        "Offert"
+      ],
+      [
+        "Takarbeten",
+        "Byte och reparation",
+        "Offert"
+      ],
+      [
+        "Snickeri",
+        "Små som stora jobb",
+        "Offert"
+      ]
+    ],
+    "Mark och montage": [
+      [
+        "Grundläggning",
+        "Inför bygget",
+        "Offert"
+      ],
+      [
+        "Avlopp",
+        "Mark och anslutning",
+        "Offert"
+      ],
+      [
+        "Markläggning",
+        "Plattor och ytor",
+        "Offert"
+      ],
+      [
+        "Montage",
+        "Tak, fönster, friggebodar",
+        "Offert"
+      ],
+      [
+        "Trädgård",
+        "Anläggning och skötsel",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,4",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "34",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Skaraborg."
+    },
+    {
+      "big": "4",
+      "titel": "områden",
+      "text": "Bygg, mark, montage och trädgård."
+    }
+  ],
+  "faq": [
+    [
+      "Vad gör ni?",
+      "Byggnation, renovering, tak, snickeri, mark- och anläggning, montage och trädgård."
+    ],
+    [
+      "Var jobbar ni?",
+      "Vi utgår från Götene i Skaraborg och tar uppdrag främst i Västra Götaland."
+    ],
+    [
+      "Jobbar ni åt privatpersoner?",
+      "Ja, både privatpersoner och små och medelstora företag."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring 0511-142 42 eller mejla oss."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–fredag 07–17."
+    ]
+  ],
+  "seo": {
+    "title": "Operamini – bygg, mark och montage i Götene",
+    "description": "Renovering, nybyggnation, tak, snickeri, mark, avlopp och montage i Götene och Skaraborg. 4,4 på Reco med 34 omdömen. Ring 0511-142 42."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "prisNot": "Varje jobb får en egen offert – ring så kommer vi ut och tittar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "tjanstRubrik": "Vad ska byggas?",
+    "varforKicker": "Därför väljer Skaraborg oss",
+    "varforRubrik": "Rätt person på rätt uppdrag",
+    "kontaktRubrik": "Dags att bygga?",
+    "kontaktText": "Ring eller mejla oss, så bokar vi ett besök och lämnar en offert.",
+    "rubrik": "Bygg och mark i Götene",
+    "ingress": "Renovering, nybygge, tak, mark och montage från Götene. 4,4 på Reco med 34 omdömen.",
+    "pitchRubrik": "Operamini, 34 omdömen – men kontaktadressen på er sida leder ingenstans",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder runt Götene. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 40000,
+    "doman": "operaminisverige.se",
+    "idag": [
+      "Kontaktadressen längst ned leder ingenstans",
+      "Sidfoten säger 2021 och adressen är felstavad",
+      "Inget kontorsnummer på sidan",
+      "Inga öppettider på sidan"
+    ],
+    "medSida": [
+      "Mejla eller ring med ett tryck",
+      "Aktuell och genomläst",
+      "Ett nummer att ringa",
+      "Tider som stämmer"
+    ]
+  },
+  "mejl": {
+    "till": "offert@operaminisverige.se",
+    "amne": "Operamini, jag har byggt en hemsida åt er",
+    "hej": "Jimmy",
+    "ert": "företaget",
+    "iakttagelse": "Operamini har 4,4 på Reco med 34 omdömen för bygg, mark och montage runt Götene.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Mejladressen under Kontakt leder ingenstans när man trycker",
+        "forbattring": "På den nya går den rätt",
+        "kalla": "er hemsida 11 dec (offert@ i Kontakt länkar till '#')"
+      },
+      {
+        "brist": "Sidfoten säger 2021, och er adress är felstavad där",
+        "forbattring": "Den nya är aktuell",
+        "kalla": "er hemsida 11 dec ('Copyright 2021 @ Operamini AB | www.operaminisvergie.se')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler förfrågningar",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Förtroende direkt",
+        "Aktuell sida med era tjänster."
+      ],
+      [
+        "Omdömena först",
+        "Era 34 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "en bråkdel av ett takjobb",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "25 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://operaminisverige.se/ (Firecrawl 11 dec 2026) – Begär offert mailto:offert@operaminisverige.se, Kontakt-länken offert@ går till '#', jimmy-länk till '#', 'Copyright 2021 @ Operamini AB | www.operaminisvergie.se', Lidköpingsvägen 102 533 33 Götene, tjänster mark/anläggning (grundläggning, avlopp, markläggning), byggnationer (renovering, nybyggnation, tak, snickeri), montage (tak, fönster, friggebodar, växthus, pallställ), trädgård; inga öppettider, inget kontorsnummer",
+    "https://www.reco.se/operamini-bygg-ab (agent WebFetch 11 dec 2026) – Operamini Bygg AB, 4,4 (34), Lidköpingsvägen 102 Götene, 0511-142 42, 'Mån-Fre: 07:00-17:00'",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – Operamini Bygg AB (byggmästare, oms. 2025 6 350 tkr) och Operamini AB (oms. 6 356 tkr), Götene"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 4,
+    "signaler": "Lyft: död kontaktlänk + ©2021/felstavad adress +2, oms. 6,3 Mkr +1, hantverk +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://operaminisverige.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "doda_lankar (offert@ och jimmy-mejl i Kontakt går till '#')",
+      "gammalt_ar ('Copyright 2021', 'operaminisvergie.se')"
+    ]
+  }
+}

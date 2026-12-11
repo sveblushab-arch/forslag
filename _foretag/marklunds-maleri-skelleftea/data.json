@@ -1,0 +1,272 @@
+{
+  "slug": "marklunds-maleri-skelleftea",
+  "namn": "Marklunds Måleri och Golvslip",
+  "bolag": "Marklunds Måleri och Golvslip AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Marklunds",
+    "Måleri"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "HomeAndConstructionBusiness",
+  "adress": "Kågevägen 37",
+  "postnr": "931 38",
+  "stad": "Skellefteå",
+  "telefon": "0910-70 24 55",
+  "telefonIntl": "+46910702455",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/marklundsbutik.se/",
+  "facebook": "http://www.facebook.com/marklundsbutik",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,6",
+      "antal": "69 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      9,
+      16
+    ],
+    [
+      "Tisdag",
+      9,
+      16
+    ],
+    [
+      "Onsdag",
+      9,
+      16
+    ],
+    [
+      "Torsdag",
+      9,
+      16
+    ],
+    [
+      "Fredag",
+      9,
+      16
+    ],
+    [
+      "Lördag",
+      10,
+      13
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Måleri": [
+      [
+        "Utomhusmålning",
+        "Fasad och detaljer",
+        "Offert"
+      ],
+      [
+        "Takmålning",
+        "Tak och plåt",
+        "Offert"
+      ],
+      [
+        "Sprutmålning",
+        "Snabbt och jämnt",
+        "Offert"
+      ],
+      [
+        "Tapetsering",
+        "Hela rum eller en vägg",
+        "Offert"
+      ],
+      [
+        "Möbelmålning",
+        "Ge möblerna nytt liv",
+        "Offert"
+      ],
+      [
+        "Dekorationsmålning",
+        "Motiv och dekor",
+        "Offert"
+      ]
+    ],
+    "Golv och renovering": [
+      [
+        "Golvslipning",
+        "Golvrenovering",
+        "Offert"
+      ],
+      [
+        "Golvläggning",
+        "Nya golv",
+        "Offert"
+      ],
+      [
+        "Betongslipning",
+        "Industri och garage",
+        "Offert"
+      ],
+      [
+        "Badrumsrenovering",
+        "Hela badrummet",
+        "Offert"
+      ],
+      [
+        "Köksrenovering",
+        "Nytt kök",
+        "Offert"
+      ],
+      [
+        "Blästring",
+        "Ytor och detaljer",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,6",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "69",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Skellefteå med omnejd."
+    },
+    {
+      "big": "2001",
+      "titel": "började vi måla",
+      "text": "Måleri, golv och egen färgbutik."
+    }
+  ],
+  "faq": [
+    [
+      "Har ni en butik?",
+      "Ja, på Kågevägen 37 säljer vi målarfärg, golv, tapeter och tillbehör."
+    ],
+    [
+      "Gör ni både måleri och golv?",
+      "Ja, vi målar, tapetserar, slipar och lägger golv."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring kontoret på 0910-70 24 55 – konsultationen är gratis."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–fredag 09–16 och lördag 10–13."
+    ],
+    [
+      "Var jobbar ni?",
+      "I Skellefteå med omgivning."
+    ]
+  ],
+  "seo": {
+    "title": "Marklunds Måleri och Golvslip – målare i Skellefteå",
+    "description": "Måleri, tapetsering, golvslipning, golvläggning och färgbutik på Kågevägen 37 i Skellefteå. 4,6 på Reco med 69 omdömen. Ring 0910-70 24 55."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "prisNot": "Varje jobb får en egen offert – ring så kommer vi ut och tittar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "tjanstRubrik": "Vad ska målas?",
+    "varforKicker": "Därför väljer Skellefteå oss",
+    "varforRubrik": "Målat i Skellefteå sedan 2001",
+    "kontaktRubrik": "Dags att måla om?",
+    "kontaktText": "Ring kontoret eller kom in i butiken, så tittar vi på ert projekt.",
+    "rubrik": "Målare och golv i Skellefteå",
+    "ingress": "Måleri, tapetsering, golvslipning och egen färgbutik på Kågevägen. 4,6 på Reco med 69 omdömen.",
+    "pitchRubrik": "Marklunds, 69 nöjda omdömen – men knappen \"Ring oss\" ringer fel nummer",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder sedan 2001. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 15000,
+    "doman": "marklundsbutik.se",
+    "idag": [
+      "Knappen \"Ring oss\" ringer ett annat nummer än kontoret",
+      "Instagramrutan visar malltexten \"Follow us on Instagram\"",
+      "Rubrikerna Måla om och Interiörer saknar text",
+      "Postnumret skiljer från Reco"
+    ],
+    "medSida": [
+      "Rätt nummer, varje gång",
+      "Helt på svenska",
+      "Varje tjänst förklarad",
+      "Rätt adress överallt"
+    ]
+  },
+  "mejl": {
+    "till": "info@marklundsbutik.se",
+    "amne": "Marklunds Måleri och Golvslip, jag har byggt en hemsida åt er",
+    "hej": "Peter och Jörgen",
+    "ert": "firman",
+    "iakttagelse": "Marklunds Måleri och Golvslip har 4,6 på Reco med 69 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Knappen \"Ring oss\" ringer ett annat nummer än kontorets",
+        "forbattring": "Den nya ringer rätt nummer",
+        "kalla": "er hemsida 11 dec ('Ring oss' → tel 0910-21 45 83, kontoret 0910-70 24 55)"
+      },
+      {
+        "brist": "Instagramrutan visar engelsk malltext",
+        "forbattring": "Den nya är helt på svenska",
+        "kalla": "startsidan 11 dec ('Follow us on Instagram', '@wix')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt samtal",
+        "Varje knapp ringer kontoret."
+      ],
+      [
+        "Fler offertförfrågningar",
+        "Tjänster och butik på ett ställe."
+      ],
+      [
+        "Omdömena först",
+        "Era 69 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "mindre än ett rum som målas om",
+    "kontaktVal": "kommer förbi",
+    "psDatum": "25 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.marklundsbutik.se/ (Firecrawl 11 dec 2026) – info@marklundsbutik.se, kontor 0910-70 24 55, 'Ring oss' tel:+46-910-21 45 83, Kågevägen 37 Skellefteå 93137, mån–fre 09–16, lör 10–13, sön stängt, 'sedan 2001', tjänster (utomhusmålning, badrumsrenovering, sprutmålning, möbelmålning, tapetsering, köksrenovering, takmålning, blästring, betongslipning, golvrenovering, golvläggning, dekorationsmålning), butik med färg/golv/tapeter, 'Follow us on Instagram' + '@wix', Wix",
+    "https://www.reco.se/marklunds-maleri-och-golvslip-ab (WebFetch 11 dec 2026) – 4,6 (69 omdömen), Kågevägen 37 931 38 Skellefteå, 0910-70 24 55, senaste 2026-10-21",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – AB, oms. 2025 16 661 tkr, 12 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 6,
+    "signaler": "Lyft: fel nummer bakom Ring oss + Wix-malltext +2, 69 omdömen +2, oms. 16,7 Mkr +1, hantverk +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.marklundsbutik.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "tel_trasig ('Ring oss' ringer 0910-21 45 83, kontoret 0910-70 24 55)",
+      "mallrester ('Follow us on Instagram', '@wix')",
+      "tomma_rubriker ('Måla om', 'Interiörer', 'Gratis konsultation' utan text)"
+    ]
+  }
+}

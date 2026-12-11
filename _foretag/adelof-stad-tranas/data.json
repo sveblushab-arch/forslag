@@ -1,0 +1,253 @@
+{
+  "slug": "adelof-stad-tranas",
+  "namn": "Adelöf Städ & Service",
+  "bolag": "Adelöf Städ & Service AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Adelöf",
+    "Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Lilla Sveagatan 5",
+  "postnr": "573 31",
+  "stad": "Tranås",
+  "telefon": "0140-37 51 45",
+  "telefonIntl": "+46140375145",
+  "bokning": null,
+  "facebook": "https://www.facebook.com/adelofstad/",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,5",
+      "antal": "86 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      16
+    ],
+    [
+      "Tisdag",
+      8,
+      16
+    ],
+    [
+      "Onsdag",
+      8,
+      16
+    ],
+    [
+      "Torsdag",
+      8,
+      16
+    ],
+    [
+      "Fredag",
+      8,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hemma": [
+      [
+        "Hemstäd var fjärde vecka",
+        "2 timmar per gång",
+        "644 kr/mån"
+      ],
+      [
+        "Hemstäd varannan vecka",
+        "2 timmar per gång",
+        "1 242 kr/mån"
+      ],
+      [
+        "Hemstäd varje vecka",
+        "2 timmar per gång",
+        "2 315 kr/mån"
+      ],
+      [
+        "Flyttstäd",
+        "Inför flytten",
+        "Offert"
+      ],
+      [
+        "IT-hjälp i hemmet",
+        "Med RUT-avdrag",
+        "Offert"
+      ]
+    ],
+    "Företag och fastighet": [
+      [
+        "Kontorsstäd",
+        "Stora som små företag",
+        "Offert"
+      ],
+      [
+        "Trappstäd",
+        "För föreningar",
+        "Offert"
+      ],
+      [
+        "Fastighetsskötsel",
+        "Ute och inne",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,5",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "86",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Tranås, Eksjö och Jönköping."
+    },
+    {
+      "big": "3",
+      "titel": "kontor",
+      "text": "Tranås, Eksjö och Jönköping."
+    }
+  ],
+  "faq": [
+    [
+      "Vad kostar hemstäd?",
+      "Från 644 kr i månaden för 2 timmar var fjärde vecka. Material och framkörning 55 kr per gång."
+    ],
+    [
+      "Ingår utrustning?",
+      "Ja, utrustning och kem har vi med oss."
+    ],
+    [
+      "Var finns ni?",
+      "Vi har kontor i Tranås, Eksjö och Jönköping."
+    ],
+    [
+      "Städar ni företag?",
+      "Ja, vi gör kontorsstäd för stora som små företag."
+    ],
+    [
+      "När når jag er?",
+      "Måndag–fredag 08–16 på 0140-37 51 45."
+    ]
+  ],
+  "seo": {
+    "title": "Adelöf Städ & Service – städfirma i Tranås",
+    "description": "Hemstäd från 644 kr/mån, flyttstäd, kontorsstäd, trappstäd och fastighetsskötsel i Tranås, Eksjö och Jönköping. 4,5 på Reco med 86 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring så får ni ett prisförslag.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Tranås oss",
+    "varforRubrik": "Med det lilla extra",
+    "kontaktRubrik": "Dags för hemstäd?",
+    "kontaktText": "Ring eller mejla, så går vi igenom vilken städning som passar er.",
+    "rubrik": "Städfirman i Tranås",
+    "ingress": "Hemstäd, flyttstäd, kontorsstäd och fastighetsskötsel i Tranås, Eksjö och Jönköping. 4,5 på Reco med 86 omdömen.",
+    "pitchRubrik": "Adelöf, 86 omdömen – men startsidan och prislistan säger olika priser",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder på tre orter. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1300,
+    "doman": "adelofstad.se",
+    "idag": [
+      "Startsidan lovar 610 kr, prislistan börjar på 644",
+      "Tävlingssidan säger att vinnaren väljs 30/9",
+      "Tre telefonnummer men bara ett på Reco",
+      "Recos rutor tar mer plats än era tjänster"
+    ],
+    "medSida": [
+      "Samma pris överallt",
+      "Bara aktuellt innehåll",
+      "Rätt nummer per ort",
+      "Era tjänster först"
+    ]
+  },
+  "mejl": {
+    "till": "info@adelofstad.se",
+    "amne": "Adelöf Städ & Service, jag har byggt en hemsida åt er",
+    "hej": "Staffan",
+    "ert": "företaget",
+    "iakttagelse": "Adelöf Städ & Service har 4,5 på Reco med 86 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Startsidan lovar hemstäd från 610 kr, prislistan börjar på 644",
+        "forbattring": "Den nya visar samma pris",
+        "kalla": "er hemsida 11 dec (startsidan 'Hemstäd från 610 kr per månad', hemstädsidan lägst 644)"
+      },
+      {
+        "brist": "Er tävlingssida säger fortfarande att vinnaren väljs 30/9",
+        "forbattring": "Den nya har bara aktuellt",
+        "kalla": "tävlingssidan 11 dec ('Vi väljer en vinnare 30/9')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Tydliga priser",
+        "Samma pris på varje sida."
+      ],
+      [
+        "Fler bokningar",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Era 86 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som tio månaders hemstäd",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "25 december",
+    "variant": "A",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://www.adelofstad.se/ (Firecrawl 11 dec 2026) – 'Hemstäd från 610 kr per månad', tjänster flyttstäd/hemstäd/kontorsstäd/bostäder/fastighetsskötsel/trappstäd/IT-hjälp, info@adelofstad.se",
+    "https://www.adelofstad.se/hemstad/ (Firecrawl 11 dec 2026) – var fjärde vecka 2 tim 644, varannan 1242, varje vecka 2315 kr/mån, material/framkörning 55 kr, utrustning och kem med",
+    "https://www.adelofstad.se/contact/ (Firecrawl 11 dec 2026) – telefontider mån–fre 08–16, Tranås 0140-37 51 45, Eksjö, Jönköping",
+    "https://www.adelofstad.se/tavling/ (Firecrawl 11 dec 2026) – 'Vi väljer en vinnare 30/9'",
+    "https://www.reco.se/adelof-stad-service-ab (WebFetch 11 dec 2026) – 4,5 (86), Lilla Sveagatan 5 573 31 Tranås, 'Mån-Fre: 08:00-16:00'",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – AB, oms. 2025 13 610 tkr, 26 anställda, VD Staffan Palmér"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 6,
+    "signaler": "Lyft: prisfel 610/644 + gammal tävling +2, 86 omdömen +2, oms. 13,6 Mkr +1, städ +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.adelofstad.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "fel_innehall ('Hemstäd från 610 kr per månad' – prislistan lägst 644)",
+      "gammalt_innehall (tävlingssidan 'Vi väljer en vinnare 30/9')"
+    ]
+  }
+}

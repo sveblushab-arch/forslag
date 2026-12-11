@@ -1,0 +1,245 @@
+{
+  "slug": "scent-of-clean-tenhult",
+  "namn": "Scent of Clean",
+  "bolag": "Scent of Clean AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Scent of",
+    "Clean"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Rödjans Väg 30",
+  "postnr": "561 39",
+  "stad": "Tenhult",
+  "telefon": "072-302 27 26",
+  "telefonIntl": "+46723022726",
+  "bokning": null,
+  "facebook": "https://www.facebook.com/scentofclean",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,8",
+      "antal": "127 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      10,
+      14
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Privat": [
+      [
+        "Hemstädning",
+        "Regelbunden städning",
+        "RUT-avdrag"
+      ],
+      [
+        "Storstädning",
+        "Grundlig nystart",
+        "RUT-avdrag"
+      ],
+      [
+        "Flyttstädning",
+        "Klarar besiktningen",
+        "RUT-avdrag"
+      ],
+      [
+        "Fönsterputs",
+        "Abonnemang eller en gång",
+        "RUT-avdrag"
+      ],
+      [
+        "Visningsstädning",
+        "Inför visning",
+        "RUT-avdrag"
+      ],
+      [
+        "Dödsbostädning",
+        "Respektfullt och diskret",
+        "Offert"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Fräscht på jobbet",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "127",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Jönköping med omnejd."
+    },
+    {
+      "big": "7",
+      "titel": "städtjänster",
+      "text": "Hem, flytt, fönster och kontor."
+    }
+  ],
+  "faq": [
+    [
+      "Vilka städtjänster har ni?",
+      "Hemstädning, storstädning, flyttstädning, fönsterputs, visningsstädning, dödsbostädning och kontorsstädning."
+    ],
+    [
+      "Vilka medel använder ni?",
+      "Miljövänliga och beprövade städmaterial."
+    ],
+    [
+      "Är det ett familjeföretag?",
+      "Ja, Scent of Clean är ett familjeföretag."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring 072-302 27 26 eller mejla – offerten är kostnadsfri."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag–torsdag 08–17, fredag 07–16 och lördag 10–14."
+    ]
+  ],
+  "seo": {
+    "title": "Scent of Clean – städfirma i Tenhult och Jönköping",
+    "description": "Hemstädning, flyttstädning, storstädning, fönsterputs och kontorsstädning i Jönköping med omnejd. 4,8 på Reco med 127 omdömen. Ring 072-302 27 26."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring så får ni ett prisförslag.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Jönköping oss",
+    "varforRubrik": "Miljövänligt och noggrant",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni en kostnadsfri offert.",
+    "rubrik": "Städfirman i Jönköping",
+    "ingress": "Hemstäd, flyttstäd, fönsterputs och kontorsstäd från Tenhult. 4,8 på Reco med 127 omdömen.",
+    "pitchRubrik": "Scent of Clean, 127 omdömen – men sidan säger både dygnet runt och stängt",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och ett snitt på 4,8. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "scentofclean.se",
+    "idag": [
+      "Startsidan säger dygnet runt, längre ned stängt söndag",
+      "Reco visar andra öppettider än er sida",
+      "Inga prisexempel på sidan",
+      "Ingen adress på sidan"
+    ],
+    "medSida": [
+      "En tydlig öppettid",
+      "Samma tider överallt",
+      "Prisexempel som hjälper kunden",
+      "Var ni finns, direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@scentofclean.se",
+    "amne": "Scent of Clean, jag har byggt en hemsida åt er",
+    "hej": "Tatiana",
+    "ert": "företaget",
+    "iakttagelse": "Scent of Clean har 4,8 på Reco med 127 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Startsidan säger dygnet runt, längre ned stängt söndag",
+        "forbattring": "Den nya visar era riktiga tider",
+        "kalla": "er hemsida 11 dec ('tillgängliga 7 dagar i veckan, dygnet runt' / 'Söndag: Stängt')"
+      },
+      {
+        "brist": "Reco visar andra öppettider än er egen sida",
+        "forbattring": "Den nya har samma tider",
+        "kalla": "Reco 11 dec ('Fre: 08:00-16:00', 'Lör: 09:00-15:00') mot sajten (fre 7–16, lör 10–14)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt tider",
+        "Kunderna vet när de når er."
+      ],
+      [
+        "Fler bokningar",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Era 127 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som tre flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "25 december",
+    "variant": "B",
+    "test": "lank-2"
+  },
+  "kallor": [
+    "https://scentofclean.se/ (Firecrawl 11 dec 2026) – info@scentofclean.se, +46723022726, 'Tillgängliga 24/7', 'tillgängliga 7 dagar i veckan, dygnet runt', öppettider mån–tor 8–12/13–17, fre 7–11/12–16, lör 10–14, sön stängt, tjänster hemstädning/visningstädning/storstädning/flyttstädning/fönsterputs/dödsbostädning, hem och kontor, familjeföretag, miljövänliga material, 'Laddar omdömen...'",
+    "https://www.reco.se/scent-of-clean-ab (WebFetch 11 dec 2026) – 4,8 (127), senaste 2026-12-09, Rödjans Väg 30 561 39 Tenhult, 072-302 27 26, 'Mån-Tor: 09:00-17:00', 'Fre: 08:00-16:00', 'Lör: 09:00-15:00'",
+    "allabolag /what/ (Firecrawl 11 dec 2026) – AB, Tenhult, 1–4 anställda, VD Tatiana Kutsa"
+  ],
+  "status": {
+    "byggd": "2026-12-11",
+    "kopsignal": 5,
+    "signaler": "Lyft: dygnet runt mot tider + olika tider Reco/sajt +2, 127 omdömen +2, städ +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://scentofclean.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-11",
+    "brister": [
+      "fel_innehall ('dygnet runt' mot 'Söndag: Stängt')",
+      "olika_tider (Reco fre 08–16/lör 09–15, sajten fre 7–16/lör 10–14)"
+    ]
+  }
+}
