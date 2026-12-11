@@ -91,6 +91,13 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 11 dec (Dagens lista, places_search – betyget BELAGT, order 10 dec: ingen verkstad/däck)
+Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post på egen domän (inte kedja, inte telia), bolagsform (bara AB/HB/KB får mejl).
+- Eltjänst i Falköping AB, Falköping – el (även butik), Google 4,6/68, 0515-71 12 44, mån–fre 10–18, lör 10–13
+- Coda Fönsterputs & Städservice KB, Skövde – fönsterputs/städ, Google 4,5/13, 073-511 93 56, tider saknas på Google. OBS: ett Google-omdöme säger att numret på Google går till en frisörsalong i Skåne – möjlig svaghet, verifiera
+- Solhems Fönsterputs & Takbehandling, Skövde – fönsterputs, Google 4,3/13, 070-813 55 00, mån–fre 08–17
+Konkurrentfakta: Falköping el – Eltjänst 4,6/68 flest. Skövde fönsterputs – Coda och Solhems 13 omdömen var. Hudiksvall städ – inget AB/HB/KB med 10+ (Kraftkällan är ekonomisk förening, bortvald). Ludvika måleri – inget med 10+ omdömen (bortvalt).
+
 ## Google Maps-kandidater 10 dec (Dagens lista, places_search – betyget BELAGT)
 Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post, bolagsform (bara AB/HB/KB får mejl).
 - Hair of Lady Lee, Krylbo (Avesta) – frisör (även naglar), Google 4,6/57, 073-043 28 25, mån–tor 08–17, fre 08–14
