@@ -80,8 +80,8 @@ def kontrollera(d):
     blob = json.dumps(d, ensure_ascii=False)
     if "orgnr" in d or "personnr" in d or IDNUMMER.search(re.sub(r"\+46\d+", "", blob)):
         fel("organisations-/personnummer får aldrig skrivas i data.json – ta bort det")
-    if d.get("mejl", {}).get("test") not in (None, "lank-2"):
-        fel("mejl.test ska vara \"lank-2\" (A/B-test 2 från 25 nov) eller saknas")
+    if d.get("mejl", {}).get("test") not in (None, "lank-2", "pris-1"):
+        fel("mejl.test ska vara \"pris-1\" (A/B-test 3 från 12 dec), \"lank-2\" (gamla leads) eller saknas")
     if d.get("mejl", {}).get("variant") not in (None, "A", "B"):
         fel("mejl.variant ska vara A eller B")
     if re.search(r"\[[A-ZÅÄÖ ]+\]|XXX|TODO|lorem", blob, re.I):
@@ -191,6 +191,25 @@ Ska jag göra klart den åt er? Ett "ja" räcker.
 
 P.S. Sidan ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl från mig räcker det att svara "nej tack".
 '''
+    pris1_b = m.get("variant") == "B" and m.get("test") == "pris-1"
+    if pris1_b:
+        # A/B-test 3 "pris-1" (Elliots ja 12 dec 00:09): länk kvar, INGET pris och en intressefråga i
+        # stället för köpfrågan (Gong 304k mejl: intresse-CTA bäst; mockup-först: inget pris i mejl 1).
+        m1 = f'''Hej {m["hej"]},
+
+Jag heter {s["namn"]} och bygger hemsidor åt lokala företag. {m["iakttagelse"]}
+
+{svag}
+
+{"Så jag har byggt en hemsida åt er som löser det. Den är redan klar:" if m.get("svagheter") else "Så jag har byggt en hemsida åt er. Den är redan klar:"}
+{lank}
+
+Är det något för er? Ett kort ja eller nej räcker, så hör jag av mig därefter.
+
+{sig}
+
+P.S. Sidan ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl från mig räcker det att svara "nej tack".
+'''
     if m.get("variant") == "B" and m.get("test") == "lank-2":
         # A/B-test 2 (från 25 nov, Elliots ja 24 nov): förstamejl UTAN länk – intresse-CTA, länken
         # skickas automatiskt (mejl_lank.txt) av inkorgsuppgiften när de svarar.
@@ -216,7 +235,9 @@ P.S. Sidan ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl fr
         bygg_rad = "Så jag har byggt en ny version av er sida som löser det." if m.get("svagheter") else "Så jag har byggt en ny version av er sida, gjord för mobilen."
         live_rad = (f"Vill ni ha den byter jag ut den gamla inom 7 dagar, och ni behåller adressen och e-posten. "
                     f"{kr(s['engang'])} en gång och {kr(s['manad'])} i månaden, exkl. moms – och ni betalar först när ni är nöjda.")
-        if m.get("variant") == "B" and m.get("test") == "lank-2":
+        if pris1_b:
+            mitt = f'{bygg_rad} Den är redan klar:\n{lank}\n\nNi behåller adressen och e-posten. Är det något för er? Ett kort ja eller nej räcker.'
+        elif m.get("variant") == "B" and m.get("test") == "lank-2":
             mitt = f'{bygg_rad} Den är redan klar.\n\n{live_rad}\n\nVill ni se den bredvid er nuvarande? Svara bara "ja", så skickar jag länken.'
         else:
             mitt = f'{bygg_rad} Den är redan klar:\n{lank}\n\n{live_rad}\n\nSka jag göra klart den åt er? Ett "ja" räcker.'
