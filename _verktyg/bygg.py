@@ -70,6 +70,8 @@ def kontrollera(d):
         fel("mejl.svagheter: högst 2 punkter")
     if len((d.get("besok") if besok else d["mejl"])["fordelar"]) != 4:
         fel("mejl.fordelar ska ha 4 punkter")
+    if d.get("stil"):
+        stil_kontroll(d["stil"])
     if d.get("egenSida"):
         print(f"HOPPAR ÖVER {d['slug']}: egen specialbyggd sida (egenSida) – byggs inte om med mallen")
         sys.exit(0)
@@ -113,8 +115,65 @@ def kontrollera(d):
                 fel(msg)
 
 
+
+# Design DNA (Elliots ja 12 dec): kundens EGNA färger och typsnitt, mätta från deras offentliga sajt med
+# _verktyg/stil_fran_sajt.py. Bara färg och typsnitt – aldrig deras logga eller bilder utan lov.
+# data.json: "stil": {"acc": "#1f5f8b", "acc_d": "#9fd0f0" (valfri), "font": "Montserrat" (valfri, Google Fonts),
+#                     "w": "700" (valfri), "kalla": "https://kund.se (mätt 2026-12-12)"}
+HEX = re.compile(r"^#[0-9a-fA-F]{6}$")
+
+
+def _lum(h):
+    c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+
+def kontrast(a, b):
+    la, lb = sorted((_lum(a), _lum(b)), reverse=True)
+    return (la + 0.05) / (lb + 0.05)
+
+
+def ljusare(h, andel=0.55):
+    """Ljus nyans av samma kulör för mörkt läge – behåller färgmättnaden så att den inte blir grå."""
+    import colorsys
+    r, g, b = (int(h[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    hh, l, s = colorsys.rgb_to_hls(r, g, b)
+    r, g, b = colorsys.hls_to_rgb(hh, max(l, 0.74), max(s, 0.55) if s > 0.12 else s)
+    return "#" + "".join(f"{round(x * 255):02x}" for x in (r, g, b))
+
+
+def stil_kontroll(st):
+    if not str(st.get("kalla", "")).strip():
+        fel("stil.kalla saknas – ange sajten färgerna mättes från och datum")
+    if not HEX.match(str(st.get("acc", ""))):
+        fel("stil.acc måste vara #rrggbb")
+    if kontrast(st["acc"], "#ffffff") < 4.5:
+        fel(f"stil.acc {st['acc']} har för låg kontrast mot vit knapptext ({kontrast(st['acc'], '#ffffff'):.1f} < 4.5) – välj en mörkare nyans av deras färg")
+    acc_d = st.get("acc_d") or ljusare(st["acc"])
+    if not HEX.match(acc_d) or kontrast(acc_d, "#141216") < 4.5:
+        fel(f"stil.acc_d {acc_d} har för låg kontrast i mörkt läge – ange en ljusare nyans")
+    if st.get("font") and not re.match(r"^[A-Za-z][A-Za-z ]{1,40}$", st["font"]):
+        fel("stil.font ska vara ett Google Fonts-namn, t.ex. Montserrat")
+    if st.get("w") and str(st["w"]) not in ("400", "500", "600", "700", "800"):
+        fel("stil.w ska vara 400–800")
+
+
+def stil_tema(t, st):
+    if not st:
+        return t
+    t = dict(t)
+    t["acc"] = st["acc"]
+    t["acc_d"] = st.get("acc_d") or ljusare(st["acc"])
+    if st.get("font"):
+        w = str(st.get("w") or "600")
+        t["font"] = st["font"].replace(" ", "+") + ":wght@" + w
+        t["font_css"] = f'"{st["font"]}",system-ui,sans-serif'
+        t["w"] = w
+    return t
+
 def bygg_sida(d, s):
-    t = TEMAN[d["tema"]]
+    t = stil_tema(TEMAN[d["tema"]], d.get("stil"))
     adr = f'{d["adress"]}, {d["postnr"]} {d["stad"]}'
     schema = {"@context": "https://schema.org", "@type": d["schemaTyp"], "name": d["namn"], **({"telephone": d["telefonIntl"]} if d.get("telefonIntl") else {}),
               "address": {"@type": "PostalAddress", "streetAddress": d["adress"], "postalCode": d["postnr"],
@@ -143,11 +202,13 @@ def bygg_sida(d, s):
     # Ringlistan ringer de som tittat först. Aldrig spårning i själva mejlen.
     # v.48: egna kontroller med ?test=… eller ?intern=1 i adressen räknas inte (Wahras 26 nov var ?test=claude).
     if s.get("posthog"):
-        rakna = ("<script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){navigator.sendBeacon("
-                 "'https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'" + s["posthog"] + "',event:'forslag_visning',"
-                 "distinct_id:'anon-'+Math.random().toString(36).slice(2),properties:{slug:'" + d["slug"] + "',"
-                 "las_saljpanel:location.hash==='#forslag',mobil:innerWidth<700,$current_url:location.href,"
-                 "$process_person_profile:false}}))}}catch(e){}</script>")
+        # 12 dec (Elliots ja): samma anonyma id per sidvisning används även för panel_oppnad och ja_klick
+        # (mallen anropar window.sbEv), så tratten öppnad → panel → ja-klick kan mätas. Fortfarande inga cookies.
+        rakna = ("<script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){"
+                 "var sbId='anon-'+Math.random().toString(36).slice(2);window.sbEv=function(e,p){var q={slug:'" + d["slug"] + "',"
+                 "mobil:innerWidth<700,$current_url:location.href,$process_person_profile:false};for(var k in (p||{}))q[k]=p[k];"
+                 "navigator.sendBeacon('https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'" + s["posthog"] + "',event:e,distinct_id:sbId,properties:q}))};"
+                 "window.sbEv('forslag_visning',{las_saljpanel:location.hash==='#forslag'})}}catch(e){}</script>")
         html = html.replace("</body>", rakna + "\n</body>", 1)
     out = ROT / d["slug"] / "index.html"
     out.parent.mkdir(exist_ok=True)
