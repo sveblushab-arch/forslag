@@ -257,6 +257,19 @@ P.S. Förslaget ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler me
     # signaturens bara domän till en andra länk). Förstamejlet får därför signaturen utan webbadress.
     if s.get("webb"):
         m1 = m1.replace(f' · {s["webb"]}', '')
+    if m.get("test") == "pris-1":
+        # Kundens perspektiv (Elliots ja 12 dec 01:02): (2) börja med dem, inte med "Jag heter …",
+        # (4) ta bort deras arbete, (5) gör ett ja ofarligt (bara variant B – A är kontrollen i pristestet).
+        oppning = ("Jag har tittat på er hemsida i mobilen. " if d.get("typ") == "lyft"
+                   else "Jag har tittat på hur ni syns på nätet. ")
+        m1 = m1.replace(f'Jag heter {s["namn"]} och bygger hemsidor åt lokala företag. ', oppning, 1)
+        m1 = m1.replace(f'{lank}\n\n', f'{lank}\n\nNi behöver inte göra något själva, jag sköter allt.\n\n', 1)
+        trygg = 'Vill du att jag ringer och visar den på fem minuter? Det kostar inget att titta, ett kort ja räcker.'
+        m1 = m1.replace('Är det något för er? Ett kort ja eller nej räcker, så hör jag av mig därefter.', trygg)
+        m1 = m1.replace('Ärligt talat, två saker', 'Två saker', 1).replace('Ärligt talat, en sak', 'En sak', 1)
+        m1 = m1.replace('Ni behåller adressen och e-posten. Är det något för er? Ett kort ja eller nej räcker.', 'Ni behåller adressen och e-posten. ' + trygg)
+        if m.get("variant") == "B":  # A är redan nära ordgränsen med prisraden
+            m1 = m1.replace(f'\n{s["namn"]}\n{s["foretag"]}\n', f'\n{s["namn"]}\n{s["foretag"]} · hemsidor åt lokala företag\n', 1)
     mlank = f'''Hej {m["hej"]},
 
 Tack! Här är sidan jag har byggt åt {d["namn"]}:
