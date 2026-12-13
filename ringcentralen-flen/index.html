@@ -253,6 +253,8 @@ footer{padding:28px max(5vw,18px) 120px;font-size:13.5px;color:var(--muted);text
   .nav .bar{padding-left:18px}
 }
 /* v.48 surfplatta 701–980 px: bild + klocka + betyg sida vid sida i stället för en meterhög bildruta */
+/* Signatur 2.4 (v.50): på dator visas betyget i bento-ringen – chippet under knapparna döljs så att betyget inte står två gånger */
+@media(min-width:981px){.hero .chips.dup{display:none}}
 @media(min-width:701px) and (max-width:980px){.bento{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.t-art{grid-column:1;grid-row:1/3;min-height:0;padding:18px}.t-art .ring{width:min(86%,230px)}.art{width:min(76%,200px)}}
 @media(max-width:420px){.hero .cta .btn,.contact .cta .btn{flex:1 1 100%}.chip b{font-size:26px}.bento{gap:10px}.tile{padding:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.hero h1 .w{opacity:1;transform:none;filter:none}.reveal{opacity:1;transform:none;filter:none}.hours li .tr i{width:var(--w)}}
@@ -379,8 +381,8 @@ html[data-bransch=hantverk] .hero h1{letter-spacing:-.04em}
         <h3 style="margin-bottom:12px">Räkna själva</h3>
         <div class="calc">
           <div>
-            <label for="extra">Extra <span data-f="enhetPlural"></span> per vecka tack vare sidan: <span id="ev">3</span></label>
-            <input type="range" id="extra" min="1" max="15" value="3">
+            <label for="extra">Extra <span data-f="enhetPlural"></span> per månad tack vare sidan: <span id="ev">2</span></label>
+            <input type="range" id="extra" min="1" max="40" value="2">
             <label for="pris" style="margin-top:14px">Snittpris per <span data-f="enhet"></span>: <span id="pv"></span> kr</label>
             <input type="range" id="pris" min="100" step="10">
           </div>
@@ -454,10 +456,10 @@ st.lastElementChild.textContent=stTxt;
 /* bento: klocka, dagens tid, betyg, adress */
 const tickClock=()=>{const n=new Date(),h=n.getHours()+n.getMinutes()/60;$('clock').textContent=n.toLocaleTimeString('sv-SE',{hour:'2-digit',minute:'2-digit'});
   if(t[1]!=null&&h>=t[1]&&h<t[2]){$('dayline').style.setProperty('--d',((h-t[1])/(t[2]-t[1])*100).toFixed(1)+'%');$('clockNote').textContent=`Öppet idag ${fmt(t)} · välkommen in`}
-  else{$('dayline').style.setProperty('--d',t[1]!=null&&h>=t[2]?'100%':'0%');$('clockNote').textContent=stTxt}};
+  else{$('dayline').style.setProperty('--d',t[1]!=null&&h>=t[2]?'100%':'0%');const nI=H.findIndex((x,i)=>i>0&&H[(d+i)%7][1]!=null),nD=H[(d+(nI<0?1:nI))%7];$('clockNote').textContent=t[1]!=null&&h<t[1]?`Öppet idag ${fmt(t)}`:`Idag ${t[1]==null?'stängt':fmt(t)} · ${nD[0]} ${fmt(nD)}`}};
 tickClock();setInterval(tickClock,20000);
 const bt=D.betyg[0];
-if(bt){const v=parseFloat(String(bt.snitt).replace(',','.'));$('rateSrc').textContent=`Betyg på ${bt.kalla}`;$('rateNum').textContent=bt.snitt;$('rateCnt').textContent=bt.antal;
+if(bt){$('chips').classList.add('dup');const v=parseFloat(String(bt.snitt).replace(',','.'));$('rateSrc').textContent=`Betyg på ${bt.kalla}`;$('rateNum').textContent=bt.snitt;$('rateCnt').textContent=bt.antal;
   setTimeout(()=>{$('gauge').style.strokeDashoffset=(201*(1-Math.min(5,v)/5)).toFixed(1)},50)}else $('rateTile').remove();
 const adr=`${D.adress}, ${D.postnr} ${D.stad}`;$('adr').textContent=adr;
 const dirUrl='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(adr);$('dir').href=dirUrl;
@@ -520,8 +522,8 @@ $('talk').href=`mailto:${S.mejl}?subject=${encodeURIComponent(D.namn+' – vi vi
 $('yes').addEventListener('click',()=>ev('ja_klick',{kanal:MOB&&TI?'sms':'mejl'}));
 $('ring').addEventListener&&$('ring').addEventListener('click',()=>ev('ja_klick',{kanal:'ring'}));
 $('talk').addEventListener('click',()=>ev('ja_klick',{kanal:'prata'}));
-const ex=$('extra'),pr=$('pris');pr.max=Math.max(800,P.snittpris*3);pr.value=P.snittpris;
-const calc=()=>{const e=+ex.value,p=+pr.value;$('ev').textContent=e;$('pv').textContent=p;$('year').textContent=kr(e*p*52);$('pay').textContent=Math.ceil(S.engang/p)};
+const ex=$('extra'),pr=$('pris');pr.max=Math.max(800,P.snittpris*3);pr.value=P.snittpris;ex.value=P.snittpris>=2000?2:8;/* 2.4: per månad och försiktigt startvärde – ett trovärdigt räkneexempel (kundperspektiv v.50) */
+const calc=()=>{const e=+ex.value,p=+pr.value;$('ev').textContent=e;$('pv').textContent=p;$('year').textContent=kr(e*p*12);$('pay').textContent=Math.ceil(S.engang/p)};
 ex.addEventListener('input',calc);pr.addEventListener('input',calc);calc();
 const sh=$('sheet');let evOpen=false;const open=hur=>{sh.classList.add('open');document.body.style.overflow='hidden';if(!evOpen){evOpen=true;ev('panel_oppnad',{hur:typeof hur==='string'?hur:'knapp'})}};
 const close=()=>{sh.classList.remove('open');document.body.style.overflow='';if(location.hash==='#forslag')history.replaceState(null,'',location.pathname)};
