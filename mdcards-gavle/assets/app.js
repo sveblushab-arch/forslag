@@ -1,11 +1,18 @@
 (function(){
 const MODE=window.MD_MODE||"reservera",B=window.MD_BASE||"",SHOP=MODE==="shop",MAX=2;
 const P=(window.MD_P||[]).filter(p=>SHOP||!p.kort),H=window.MD_H,EV=window.MD_EV;
+// Shopify-läge (temat på mdcards.se): pris, lager och variant kommer från Shopify. Handle i Shopify = id i produkter.js.
+const SH=window.MD_SHOP,GIFT={};
+function shAp(p,s){p.v=s.v;p.pris=s.pris;p.antal=s.antal;p.status=!s.av?"s":(s.antal!=null&&s.antal<=3?"f":"i");if(s.bild){p.bild=s.bild;p.bilder=s.bilder&&s.bilder.length?s.bilder:[s.bild]}}
+if(SH){const TM={"Graderat kort":"grad","Löst kort":"kort","Elite Trainer Box":"etb","Kollektion":"kol","Booster och display":"boo"};
+ for(let i=P.length-1;i>=0;i--){const s=SH[P[i].id];if(s)shAp(P[i],s);else P.splice(i,1)}
+ Object.entries(SH).forEach(([h,s])=>{if(s.gift){(s.vs||[]).forEach(v=>{const a=parseInt(v.p,10);if(a)GIFT[a]=v.id});return}
+  const t=TM[s.typ];if(!t||P.find(p=>p.id===h))return;const p={id:h,typ:t,kort:t==="grad"||t==="kort",namn:s.namn,sort:s.typ,info:s.text};shAp(p,s);P.push(p)})}
 const TYP={...(SHOP?{grad:"Graderade kort",kort:"Lösa kort"}:{}),etb:"Elite Trainer Box",kol:"Kollektioner",boo:"Boosters & displayer"};
 const ST={i:["I butiken",""],f:["Få kvar","few"],s:["Slut","out"],k:["Kommer snart","soon"]};
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const kr=n=>n==null?"Fråga i butiken":n.toLocaleString("sv-SE")+" kr";
-const img=b=>B+"bilder/"+b+(b.includes(".")?"":".webp");
+const img=b=>!b?"":/^(https?:)?\/\//.test(b)?b:window.MD_ASSET?window.MD_ASSET+"md-"+b.replace(/\//g,"-")+(b.includes(".")?"":".webp"):B+"bilder/"+b+(b.includes(".")?"":".webp");
 const LT="https://limitlesstcg.com/cards/",db=p=>p.kod?LT+p.kod:p.jp?LT+"jp":LT,sn=k=>(window.MD_SET||{})[k]||k;
 const IC={pack:'<path d="M7 3h10l1 3v15H6V6z"/><path d="M6 7h12M9 3v4m6-4v4" />',star:'<path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',sleeve:'<rect x="5" y="3" width="11" height="16" rx="2"/><path d="M8 21h11V6"/>',bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',dice:'<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/><circle cx="15" cy="9" r="1.3"/><circle cx="9" cy="15" r="1.3"/>',box:'<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>'};
 const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${IC[k]||IC.box}</svg>`;
@@ -59,7 +66,7 @@ function visa(p){const[s,c]=ST[p.status]||ST.i,set=p.set;
  if(!p.kort&&p.info)om+=`<div class="dbl" style="margin-top:12px"><p>${esc(p.info)}</p></div>`;
  $("#psBody").innerHTML=`<div class="psl"><div class="bg" style="background-image:url('${img(p.bild)}')"></div><img id="psImg" src="${img(p.bild)}" alt="${esc(p.namn+" "+p.sort)}">${p.bilder&&p.bilder.length>1?`<div class="thumbs" role="group" aria-label="Fler bilder">${p.bilder.map((b,i)=>`<button type="button" class="th${i?"":" on"}" data-th="${b}" aria-label="${p.kort?(i?"Baksida":"Framsida"):(i?"Baksidan av förpackningen":"Framsidan")}"><img src="${img(b)}" alt=""><span>${p.kort?(i?"Baksida":"Framsida"):(i?"Baksida":"Framsida")}</span></button>`).join("")}</div>`:""}</div>
  <div class="psr"><span class="typ">${esc(p.sort)}</span><h2>${esc(p.namn)}</h2><div class="prow"><span class="pr">${kr(p.pris)}</span><span class="st ${c}">${s}</span></div>
- <div class="cta">${knappar(p,true)}${p.kort?`<small style="color:var(--mut)">Köp nu = kortet är ditt direkt. Föreslå pris = MDcards svarar inom 24 timmar. Hämta i butiken eller få det skickat med PostNord.</small>`:SHOP&&p.pris&&p.status!=="s"?`<small style="color:var(--mut)">Hämta i butiken eller få den hemskickad med PostNord. Kortet dras först när vi bekräftat att den finns i lager. Max ${MAX} per kund.</small>`:`<small style="color:var(--mut)">Vi bekräftar att den finns och lägger undan den. Du betalar när du hämtar. Max ${MAX} per kund.</small>`}</div>
+ <div class="cta">${knappar(p,true)}${p.kort?`<small style="color:var(--mut)">Köp nu = kortet är ditt direkt. Föreslå pris = MDcards svarar inom 24 timmar. Hämta i butiken eller få det skickat med PostNord.</small>`:SHOP&&p.pris&&p.status!=="s"?`<small style="color:var(--mut)">Hämta i butiken eller få den hemskickad med PostNord.${SH?" Betala tryggt i Shopifys kassa.":" Kortet dras först när vi bekräftat att den finns i lager."} Max ${MAX} per kund.</small>`:`<small style="color:var(--mut)">Vi bekräftar att den finns och lägger undan den. Du betalar när du hämtar. Max ${MAX} per kund.</small>`}</div>
  ${inn}${om}${alla}</div>`;
  ps.showModal();$("#psBody").scrollTop=0}
 $("#psBody").addEventListener("click",e=>{const t=e.target.closest("[data-th]");if(t){const u=img(t.dataset.th);$("#psImg").src=u;const bg=$("#psBody .psl .bg");if(bg)bg.style.backgroundImage=`url('${u}')`;$("#psBody").querySelectorAll(".th").forEach(x=>x.classList.toggle("on",x===t));return}const a=e.target.closest("[data-add],[data-res],[data-bev],[data-kop],[data-bud]");if(!a)return;ps.close();akt(a)});
@@ -73,15 +80,27 @@ function res(p){dl(p,`<form id="rf"><p style="margin:0;color:var(--mut)">Vi koll
  <label for="rTel">Mobilnummer</label><input id="rTel" type="tel" autocomplete="tel" required>
  <label for="rDag">När vill du hämta?</label><select id="rDag"><option>I dag</option><option>I morgon</option><option>Inom 3 dagar</option></select>
  <p style="margin:16px 0 0"><button class="btn red" type="submit" style="width:100%">Skicka reservation</button></p><p class="note" id="rOk" hidden></p></form>`);
- $("#rf").addEventListener("submit",e=>{e.preventDefault();const n=$("#rOk");n.hidden=false;n.classList.add("ok");n.innerHTML="<b>Förhandsvisning:</b> reservationen mejlas till MDcards. De kollar lagret och mejlar dig när den är undanlagd."})}
+ $("#rf").addEventListener("submit",e=>{e.preventDefault();if(SH)return skicka("Reservation: "+p.namn,{namn:$("#rNamn").value,mejl:$("#rMejl").value,tel:$("#rTel").value,text:`Vill reservera ${$("#rAnt").value} st ${p.namn} (${p.sort}). Hämtar: ${$("#rDag").value}.`},"#rOk","<b>Tack!</b> Reservationen är skickad till MDcards. De kollar lagret och mejlar dig när den är undanlagd.");const n=$("#rOk");n.hidden=false;n.classList.add("ok");n.innerHTML="<b>Förhandsvisning:</b> reservationen mejlas till MDcards. De kollar lagret och mejlar dig när den är undanlagd."})}
 function akt(a){const d=a.dataset;d.add?add(d.add):d.res?res(fp(d.res)):d.bev?bev(fp(d.bev)):d.kop?kop(d.kop):bud(fp(d.bud))}
 function kop(id){if(!C.find(x=>x.id===id))C.push({id,n:1});uppd();spark();korg(1)}
 function bud(p){const min=Math.ceil(p.pris*.5);dl(p,`<form id="uf"><p style="margin:0;color:var(--mut)">Utropspris <b style="color:#fff">${kr(p.pris)}</b>. Lägg ett eget prisförslag, så svarar MDcards inom 24 timmar. Säger de ja får du en betallänk i mejlen, och kortet läggs undan åt dig i 48 timmar.</p>
 <label for="uB">Ditt prisförslag (kr)</label><input id="uB" type="number" inputmode="numeric" min="${min}" max="${p.pris-1}" required placeholder="t.ex. ${Math.round(p.pris*.85/10)*10}"><small style="color:var(--mut)">Lägst ${kr(min)}. Vill du betala fullt pris, tryck Köp nu i stället.</small>
 <label for="uN">Namn</label><input id="uN" autocomplete="name" required><label for="uM">E-post</label><input id="uM" type="email" autocomplete="email" required><label for="uT">Mobilnummer (valfritt)</label><input id="uT" type="tel" autocomplete="tel">
 <p style="margin:16px 0 0"><button class="btn red" type="submit" style="width:100%">Skicka prisförslag</button></p><p class="note" id="uOk" hidden></p></form>`);
- $("#uf").addEventListener("submit",e=>{e.preventDefault();const n=$("#uOk");n.hidden=false;n.classList.add("ok");n.innerHTML=`<b>Förhandsvisning:</b> förslaget på ${kr(+$("#uB").value)} mejlas till MDcards. De svarar ja, nej eller med ett motbud. Vid ja skickar de en betallänk från Shopify, och du hämtar eller får kortet hemskickat.`})}
-function bev(p){dl(p,`<form id="bf"><p style="margin:0;color:var(--mut)">Den är slut just nu. Lämna din e-post så hör vi av oss när den är tillbaka.</p><label for="bM">E-post</label><input id="bM" type="email" required><p style="margin:16px 0 0"><button class="btn" type="submit" style="width:100%">Bevaka</button></p><p class="note" id="bOk" hidden>Förhandsvisning: på den riktiga sidan får du ett mejl när den är tillbaka.</p></form>`);$("#bf").addEventListener("submit",e=>{e.preventDefault();$("#bOk").hidden=false})}
+ $("#uf").addEventListener("submit",e=>{e.preventDefault();if(SH)return skicka("Prisförslag: "+p.namn,{namn:$("#uN").value,mejl:$("#uM").value,tel:$("#uT").value,text:`Prisförslag ${$("#uB").value} kr på ${p.namn} (${p.sort}, utropspris ${p.pris} kr, artikel ${p.id}).`},"#uOk",`<b>Tack!</b> Ditt förslag på ${kr(+$("#uB").value)} är skickat. MDcards svarar inom 24 timmar.`);const n=$("#uOk");n.hidden=false;n.classList.add("ok");n.innerHTML=`<b>Förhandsvisning:</b> förslaget på ${kr(+$("#uB").value)} mejlas till MDcards. De svarar ja, nej eller med ett motbud. Vid ja skickar de en betallänk från Shopify, och du hämtar eller får kortet hemskickat.`})}
+function bev(p){dl(p,`<form id="bf"><p style="margin:0;color:var(--mut)">Den är slut just nu. Lämna din e-post så hör vi av oss när den är tillbaka.</p><label for="bM">E-post</label><input id="bM" type="email" required><p style="margin:16px 0 0"><button class="btn" type="submit" style="width:100%">Bevaka</button></p><p class="note" id="bOk" hidden>Förhandsvisning: på den riktiga sidan får du ett mejl när den är tillbaka.</p></form>`);$("#bf").addEventListener("submit",e=>{e.preventDefault();if(SH)return skicka("Bevaka: "+p.namn,{mejl:$("#bM").value,text:`Vill ha ett mejl när ${p.namn} (${p.sort}, ${p.id}) finns igen.`},"#bOk","<b>Tack!</b> Du får ett mejl från MDcards när den är tillbaka.");$("#bOk").hidden=false})}
+// Shopify: formulär mejlas till butiken via Shopifys kontaktformulär, kassan är Shopifys
+async function kontakt(amne,f){const d=new URLSearchParams({form_type:"contact",utf8:"✓","contact[name]":f.namn||"","contact[email]":f.mejl,"contact[phone]":f.tel||"","contact[body]":amne+"\n\n"+f.text});
+ const r=await fetch("/contact",{method:"POST",body:d,headers:{"Content-Type":"application/x-www-form-urlencoded"}});if(!r.ok||/challenge/.test(r.url))throw new Error("captcha")}
+function skicka(amne,f,ok,klar){const n=$(ok),b=n.closest("form").querySelector("[type=submit]");b.disabled=true;b.textContent="Skickar …";
+ kontakt(amne,f).then(()=>{n.hidden=false;n.classList.add("ok");n.innerHTML=klar;b.textContent="Skickat ✓"}).catch(()=>{b.disabled=false;b.textContent="Försök igen";n.hidden=false;n.classList.remove("ok");
+  n.innerHTML=`Det gick inte att skicka härifrån. <a href="mailto:${window.MD_MEJL||""}?subject=${encodeURIComponent(amne)}&body=${encodeURIComponent(f.text+"\n\n"+(f.namn||"")+" "+(f.tel||""))}">Skicka som mejl i stället</a>.`})}
+async function kassa(extra){const b=$("#drF .btn");if(b){b.disabled=true;b.textContent="Öppnar kassan …"}
+ const items=C.map(x=>({id:fp(x.id).v,quantity:x.n})).concat(extra||[]);
+ try{await fetch("/cart/clear.js",{method:"POST",headers:{"Content-Type":"application/json"}});
+  const r=await fetch("/cart/add.js",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({items})});
+  if(!r.ok){const j=await r.json().catch(()=>({}));throw new Error(j.description||"En vara finns inte i lager längre.")}location.href="/checkout"}
+ catch(e){if(b){b.disabled=false;b.textContent="Till kassan"}const m=document.createElement("p");m.className="note";m.textContent=(e.message||"Något gick fel.")+" Ladda om sidan och försök igen, eller ring butiken.";$("#drB").appendChild(m)}}
 // varukorg (bara webbshop)
 let C=[];
 function add(id){const r=C.find(x=>x.id===id);if(r){if(r.n<MAXP(fp(id)))r.n++}else C.push({id,n:1});uppd();spark();korg(0)}
@@ -94,7 +113,7 @@ function korg(steg){if(!SHOP)return;const d=$("#drawer");d.classList.add("on");$
  const st=`<div class="steps">${[0,1,2].map(i=>`<span class="${i<=steg?"on":""}"></span>`).join("")}</div>`;
  if(!C.length){$("#drB").innerHTML=st+'<p class="empty">Varukorgen är tom.</p>';$("#drF").innerHTML="";return}
  if(steg===0){$("#drB").innerHTML=st+C.map(x=>{const p=fp(x.id);return `<div class="ci"><img src="${img(p.bild)}" alt=""><div><b style="font-size:14px">${esc(p.namn)}</b><br><small>${esc(p.sort)} · ${kr(p.pris)}</small></div><div class="q"><button type="button" data-q="-1" data-id="${x.id}" aria-label="Färre">−</button><b>${x.n}</b><button type="button" data-q="1" data-id="${x.id}" aria-label="Fler">+</button></div></div>`}).join("")+`<p style="color:var(--mut);font-size:13px">Max ${MAX} av varje, så att fler hinner få.</p>`;
-  $("#drF").innerHTML=`<div class="sum"><span>Delsumma</span><span>${kr(sum())}</span></div><button class="btn red" type="button" data-steg="1" style="width:100%">Till kassan</button>`}
+  $("#drF").innerHTML=`<div class="sum"><span>Delsumma</span><span>${kr(sum())}</span></div><button class="btn red" type="button" data-steg="${SH?"kassa":"1"}" style="width:100%">Till kassan</button>${SH?`<p style="color:var(--mut);font-size:12px;margin:8px 0 0">Du väljer hämta i butiken eller PostNord och betalar i Shopifys säkra kassa. Presentkort löses in där.</p>`:""}`}
  if(steg===1){$("#drB").innerHTML=st+`<h3 style="margin:6px 0 4px">Dina uppgifter</h3><form id="kf"><label for="kNamn">Namn</label><input id="kNamn" autocomplete="name" required><label for="kMejl">E-post</label><input id="kMejl" type="email" autocomplete="email" required><label for="kTel">Mobilnummer</label><input id="kTel" type="tel" autocomplete="tel" required>
   <h3 style="margin:18px 0 8px">Leverans</h3><label class="opt"><input type="radio" ${LEV==="hamta"?"checked":""} name="lev" value="hamta"><span><b>Hämta i butiken · 0 kr</b><small>Norra Stapeltorgsgatan 11, Gävle. Vi mejlar när ordern är redo.</small></span></label><label class="opt"><input type="radio" ${LEV==="postnord"?"checked":""} name="lev" value="postnord"><span><b>Hemleverans med PostNord · ${kr(FRAKT)}</b><small>Vi packar och skickar själva från butiken. Spårningslänk kommer i mejlen. (Fraktpriset är ett exempel.)</small></span></label>
   <div id="adr" ${LEV==="postnord"?"":"hidden"}><label for="kAdr">Gatuadress</label><input id="kAdr" autocomplete="street-address"><div style="display:grid;grid-template-columns:1fr 2fr;gap:8px"><div><label for="kPnr">Postnummer</label><input id="kPnr" autocomplete="postal-code" inputmode="numeric"></div><div><label for="kOrt">Ort</label><input id="kOrt" autocomplete="address-level2"></div></div></div></form>`;
@@ -109,7 +128,7 @@ function korg(steg){if(!SHOP)return;const d=$("#drawer");d.classList.add("on");$
 function stang(){$("#drawer")?.classList.remove("on");$("#shade")?.classList.remove("on")}
 if(SHOP){document.querySelectorAll(".cartb").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();korg(0)}));$("#shade").addEventListener("click",stang);
  $("#drawer").addEventListener("click",e=>{if(e.target.closest("[data-x],[data-stang]"))return stang();const q=e.target.closest("[data-q]");if(q){const r=C.find(x=>x.id===q.dataset.id);r.n=Math.min(MAXP(fp(r.id)),r.n+ +q.dataset.q);if(r.n<1)C=C.filter(x=>x!==r);uppd();return korg(0)}
-  const s=e.target.closest("[data-steg]");if(s){if(s.dataset.steg==="2"){const f=$("#kf");if(f&&!f.reportValidity())return}return korg(+s.dataset.steg)}
+  const s=e.target.closest("[data-steg]");if(s&&s.dataset.steg==="kassa")return kassa();if(s){if(s.dataset.steg==="2"){const f=$("#kf");if(f&&!f.reportValidity())return}return korg(+s.dataset.steg)}
   if(e.target.id==="gUse"){const m=$("#gMsg");m.hidden=false;m.textContent="Förhandsvisning: Shopify kontrollerar koden och drar av saldot direkt. Resten av saldot finns kvar till nästa köp, och samma kod fungerar i butikens kassa."}});
  document.addEventListener("keydown",e=>{if(e.key==="Escape")stang()})}
 // riv upp ett paket
@@ -130,7 +149,8 @@ const A=[200,500,1000];let val=500;
 $("#amts").innerHTML=A.map(a=>`<button type="button" data-a="${a}" aria-pressed="${a===val}">${a} kr</button>`).join("")+`<button type="button" data-a="eget" aria-pressed="false">Eget belopp</button>`;
 $("#amts").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("#amts").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#egetW").hidden=b.dataset.a!=="eget";if(b.dataset.a!=="eget")val=+b.dataset.a;$("#gcAmt").textContent=val.toLocaleString("sv-SE")+" kr"});
 $("#eget").addEventListener("input",e=>{const v=parseInt(e.target.value,10);if(v>0){val=v;$("#gcAmt").textContent=val.toLocaleString("sv-SE")+" kr"}});
-$("#giftBtn").addEventListener("click",()=>{$("#giftNote").hidden=false});
+$("#giftBtn").addEventListener("click",()=>{if(SH&&GIFT[val])return kassa([{id:GIFT[val],quantity:1}]);$("#giftNote").hidden=false});
+if(SH&&Object.keys(GIFT).length){const eg=$('#amts [data-a="eget"]');if(eg)eg.remove()}
 // event
 const MAN=["jan","feb","mar","apr","maj","jun","jul","aug","sep","okt","nov","dec"];
 function ics(e){const d=new Date(e.d),f=x=>x.toISOString().replace(/[-:]/g,"").replace(/\.\d+/,""),t=new Date(d.getTime()+2*36e5);
