@@ -5,296 +5,289 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>Frizze Collects – förslag på ny butik (SveBlush)</title>
-<meta name="description" content="Förslag från SveBlush: en modernare version av Frizze Collects webbshop, byggd på den nuvarande butiken.">
-<meta name="theme-color" content="#07080c">
+<meta name="description" content="Förslag från SveBlush: en modernare och mer personlig version av Frizze Collects webbshop.">
+<meta name="theme-color" content="#1990c6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lilita+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07080c;--bg2:#0d0f16;--card:#12141d;--line:rgba(255,255,255,.09);--y:#ffd21f;--y2:#ffe66b;--b:#1990c6;--b2:#4cc3ff;--t:#f4f5f8;--mut:#9aa0b1;--r:22px}
+:root{--cream:#fff6df;--paper:#fffbf0;--ink:#0b2f4a;--blue:#1990c6;--blue2:#0f6e9c;--sky:#bfe6fb;--y:#ffd21f;--y2:#ffe67a;--mut:#4c6577;--sh:5px 5px 0 var(--ink);--sh2:3px 3px 0 var(--ink)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--t);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:84px}
+body{background:var(--cream);color:var(--ink);font-family:Nunito,system-ui,sans-serif;font-size:17px;line-height:1.55;font-weight:600;overflow-x:hidden;padding-bottom:90px;background-image:radial-gradient(rgba(11,47,74,.09) 1.4px,transparent 1.5px);background-size:18px 18px}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-.w{width:min(1180px,100% - 40px);margin:0 auto}
-.h{font-family:"Lilita One",Inter,sans-serif;font-weight:400;letter-spacing:.3px;line-height:1.02}
-.y{color:var(--y)}.b{color:var(--b2)}
-.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--y)}
-.kick i{width:8px;height:8px;border-radius:50%;background:var(--y);box-shadow:0 0 12px var(--y)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:999px;font-weight:800;font-size:16px;transition:transform .2s,box-shadow .2s,background .2s}
-.btn.y{background:var(--y);color:#111;box-shadow:0 10px 34px rgba(255,210,31,.28)}
-.btn.y:hover{transform:translateY(-2px);box-shadow:0 16px 44px rgba(255,210,31,.4)}
-.btn.g{border:1.5px solid rgba(255,255,255,.22);color:#fff}
-.btn.g:hover{border-color:var(--y);color:var(--y)}
-section{padding:96px 0}
-.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:36px;flex-wrap:wrap}
-.sh h2{font-size:clamp(36px,5vw,56px)}
-.sh p{color:var(--mut);max-width:520px}
-/* meny */
-header{position:fixed;top:12px;left:0;right:0;z-index:50}
-.nav{display:flex;align-items:center;gap:18px;height:64px;padding:0 10px 0 12px;border-radius:999px;background:rgba(13,15,22,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);transition:background .3s}
-.nav.solid{background:rgba(9,10,15,.94)}
-.logo{display:flex;align-items:center;gap:10px;font-family:"Lilita One";font-size:21px;white-space:nowrap}
-.logo img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--y)}
-.links{display:flex;gap:4px;margin-left:8px}
-.links a{padding:8px 13px;border-radius:999px;font-weight:600;font-size:14.5px;color:#d7dae3}
-.links a:hover{background:rgba(255,255,255,.07);color:#fff}
-.sp{flex:1}
-.live{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 15px;border-radius:999px;background:rgba(145,70,255,.16);border:1px solid rgba(145,70,255,.5);font-weight:700;font-size:13.5px}
-.live .ls{display:none}.live i{width:9px;height:9px;border-radius:50%;background:#ff3b5c;animation:pulse 1.6s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,59,92,.7)}70%{box-shadow:0 0 0 9px rgba(255,59,92,0)}100%{box-shadow:0 0 0 0 rgba(255,59,92,0)}}
-.cart{position:relative;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--y);color:#111}
-.cart b{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:10px;background:var(--b);color:#fff;font-size:11px;display:grid;place-items:center;padding:0 5px}
-.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line)}
-/* hero */
-.hero{position:relative;padding:140px 0 70px;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:-20% -10% auto;height:120%;background:radial-gradient(600px 420px at 18% 30%,rgba(255,210,31,.16),transparent 70%),radial-gradient(700px 500px at 85% 20%,rgba(25,144,198,.22),transparent 70%);pointer-events:none}
-.hg{position:relative;display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(46px,7vw,88px);margin:18px 0 20px}
-.hero h1 em{font-style:normal;color:var(--y);text-shadow:0 0 40px rgba(255,210,31,.35)}
-.lead{font-size:clamp(17px,1.6vw,19px);color:#c9cdd8;max-width:540px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.facts{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
-.facts div b{display:block;font-family:"Lilita One";font-size:30px;color:#fff;line-height:1}
-.facts div span{font-size:13px;color:var(--mut)}
-.stage{position:relative;aspect-ratio:1/1;max-width:560px;margin-left:auto;width:100%}
-.ban{position:absolute;inset:6% 0 14% 0;border-radius:30px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 6px rgba(255,210,31,.06);transform:perspective(1200px) rotateY(-8deg) rotateX(4deg)}
-.ban img{width:100%;height:100%;object-fit:cover;object-position:28% 50%}
-.ban:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.18) 48%,transparent 60%);transform:translateX(-100%);animation:shine 5s ease-in-out infinite 1.2s}
-@keyframes shine{0%,60%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
-.pk{position:absolute;width:23%;filter:drop-shadow(0 24px 30px rgba(0,0,0,.6));animation:float 6s ease-in-out infinite}
-.pk img{border-radius:8px}
-.pk.a{left:-4%;bottom:2%;transform:rotate(-12deg);animation-delay:-1s}
-.pk.b{right:-2%;bottom:-2%;transform:rotate(10deg);animation-delay:-3s}
-.pk.c{right:8%;top:-3%;width:18%;transform:rotate(14deg);animation-delay:-4.5s}
-@keyframes float{50%{translate:0 -14px}}
-.bolt{position:absolute;left:44%;top:-4%;width:16%;filter:drop-shadow(0 0 18px rgba(255,210,31,.7));animation:flick 3.2s infinite}
-@keyframes flick{0%,100%{opacity:1}46%{opacity:1}48%{opacity:.35}50%{opacity:1}52%{opacity:.5}54%{opacity:1}}
-/* marquee */
-.mq{border-block:1px solid var(--line);background:#0b0c12;overflow:hidden;white-space:nowrap}
-.mq div{display:inline-flex;gap:46px;padding:16px 0;animation:mq 34s linear infinite;font-weight:700;font-size:15px;color:#e8eaf0}
-.mq span:before{content:"⚡";margin-right:12px;color:var(--y)}
+.w{width:min(1160px,100% - 40px);margin:0 auto}
+.cg{font-family:"Luckiest Guy",Nunito,sans-serif;font-weight:400;letter-spacing:1px;line-height:.98;text-transform:uppercase}
+.logo-t{color:var(--y);-webkit-text-stroke:2.5px var(--ink);paint-order:stroke fill;text-shadow:4px 4px 0 var(--blue)}
+.stk{display:inline-block;padding:7px 14px;border:2.5px solid var(--ink);border-radius:12px;background:var(--y);font-weight:900;font-size:14px;box-shadow:var(--sh2);transform:rotate(-2deg)}
+.stk.b{background:var(--blue);color:#fff}
+.stk.wh{background:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 26px;border:3px solid var(--ink);border-radius:16px;font-weight:900;font-size:17px;box-shadow:var(--sh);transition:transform .15s,box-shadow .15s;background:var(--y)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.btn.b{background:var(--blue);color:#fff}
+.btn.wh{background:#fff}
+section{padding:88px 0}
+.sh{margin-bottom:34px}
+.sh h2{font-size:clamp(40px,6vw,68px);margin-top:14px}
+.sh p{max-width:560px;color:var(--mut);margin-top:10px;font-size:18px}
+.top{background:var(--ink);color:#fff;font-weight:800;font-size:14px;overflow:hidden;white-space:nowrap}
+.top div{display:inline-flex;gap:40px;padding:9px 0;animation:mq 30s linear infinite}
+.top span:before{content:"⚡ ";color:var(--y)}
 @keyframes mq{to{transform:translateX(-50%)}}
-/* rip & ship */
-.rs{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
-.steps{display:grid;gap:14px}
-.st{display:flex;gap:18px;padding:22px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
-.st i{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-family:"Lilita One";font-size:24px;font-style:normal;background:linear-gradient(135deg,var(--y),#ffb800);color:#111}
-.st h3{font-size:19px;margin-bottom:4px}
-.st p{color:var(--mut);font-size:15px}
-.choose{position:relative;padding:30px;border-radius:28px;background:radial-gradient(400px 260px at 80% 0%,rgba(25,144,198,.28),transparent 70%),linear-gradient(160deg,#141826,#0c0e15);border:1px solid rgba(76,195,255,.25);overflow:hidden}
-.choose h3{font-size:28px;margin-bottom:6px}
-.choose>p{color:var(--mut);margin-bottom:22px}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;border-radius:18px;background:rgba(0,0,0,.35);border:1px solid var(--line)}
-.seg button{padding:14px 10px;border-radius:13px;font-weight:800;font-size:15px;color:#c3c7d2;transition:.25s}
-.seg button.on{background:var(--y);color:#111}
-.res{margin-top:20px;display:flex;gap:18px;align-items:center;padding:18px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid var(--line);min-height:150px}
-.res img{width:78px;border-radius:8px;flex:none}
-.res b{display:block;font-size:18px}
-.res small{display:block;color:var(--mut);font-size:14px;margin-top:4px}
-.res .tag{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;letter-spacing:1px;padding:5px 10px;border-radius:999px;background:rgba(145,70,255,.2);color:#cfb6ff}
-.res .tag.s{background:rgba(255,210,31,.15);color:var(--y)}
-/* butik */
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
-.chips button{padding:10px 18px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:14px;color:#cfd3dd;background:var(--bg2);transition:.2s}
-.chips button.on,.chips button:hover{border-color:var(--y);color:#111;background:var(--y)}
+header{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:3px solid var(--ink)}
+.nav{display:flex;align-items:center;gap:14px;height:76px}
+.lg{display:flex;align-items:center;gap:10px}
+.lg img{width:54px;height:54px;border-radius:14px;border:3px solid var(--ink);object-fit:cover;box-shadow:var(--sh2);transform:rotate(-4deg)}
+.lg b{font-family:"Luckiest Guy";font-size:24px;font-weight:400;letter-spacing:1px;color:var(--y);-webkit-text-stroke:1.6px var(--ink);paint-order:stroke fill}
+.links{display:flex;gap:2px;margin-left:16px}
+.links a{padding:8px 12px;border-radius:10px;font-weight:800}
+.links a:hover{background:var(--y)}
+.sp{flex:1}
+.tw{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 14px;border:2.5px solid var(--ink);border-radius:12px;background:#9146ff;color:#fff;font-weight:900;font-size:14px;box-shadow:var(--sh2)}
+.tw i{width:9px;height:9px;border-radius:50%;background:#ff3d5a;box-shadow:0 0 0 3px rgba(255,255,255,.35);animation:bl 1.2s infinite}
+@keyframes bl{50%{opacity:.3}}
+.kv{position:relative;width:48px;height:48px;border:2.5px solid var(--ink);border-radius:12px;background:var(--y);display:grid;place-items:center;box-shadow:var(--sh2)}
+.kv b{position:absolute;top:-9px;right:-9px;min-width:24px;height:24px;border-radius:12px;border:2px solid var(--ink);background:#fff;font-size:12px;display:grid;place-items:center}
+.bg{display:none;width:48px;height:48px;border:2.5px solid var(--ink);border-radius:12px;background:#fff;box-shadow:var(--sh2)}
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hg{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(54px,8.2vw,104px);margin:18px 0 18px}
+.hero h1 .l2{display:block;color:var(--blue)}
+.lead{font-size:clamp(18px,1.7vw,20px);max-width:520px;color:#21465f}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.hi{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.player{position:relative;border:4px solid var(--ink);border-radius:22px;background:var(--ink);box-shadow:10px 10px 0 var(--blue);overflow:hidden;transform:rotate(1.5deg)}
+.player .bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#0f1a24;color:#fff;font-weight:800;font-size:14px}
+.player .bar .lv{background:#e91916;padding:3px 9px;border-radius:6px;font-size:12px;letter-spacing:1px}
+.player .bar .dot{margin-left:auto;display:flex;gap:6px}.player .bar .dot i{width:10px;height:10px;border-radius:50%;background:#3b4b58}
+.player .scr{position:relative;aspect-ratio:16/10;overflow:hidden}
+.player .scr img{width:100%;height:100%;object-fit:cover;object-position:35% 50%}
+.player .ov{position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.player .ov .nm{background:var(--y);border:3px solid var(--ink);border-radius:12px;padding:8px 14px;font-weight:900;font-size:15px;box-shadow:var(--sh2)}
+.player .ov .nm small{display:block;font-size:12px;font-weight:800;color:var(--blue2)}
+.sticker{position:absolute;z-index:3;filter:drop-shadow(4px 4px 0 var(--ink))}
+.s1{width:120px;left:-38px;top:-26px;transform:rotate(-14deg);animation:wob 5s ease-in-out infinite}
+.s2{width:98px;right:-26px;bottom:60px;transform:rotate(12deg);animation:wob 6s ease-in-out infinite -2s}
+.s1 img,.s2 img{border-radius:8px;border:3px solid var(--ink);background:#fff}
+@keyframes wob{50%{translate:0 -10px;rotate:3deg}}
+.zap{position:absolute;z-index:2;right:18%;top:-46px;width:70px;animation:wob 3.5s ease-in-out infinite}
+.hw{position:relative;padding:30px 10px 10px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pan{position:relative;background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:var(--sh);padding:22px;min-height:250px;overflow:hidden}
+.pan:nth-child(2){background:var(--sky)}
+.pan:nth-child(3){background:var(--y2)}
+.pan .n{font-family:"Luckiest Guy";font-size:64px;line-height:1;color:var(--y);-webkit-text-stroke:2.5px var(--ink);paint-order:stroke fill}
+.pan:nth-child(3) .n{color:#fff}
+.pan h3{font-weight:900;font-size:22px;margin:8px 0 6px}
+.pan p{color:#2a4b61;font-size:16px}
+.pan .em{position:absolute;right:16px;top:16px;font-size:40px}
+.pick{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:#fff;border:3px solid var(--ink);border-radius:22px;box-shadow:var(--sh);padding:20px}
+.pick img{width:120px;border-radius:10px;border:3px solid var(--ink)}
+.pick h3{font-weight:900;font-size:22px}
+.tg{display:inline-flex;margin:12px 0;border:3px solid var(--ink);border-radius:14px;overflow:hidden}
+.tg button{padding:12px 18px;font-weight:900;background:#fff}
+.tg button+button{border-left:3px solid var(--ink)}
+.tg button.on{background:var(--blue);color:#fff}
+.pick .info{color:#2a4b61;min-height:52px}
+.binder{position:relative;background:var(--blue);border:4px solid var(--ink);border-radius:28px;box-shadow:10px 10px 0 var(--ink);padding:26px 26px 30px 56px}
+.binder:before{content:"";position:absolute;left:18px;top:30px;bottom:30px;width:14px;background:repeating-linear-gradient(180deg,var(--ink) 0 14px,transparent 14px 60px);border-radius:8px;opacity:.85}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tabs button{padding:9px 16px;border:2.5px solid var(--ink);border-radius:12px 12px 4px 4px;background:var(--sky);font-weight:900;font-size:15px}
+.tabs button.on{background:var(--y)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.p{position:relative;display:flex;flex-direction:column;border-radius:var(--r);background:var(--card);border:1px solid var(--line);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
-.p:hover{transform:translateY(-4px);border-color:rgba(255,210,31,.5);box-shadow:0 24px 50px -20px rgba(255,210,31,.25)}
-.pi{position:relative;aspect-ratio:1/1;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#1d2130,#0f1118 70%);overflow:hidden}
-.pi img{max-height:78%;max-width:70%;object-fit:contain;transition:transform .35s;filter:drop-shadow(0 18px 22px rgba(0,0,0,.55))}
-.pi img.full{max-height:100%;max-width:100%;width:100%;height:100%;object-fit:cover;filter:none}
-.p:hover .pi img{transform:scale(1.06) rotate(-2deg)}
-.pi:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 40%,rgba(255,255,255,.16) 50%,transparent 60%);transform:translateX(-120%);transition:transform .7s}
-.p:hover .pi:after{transform:translateX(120%)}
-.badge{position:absolute;top:12px;left:12px;z-index:2;padding:5px 11px;border-radius:999px;font-size:12px;font-weight:800;background:var(--y);color:#111}
-.badge.bl{background:var(--b);color:#fff}
-.pb{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
-.pb small{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--b2)}
-.pb h3{font-size:15.5px;font-weight:700;line-height:1.3}
-.pr{display:flex;align-items:baseline;gap:8px;margin-top:auto;padding-top:8px}
-.pr b{font-size:20px;color:var(--y)}
-.pr s{color:var(--mut);font-size:14px}
-.add{margin-top:10px;height:44px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-weight:800;font-size:14px;transition:.2s}
-.add:hover{background:var(--y);color:#111;border-color:var(--y)}
-/* frizzpack */
-.fp{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border-radius:32px;overflow:hidden;border:1px solid rgba(255,210,31,.35);background:linear-gradient(135deg,#17140a,#0c0d12 60%)}
-.fp .im{position:relative;min-height:380px;background:#f3f1ea}
-.fp .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.fp .tx{padding:44px}
-.fp h2{font-size:clamp(34px,4.4vw,52px);margin:14px 0 14px}
-.fp p{color:#cfd2db}
-.fp ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 26px}
-.fp li{padding:14px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:14px;color:var(--mut)}
-.fp li b{display:block;font-family:"Lilita One";font-size:30px;color:var(--y);line-height:1}
-.heart{color:#ff5b8a}
-/* om */
-.om{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
-.om .card{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line)}
-.om .card img{width:100%;height:100%;object-fit:cover;object-position:30% 50%}
-.om .card .q{position:absolute;left:18px;right:18px;bottom:18px;padding:18px 20px;border-radius:20px;background:rgba(7,8,12,.78);backdrop-filter:blur(10px);font-weight:600}
-.om .card .q span{display:block;font-size:13px;color:var(--y);margin-top:6px}
-.om p{color:#c9cdd8;margin-bottom:14px}
-.since{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap}
-.since div{flex:1;min-width:140px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
-.since b{display:block;font-family:"Lilita One";font-size:30px;color:var(--y);line-height:1;margin-bottom:4px}
-.since span{font-size:14px;color:var(--mut)}
-/* socialt */
-.so{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.sc{position:relative;padding:26px;border-radius:var(--r);border:1px solid var(--line);background:var(--card);overflow:hidden;transition:transform .25s}
-.sc:hover{transform:translateY(-4px)}
-.sc:before{content:"";position:absolute;inset:auto -30% -60% auto;width:260px;height:260px;border-radius:50%;opacity:.35;filter:blur(40px)}
-.sc.tw:before{background:#9146ff}.sc.tt:before{background:#25f4ee}.sc.ig:before{background:#e1306c}
-.sc b{display:block;font-family:"Lilita One";font-size:26px;margin:10px 0 6px}
-.sc p{color:var(--mut);font-size:15px}
-.sc .go{display:inline-block;margin-top:16px;font-weight:800;color:var(--y)}
-/* trygg */
+.pocket{position:relative;background:rgba(255,255,255,.93);border:3px solid var(--ink);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s}
+.pocket:hover{transform:rotate(-1.2deg) translateY(-4px)}
+.pocket:after{content:"";position:absolute;inset:0 0 auto 0;height:46%;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));pointer-events:none}
+.pim{aspect-ratio:1/1;display:grid;place-items:center;background:var(--paper);border-bottom:3px solid var(--ink)}
+.pim img{max-height:82%;max-width:74%;object-fit:contain}
+.pim img.full{max-height:100%;max-width:100%;width:100%;height:100%;object-fit:cover}
+.rb{position:absolute;top:10px;right:10px;z-index:2;background:#e91916;color:#fff;border:2.5px solid var(--ink);border-radius:50%;width:58px;height:58px;display:grid;place-items:center;text-align:center;font-weight:900;font-size:13px;line-height:1.05;transform:rotate(10deg)}
+.rb.g{background:var(--y);color:var(--ink);font-size:11px}
+.pbd{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.pbd small{font-weight:900;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--blue2)}
+.pbd h3{font-weight:800;font-size:15.5px;line-height:1.3;margin:4px 0 8px}
+.pr{margin-top:auto;display:flex;align-items:baseline;gap:8px}
+.pr b{font-family:"Luckiest Guy";font-weight:400;font-size:24px;letter-spacing:.5px}
+.pr s{color:var(--mut);font-weight:700}
+.ad{margin-top:10px;height:44px;border:2.5px solid var(--ink);border-radius:12px;background:var(--y);font-weight:900;font-size:14px;box-shadow:var(--sh2)}
+.ad:active{transform:translate(2px,2px);box-shadow:none}
+.fz{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:4px solid var(--ink);border-radius:28px;box-shadow:10px 10px 0 var(--y);overflow:hidden}
+.fz .im{position:relative;min-height:420px;background:#f2efe6;border-right:4px solid var(--ink)}
+.fz .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fz .tx{padding:40px}
+.fz h2{font-size:clamp(38px,5vw,60px);margin:14px 0}
+.ribbon{display:inline-flex;gap:6px;align-items:center;padding:6px 12px;border-radius:999px;background:#1d4f9a;color:#ffd21f;font-weight:900;font-size:13px;border:2.5px solid var(--ink)}
+.cont{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 24px}
+.cont div{border:2.5px dashed var(--ink);border-radius:14px;padding:12px;text-align:center;font-size:14px;color:#2a4b61}
+.cont b{display:block;font-family:"Luckiest Guy";font-weight:400;font-size:36px;color:var(--blue);line-height:1}
+.note{font-size:14px;color:var(--mut);margin-top:12px}
+.fam{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.letter{position:relative;background:var(--paper);border:3px solid var(--ink);border-radius:8px;padding:40px 38px;box-shadow:var(--sh);transform:rotate(-1deg);background-image:repeating-linear-gradient(180deg,transparent 0 33px,rgba(25,144,198,.18) 33px 34px)}
+.letter:before{content:"";position:absolute;top:-14px;left:50%;width:120px;height:28px;margin-left:-60px;background:rgba(255,210,31,.85);border:2px solid var(--ink);transform:rotate(-3deg)}
+.letter h2{font-size:clamp(40px,5vw,56px);margin-bottom:16px}
+.letter p{margin-bottom:14px;font-size:18px;color:#1e4560;line-height:34px}
+.sig{font-family:"Luckiest Guy";font-size:30px;color:var(--blue);transform:rotate(-4deg);display:inline-block}
+.pol{position:relative;background:#fff;border:3px solid var(--ink);padding:14px 14px 54px;box-shadow:var(--sh);transform:rotate(3deg)}
+.pol img{aspect-ratio:1/1;object-fit:cover;object-position:30% 50%;width:100%;border:2px solid var(--ink)}
+.pol span{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:"Luckiest Guy";font-size:22px}
+.tl{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.tl div{flex:1;min-width:150px;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:14px 16px;box-shadow:var(--sh2)}
+.tl b{display:block;font-family:"Luckiest Guy";font-weight:400;font-size:26px;color:var(--blue)}
+.ch{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cc{display:block;border:3px solid var(--ink);border-radius:20px;padding:24px;box-shadow:var(--sh);transition:transform .15s,box-shadow .15s;color:#fff}
+.cc:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.cc.t{background:#9146ff}.cc.k{background:#111}.cc.i{background:linear-gradient(135deg,#f58529,#dd2a7b 55%,#8134af)}
+.cc b{display:block;font-family:"Luckiest Guy";font-weight:400;font-size:34px;letter-spacing:1px;margin:6px 0}
+.cc p{opacity:.92}
+.cc span{display:inline-block;margin-top:14px;background:#fff;color:var(--ink);border:2.5px solid var(--ink);border-radius:10px;padding:6px 12px;font-weight:900;font-size:14px}
 .tr{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.tr div{padding:22px;border-radius:var(--r);background:var(--bg2);border:1px solid var(--line)}
-.tr b{display:block;font-size:17px;margin:10px 0 4px}
-.tr span{font-size:14px;color:var(--mut)}
-.tr em{font-style:normal;font-size:26px}
-/* faq */
+.tr div{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:18px;box-shadow:var(--sh2)}
+.tr em{font-style:normal;font-size:30px}
+.tr b{display:block;font-weight:900;font-size:18px;margin:6px 0 2px}
+.tr span{font-size:15px;color:var(--mut)}
 .faq{max-width:820px}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:700;font-size:18px;display:flex;justify-content:space-between;gap:20px}
+details{background:#fff;border:3px solid var(--ink);border-radius:16px;margin-bottom:12px;box-shadow:var(--sh2)}
+summary{list-style:none;cursor:pointer;padding:18px 20px;font-weight:900;font-size:18px;display:flex;justify-content:space-between;gap:16px}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:var(--y);font-size:26px;line-height:1;transition:transform .25s}
+summary:after{content:"+";font-family:"Luckiest Guy";font-size:26px;color:var(--blue);transition:transform .2s}
 details[open] summary:after{transform:rotate(45deg)}
-details p{padding:0 0 22px;color:var(--mut)}
-footer{padding:60px 0 40px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+details p{padding:0 20px 18px;color:#2a4b61}
+footer{background:var(--ink);color:#d4e3ee;padding:56px 0 40px;margin-top:40px}
 .fg{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
-footer a{display:block;padding:4px 0}footer a:hover{color:var(--y)}
-/* förslagsbanner */
-.prop{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:14px;padding:12px 12px 12px 18px;border-radius:20px;background:rgba(15,17,25,.94);backdrop-filter:blur(14px);border:1px solid rgba(255,210,31,.4);box-shadow:0 20px 50px rgba(0,0,0,.5);max-width:980px;margin:0 auto}
-.prop p{flex:1;font-size:14px;color:#d5d8e1;line-height:1.35}
-.prop p b{color:#fff}
-.prop a{flex:none;height:44px;padding:0 18px;border-radius:12px;display:inline-flex;align-items:center;font-weight:800;font-size:14px;background:var(--y);color:#111}
-.toast{position:fixed;left:50%;top:92px;z-index:70;transform:translate(-50%,-20px);opacity:0;padding:12px 18px;border-radius:14px;background:#fff;color:#111;font-weight:700;font-size:14px;transition:.3s;pointer-events:none}
+footer a{display:block;padding:3px 0;font-weight:700}footer a:hover{color:var(--y)}
+footer h4{color:var(--y);font-family:"Luckiest Guy";font-weight:400;letter-spacing:1px;font-size:20px;margin-bottom:8px}
+.prop{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:980px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:12px 12px 12px 18px;background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:var(--sh)}
+.prop p{flex:1;font-size:14px;line-height:1.35}
+.prop a{flex:none;height:44px;padding:0 16px;border:2.5px solid var(--ink);border-radius:12px;display:inline-flex;align-items:center;font-weight:900;font-size:14px;background:var(--y)}
+.toast{position:fixed;left:50%;top:96px;z-index:70;transform:translate(-50%,-16px);opacity:0;padding:12px 18px;border:3px solid var(--ink);border-radius:14px;background:var(--y);font-weight:900;font-size:15px;box-shadow:var(--sh2);transition:.25s;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-/* scroll-reveal */
 .rv{opacity:1}
-.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv{opacity:0;transform:translateY(22px) rotate(-.6deg);transition:opacity .55s ease,transform .55s cubic-bezier(.2,1.4,.4,1)}
 .js .rv.in{opacity:1;transform:none}
-@media (max-width:1020px){.links{display:none}.burger{display:grid;place-items:center}.hg,.rs,.om,.fp{grid-template-columns:1fr}.stage{margin:10px auto 0;max-width:480px}.grid{grid-template-columns:repeat(2,1fr)}.tr{grid-template-columns:repeat(2,1fr)}.so{grid-template-columns:1fr}.fp .im{min-height:280px}}
-@media (max-width:560px){section{padding:72px 0}.w{width:calc(100% - 28px)}.nav{height:58px}.logo span{display:none}.live .lf{display:none}.live .ls{display:inline}.live{height:38px;padding:0 12px;font-size:12.5px}.hero{padding:112px 0 50px}.grid{gap:10px}.pb{padding:12px}.pb h3{font-size:14px}.pr b{font-size:17px}.fp .tx{padding:28px 22px}.fp ul{grid-template-columns:1fr 1fr 1fr;gap:6px}.fp li{padding:10px;font-size:12px}.fp li b{font-size:24px}.tr{grid-template-columns:1fr}.prop p{font-size:12.5px}.prop a{padding:0 12px;font-size:13px}.btn{height:50px;padding:0 20px;font-size:15px}.facts{gap:18px}}
-@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-.menu{position:fixed;inset:0;z-index:80;background:rgba(7,8,12,.97);display:none;flex-direction:column;justify-content:center;gap:8px;padding:40px}
+.menu{position:fixed;inset:0;z-index:80;background:var(--y);display:none;flex-direction:column;justify-content:center;gap:6px;padding:40px}
 .menu.on{display:flex}
-.menu a{font-family:"Lilita One";font-size:38px}
-.menu button{position:absolute;top:22px;right:22px;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);font-size:22px}
+.menu a{font-family:"Luckiest Guy";font-size:44px}
+.menu button{position:absolute;top:20px;right:20px;width:50px;height:50px;border:3px solid var(--ink);border-radius:12px;background:#fff;font-weight:900;font-size:20px}
+@media (max-width:1000px){.links{display:none}.bg{display:grid;place-items:center}.hg,.fz,.fam{grid-template-columns:1fr}.strip{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.ch{grid-template-columns:1fr}.tr{grid-template-columns:repeat(2,1fr)}.fz .im{min-height:300px;border-right:0;border-bottom:4px solid var(--ink)}.hw{max-width:620px;margin:0 auto}}
+@media (max-width:560px){section{padding:64px 0}.w{width:calc(100% - 28px)}.nav{height:66px;gap:10px}.lg img{width:44px;height:44px}.lg b{display:none}.tw .lf{display:none}.hero{padding:34px 0 20px}.binder{padding:18px 14px 20px 34px;border-radius:20px}.binder:before{left:10px;width:10px}.grid{gap:10px}.pbd{padding:10px}.pbd h3{font-size:14px}.pr b{font-size:20px}.rb{width:48px;height:48px;font-size:11px}.fz .tx{padding:26px 20px}.letter{padding:30px 22px}.letter p{font-size:16px;line-height:30px}.tr{grid-template-columns:1fr}.pick{grid-template-columns:1fr}.pick img{width:90px}.s1{width:84px;left:-10px}.s2{width:70px;right:-6px}.prop p{font-size:12.5px}.btn{height:52px;font-size:16px}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
-<header><div class="w"><nav class="nav" id="nav">
- <a class="logo" href="#top"><img src="https://frizzecollects.com/cdn/shop/files/IMG_6921.jpg?width=120" alt="Frizze Collects logga"><span>Frizze Collects</span></a>
- <div class="links"><a href="#butik">Butik</a><a href="#ripship">Rip &amp; Ship</a><a href="#frizzpack">Frizzpack</a><a href="#om">Om oss</a><a href="#faq">Frågor</a></div>
+<div class="top" aria-hidden="true"><div><span>Rip &amp; Ship live på Twitch</span><span>Vi skickar måndagar och torsdagar med PostNord</span><span>Frizzpack: 100 kr till Barncancerfonden</span><span>Japanska, kinesiska och engelska boosters</span><span>Rip &amp; Ship live på Twitch</span><span>Vi skickar måndagar och torsdagar med PostNord</span><span>Frizzpack: 100 kr till Barncancerfonden</span><span>Japanska, kinesiska och engelska boosters</span></div></div>
+<header><div class="w nav">
+ <a class="lg" href="#top"><img src="https://frizzecollects.com/cdn/shop/files/IMG_6921.jpg?width=140" alt="Frizze Collects logga"><b>Frizze Collects</b></a>
+ <nav class="links"><a href="#butik">Butik</a><a href="#ripship">Rip &amp; Ship</a><a href="#frizzpack">Frizzpack</a><a href="#familjen">Vi bakom</a><a href="#faq">Frågor</a></nav>
  <div class="sp"></div>
- <a class="live" href="https://www.twitch.tv/frizze_collects" target="_blank" rel="noopener"><i></i><span class="lf">Rip &amp; Ship på Twitch</span><span class="ls">Live</span></a>
- <button class="cart" aria-label="Varukorg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><b id="cn">0</b></button>
- <button class="burger" aria-label="Meny" id="bg"><svg width="20" height="20" viewBox="0 0 24 24" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-</nav></div></header>
-<div class="menu" id="menu"><button id="mx" aria-label="Stäng">✕</button><a href="#butik">Butik</a><a href="#ripship">Rip &amp; Ship</a><a href="#frizzpack">Frizzpack</a><a href="#om">Om oss</a><a href="#faq">Frågor</a></div>
+ <a class="tw" href="https://www.twitch.tv/frizze_collects" target="_blank" rel="noopener"><i></i><span class="lf">Rip &amp; Ship på </span>Twitch</a>
+ <button class="kv" aria-label="Varukorg"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b2f4a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><b id="cn">0</b></button>
+ <button class="bg" id="bg" aria-label="Meny"><svg width="22" height="22" viewBox="0 0 24 24" stroke="#0b2f4a" stroke-width="2.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<div class="menu" id="menu"><button id="mx" aria-label="Stäng">✕</button><a href="#butik">Butik</a><a href="#ripship">Rip &amp; Ship</a><a href="#frizzpack">Frizzpack</a><a href="#familjen">Vi bakom</a><a href="#faq">Frågor</a></div>
 
 <main id="top">
 <section class="hero"><div class="w hg">
  <div class="rv">
-  <span class="kick"><i></i>Pokémon TCG · samlare sedan 1999</span>
-  <h1 class="h">Öppna live.<br>Eller få det hem <em>sealed.</em></h1>
-  <p class="lead">Japanska, kinesiska och engelska boosters, collection boxes och tillbehör. Välj om packet öppnas live i vår Rip &amp; Ship på Twitch, eller skickas hem oöppnat.</p>
-  <div class="cta"><a class="btn y" href="#butik">Handla boosters →</a><a class="btn g" href="#ripship">Så funkar Rip &amp; Ship</a></div>
-  <div class="facts"><div><b>Mån + tors</b><span>skickas med PostNord</span></div><div><b>100 kr</b><span>per Frizzpack till Barncancerfonden</span></div><div><b>Live</b><span>på Twitch och TikTok</span></div></div>
+  <span class="stk">Hej samlare! 👋</span>
+  <h1 class="cg"><span class="logo-t">Rip it live</span><span class="l2">eller få det sealed</span></h1>
+  <p class="lead">Vi är Filip och familjen bakom Frizze Collects. Köp boosters och välj själv: vi öppnar packet live på Twitch, eller så skickar vi det oöppnat hem till dig.</p>
+  <div class="cta"><a class="btn" href="#butik">Till butiken →</a><a class="btn wh" href="#ripship">Hur funkar Rip &amp; Ship?</a></div>
+  <div class="hi"><span class="stk wh">📦 Skickas mån + tors</span><span class="stk b">⚡ Live på Twitch</span><span class="stk">💙💛 Barncancerfonden</span></div>
  </div>
- <div class="stage rv" aria-hidden="true">
-  <div class="ban"><img src="https://frizzecollects.com/cdn/shop/files/banner.jpg?width=1400" alt=""></div>
-  <svg class="bolt" viewBox="0 0 64 100"><path d="M38 0 6 58h22L18 100 58 36H35L38 0Z" fill="#ffd21f" stroke="#1990c6" stroke-width="4" stroke-linejoin="round"/></svg>
-  <div class="pk a"><img src="https://frizzecollects.com/cdn/shop/files/IMG_1792.png?width=300" alt=""></div>
-  <div class="pk b"><img src="https://frizzecollects.com/cdn/shop/files/IMG_1795.png?width=300" alt=""></div>
-  <div class="pk c"><img src="https://frizzecollects.com/cdn/shop/files/IMG_1789.png?width=300" alt=""></div>
- </div>
-</div></section>
-
-<div class="mq" aria-hidden="true"><div><span>Rip &amp; Ship live på Twitch</span><span>Skickas måndagar och torsdagar</span><span>Hits i sleeve och toploader</span><span>100 kr per Frizzpack till Barncancerfonden</span><span>Japanska, kinesiska och engelska boosters</span><span>Rip &amp; Ship live på Twitch</span><span>Skickas måndagar och torsdagar</span><span>Hits i sleeve och toploader</span><span>100 kr per Frizzpack till Barncancerfonden</span><span>Japanska, kinesiska och engelska boosters</span></div></div>
-
-<section id="ripship"><div class="w">
- <div class="sh rv"><div><span class="kick"><i></i>Rip &amp; Ship</span><h2 class="h" style="margin-top:10px">Du väljer. <span class="y">Vi river.</span></h2></div><p>Varje booster går att få på två sätt. Testa här hur valet ser ut på produktsidan.</p></div>
- <div class="rs">
-  <div class="steps">
-   <div class="st rv"><i>1</i><div><h3>Välj pack och "Öppna live"</h3><p>Lägg din booster i varukorgen och välj Rip &amp; Ship i stället för sealed.</p></div></div>
-   <div class="st rv"><i>2</i><div><h3>Vi öppnar det i sändningen</h3><p>Packet rivs live på Twitch med ditt namn. Du ser varje kort i realtid.</p></div></div>
-   <div class="st rv"><i>3</i><div><h3>Korten skickas hem</h3><p>Värdefulla hits får sleeve och toploader och skickas med PostNord på närmaste utskicksdag.</p></div></div>
-  </div>
-  <div class="choose rv">
-   <h3 class="h">Mega Evolution Booster Pack</h3>
-   <p>Fabriksförseglat engelskt booster pack, 10 kort.</p>
-   <div class="seg" role="tablist"><button class="on" data-m="live">⚡ Öppna live</button><button data-m="sealed">📦 Skicka sealed</button></div>
-   <div class="res" id="res"></div>
+ <div class="hw rv">
+  <svg class="zap" viewBox="0 0 64 100" aria-hidden="true"><path d="M38 0 6 58h22L18 100 58 36H35L38 0Z" fill="#ffd21f" stroke="#0b2f4a" stroke-width="5" stroke-linejoin="round"/></svg>
+  <div class="sticker s1" aria-hidden="true"><img src="https://frizzecollects.com/cdn/shop/files/IMG_1789.png?width=300" alt=""></div>
+  <div class="sticker s2" aria-hidden="true"><img src="https://frizzecollects.com/cdn/shop/files/IMG_1794.png?width=300" alt=""></div>
+  <div class="player">
+   <div class="bar"><span class="lv">LIVE</span><span>frizze_collects · Rip &amp; Ship</span><span class="dot"><i></i><i></i><i></i></span></div>
+   <div class="scr"><img src="https://frizzecollects.com/cdn/shop/files/banner.jpg?width=1400" alt="Frizze Collects streamrum med maskoten"><div class="ov"><div class="nm"><small>Nästa i kön</small>Ditt pack 🎴</div></div></div>
   </div>
  </div>
 </div></section>
 
-<section id="butik" style="background:linear-gradient(180deg,transparent,#0a0b11 20%,#0a0b11 80%,transparent)"><div class="w">
- <div class="sh rv"><div><span class="kick"><i></i>Butiken</span><h2 class="h" style="margin-top:10px">Hyllan <span class="y">just nu</span></h2></div><p>Alla produkter och priser hämtade från er nuvarande butik.</p></div>
- <div class="chips rv" id="chips"><button class="on" data-f="alla">Alla</button><button data-f="Boosterpack">Booster packs</button><button data-f="Collection Boxes">Collection boxes</button><button data-f="Tillbehör">Tillbehör</button><button data-f="Frizze Collection">Frizz Collection</button></div>
- <div class="grid" id="grid"></div>
+<section id="ripship" style="padding-top:40px"><div class="w">
+ <div class="sh rv"><span class="stk b">Rip &amp; Ship</span><h2 class="cg">Så funkar <span class="logo-t">det</span></h2><p>Tre steg från varukorg till brevlåda. Du väljer själv om packet öppnas live eller kommer hem oöppnat.</p></div>
+ <div class="strip">
+  <div class="pan rv"><span class="em">🛒</span><div class="n">1</div><h3>Du väljer pack</h3><p>Lägg en booster i varukorgen och välj "Öppna live" eller "Skicka sealed".</p></div>
+  <div class="pan rv"><span class="em">🎥</span><div class="n">2</div><h3>Vi river på Twitch</h3><p>Valde du live öppnar vi packet i sändningen, så du ser varje kort i realtid.</p></div>
+  <div class="pan rv"><span class="em">📬</span><div class="n">3</div><h3>Hem i brevlådan</h3><p>Hits får sleeve och toploader. Vi skickar med PostNord måndagar och torsdagar.</p></div>
+ </div>
+ <div class="pick rv">
+  <img src="https://frizzecollects.com/cdn/shop/files/IMG_1797.png?width=300" alt="Pokémon Mega Evolution Booster Pack">
+  <div><h3>Pokémon Mega Evolution Booster Pack · 99 kr</h3>
+   <div class="tg"><button class="on" data-m="live">⚡ Öppna live</button><button data-m="sealed">📦 Skicka sealed</button></div>
+   <p class="info" id="info"></p></div>
+ </div>
+</div></section>
+
+<section id="butik"><div class="w">
+ <div class="sh rv"><span class="stk">Butiken</span><h2 class="cg">Bläddra i <span class="logo-t">pärmen</span></h2><p>Alla produkter och priser från er nuvarande butik, sorterade som i en samlarpärm.</p></div>
+ <div class="binder rv">
+  <div class="tabs" id="tabs"><button class="on" data-f="alla">Allt</button><button data-f="Boosterpack">Boosters</button><button data-f="Collection Boxes">Collection boxes</button><button data-f="Tillbehör">Tillbehör</button><button data-f="Frizze Collection">Frizz Collection</button></div>
+  <div class="grid" id="grid"></div>
+ </div>
 </div></section>
 
 <section id="frizzpack"><div class="w">
- <div class="fp rv">
+ <div class="fz rv">
   <div class="im"><img src="https://frizzecollects.com/cdn/shop/files/IMG_1079.jpg?width=1000" alt="Frizzpack"></div>
   <div class="tx">
-   <span class="kick"><i></i>Frizzpack · 105 kr</span>
-   <h2 class="h">100 kr går till <span class="y">Barncancerfonden</span> <span class="heart">💙💛</span></h2>
-   <p>Gör en god gärning och få ett fullproppat pack hem i brevlådan. Frizzpacken öppnas inte på streamen, utan skickas oöppnat så att du får riva det själv.</p>
-   <ul><li><b>15</b>unika kort, inga dubbletter</li><li><b>12</b>mix av vanliga, Reverse Holo och Holo</li><li><b>1</b>EX eller Full Art</li></ul>
-   <button class="btn y" data-add="frizzpack-100-kr-till-barncancerfonden">Köp ett Frizzpack</button>
+   <span class="ribbon">💙💛 Packs som gör skillnad</span>
+   <h2 class="cg">Frizzpack <span class="logo-t">105 kr</span></h2>
+   <p>100 kr går oavkortat till Barncancerfonden. Du får ett fullproppat pack hem i brevlådan, oöppnat, så att du får riva det själv.</p>
+   <div class="cont"><div><b>15</b>unika kort</div><div><b>12</b>vanliga, Reverse Holo och Holo</div><div><b>1</b>EX eller Full Art</div></div>
+   <button class="btn b" data-add>Köp ett Frizzpack</button>
+   <p class="note">Köp det för att stötta, inte för att jaga en dyr hit.</p>
   </div>
  </div>
 </div></section>
 
-<section id="om"><div class="w om">
- <div class="card rv"><img src="https://frizzecollects.com/cdn/shop/files/banner.jpg?width=1000" alt="Frizze Collects"><div class="q">"Det bästa sortimentet av Pokémon-produkter, ett grymt community och en personlig service hela vägen."<span>Ur Om oss, Frizze Collects</span></div></div>
+<section id="familjen"><div class="w fam">
+ <div class="letter rv">
+  <h2 class="cg">Hej, det är <span class="logo-t">Filip</span></h2>
+  <p>Jag har samlat Pokémon-kort sedan 1999, när TCG:n först slog igenom. Nu driver jag Frizze Collects från södra Sverige, med ett mål: bästa sortimentet, ett grymt community och personlig service hela vägen.</p>
+  <p>Det är ett lagarbete. Min fru finns alltid med i kulisserna, med packning, logistik, mässor och streams.</p>
+  <span class="sig">/ Filip</span>
+ </div>
  <div class="rv">
-  <span class="kick"><i></i>Om oss</span>
-  <h2 class="h" style="font-size:clamp(36px,5vw,56px);margin:10px 0 18px">Hej, det är <span class="y">Filip</span>.</h2>
-  <p>Frizze Collects drivs av mig från södra Sverige. Det började som en passion redan 1999 när Pokémon TCG slog igenom, och har vuxit till en butik med ett mål: bästa sortimentet, ett grymt community och personlig service hela vägen.</p>
-  <p>Även om det är jag som står bakom företaget är det ett lagarbete. Min fru finns alltid med i kulisserna, med packning, logistik, mässor och streams.</p>
-  <div class="since"><div><b>1999</b><span>då passionen startade</span></div><div><b>Twitch</b><span>Rip &amp; Ship live</span></div><div><b>Mässor</b><span>runt om i landet framöver</span></div></div>
+  <div class="pol"><img src="https://frizzecollects.com/cdn/shop/files/banner.jpg?width=900" alt="Frizze Collects streamrum"><span>Där packen rivs ⚡</span></div>
+  <div class="tl"><div><b>1999</b>Första korten</div><div><b>Twitch</b>Rip &amp; Ship live</div><div><b>Mässor</b>Runt om i landet framöver</div></div>
  </div>
 </div></section>
 
-<section style="padding-top:40px"><div class="w">
- <div class="sh rv"><div><span class="kick"><i></i>Följ med</span><h2 class="h" style="margin-top:10px">Där <span class="y">pullsen</span> händer</h2></div></div>
- <div class="so">
-  <a class="sc tw rv" href="https://www.twitch.tv/frizze_collects" target="_blank" rel="noopener"><span class="kick" style="color:#cfb6ff">Live</span><b>Twitch</b><p>Rip &amp; Ships i realtid. Se dina pack öppnas och chatta med communityn.</p><span class="go">Följ frizze_collects →</span></a>
-  <a class="sc tt rv" href="https://www.tiktok.com/@friizze92" target="_blank" rel="noopener"><span class="kick" style="color:#7ff8f3">Klipp</span><b>TikTok</b><p>Bästa pullsen, nya släpp och allt runt samlandet.</p><span class="go">@friizze92 →</span></a>
-  <a class="sc ig rv" href="https://www.instagram.com/frizze_collects/" target="_blank" rel="noopener"><span class="kick" style="color:#ff8fb6">Bilder</span><b>Instagram</b><p>Nyheter i butiken, mässor och communityn.</p><span class="go">@frizze_collects →</span></a>
+<section style="padding-top:30px"><div class="w">
+ <div class="sh rv"><span class="stk b">Häng med</span><h2 class="cg">Följ <span class="logo-t">Frizze</span></h2></div>
+ <div class="ch">
+  <a class="cc t rv" href="https://www.twitch.tv/frizze_collects" target="_blank" rel="noopener">🎥<b>Twitch</b><p>Rip &amp; Ships live. Se dina pack öppnas och häng i chatten.</p><span>frizze_collects →</span></a>
+  <a class="cc k rv" href="https://www.tiktok.com/@friizze92" target="_blank" rel="noopener">🎵<b>TikTok</b><p>Pulls, nya släpp och allt runt samlandet.</p><span>@friizze92 →</span></a>
+  <a class="cc i rv" href="https://www.instagram.com/frizze_collects/" target="_blank" rel="noopener">📸<b>Instagram</b><p>Nyheter i butiken, mässor och communityn.</p><span>@frizze_collects →</span></a>
  </div>
 </div></section>
 
 <section style="padding-top:20px"><div class="w tr">
- <div class="rv"><em>📦</em><b>PostNord</b><span>Skickas måndagar och torsdagar inom Sverige.</span></div>
- <div class="rv"><em>🛡️</em><b>Säkert packat</b><span>Hits i sleeve och toploader vid Rip &amp; Ship.</span></div>
- <div class="rv"><em>💳</em><b>Trygg betalning</b><span>Shopifys säkra kassa.</span></div>
- <div class="rv"><em>💬</em><b>Personlig service</b><span>Ett familjeföretag, hela vägen från order till paket.</span></div>
+ <div class="rv"><em>📦</em><b>PostNord</b><span>Måndagar och torsdagar, inom Sverige.</span></div>
+ <div class="rv"><em>🛡️</em><b>Säkert packat</b><span>Hits i sleeve och toploader.</span></div>
+ <div class="rv"><em>💳</em><b>Trygg kassa</b><span>Betala säkert via Shopify.</span></div>
+ <div class="rv"><em>🤝</em><b>Familjeföretag</b><span>Personlig service hela vägen.</span></div>
 </div></section>
 
 <section id="faq"><div class="w faq">
- <div class="sh rv"><div><span class="kick"><i></i>Frågor</span><h2 class="h" style="margin-top:10px">Bra att veta</h2></div></div>
- <details class="rv"><summary>Vad är Rip &amp; Ship?</summary><p>Du köper ett booster pack och väljer att vi öppnar det live i sändningen. Korten skickas sedan hem till dig, och värdefulla hits får sleeve och toploader.</p></details>
- <details class="rv"><summary>När skickas min order?</summary><p>Vi skickar ordrar och Rip &amp; Ship-vinster måndagar och torsdagar med PostNord, inom Sverige. Du får spårning i mejlen när paketet skickats.</p></details>
+ <div class="sh rv"><span class="stk">Frågor</span><h2 class="cg">Bra att <span class="logo-t">veta</span></h2></div>
+ <details class="rv"><summary>Vad är Rip &amp; Ship?</summary><p>Du köper ett booster pack och väljer att vi öppnar det live i sändningen. Korten skickas sedan hem, och värdefulla hits får sleeve och toploader.</p></details>
+ <details class="rv"><summary>När skickas min order?</summary><p>Vi skickar ordrar och Rip &amp; Ship-vinster måndagar och torsdagar med PostNord, inom Sverige. Spårning kommer i mejlen.</p></details>
  <details class="rv"><summary>Kan jag få packet oöppnat?</summary><p>Ja. Välj "Skicka sealed" så kommer packet fabriksförseglat hem till dig.</p></details>
  <details class="rv"><summary>Hur fungerar Frizzpack?</summary><p>Ett Frizzpack kostar 105 kr och 100 kr går oavkortat till Barncancerfonden. Det innehåller 15 unika kort och skickas oöppnat.</p></details>
 </div></section>
 </main>
 
 <footer><div class="w fg">
- <div><a class="logo" href="#top" style="margin-bottom:12px"><img src="https://frizzecollects.com/cdn/shop/files/IMG_6921.jpg?width=120" alt=""><span>Frizze Collects</span></a><p style="max-width:320px">Pokémon TCG från samlare till samlare. Södra Sverige.</p></div>
- <div><b style="color:#fff">Butik</b><a href="#butik">Booster packs</a><a href="#butik">Collection boxes</a><a href="#butik">Tillbehör</a><a href="#frizzpack">Frizzpack</a></div>
- <div><b style="color:#fff">Info</b><a href="https://frizzecollects.com/policies/shipping-policy">Frakt</a><a href="https://frizzecollects.com/policies/refund-policy">Returer</a><a href="https://frizzecollects.com/policies/privacy-policy">Integritet</a><a href="https://frizzecollects.com/policies/terms-of-service">Villkor</a></div>
- <div><b style="color:#fff">Kontakt</b><a href="mailto:frizzecollects@gmail.com">frizzecollects@gmail.com</a></div>
+ <div style="max-width:320px"><a class="lg" href="#top" style="margin-bottom:12px"><img src="https://frizzecollects.com/cdn/shop/files/IMG_6921.jpg?width=140" alt=""><b>Frizze Collects</b></a><p>Pokémon TCG från samlare till samlare. Södra Sverige.</p></div>
+ <div><h4>Butik</h4><a href="#butik">Boosters</a><a href="#butik">Collection boxes</a><a href="#butik">Tillbehör</a><a href="#frizzpack">Frizzpack</a></div>
+ <div><h4>Info</h4><a href="https://frizzecollects.com/policies/shipping-policy">Frakt</a><a href="https://frizzecollects.com/policies/refund-policy">Returer</a><a href="https://frizzecollects.com/policies/privacy-policy">Integritet</a><a href="https://frizzecollects.com/policies/terms-of-service">Villkor</a></div>
+ <div><h4>Kontakt</h4><a href="mailto:frizzecollects@gmail.com">frizzecollects@gmail.com</a></div>
 </div></footer>
 
 <div class="prop"><p><b>Förslag från SveBlush till Frizze Collects.</b> Byggt på er nuvarande butik, era produkter och er text. Knapparna är exempel.</p><a href="tel:0793415737">Ring Elliot</a></div>
@@ -303,33 +296,32 @@ footer a{display:block;padding:4px 0}footer a:hover{color:var(--y)}
 <script>
 const IMG=f=>`https://frizzecollects.com/cdn/shop/files/${f}?width=600`;
 const P=[
-["pokemon-mega-evolution-booster-pack","Pokémon Mega Evolution Booster Pack","Boosterpack",99,109,"IMG_1797.png"],
-["mega-dream-ex-booster-pack-japansk","Mega Dream EX Booster Pack (Japansk)","Boosterpack",159,179,"IMG_1792.png"],
-["storm-emeralda-booster-pack-japansk","Storm Emeralda Booster Pack (Japansk)","Boosterpack",49,69,"IMG_1789.png"],
-["pokemon-ninja-spinner-booster-pack-japansk","Pokémon Ninja Spinner Booster Pack (Japansk)","Boosterpack",49,59,"IMG_1790.png"],
-["pokemon-30th-celebration-booster-pack-chinese","Pokémon 30th Celebration Booster Pack (Chinese)","Boosterpack",69,79,"IMG_1794.png"],
-["pokemon-30th-celebration-booster-pack","Pokémon 30th Celebration Booster Pack","Boosterpack",139,null,"IMG_1795.png"],
-["pokemon-aura-seeker-booster-pack-japansk","Pokémon Aura Seeker Booster Pack (Japansk)","Boosterpack",35,null,"IMG_1798.png"],
-["frizzpack-100-kr-till-barncancerfonden","Frizzpack – 100 kr till Barncancerfonden 💙💛","Frizze Collection",105,null,"IMG_1079.jpg",1],
-["first-partner-illustration-collection-series-1","First Partner Illustration Collection – Series 1","Collection Boxes",1099,null,"First_Partner_Series_1.jpg",1],
-["first-partner-illustration-collection-series-2","First Partner Illustration Collection – Series 2","Collection Boxes",499,null,"First_Partner_Series_2.jpg",1],
-["first-partner-illustration-collection-series-3","First Partner Illustration Collection – Series 3","Collection Boxes",499,null,"First_Partner_Series_3.jpg",1],
-["pokemon-day-2026-collection-box","Pokémon Day 2026 Collection Box","Collection Boxes",449,null,"Pokemon_Day_Collection_box.jpg",1],
-["9-pocket-zip-binder","9-Pocket zip Binder","Tillbehör",239,null,"Svart9p.avif",1],
-["9-pocket-basic-binder","9-Pocket Basic Binder","Tillbehör",149,null,"svartbasic.avif",1],
-["toploader-25st","Toploader 25st","Tillbehör",39,null,"Toploader_Transperent.avif",1],
-["sleeves-100st","Sleeves 100st","Tillbehör",19,null,"Sleeves.avif",1]];
+["Pokémon Mega Evolution Booster Pack","Boosterpack",99,109,"IMG_1797.png"],
+["Mega Dream EX Booster Pack (Japansk)","Boosterpack",159,179,"IMG_1792.png"],
+["Storm Emeralda Booster Pack (Japansk)","Boosterpack",49,69,"IMG_1789.png"],
+["Pokémon Ninja Spinner Booster Pack (Japansk)","Boosterpack",49,59,"IMG_1790.png"],
+["Pokémon 30th Celebration Booster Pack (Chinese)","Boosterpack",69,79,"IMG_1794.png"],
+["Pokémon 30th Celebration Booster Pack","Boosterpack",139,null,"IMG_1795.png"],
+["Pokémon Aura Seeker Booster Pack (Japansk)","Boosterpack",35,null,"IMG_1798.png"],
+["Frizzpack – 100 kr till Barncancerfonden 💙💛","Frizze Collection",105,null,"IMG_1079.jpg",1],
+["First Partner Illustration Collection – Series 1","Collection Boxes",1099,null,"First_Partner_Series_1.jpg",1],
+["First Partner Illustration Collection – Series 2","Collection Boxes",499,null,"First_Partner_Series_2.jpg",1],
+["First Partner Illustration Collection – Series 3","Collection Boxes",499,null,"First_Partner_Series_3.jpg",1],
+["Pokémon Day 2026 Collection Box","Collection Boxes",449,null,"Pokemon_Day_Collection_box.jpg",1],
+["9-Pocket zip Binder","Tillbehör",239,null,"Svart9p.avif",1],
+["9-Pocket Basic Binder","Tillbehör",149,null,"svartbasic.avif",1],
+["Toploader 25st","Tillbehör",39,null,"Toploader_Transperent.avif",1],
+["Sleeves 100st","Tillbehör",19,null,"Sleeves.avif",1]];
 const kr=n=>n.toLocaleString('sv-SE')+' kr';
-const lbl={"Boosterpack":"Booster pack","Collection Boxes":"Collection box","Tillbehör":"Tillbehör","Frizze Collection":"Frizz Collection"};
-function grid(f){document.getElementById('grid').innerHTML=P.filter(p=>f==='alla'||p[2]===f).map(p=>`<article class="p"><div class="pi">${p[4]?`<span class="badge">Rea −${kr(p[4]-p[3])}</span>`:p[2]==='Frizze Collection'?'<span class="badge bl">Välgörenhet</span>':''}<img ${p[6]?'class="full"':''} loading="lazy" src="${IMG(p[5])}" alt="${p[1]}"></div><div class="pb"><small>${lbl[p[2]]}</small><h3>${p[1]}</h3><div class="pr"><b>${kr(p[3])}</b>${p[4]?`<s>${kr(p[4])}</s>`:''}</div><button class="add" data-add="${p[0]}">${p[2]==='Boosterpack'?'Välj live eller sealed':'Lägg i varukorgen'}</button></div></article>`).join('')}
+const L={"Boosterpack":"Booster","Collection Boxes":"Collection box","Tillbehör":"Tillbehör","Frizze Collection":"Frizz Collection"};
+function grid(f){document.getElementById('grid').innerHTML=P.filter(p=>f==='alla'||p[1]===f).map(p=>`<article class="pocket">${p[3]?`<span class="rb">REA<br>−${p[3]-p[2]} kr</span>`:p[1]==='Frizze Collection'?'<span class="rb g">💙💛<br>GÅVA</span>':''}<div class="pim"><img ${p[5]?'class="full"':''} loading="lazy" src="${IMG(p[4])}" alt="${p[0]}"></div><div class="pbd"><small>${L[p[1]]}</small><h3>${p[0]}</h3><div class="pr"><b>${kr(p[2])}</b>${p[3]?`<s>${kr(p[3])}</s>`:''}</div><button class="ad" data-add>${p[1]==='Boosterpack'?'Live eller sealed':'Lägg i varukorgen'}</button></div></article>`).join('')}
 grid('alla');
-document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#chips button').forEach(x=>x.classList.toggle('on',x===b));grid(b.dataset.f)});
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));grid(b.dataset.f)});
+const I={live:'⚡ Vi öppnar packet i nästa Rip &amp; Ship på Twitch. Hits skickas hem i sleeve och toploader.',sealed:'📦 Packet kommer fabriksförseglat hem i brevlådan, med PostNord måndag eller torsdag.'};
+const info=document.getElementById('info');info.innerHTML=I.live;
+document.querySelector('.tg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('.tg button').forEach(x=>x.classList.toggle('on',x===b));info.innerHTML=I[b.dataset.m]});
 let n=0;const t=document.getElementById('toast');
-document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(!a)return;n++;document.getElementById('cn').textContent=n;t.textContent='Förhandsvisning: i den riktiga butiken hamnar varan i varukorgen';t.classList.add('on');clearTimeout(t._);t._=setTimeout(()=>t.classList.remove('on'),2200)});
-const R={live:`<img src="${IMG('IMG_1797.png')}" alt=""><div><b>Öppnas live · 99 kr</b><small>Vi river packet i nästa Rip &amp; Ship på Twitch. Hits skickas i sleeve och toploader.</small><span class="tag">⚡ RIP &amp; SHIP</span></div>`,sealed:`<img src="${IMG('IMG_1797.png')}" alt=""><div><b>Skickas oöppnat · 99 kr</b><small>Fabriksförseglat hem i brevlådan. Skickas måndag eller torsdag med PostNord.</small><span class="tag s">📦 SEALED</span></div>`};
-const res=document.getElementById('res');res.innerHTML=R.live;
-document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('.seg button').forEach(x=>x.classList.toggle('on',x===b));res.innerHTML=R[b.dataset.m]});
-const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+document.addEventListener('click',e=>{if(!e.target.closest('[data-add]'))return;n++;document.getElementById('cn').textContent=n;t.textContent='Förhandsvisning: här hamnar varan i varukorgen';t.classList.add('on');clearTimeout(t._);t._=setTimeout(()=>t.classList.remove('on'),2000)});
 const m=document.getElementById('menu');document.getElementById('bg').onclick=()=>m.classList.add('on');document.getElementById('mx').onclick=()=>m.classList.remove('on');m.addEventListener('click',e=>{if(e.target.tagName==='A')m.classList.remove('on')});
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
 </script>
