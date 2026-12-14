@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>TCGSwap · Riv ett pack, få riktiga kort · Förslag</title>
+<meta name="description" content="Förslag på ny startsida för TCGSwap: öppna riktiga Pokémonpack online, sälj dina kort direkt och samla i din Vault.">
+<meta name="theme-color" content="#0F0E10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://assets.tcgdex.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0F0E10;--s1:#151418;--s2:#1C1B20;--s3:#25242B;
+  --line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);
+  --ink:#F5F3EF;--mut:#A1A1AA;--mut2:#71717A;
+  --gold:#F5B42A;--gold2:#FFD36B;--gold3:#B97F0E;
+  --live:#3DDC97;
+  --r:14px;--r2:22px;
+  --disp:'Bangers',Impact,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+  --pad:clamp(18px,4.5vw,40px);--max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:#111;padding:10px 14px;border-radius:10px;z-index:99;font-weight:700}
+.skip:focus{left:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.nb{white-space:nowrap}
+.disp{font-family:var(--disp);font-weight:400;letter-spacing:.02em;line-height:.95}
+
+/* grain + grid backdrop */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%)}
+main,header,footer,.pbar{position:relative;z-index:1}
+
+/* förslagsrad */
+.pbar{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:6px 14px;background:#000;border-bottom:1px solid var(--line);font-size:13px;color:var(--mut)}
+.pbar b{color:var(--ink);font-weight:600}
+.pbar a{color:var(--gold);font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+.pbar .long{display:none}
+@media(min-width:701px){.pbar .long{display:inline}.pbar .short{display:none}}
+
+/* meny */
+header{position:sticky;top:0;z-index:40;padding:10px 0}
+.nav{display:flex;align-items:center;gap:14px;max-width:var(--max);margin:0 auto;padding:8px 8px 8px 18px;border:1px solid var(--line);border-radius:999px;background:rgba(15,14,16,.62);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);transition:background .25s,border-color .25s}
+header.tight .nav{background:rgba(15,14,16,.9);border-color:var(--line2)}
+@media(max-width:700px){header{padding:8px 10px}}
+.logo{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo span{color:var(--gold)}
+.logo small{font:700 11px var(--mono);color:var(--mut2);margin-left:6px;letter-spacing:0}
+.links{display:none;gap:4px;margin-left:auto}
+.links a{padding:10px 14px;border-radius:999px;font-size:14px;font-weight:500;color:var(--mut);transition:color .2s,background .2s}
+.links a:hover{color:var(--ink);background:var(--s2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .2s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1A1205;box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 10px 30px -10px rgba(245,180,42,.65)}
+.btn-gold:hover{box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 14px 40px -10px rgba(245,180,42,.85)}
+.btn-ghost{border:1px solid var(--line2);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{background:rgba(255,255,255,.07)}
+.nav .btn{min-height:44px;padding:0 18px;border-radius:999px;margin-left:auto;font-size:14px}
+@media(min-width:900px){.links{display:flex}.nav .btn{margin-left:6px}}
+
+/* hero */
+.hero{padding:28px 0 40px}
+.hgrid{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.hgrid{grid-template-columns:1.05fr .95fr;gap:40px}.hero{padding:56px 0 64px}}
+.live{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 10px;border:1px solid var(--line2);border-radius:999px;font:600 12.5px var(--mono);color:var(--mut);background:rgba(255,255,255,.03)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--live);box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+h1{font-family:var(--disp);font-weight:400;letter-spacing:.015em;line-height:.92;font-size:clamp(54px,13.5vw,112px);margin:16px 0 14px;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--gold);display:block;text-shadow:0 0 40px rgba(245,180,42,.35)}
+.lead{font-size:clamp(16.5px,2.2vw,19px);color:#D4D2CE;max-width:34ch}
+.lead b{color:var(--ink)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 18px}
+.ctas .btn{flex:1 1 auto}
+@media(min-width:520px){.ctas .btn{flex:0 0 auto}}
+.chips{display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--mut);font-size:13.5px}
+.chips span{display:inline-flex;align-items:center;gap:7px}
+.chips svg{width:16px;height:16px;color:var(--gold);flex:none}
+
+/* rivbart pack */
+.stage{position:relative;height:420px;border:1px solid var(--line);border-radius:var(--r2);background:
+  radial-gradient(60% 55% at 50% 58%,rgba(245,180,42,.16),transparent 70%),
+  linear-gradient(180deg,var(--s1),#0B0A0C);overflow:hidden;isolation:isolate}
+@media(min-width:900px){.stage{height:540px}}
+.stage::after{content:"";position:absolute;left:50%;bottom:44px;width:70%;height:30px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(0,0,0,.65),transparent);z-index:0}
+.stage-top{position:absolute;left:14px;right:14px;top:12px;display:flex;justify-content:space-between;align-items:center;z-index:5;font:600 12px var(--mono);color:var(--mut)}
+.stage-top b{color:var(--ink)}
+.setpick{display:flex;gap:6px}
+.setpick button{min-height:32px;padding:0 10px;border:1px solid var(--line2);border-radius:8px;font:600 11.5px var(--mono);color:var(--mut);background:rgba(0,0,0,.3)}
+.setpick button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+@media(max-width:420px){.setpick button{padding:0 8px;font-size:10.5px}}
+
+.pack{--h:280;position:absolute;left:50%;top:52%;width:170px;height:280px;transform:translate(-50%,-50%);z-index:3;cursor:pointer;transition:transform .7s cubic-bezier(.5,-.3,.6,1),opacity .5s .2s}
+@media(min-width:900px){.pack{width:200px;height:330px}}
+.pack:hover .pbody{transform:rotate(-1.5deg) translateY(-4px)}
+.pbody,.ptop{position:absolute;left:0;right:0;border-radius:6px;overflow:hidden;
+  background:
+   linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%) 0 0/250% 100%,
+   radial-gradient(120% 70% at 30% 20%,hsl(var(--h) 85% 62% / .95),transparent 60%),
+   linear-gradient(160deg,hsl(var(--h) 70% 45%),hsl(calc(var(--h) + 50) 65% 22%));
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.14) inset;animation:sheen 3.5s linear infinite}
+@keyframes sheen{to{background-position:-250% 0,0 0,0 0}}
+.pbody{top:13%;bottom:0;border-top-left-radius:0;border-top-right-radius:0;transition:transform .3s}
+.ptop{top:0;height:13%;border-bottom-left-radius:0;border-bottom-right-radius:0;transform-origin:85% 100%;transition:transform .55s cubic-bezier(.3,1.4,.6,1),opacity .4s .25s}
+.pbody::before,.ptop::before{content:"";position:absolute;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 4px,rgba(255,255,255,.12) 4px 8px)}
+.pbody::before{bottom:0}.ptop::before{top:0}
+.ptop::after{content:"";position:absolute;left:0;right:0;bottom:-1px;border-bottom:2px dashed rgba(255,255,255,.55)}
+.plabel{position:absolute;inset:18% 10% 12%;display:flex;flex-direction:column;justify-content:space-between;text-align:center}
+.plabel .k{font:700 10px var(--mono);letter-spacing:.2em;color:rgba(255,255,255,.85)}
+.plabel .n{font-family:var(--disp);font-size:38px;line-height:.9;color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.35);text-transform:uppercase}
+@media(min-width:900px){.plabel .n{font-size:44px}}
+.plabel .c{font:600 11px var(--mono);color:rgba(255,255,255,.8)}
+.ripcue{position:absolute;left:50%;top:calc(52% - 150px);transform:translateX(-50%);z-index:4;font:700 11px var(--mono);color:var(--gold);letter-spacing:.14em;display:flex;align-items:center;gap:6px;animation:bob 1.6s ease-in-out infinite;pointer-events:none}
+@media(min-width:900px){.ripcue{top:calc(52% - 178px)}}
+@keyframes bob{50%{transform:translate(-50%,-5px)}}
+.stage.ripped .ptop{transform:translate(70px,-90px) rotate(38deg);opacity:0}
+.stage.ripped .pack{transform:translate(-50%,120%) rotate(6deg);opacity:0}
+.stage.ripped .ripcue{opacity:0;animation:none}
+
+.cards{position:absolute;inset:0;z-index:2;pointer-events:none}
+.card{--x:0px;--r:0deg;position:absolute;left:50%;top:50%;width:116px;aspect-ratio:63/88;transform:translate(-50%,-30%) scale(.7);opacity:0;perspective:900px;transition:transform .7s cubic-bezier(.2,1.2,.3,1),opacity .3s;transition-delay:calc(var(--i)*60ms)}
+@media(min-width:900px){.card{width:150px}}
+.stage.ripped .card{opacity:1;transform:translate(calc(-50% + var(--x)),-50%) rotate(var(--r))}
+.cin{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,1.3,.5,1)}
+.card.flip .cin{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:6.5%;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.back{background:
+  repeating-linear-gradient(45deg,rgba(245,180,42,.09) 0 6px,transparent 6px 12px),
+  radial-gradient(circle at 50% 50%,#2A2416,#141216);box-shadow:0 0 0 3px #2B2A30 inset,0 0 0 4px rgba(245,180,42,.35) inset,0 12px 30px -8px rgba(0,0,0,.8);display:grid;place-items:center}
+.back i{font:400 22px var(--disp);color:var(--gold);letter-spacing:.04em;opacity:.85}
+.front{transform:rotateY(180deg);background:#222;box-shadow:0 14px 34px -10px rgba(0,0,0,.85)}
+.front img{width:100%;height:100%;object-fit:cover}
+.card.hit{z-index:3}
+.card.hit .front{box-shadow:0 0 0 2px var(--gold),0 0 40px 6px rgba(245,180,42,.55),0 20px 40px -10px #000}
+.card.hit .front::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.5) 50%,transparent 65%) -100% 0/250% 100%;mix-blend-mode:overlay;animation:holo 2.2s .2s ease-in-out infinite}
+@keyframes holo{to{background-position:150% 0}}
+.stage.ripped .card.hit.flip{transform:translate(calc(-50% + var(--x)),-58%) rotate(0deg) scale(1.12)}
+.tag{position:absolute;left:50%;bottom:22px;transform:translate(-50%,14px);opacity:0;z-index:6;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:rgba(15,14,16,.88);border:1px solid rgba(245,180,42,.5);backdrop-filter:blur(8px);transition:transform .45s cubic-bezier(.2,1.4,.4,1),opacity .3s;white-space:nowrap;max-width:calc(100% - 28px)}
+.tag.on{transform:translate(-50%,0);opacity:1}
+.tag .nm{font-weight:700;font-size:14px;overflow:hidden;text-overflow:ellipsis}
+.tag .v{font:700 15px var(--mono);color:var(--gold)}
+.again{position:absolute;right:14px;bottom:76px;z-index:6;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line2);background:rgba(0,0,0,.45);font:600 12.5px var(--mono);color:var(--ink);opacity:0;pointer-events:none;transition:opacity .3s}
+.stage.done .again{opacity:1;pointer-events:auto}
+.stage-note{position:absolute;left:14px;bottom:12px;right:14px;z-index:5;font:500 10.5px var(--mono);color:var(--mut2);text-align:center}
+.stage.done .stage-note{opacity:0}
+
+/* hits-band */
+.ticker{border-block:1px solid var(--line);background:linear-gradient(90deg,var(--bg),var(--s1) 20%,var(--s1) 80%,var(--bg));overflow:hidden}
+.tk-in{display:flex;align-items:center}
+.tk-lab{flex:none;display:flex;align-items:center;gap:8px;padding:0 18px;height:64px;font:700 12px var(--mono);letter-spacing:.08em;color:var(--gold);background:var(--bg);border-right:1px solid var(--line);position:relative;z-index:2}
+.tk-track{display:flex;gap:0;animation:marq 55s linear infinite;will-change:transform}
+.ticker:hover .tk-track{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.tk-it{flex:none;display:flex;align-items:center;gap:12px;height:64px;padding:0 22px;border-right:1px solid var(--line)}
+.tk-it img{width:30px;height:42px;border-radius:3px;object-fit:cover;box-shadow:0 4px 10px rgba(0,0,0,.5)}
+.tk-it b{font-size:14px;font-weight:600;display:block;line-height:1.25}
+.tk-it small{display:block;font-size:12px;color:var(--mut2);line-height:1.3}
+.tk-it .v{font:700 14px var(--mono);color:var(--gold);margin-left:6px}
+
+/* sektioner */
+section{padding:clamp(64px,10vw,112px) 0}
+.eyebrow{display:flex;align-items:center;gap:10px;font:700 12px var(--mono);letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--gold)}
+h2{font-family:var(--disp);font-weight:400;letter-spacing:.02em;line-height:.95;font-size:clamp(42px,8vw,76px);text-transform:uppercase}
+h2 em{font-style:normal;color:var(--gold)}
+.sub{color:var(--mut);font-size:17px;max-width:52ch;margin-top:14px}
+.shead{display:grid;gap:10px;margin-bottom:clamp(28px,5vw,48px)}
+@media(min-width:900px){.shead.row{grid-template-columns:1fr auto;align-items:end}}
+
+/* tre vägar */
+.ways{display:grid;gap:14px}
+@media(min-width:900px){.ways{grid-template-columns:1.25fr 1fr 1fr}}
+.way{position:relative;display:flex;flex-direction:column;min-height:300px;padding:24px;border:1px solid var(--line);border-radius:var(--r2);background:var(--s1);overflow:hidden;transition:border-color .25s,transform .25s}
+.way:hover{border-color:var(--line2);transform:translateY(-3px)}
+.way .no{font:700 13px var(--mono);color:var(--mut2)}
+.way h3{font-family:var(--disp);font-weight:400;font-size:44px;line-height:.95;letter-spacing:.02em;margin:auto 0 10px;text-transform:uppercase}
+.way p{color:var(--mut);font-size:15.5px;max-width:36ch}
+.way .go{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--gold);min-height:44px}
+.way .st{position:absolute;top:22px;right:22px;display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border-radius:999px;font:700 11px var(--mono);background:rgba(61,220,151,.1);color:var(--live);border:1px solid rgba(61,220,151,.25)}
+.way .st.soon{background:rgba(245,180,42,.08);color:var(--gold);border-color:rgba(245,180,42,.3)}
+.way.main{background:linear-gradient(160deg,#2A1F0A,var(--s1) 60%);border-color:rgba(245,180,42,.3)}
+.way.main h3{font-size:56px}
+.way .art{position:absolute;right:-18px;top:54px;display:flex;opacity:.95;pointer-events:none}
+.way .art img{width:78px;border-radius:5px;box-shadow:0 16px 30px -8px rgba(0,0,0,.8);margin-left:-34px}
+.way .art img:nth-child(1){transform:rotate(-12deg) translateY(10px)}
+.way .art img:nth-child(2){transform:rotate(-2deg)}
+.way .art img:nth-child(3){transform:rotate(10deg) translateY(12px)}
+@media(max-width:899px){.way .art{top:48px}.way .art img{width:64px;margin-left:-28px}}
+.way.dim{background:repeating-linear-gradient(135deg,var(--s1) 0 14px,#18171C 14px 28px)}
+
+/* packs */
+.tabs{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:12px;background:var(--s1)}
+.tabs button{min-height:40px;padding:0 16px;border-radius:9px;font-size:14px;font-weight:600;color:var(--mut)}
+.tabs button[aria-selected=true]{background:var(--s3);color:var(--ink)}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:640px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.pgrid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}}
+.pt{display:flex;flex-direction:column;padding:12px;border:1px solid var(--line);border-radius:var(--r);background:var(--s1);transition:border-color .2s,transform .2s}
+.pt:hover{border-color:rgba(245,180,42,.4);transform:translateY(-3px)}
+.pt:hover .mini{transform:rotate(-3deg) scale(1.03)}
+.mini{--h:200;position:relative;aspect-ratio:5/7.4;border-radius:5px;margin:4px 8% 12px;transition:transform .3s;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.3) 45%,transparent 60%) 0 0/250% 100%,radial-gradient(120% 70% at 30% 20%,hsl(var(--h) 85% 62% / .9),transparent 60%),linear-gradient(160deg,hsl(var(--h) 70% 45%),hsl(calc(var(--h) + 50) 65% 22%));
+  box-shadow:0 14px 28px -12px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.12) inset;display:grid;place-items:center;text-align:center;overflow:hidden}
+.mini::before,.mini::after{content:"";position:absolute;left:0;right:0;height:7px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 3px,rgba(255,255,255,.12) 3px 6px)}
+.mini::before{top:0}.mini::after{bottom:0}
+.mini b{font-family:var(--disp);font-weight:400;font-size:clamp(19px,2.6vw,24px);line-height:.92;color:#fff;padding:0 8px;text-shadow:0 2px 0 rgba(0,0,0,.35);text-transform:uppercase}
+.lang{position:absolute;top:12px;left:10px;font:700 9.5px var(--mono);letter-spacing:.08em;padding:3px 6px;border-radius:4px;background:rgba(0,0,0,.45);color:#fff}
+.pt .nm{font-weight:600;font-size:14.5px;line-height:1.3;min-height:2.6em}
+.pt .row{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:6px}
+.pt .pr{font:700 17px var(--mono)}
+.pt .was{font:500 12px var(--mono);color:var(--mut2);text-decoration:line-through;margin-left:6px}
+.pt .stock{font-size:12px;color:var(--live);white-space:nowrap}
+.pt .stock.out{color:var(--mut2)}
+.pt[hidden]{display:none}
+.pfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-top:22px;color:var(--mut2);font-size:13px}
+
+/* förtroende */
+.trust{display:grid;gap:14px}
+@media(min-width:900px){.trust{grid-template-columns:repeat(3,1fr)}}
+.tc{padding:26px;border:1px solid var(--line);border-radius:var(--r2);background:var(--s1)}
+.tc .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(245,180,42,.1);color:var(--gold);margin-bottom:18px}
+.tc .ic svg{width:22px;height:22px}
+.tc h3{font-size:19px;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+.tc p{color:var(--mut);font-size:15.5px}
+.quote{margin-top:14px;padding:24px 26px;border-radius:var(--r2);border:1px solid rgba(245,180,42,.3);background:linear-gradient(120deg,rgba(245,180,42,.1),transparent 60%);display:grid;gap:14px;align-items:center}
+@media(min-width:900px){.quote{grid-template-columns:1fr auto}}
+.quote p{font-size:clamp(18px,2.4vw,22px);font-weight:600;letter-spacing:-.01em}
+.quote p span{color:var(--mut);font-weight:400}
+
+/* sälj direkt */
+.sell{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.sell{grid-template-columns:1fr 1fr;gap:56px}}
+.steps{display:grid;gap:10px;margin-top:28px;counter-reset:s}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--s1)}
+.step::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:11px;display:grid;place-items:center;font:700 17px var(--mono);background:var(--s3);color:var(--gold)}
+.step b{display:block;font-weight:700;font-size:16px}
+.step span{color:var(--mut);font-size:14.5px}
+.panel{border:1px solid var(--line2);border-radius:var(--r2);background:var(--s1);overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.9)}
+.ph{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line);font:600 12.5px var(--mono);color:var(--mut)}
+.ph b{color:var(--ink)}
+.pb{padding:18px;display:grid;gap:14px}
+.sc{display:grid;grid-template-columns:86px 1fr;gap:16px;align-items:center}
+.sc img{border-radius:6px;box-shadow:0 12px 24px -8px #000}
+.sc .t{font-weight:700;font-size:17px}
+.sc .m{color:var(--mut);font-size:13.5px;font-family:var(--mono)}
+.cond{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cond button{min-height:44px;border-radius:10px;border:1px solid var(--line2);font:600 13px var(--mono);color:var(--mut)}
+.cond button[aria-pressed=true]{border-color:var(--gold);color:var(--ink);background:rgba(245,180,42,.08)}
+.offer{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-radius:12px;background:var(--bg);border:1px dashed var(--line2)}
+.offer span{color:var(--mut);font-size:14px}
+.offer b{font:700 15px var(--mono);color:var(--gold);text-align:right}
+.pay{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--mut)}
+.pay svg{width:18px;height:18px;color:var(--live);flex:none}
+
+/* vault */
+.vault{display:grid;gap:32px;align-items:center}
+@media(min-width:900px){.vault{grid-template-columns:.9fr 1.1fr;gap:56px}}
+.phone{width:min(330px,100%);margin:0 auto;aspect-ratio:9/18.5;border-radius:42px;padding:12px;background:#050506;border:1px solid var(--line2);box-shadow:0 50px 100px -40px rgba(245,180,42,.35),0 0 0 6px #1A191E}
+.scr{height:100%;border-radius:32px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
+.scr-h{padding:22px 18px 10px;display:flex;justify-content:space-between;align-items:end}
+.scr-h b{font-family:var(--disp);font-size:30px;font-weight:400;letter-spacing:.02em}
+.scr-h span{font:600 11px var(--mono);color:var(--mut)}
+.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:6px 14px;flex:1;align-content:start}
+.vc{position:relative;border-radius:5px;overflow:hidden;aspect-ratio:63/88;background:var(--s2);cursor:pointer;transition:transform .2s}
+.vc img{width:100%;height:100%;object-fit:cover}
+.vc::after{content:"";position:absolute;top:6px;right:6px;width:18px;height:18px;border-radius:6px;border:2px solid rgba(255,255,255,.75);background:rgba(0,0,0,.35)}
+.vc.sel{transform:scale(.95)}
+.vc.sel::after{background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/12px no-repeat;border-color:var(--gold)}
+.scr-f{padding:12px 14px 18px;border-top:1px solid var(--line);display:grid;gap:8px}
+.scr-f .btn{min-height:46px;font-size:14px;width:100%}
+.scr-f small{text-align:center;color:var(--mut2);font-size:11px}
+.vlist{display:grid;gap:12px;margin-top:24px}
+.vlist li{list-style:none;display:flex;gap:12px;color:var(--mut)}
+.vlist li b{color:var(--ink)}
+.vlist svg{flex:none;width:20px;height:20px;color:var(--gold);margin-top:3px}
+
+/* snart */
+.soon-g{display:grid;gap:14px}
+@media(min-width:900px){.soon-g{grid-template-columns:1.4fr 1fr}}
+.rip{position:relative;padding:clamp(28px,5vw,48px);border-radius:var(--r2);overflow:hidden;border:1px solid rgba(245,180,42,.35);background:radial-gradient(80% 120% at 100% 0%,rgba(245,180,42,.22),transparent 60%),var(--s1);min-height:320px;display:flex;flex-direction:column}
+.rip .big{font-family:var(--disp);font-size:clamp(70px,14vw,140px);line-height:.85;letter-spacing:.02em}
+.rip .big span{color:var(--gold)}
+.rip p{color:#D4D2CE;max-width:40ch;margin:16px 0 22px}
+.stamp{position:absolute;top:22px;right:22px;transform:rotate(8deg);padding:8px 14px;border:2px solid var(--gold);border-radius:8px;font:400 22px var(--disp);letter-spacing:.06em;color:var(--gold)}
+.buy{padding:clamp(28px,5vw,40px);border-radius:var(--r2);border:1px dashed var(--line2);background:var(--s1);display:flex;flex-direction:column}
+.buy h3{font-family:var(--disp);font-weight:400;font-size:48px;line-height:.95;letter-spacing:.02em;margin:10px 0 10px}
+.buy p{color:var(--mut)}
+.buy .btn{margin-top:auto;align-self:flex-start}
+.buy .sp{height:22px}
+
+/* hofors */
+.home{display:grid;gap:24px;padding:clamp(28px,5vw,48px);border-radius:var(--r2);border:1px solid var(--line);background:var(--s1)}
+@media(min-width:900px){.home{grid-template-columns:1.1fr 1fr;align-items:center}}
+.home .pin{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--mono);color:var(--gold)}
+.home h2{margin-top:12px}
+.home p{color:var(--mut);font-size:16.5px}
+.home p+p{margin-top:12px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.facts div{padding:16px;border-radius:var(--r);background:var(--bg);border:1px solid var(--line)}
+.facts b{display:block;font-family:var(--disp);font-weight:400;font-size:30px;letter-spacing:.02em;color:var(--gold);line-height:1}
+.facts span{font-size:13.5px;color:var(--mut)}
+
+/* faq */
+.faq{display:grid;gap:28px}
+@media(min-width:900px){.faq{grid-template-columns:.8fr 1.2fr;gap:56px}.faq .shead{position:sticky;top:100px;align-self:start}}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:16px 0;font-weight:600;font-size:17px;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:32px;height:32px;border-radius:9px;border:1px solid var(--line2);display:grid;place-items:center;transition:transform .25s,background .2s}
+summary i::before{content:"+";font:600 18px var(--mono);color:var(--gold)}
+details[open] summary i{transform:rotate(45deg);background:rgba(245,180,42,.08)}
+details p{color:var(--mut);padding:0 44px 20px 0;font-size:15.5px}
+
+/* slut + fot */
+.cta-end{text-align:center;padding:clamp(70px,12vw,130px) 0;position:relative;overflow:hidden}
+.cta-end::before{content:"";position:absolute;left:50%;top:50%;width:900px;height:500px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(245,180,42,.18),transparent);z-index:-1}
+.cta-end h2{font-size:clamp(56px,12vw,128px)}
+.cta-end .ctas{justify-content:center}
+footer{border-top:1px solid var(--line);padding:44px 0 120px;color:var(--mut);font-size:14px}
+@media(min-width:900px){footer{padding-bottom:44px}}
+.fgrid{display:grid;gap:28px}
+@media(min-width:900px){.fgrid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.fgrid h4{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:12px;letter-spacing:.02em}
+.fgrid a{display:block;padding:6px 0;transition:color .2s}
+.fgrid a:hover{color:var(--gold)}
+.soc{display:flex;gap:8px;margin-top:16px}
+.soc a{width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);display:grid;place-items:center;padding:0}
+.soc svg{width:18px;height:18px}
+.legal{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--mut2)}
+.mark{font-family:var(--disp);font-size:clamp(80px,22vw,300px);line-height:.8;letter-spacing:.02em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.08);text-align:center;margin-top:30px;user-select:none}
+
+/* mobilrad */
+.mbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:18px;background:rgba(15,14,16,.82);border:1px solid var(--line2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(130%);transition:transform .35s cubic-bezier(.2,1,.3,1)}
+.mbar.on{transform:none}
+.mbar .btn{min-height:48px;font-size:14.5px;padding:0 10px}
+@media(min-width:900px){.mbar{display:none}}
+
+/* säljpanel (SveBlush) */
+#forslag{padding:clamp(56px,9vw,96px) 0;background:#F4F1EA;color:#16151A}
+#forslag .eyebrow{color:#8A5B00}#forslag .eyebrow::before{background:#8A5B00}
+#forslag h2{color:#16151A}
+.fp{display:grid;gap:28px}
+@media(min-width:900px){.fp{grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}}
+.fp ol{list-style:none;display:grid;gap:10px;margin-top:24px;counter-reset:f}
+.fp ol li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:14px 16px;background:#fff;border:1px solid #E4DFD3;border-radius:12px;font-size:15.5px;color:#3B3943}
+.fp ol li::before{counter-increment:f;content:counter(f);width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font:700 14px var(--mono);background:#16151A;color:var(--gold)}
+.fp ol b{color:#16151A}
+.fbox{background:#16151A;color:var(--ink);border-radius:var(--r2);padding:clamp(24px,4vw,34px)}
+.fbox h3{font-size:22px;font-weight:800;letter-spacing:-.01em;line-height:1.25}
+.fbox p{color:var(--mut);font-size:15px;margin:10px 0 20px}
+.fbox .btn{width:100%;margin-top:10px}
+.fbox .btn-ghost{color:var(--ink)}
+.fbox small{display:block;margin-top:14px;color:var(--mut2);font-size:12.5px}
+.who{display:flex;align-items:center;gap:12px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.who .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#16151A;font-weight:800}
+.who b{display:block;font-size:15px}.who span{font-size:13px;color:var(--mut)}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,1,.3,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+
+<div class="pbar" role="note">
+  <span class="short"><b>Förhandsvisning</b> · inte officiell webbplats ·</span>
+  <span class="long"><b>Förslag från SveBlush till TCGSwap</b> · förhandsvisning, inte officiell webbplats ·</span>
+  <a href="#forslag" data-panel="lank">Se förslaget →</a>
+</div>
+
+<header id="top">
+  <nav class="nav" aria-label="Huvudmeny">
+    <a class="logo" href="#top" aria-label="TCGSwap, till toppen">TCG<span>Swap</span></a>
+    <div class="links">
+      <a href="#packs">Packs</a>
+      <a href="#salj">Sälj direkt</a>
+      <a href="#vault">Vault</a>
+      <a href="#snart">Rip n Ship</a>
+      <a href="#faq">Frågor</a>
+    </div>
+    <a class="btn btn-gold" href="https://tcgswap.gg/packs">Öppna pack</a>
+  </nav>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hgrid">
+    <div class="rv">
+      <span class="live"><span class="dot" aria-hidden="true"></span>Öppna · Sälj · Samla · i mobilen</span>
+      <h1 id="h1">Riv ett pack.<em>Få riktiga kort.</em></h1>
+      <p class="lead">Vi öppnar <b>riktiga, förseglade Pokémonpack</b> och registrerar varje kort. Du river packet online, och korten är dina. Spara dem i din Vault eller få dem hemskickade.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="https://tcgswap.gg/packs">Öppna packs <span class="mono" style="opacity:.7;font-weight:500">· från 49 kr</span></a>
+        <a class="btn btn-ghost" href="#salj">Sälj dina kort</a>
+      </div>
+      <div class="chips">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Inga egna odds</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Betala med Swish</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Spårbart med PostNord</span>
+      </div>
+    </div>
+
+    <div class="stage rv" id="stage" aria-label="Prova att riva ett pack">
+      <div class="stage-top">
+        <span><b>Prova</b> · tryck på packet</span>
+        <div class="setpick" role="group" aria-label="Välj pack att prova">
+          <button type="button" data-set="0" aria-pressed="true">Prismatic</button>
+          <button type="button" data-set="1" aria-pressed="false">Phantasmal</button>
+          <button type="button" data-set="2" aria-pressed="false">151</button>
+        </div>
+      </div>
+      <div class="ripcue" aria-hidden="true">▼ RIV HÄR</div>
+      <button class="pack" id="pack" type="button" aria-label="Riv packet">
+        <span class="ptop"></span>
+        <span class="pbody"><span class="plabel"><span class="k">BOOSTER PACK</span><span class="n" id="pname">Prismatic Evolutions</span><span class="c">10 kort · <span id="pprice">209 kr</span></span></span></span>
+      </button>
+      <div class="cards" id="cards" aria-live="polite"></div>
+      <div class="tag" id="tag" role="status"><span class="nm" id="tname"></span><span class="v" id="tval"></span></div>
+      <button class="again" id="again" type="button">↻ Riv igen</button>
+      <p class="stage-note">Demo · träffarna är riktiga drag från Bästa hitsen på tcgswap.gg</p>
+    </div>
+  </div>
+</section>
+
+<!-- HITS-BAND -->
+<div class="ticker" aria-label="Bästa hitsen på TCGSwap">
+  <div class="tk-in">
+    <div class="tk-lab"><span class="dot" aria-hidden="true"></span>BÄSTA HITSEN</div>
+    <div class="tk-track" id="track"></div>
+  </div>
+</div>
+
+<!-- TRE VÄGAR -->
+<section aria-labelledby="h-ways">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="eyebrow">Allt på ett ställe</span>
+      <h2 id="h-ways">Tre vägar. <em>Ett valv.</em></h2>
+    </div>
+    <div class="ways">
+      <a class="way main rv" href="https://tcgswap.gg/packs">
+        <span class="no">01</span><span class="st"><span class="dot" aria-hidden="true"></span>Live</span>
+        <span class="art" aria-hidden="true">
+          <img src="https://assets.tcgdex.net/en/sv/sv03.5/199/low.webp" alt="" loading="lazy" width="78" height="109">
+          <img src="https://assets.tcgdex.net/en/sv/sv08.5/161/low.webp" alt="" loading="lazy" width="78" height="109">
+          <img src="https://assets.tcgdex.net/en/me/me02/125/low.webp" alt="" loading="lazy" width="78" height="109">
+        </span>
+        <h3>Öppna packs</h3>
+        <p>Engelska och japanska pack. Betala med Swish, riv direkt, se korten landa i din Vault.</p>
+        <span class="go">Välj pack →</span>
+      </a>
+      <a class="way rv" href="https://tcgswap.gg/sell-to-us">
+        <span class="no">02</span><span class="st"><span class="dot" aria-hidden="true"></span>Live</span>
+        <h3>Sälj direkt</h3>
+        <p>Singelkort, packs och boxar. Du ser vad vi betalar innan du skickar. Pengarna kommer på Swish.</p>
+        <span class="go">Se vad dina kort är värda →</span>
+      </a>
+      <a class="way dim rv" href="#snart">
+        <span class="no">03</span><span class="st soon">Snart</span>
+        <h3>Köp från lagret</h3>
+        <p>Kort och förseglat direkt från vårt eget lager. Vi bygger det just nu.</p>
+        <span class="go">Läs mer →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PACKS -->
+<section id="packs" aria-labelledby="h-packs" style="padding-top:0">
+  <div class="wrap">
+    <div class="shead row rv">
+      <div>
+        <span class="eyebrow">Packs i lager</span>
+        <h2 id="h-packs">Välj ditt <em>nästa pack</em></h2>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Filtrera packs">
+        <button type="button" role="tab" aria-selected="true" data-f="alla">Alla</button>
+        <button type="button" role="tab" aria-selected="false" data-f="en">Engelska</button>
+        <button type="button" role="tab" aria-selected="false" data-f="jp">Japanska</button>
+      </div>
+    </div>
+    <div class="pgrid" id="pgrid"></div>
+    <div class="pfoot"><span>Priser och lager som exempel från tcgswap.gg 14 december.</span><a class="btn btn-ghost" href="https://tcgswap.gg/packs">Alla packs →</a></div>
+  </div>
+</section>
+
+<!-- FÖRTROENDE -->
+<section aria-labelledby="h-trust" style="padding-top:0">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="eyebrow">Är det på riktigt?</span>
+      <h2 id="h-trust">Riktiga pack. <em>Riktiga kort.</em></h2>
+      <p class="sub">Den första frågan alla ställer om att öppna pack på nätet. Här är svaret, rakt.</p>
+    </div>
+    <div class="trust">
+      <div class="tc rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg></div>
+        <h3>Förseglat från fabriken</h3>
+        <p>Vi öppnar riktiga, förseglade boosterpack och registrerar exakt vilka kort som låg i varje pack. Det är de korten du drar.</p>
+      </div>
+      <div class="tc rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></div>
+        <h3>Inga egna odds</h3>
+        <p>Vi bygger inga egna packs och sätter inga egna odds. Chansen att dra ett visst kort är densamma som när du river ett pack själv.</p>
+      </div>
+      <div class="tc rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Inget plockas ut</h3>
+        <p>Vi tar aldrig ut kort innan packen säljs. Alla hits registreras och syns direkt i vår Discord och här under Bästa hitsen.</p>
+      </div>
+    </div>
+    <div class="quote rv">
+      <p>Se själv vad som dras just nu. <span>Varje hit postas live i Discord.</span></p>
+      <a class="btn btn-ghost" href="https://discord.gg/Dy8AdBvmSr">Gå med i Discord →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SÄLJ DIREKT -->
+<section id="salj" aria-labelledby="h-sell" style="padding-top:0">
+  <div class="wrap sell">
+    <div class="rv">
+      <span class="eyebrow">Sälj direkt</span>
+      <h2 id="h-sell">Kort hemma? <em>Sälj dem på minuter.</em></h2>
+      <p class="sub">Ingen väntan på köpare. Du ser vad vi betalar innan du skickar, och pengarna kommer på Swish när vi kontrollerat korten.</p>
+      <div class="steps">
+        <div class="step"><div><b>Välj kort eller produkt</b><span>Singelkort, packs, booster boxar och annat förseglat.</span></div></div>
+        <div class="step"><div><b>Se priset direkt</b><span>Baserat på aktuella marknadspriser för exakt den version och det skick du anger.</span></div></div>
+        <div class="step"><div><b>Lämna paketet hos PostNord</b><span>Du får en QR-kod. Osäker på hur man packar? Följ vår <a href="https://tcgswap.gg/paketering" style="color:var(--gold)">paketeringsguide</a>.</span></div></div>
+        <div class="step"><div><b>Pengar på Swish</b><span>Automatiskt när vi godkänt varorna. Stämmer något inte får du ett nytt bud och väljer själv.</span></div></div>
+      </div>
+    </div>
+    <div class="panel rv" aria-label="Exempel på Sälj direkt">
+      <div class="ph"><span><b>Sälj direkt</b> · exempel</span><span>Pokémon</span></div>
+      <div class="pb">
+        <div class="sc">
+          <img src="https://assets.tcgdex.net/en/sv/sv03.5/200/low.webp" alt="Blastoise ex, 151" width="86" height="120" loading="lazy">
+          <div><div class="t">Blastoise ex</div><div class="m">151 · 200/165 · engelska</div></div>
+        </div>
+        <div>
+          <div class="m" style="font:600 12px var(--mono);color:var(--mut);margin-bottom:8px">Skick</div>
+          <div class="cond" role="group" aria-label="Välj skick">
+            <button type="button" aria-pressed="true">Near Mint</button>
+            <button type="button" aria-pressed="false">Lätt spelat</button>
+            <button type="button" aria-pressed="false">Spelat</button>
+          </div>
+        </div>
+        <div class="offer"><span>Vi betalar</span><b id="offer">Visas direkt på riktiga sidan</b></div>
+        <div class="pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Swish-numret verifieras med BankID, så pengarna går till rätt person.</div>
+        <a class="btn btn-gold" href="https://tcgswap.gg/sell-to-us">Sälj dina kort</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VAULT -->
+<section id="vault" aria-labelledby="h-vault" style="padding-top:0">
+  <div class="wrap vault">
+    <div class="phone rv" aria-label="Exempel på Vault">
+      <div class="scr">
+        <div class="scr-h"><b>Din Vault</b><span id="vcount">3 valda</span></div>
+        <div class="vg" id="vg"></div>
+        <div class="scr-f"><span class="btn btn-gold" role="presentation">Skicka hem med PostNord</span><small>Frakten visas innan du betalar</small></div>
+      </div>
+    </div>
+    <div class="rv">
+      <span class="eyebrow">Vault</span>
+      <h2 id="h-vault">Din samling. <em>Din tur.</em></h2>
+      <p class="sub">Allt du drar hamnar i din Vault. Behåll korten där så länge du vill, eller markera de du vill hålla i handen.</p>
+      <ul class="vlist">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>Markera och skicka.</b> Välj kort, fyll i adress, klart.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>Spårbart.</b> PostNord till ett ombud nära dig.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>Inga överraskningar.</b> Fraktkostnaden syns innan du bekräftar med Swish.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SNART -->
+<section id="snart" aria-labelledby="h-soon" style="padding-top:0">
+  <div class="wrap soon-g">
+    <div class="rip rv">
+      <span class="stamp">Snart</span>
+      <span class="eyebrow">Nästa drop</span>
+      <h2 id="h-soon" class="big">Rip <span>n</span> Ship</h2>
+      <p>Vi drar snart igång Rip n Ship. Gå med i Discord så är du först när det smäller.</p>
+      <a class="btn btn-gold" href="https://discord.gg/Dy8AdBvmSr" style="align-self:flex-start">Bli först i Discord</a>
+    </div>
+    <div class="buy rv">
+      <span class="eyebrow">Work in progress</span>
+      <h3>Köp kort från vårt lager</h3>
+      <p>Snart kan du handla singelkort och förseglat direkt från TCGSwap, och betala med Swish som vanligt. Fram till dess: sälj dina kort eller riv ett pack.</p>
+      <div class="sp"></div>
+      <a class="btn btn-ghost" href="https://tcgswap.gg/sell-to-us">Sälj direkt så länge →</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOFORS -->
+<section aria-labelledby="h-home" style="padding-top:0">
+  <div class="wrap">
+    <div class="home rv">
+      <div>
+        <span class="pin"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Hofors, Gävleborg</span>
+        <h2 id="h-home">Byggt av <em>samlare</em></h2>
+        <p>Vi som driver TCGSwap delar ditt intresse för samlarkort. Tydliga produktuppgifter, kortens skick och personlig kontakt är det vi bryr oss mest om.</p>
+        <p>Du hittar oss på event också. På Glitched Card Festival delade vi ut gratis packs och körde pack battles med folk vi mötte. Ses på nästa.</p>
+      </div>
+      <div class="facts">
+        <div><b>Swish</b><span>Betala och få betalt</span></div>
+        <div><b>PostNord</b><span>Spårbart till ombud</span></div>
+        <div><b>EN + JP</b><span>Engelska och japanska pack</span></div>
+        <div><b>Support</b><span>Chatt och mejl</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="shead rv">
+      <span class="eyebrow">Vanliga frågor</span>
+      <h2 id="h-faq">Bra att <em>veta</em></h2>
+      <p class="sub">Hittar du inte svaret? Skriv till <a href="mailto:contact@tcgswap.gg" style="color:var(--gold)">contact@tcgswap.gg</a> eller supportchatten.</p>
+    </div>
+    <div class="rv">
+      <details><summary>Hur öppnar man packs online?<i aria-hidden="true"></i></summary><p>Välj ett pack, betala med Swish och öppna det direkt på sajten. Korten du drar visas på skärmen och sparas i din Vault. Alla kort är fysiska och kan skickas hem.</p></details>
+      <details><summary>Hur vet jag vad jag får betalt när jag säljer?<i aria-hidden="true"></i></summary><p>Priset visas direkt för varje kort och produkt innan du skickar in. Det baseras på aktuella marknadspriser för exakt den version du väljer och på skicket du anger.</p></details>
+      <details><summary>Kan priset ändras efter kontrollen?<i aria-hidden="true"></i></summary><p>Bara om varan inte stämmer med det du angav, till exempel sämre skick eller en annan version. Då får du ett nytt pris och väljer själv om du godkänner det eller vill ha tillbaka varan.</p></details>
+      <details><summary>Behöver jag BankID?<i aria-hidden="true"></i></summary><p>Ja, när du säljer till oss. Swish-numret du får betalt till verifieras med BankID så att pengarna går till rätt person.</p></details>
+      <details><summary>Hur skickar jag kort från Vault hem?<i aria-hidden="true"></i></summary><p>Markera korten i din Vault och fyll i namn, adress, postnummer och ort. Vi skickar spårbart med PostNord till ett ombud. Fraktkostnaden visas innan du bekräftar med Swish.</p></details>
+      <details><summary>Vad gör jag om något blir fel?<i aria-hidden="true"></i></summary><p>Kontakta oss på contact@tcgswap.gg eller via supportchatten med order- eller ärendenummer och vad som hänt. Skicka inte tillbaka något innan du fått instruktioner från oss.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-end" aria-labelledby="h-end">
+  <div class="wrap rv">
+    <h2 id="h-end">Vilket pack <em>river du först?</em></h2>
+    <div class="ctas">
+      <a class="btn btn-gold" href="https://tcgswap.gg/packs">Öppna packs</a>
+      <a class="btn btn-ghost" href="https://tcgswap.gg/sell-to-us">Sälj dina kort</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo" href="#top">TCG<span>Swap</span></a>
+        <p style="margin-top:10px;max-width:36ch">Öppna packs med fysiska Pokémonkort, sälj dina kort direkt och samla i din Vault.</p>
+        <div class="soc">
+          <a href="https://discord.gg/Dy8AdBvmSr" aria-label="Discord"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.5 15.5 0 0 0-5.4 0L8.8 4a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.8 16.7a16.8 16.8 0 0 0 5 2.6l1.1-1.7a10.7 10.7 0 0 1-1.7-.8l.4-.3a11.9 11.9 0 0 0 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a16.7 16.7 0 0 0 5-2.6c.5-4.3-.7-8-3.3-11.4zM8.7 14.5c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg></a>
+          <a href="https://www.instagram.com/tcgswapgg/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.tiktok.com/@tcgswapgg" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.2 1.8 3.7 4 3.9v3.2a7.6 7.6 0 0 1-4-1.2v6.3A6.2 6.2 0 1 1 10.3 9v3.3a3 3 0 1 0 2.9 3V3h3.3z"/></svg></a>
+          <a href="https://x.com/Tcgswapgg" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.3l-4.9-6.4L5.2 21H2.1l7.3-8.3L1.8 3h6.4l4.4 5.9L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Sälj, öppna & köp</h4><a href="https://tcgswap.gg/sell-to-us">Sälj direkt</a><a href="https://tcgswap.gg/packs">Öppna packs</a><a href="#snart">Köp kort (snart)</a></div>
+      <div><h4>Resurser</h4><a href="https://tcgswap.gg/om-oss">Om oss</a><a href="https://tcgswap.gg/paketering">Paketera dina kort</a><a href="https://tcgswap.gg/faq">Vanliga frågor</a><a href="https://tcgswap.gg/jobba-med-oss">Jobba med oss</a></div>
+      <div><h4>Kontakt</h4><a href="mailto:contact@tcgswap.gg">contact@tcgswap.gg</a><span style="display:block;padding:6px 0">Level 100 AB · Hofors</span></div>
+    </div>
+    <p class="legal">TCGSwap är inte anslutet till, sponsrat av eller godkänt av The Pokémon Company, Nintendo, Game Freak eller Creatures. Kortbilder: TCGdex. Pokémon och tillhörande varumärken tillhör sina respektive rättighetsinnehavare.</p>
+    <div class="mark" aria-hidden="true">TCGSWAP</div>
+  </div>
+</footer>
+
+<!-- SÄLJPANEL -->
+<section id="forslag" aria-labelledby="h-fp">
+  <div class="wrap fp">
+    <div>
+      <span class="eyebrow">Förslaget från SveBlush</span>
+      <h2 id="h-fp">Samma TCGSwap. Tydligare, snabbare, och säljer mer.</h2>
+      <p style="margin-top:14px;color:#55525C;font-size:17px;max-width:54ch">Jag har gått igenom tcgswap.gg i mobil och dator. Era funktioner är starka. Startsidan berättar bara inte det tillräckligt tydligt. Det här är skillnaden:</p>
+      <ol>
+        <li><span><b>Tre tydliga vägar</b> (Öppna, Sälj, snart Köp) i stället för karusell plus fyra rutor. Besökaren vet direkt vad den kan göra.</span></li>
+        <li><span><b>Packöppningen går att prova i första skärmen.</b> Riv packet ovan: det är känslan ni säljer, så den kommer först.</span></li>
+        <li><span><b>Förtroendet syns på startsidan.</b> "Inga egna odds, inget plockas ut" står i dag längst ner på packsidan. Det är svaret på den första frågan alla har.</span></li>
+        <li><span><b>Inga löften som inte håller.</b> Startsidan säger "Köp direkt" men butiken säger "Kommer snart". Här är den märkt Snart, och Rip n Ship får en egen plats.</span></li>
+        <li><span><b>Ett fönster i taget.</b> På Sälj direkt kan cookies, giveaway och inloggning i dag ligga ovanpå varandra i mobilen.</span></li>
+        <li><span><b>Mobil först.</b> Stor knappyta, fast knapprad i botten och en sida som laddar snabbt.</span></li>
+      </ol>
+      <p style="margin-top:16px;color:#55525C;font-size:14.5px">Ni behåller er plattform: konton, Swish, Vault och packmotorn. Det här är skalet runt den. Kortbilderna är från TCGdex och er logga läggs in när ni säger ja.</p>
+    </div>
+    <div class="fbox">
+      <h3>Vill ni gå vidare med sidan?</h3>
+      <p>Ett sms, ett samtal eller ett svar på mejlet räcker. Jag anpassar efter er feedback inom ett dygn.</p>
+      <a class="btn btn-gold" id="yes" href="mailto:sveblushab@gmail.com?subject=TCGSwap%20%C2%B7%20vi%20vill%20g%C3%A5%20vidare&body=Hej%20Elliot!%20Vi%20vill%20g%C3%A5%20vidare%20med%20sidan%20(TCGSwap).">Ja, vi vill gå vidare</a>
+      <a class="btn btn-ghost" id="ring" href="tel:+46793415737">Ring Elliot · 079-341 57 37</a>
+      <a class="btn btn-ghost" id="talk" href="mailto:sveblushab@gmail.com?subject=TCGSwap%20%C2%B7%20fr%C3%A5gor%20om%20f%C3%B6rslaget">Hellre prata först</a>
+      <div class="who"><span class="av" aria-hidden="true">EB</span><div><b>Elliot Bergström · SveBlush</b><span>Hemsidor och webbshoppar · Gävleborg</span></div></div>
+      <small>Förhandsvisning byggd av SveBlush. Inte TCGSwaps officiella webbplats.</small>
+    </div>
+  </div>
+</section>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn-gold" href="https://tcgswap.gg/packs">Öppna pack</a>
+  <a class="btn btn-ghost" href="https://tcgswap.gg/sell-to-us">Sälj kort</a>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const img=(p,q='high')=>`https://assets.tcgdex.net/en/${p}/${q}.webp`;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Riktiga drag från "Bästa hitsen" på tcgswap.gg/packs, 14 dec 2026 */
+const HITS=[
+ ['Umbreon ex','Prismatic Evolutions','sv/sv08.5/161','16 390 kr'],
+ ['Mega Charizard X ex','Phantasmal Flames','me/me02/125','11 300 kr'],
+ ['Charizard V','Brilliant Stars','swsh/swsh9/154','4 517 kr'],
+ ['Charizard ex','151','sv/sv03.5/199','3 964 kr'],
+ ['Mega Dragonite ex','Ascended Heroes','me/me02.5/290','3 285 kr'],
+ ['Pikachu ex','Surging Sparks','sv/sv08/238','2 772 kr'],
+ ['Mega Greninja ex','Chaos Rising','me/me04/116','2 451 kr'],
+ ['Blastoise ex','151','sv/sv03.5/200','2 002 kr'],
+ ['Mega Darkrai ex','Pitch Black','me/me05/116','1 829 kr'],
+ ['Team Rocket\'s Moltres ex','Destined Rivals','sv/sv10/229','1 681 kr']
+];
+const tr=$('#track');
+const one=HITS.map(h=>`<div class="tk-it"><img src="${img(h[2],'low')}" alt="" loading="lazy" width="30" height="42"><div><b>${h[0]}<span class="v">${h[3]}</span></b><small>${h[1]}</small></div></div>`).join('');
+tr.innerHTML=one+one.replace(/<div class="tk-it">/g,'<div class="tk-it" aria-hidden="true">');
+
+/* Rivbart pack: tre pack, fyra vanliga kort + hitten (riktigt drag) */
+const SETS=[
+ {n:'Prismatic Evolutions',p:'209 kr',h:285,c:['sv/sv08.5/074','sv/sv08.5/033','sv/sv08.5/005','sv/sv08.5/022'],hit:0},
+ {n:'Phantasmal Flames',p:'159 kr',h:12,c:['me/me02/010','me/me02/020','me/me02/033','me/me02/047'],hit:1},
+ {n:'151',p:'399 kr',h:205,c:['sv/sv03.5/001','sv/sv03.5/004','sv/sv03.5/007','sv/sv03.5/025'],hit:3}
+];
+let cur=0,busy=false;
+const st=$('#stage'),pack=$('#pack'),cards=$('#cards'),tag=$('#tag');
+const xs=innerWidth<900?[-92,-46,0,46,92]:[-150,-75,0,75,150],rs=[-14,-7,0,7,14];
+function pre(s){[...s.c,HITS[s.hit][2]].forEach(p=>{const i=new Image();i.src=img(p)})}
+function setPack(i){
+  cur=i;const s=SETS[i];
+  $$('.setpick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set==i));
+  pack.style.setProperty('--h',s.h);$('#pname').textContent=s.n;$('#pprice').textContent=s.p;
+  const order=[...s.c.slice(0,2),HITS[s.hit][2],...s.c.slice(2)];
+  cards.innerHTML=order.map((p,k)=>`<div class="card${k===2?' hit':''}" style="--i:${k};--x:${xs[k]}px;--r:${rs[k]}deg"><div class="cin"><div class="face back"><i>TCGSwap</i></div><div class="face front"><img src="${img(p)}" alt="${k===2?HITS[s.hit][0]:'Kort ur '+s.n}" width="150" height="209"></div></div></div>`).join('');
+  st.classList.remove('ripped','done');tag.classList.remove('on');pre(s);
+}
+function rip(){
+  if(busy||st.classList.contains('ripped'))return;busy=true;
+  st.classList.add('ripped');
+  const cs=$$('#cards .card'),seq=[0,1,3,4,2];
+  const base=RM?0:750,step=RM?0:320;
+  seq.forEach((k,j)=>setTimeout(()=>cs[k].classList.add('flip'),base+j*step));
+  setTimeout(()=>{const h=HITS[SETS[cur].hit];$('#tname').textContent=h[0];$('#tval').textContent=h[3];tag.classList.add('on');st.classList.add('done');busy=false},base+seq.length*step+250);
+}
+pack.addEventListener('click',rip);
+$('#again').addEventListener('click',()=>setPack((cur+1)%SETS.length));
+$$('.setpick button').forEach(b=>b.addEventListener('click',()=>{if(!busy)setPack(+b.dataset.set)}));
+setPack(0);
+
+/* Packs (tcgswap.gg/packs, 14 dec 2026) */
+const PACKS=[
+ ['Mega Brave (M1L)','jp',49,null,'140 i lager',330],
+ ['Storm Emerald (M6)','jp',49,null,'124 i lager',150],
+ ['Abyss Eye (M5)','jp',49,null,'102 i lager',250],
+ ['30th Celebration','en',169,229,'33 i lager',45],
+ ['Chaos Rising','en',89,null,'75 i lager',275],
+ ['Pitch Black','en',85,null,'26 i lager',260],
+ ['Destined Rivals','en',149,null,'45 i lager',350],
+ ['Phantasmal Flames','en',159,null,'19 i lager',10],
+ ['Ascended Heroes','en',199,null,'20 i lager',200],
+ ['Prismatic Evolutions','en',209,null,'Slutsålt',290]
+];
+$('#pgrid').innerHTML=PACKS.map(p=>`<a class="pt" href="https://tcgswap.gg/packs" data-l="${p[1]}"><div class="mini" style="--h:${p[5]}"><span class="lang">${p[1]==='jp'?'JP':'EN'}</span><b>${p[0].replace(/ \(.+\)/,'')}</b></div><span class="nm">${p[0]}${p[1]==='jp'?' · Japanska':''}</span><span class="row"><span><span class="pr">${p[2]} kr</span>${p[3]?`<span class="was">${p[3]} kr</span>`:''}</span><span class="stock${p[4]==='Slutsålt'?' out':''}">${p[4]}</span></span></a>`).join('');
+$$('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  $$('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  $$('#pgrid .pt').forEach(t=>t.hidden=!(b.dataset.f==='alla'||t.dataset.l===b.dataset.f));
+}));
+
+/* Vault-demo */
+const V=['sv/sv08.5/161','me/me02/125','sv/sv03.5/199','sv/sv08/238','me/me04/116','sv/sv03.5/200','sv/sv08.5/074','sv/sv03.5/025','me/me02.5/290'];
+const vg=$('#vg');
+vg.innerHTML=V.map((p,i)=>`<button type="button" class="vc${[0,1,3].includes(i)?' sel':''}" aria-pressed="${[0,1,3].includes(i)}" aria-label="Markera kort"><img src="${img(p,'low')}" alt="" loading="lazy" width="90" height="126"></button>`).join('');
+const cnt=()=>{$('#vcount').textContent=$$('.vc.sel').length+' valda'};
+vg.addEventListener('click',e=>{const c=e.target.closest('.vc');if(!c)return;c.classList.toggle('sel');c.setAttribute('aria-pressed',c.classList.contains('sel'));cnt()});
+
+/* Skick-knappar (demo) */
+$$('.cond button').forEach(b=>b.addEventListener('click',()=>$$('.cond button').forEach(x=>x.setAttribute('aria-pressed',x===b))));
+
+/* Meny, mobilrad, reveal */
+const hd=$('#top'),mb=$('#mbar'),hero=$('.hero');
+let tick=false;
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const y=scrollY;hd.classList.toggle('tight',y>20);mb.classList.toggle('on',y>hero.offsetHeight*.7&&y<document.getElementById('forslag').offsetTop-innerHeight);tick=false})},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+/* Pausa bandet när det inte syns */
+new IntersectionObserver(es=>es.forEach(e=>tr.style.animationPlayState=e.isIntersecting?'running':'paused')).observe(tr);
+
+/* Säljpanel: ja-vägar (sms på mobil) + tratt */
+const MOB=matchMedia('(pointer:coarse)').matches;
+if(MOB)$('#yes').href='sms:+46793415737?&body='+encodeURIComponent('Ja, vi vill gå vidare med sidan (TCGSwap).');
+const ev=(e,p)=>{try{window.sbEv&&window.sbEv(e,p)}catch(_){}};
+let po=false;const pOpen=h=>{if(!po){po=true;ev('panel_oppnad',{hur:h})}};
+$$('[data-panel]').forEach(a=>a.addEventListener('click',()=>pOpen('knapp')));
+new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&pOpen('scroll')),{threshold:.35}).observe($('#forslag'));
+if(location.hash==='#forslag')pOpen('lank');
+$('#yes').addEventListener('click',()=>ev('ja_klick',{kanal:MOB?'sms':'mejl'}));
+$('#ring').addEventListener('click',()=>ev('ja_klick',{kanal:'ring'}));
+$('#talk').addEventListener('click',()=>ev('ja_klick',{kanal:'prata'}));
+})();
+</script>
+<script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){var sbId='anon-'+Math.random().toString(36).slice(2);window.sbEv=function(e,p){var q={slug:'tcgswap',mobil:innerWidth<700,$current_url:location.href,$process_person_profile:false};for(var k in (p||{}))q[k]=p[k];navigator.sendBeacon('https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'phc_wP9WM2RCqjbhnnLc5vghUwTms4P7swYvSCBHRWLp5Wxh',event:e,distinct_id:sbId,properties:q}))};window.sbEv('forslag_visning',{las_saljpanel:location.hash==='#forslag'})}}catch(e){}</script>
+</body>
+</html>
