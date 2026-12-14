@@ -206,3 +206,22 @@ label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}input,selec
 .grid .gh:first-child{margin-top:0}.grid .gh small{font:700 12px Inter,system-ui,sans-serif;color:var(--mut)}.grid .gh .link{margin-left:auto;font-size:14px}
 @media(max-width:780px){.grid .gh{font-size:21px}.tools select{flex:1 1 100%}}
 @media(max-width:780px){.p .im:has(.nyb) .st{display:none}}
+
+/* Hero 1.3: tre fria kort som svävar */
+.stack.fly{height:460px;perspective:1200px}
+.fly .k{position:absolute;width:39%;border-radius:4.5%/3.3%;overflow:hidden;filter:drop-shadow(0 30px 40px rgba(0,0,0,.65));will-change:transform;animation:flyk 7s ease-in-out infinite}
+.fly .k img{display:block;width:100%;height:auto}
+.fly .k::after{content:"";position:absolute;inset:-10%;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.38) 48%,rgba(150,215,255,.28) 51%,rgba(255,170,235,.2) 54%,transparent 62%);transform:translateX(-120%);animation:flash 5.5s cubic-bezier(.6,0,.3,1) infinite;mix-blend-mode:screen;pointer-events:none}
+.fly .k1{left:0;top:70px;--r:-12deg;animation-delay:-2.2s;border-radius:2.5%/1.6%}
+.fly .k1::after{animation-delay:1.8s}
+.fly .k2{right:0;top:24px;--r:10deg;animation-delay:-4.6s}
+.fly .k2::after{animation-delay:3.4s}
+.fly .k3{left:25%;top:70px;width:50%;--r:-2deg;z-index:2;animation-duration:6.2s;filter:drop-shadow(0 34px 44px rgba(0,0,0,.7)) drop-shadow(0 0 34px rgba(255,198,26,.28))}
+.fly .k3::after{animation-delay:.4s}
+@keyframes flyk{0%,100%{transform:translateY(0) rotate(var(--r)) rotateY(0deg)}50%{transform:translateY(-16px) rotate(calc(var(--r) + 2deg)) rotateY(6deg)}}
+@keyframes flash{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.fly .spark{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 12px 3px rgba(255,220,120,.8);opacity:0;animation:spk2 4s ease-in-out infinite;z-index:3}
+.fly .s1{left:20%;top:60px}.fly .s2{right:12%;top:250px;animation-delay:1.4s}.fly .s3{left:58%;top:430px;animation-delay:2.7s}
+@keyframes spk2{0%,100%{opacity:0;transform:scale(.4)}45%{opacity:1;transform:scale(1.2)}60%{opacity:0;transform:scale(.4)}}
+@media (max-width:900px){.stack.fly{height:290px}.fly .k{width:37%}.fly .k1{top:50px}.fly .k2{top:30px}.fly .k3{top:40px;left:26%;width:48%}.fly .s3{top:260px}}
+@media (prefers-reduced-motion:reduce){.fly .k,.fly .k::after,.fly .spark{animation:none}.fly .k1{transform:rotate(-12deg)}.fly .k2{transform:rotate(10deg)}.fly .k3{transform:rotate(-2deg)}}
