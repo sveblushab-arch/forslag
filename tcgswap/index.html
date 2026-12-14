@@ -43,7 +43,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opa
 main,header,footer,.pbar{position:relative;z-index:1}
 
 /* förslagsrad */
-.pbar{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:6px 14px;background:#000;border-bottom:1px solid var(--line);font-size:13px;color:var(--mut)}
+.pbar{white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:6px 14px;background:#000;border-bottom:1px solid var(--line);font-size:13px;color:var(--mut)}
 .pbar b{color:var(--ink);font-weight:600}
 .pbar a{color:var(--gold);font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
 .pbar .long{display:none}
@@ -96,6 +96,7 @@ h1 em{font-style:normal;color:var(--gold);display:block;text-shadow:0 0 40px rgb
 .stage-top{position:absolute;left:14px;right:14px;top:12px;display:flex;justify-content:space-between;align-items:center;z-index:5;font:600 12px var(--mono);color:var(--mut)}
 .stage-top b{color:var(--ink)}
 .setpick{display:flex;gap:6px}
+@media(max-width:520px){.stage-top .hint{display:none}}
 .setpick button{min-height:32px;padding:0 10px;border:1px solid var(--line2);border-radius:8px;font:600 11.5px var(--mono);color:var(--mut);background:rgba(0,0,0,.3)}
 .setpick button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
 @media(max-width:420px){.setpick button{padding:0 8px;font-size:10.5px}}
@@ -145,11 +146,11 @@ h1 em{font-style:normal;color:var(--gold);display:block;text-shadow:0 0 40px rgb
 .card.hit .front::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.5) 50%,transparent 65%) -100% 0/250% 100%;mix-blend-mode:overlay;animation:holo 2.2s .2s ease-in-out infinite}
 @keyframes holo{to{background-position:150% 0}}
 .stage.ripped .card.hit.flip{transform:translate(calc(-50% + var(--x)),-58%) rotate(0deg) scale(1.12)}
-.tag{position:absolute;left:50%;bottom:22px;transform:translate(-50%,14px);opacity:0;z-index:6;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:rgba(15,14,16,.88);border:1px solid rgba(245,180,42,.5);backdrop-filter:blur(8px);transition:transform .45s cubic-bezier(.2,1.4,.4,1),opacity .3s;white-space:nowrap;max-width:calc(100% - 28px)}
-.tag.on{transform:translate(-50%,0);opacity:1}
+.tag{position:absolute;left:14px;bottom:16px;transform:translateY(14px);opacity:0;z-index:6;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:9px 14px;border-radius:12px;background:rgba(15,14,16,.88);border:1px solid rgba(245,180,42,.5);backdrop-filter:blur(8px);transition:transform .45s cubic-bezier(.2,1.4,.4,1),opacity .3s;white-space:nowrap;max-width:calc(100% - 150px)}
+.tag.on{transform:none;opacity:1}
 .tag .nm{font-weight:700;font-size:14px;overflow:hidden;text-overflow:ellipsis}
 .tag .v{font:700 15px var(--mono);color:var(--gold)}
-.again{position:absolute;right:14px;bottom:76px;z-index:6;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line2);background:rgba(0,0,0,.45);font:600 12.5px var(--mono);color:var(--ink);opacity:0;pointer-events:none;transition:opacity .3s}
+.again{position:absolute;right:14px;bottom:16px;z-index:6;min-height:48px;padding:0 14px;border-radius:10px;border:1px solid var(--line2);background:rgba(0,0,0,.45);font:600 12.5px var(--mono);color:var(--ink);opacity:0;pointer-events:none;transition:opacity .3s}
 .stage.done .again{opacity:1;pointer-events:auto}
 .stage-note{position:absolute;left:14px;bottom:12px;right:14px;z-index:5;font:500 10.5px var(--mono);color:var(--mut2);text-align:center}
 .stage.done .stage-note{opacity:0}
@@ -190,12 +191,12 @@ h2 em{font-style:normal;color:var(--gold)}
 .way .st.soon{background:rgba(245,180,42,.08);color:var(--gold);border-color:rgba(245,180,42,.3)}
 .way.main{background:linear-gradient(160deg,#2A1F0A,var(--s1) 60%);border-color:rgba(245,180,42,.3)}
 .way.main h3{font-size:56px}
-.way .art{position:absolute;right:-18px;top:54px;display:flex;opacity:.95;pointer-events:none}
+.way .art{display:flex;margin:18px 0 22px 34px;pointer-events:none}
 .way .art img{width:78px;border-radius:5px;box-shadow:0 16px 30px -8px rgba(0,0,0,.8);margin-left:-34px}
 .way .art img:nth-child(1){transform:rotate(-12deg) translateY(10px)}
 .way .art img:nth-child(2){transform:rotate(-2deg)}
 .way .art img:nth-child(3){transform:rotate(10deg) translateY(12px)}
-@media(max-width:899px){.way .art{top:48px}.way .art img{width:64px;margin-left:-28px}}
+@media(max-width:899px){.way .art img{width:66px;margin-left:-28px}.way.main h3{font-size:48px}}
 .way.dim{background:repeating-linear-gradient(135deg,var(--s1) 0 14px,#18171C 14px 28px)}
 
 /* packs */
@@ -216,7 +217,8 @@ h2 em{font-style:normal;color:var(--gold)}
 .mini b{font-family:var(--disp);font-weight:400;font-size:clamp(19px,2.6vw,24px);line-height:.92;color:#fff;padding:0 8px;text-shadow:0 2px 0 rgba(0,0,0,.35);text-transform:uppercase}
 .lang{position:absolute;top:12px;left:10px;font:700 9.5px var(--mono);letter-spacing:.08em;padding:3px 6px;border-radius:4px;background:rgba(0,0,0,.45);color:#fff}
 .pt .nm{font-weight:600;font-size:14.5px;line-height:1.3;min-height:2.6em}
-.pt .row{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:6px}
+.pt .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:8px;gap:2px 8px}
+.pt .row>span:first-child{white-space:nowrap}
 .pt .pr{font:700 17px var(--mono)}
 .pt .was{font:500 12px var(--mono);color:var(--mut2);text-decoration:line-through;margin-left:6px}
 .pt .stock{font-size:12px;color:var(--live);white-space:nowrap}
@@ -288,7 +290,7 @@ h2 em{font-style:normal;color:var(--gold)}
 .soon-g{display:grid;gap:14px}
 @media(min-width:900px){.soon-g{grid-template-columns:1.4fr 1fr}}
 .rip{position:relative;padding:clamp(28px,5vw,48px);border-radius:var(--r2);overflow:hidden;border:1px solid rgba(245,180,42,.35);background:radial-gradient(80% 120% at 100% 0%,rgba(245,180,42,.22),transparent 60%),var(--s1);min-height:320px;display:flex;flex-direction:column}
-.rip .big{font-family:var(--disp);font-size:clamp(70px,14vw,140px);line-height:.85;letter-spacing:.02em}
+.rip .big{margin-top:18px;font-family:var(--disp);font-size:clamp(70px,14vw,140px);line-height:.85;letter-spacing:.02em}
 .rip .big span{color:var(--gold)}
 .rip p{color:#D4D2CE;max-width:40ch;margin:16px 0 22px}
 .stamp{position:absolute;top:22px;right:22px;transform:rotate(8deg);padding:8px 14px;border:2px solid var(--gold);border-radius:8px;font:400 22px var(--disp);letter-spacing:.06em;color:var(--gold)}
@@ -376,7 +378,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 120px;color:var(--mut);fo
 <a class="skip" href="#main">Hoppa till innehållet</a>
 
 <div class="pbar" role="note">
-  <span class="short"><b>Förhandsvisning</b> · inte officiell webbplats ·</span>
+  <span class="short"><b>Förhandsvisning</b> · ej officiell ·</span>
   <span class="long"><b>Förslag från SveBlush till TCGSwap</b> · förhandsvisning, inte officiell webbplats ·</span>
   <a href="#forslag" data-panel="lank">Se förslaget →</a>
 </div>
@@ -416,7 +418,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 120px;color:var(--mut);fo
 
     <div class="stage rv" id="stage" aria-label="Prova att riva ett pack">
       <div class="stage-top">
-        <span><b>Prova</b> · tryck på packet</span>
+        <span><b>Prova</b><span class="hint"> · tryck på packet</span></span>
         <div class="setpick" role="group" aria-label="Välj pack att prova">
           <button type="button" data-set="0" aria-pressed="true">Prismatic</button>
           <button type="button" data-set="1" aria-pressed="false">Phantasmal</button>
@@ -559,7 +561,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 120px;color:var(--mut);fo
             <button type="button" aria-pressed="false">Spelat</button>
           </div>
         </div>
-        <div class="offer"><span>Vi betalar</span><b id="offer">Visas direkt på riktiga sidan</b></div>
+        <div class="offer"><span>Vi betalar</span><b id="offer">Visas direkt</b></div>
         <div class="pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Swish-numret verifieras med BankID, så pengarna går till rätt person.</div>
         <a class="btn btn-gold" href="https://tcgswap.gg/sell-to-us">Sälj dina kort</a>
       </div>
