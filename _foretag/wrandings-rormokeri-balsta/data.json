@@ -1,0 +1,249 @@
+{
+  "slug": "wrandings-rormokeri-balsta",
+  "namn": "Wrandings Rörmokeri",
+  "bolag": "Wrandings Rörmokeri AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Wrandings",
+    "Rörmokeri"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Sjövägen 20",
+  "postnr": "746 31",
+  "stad": "Bålsta",
+  "telefon": "08-10 12 00",
+  "telefonIntl": "+468101200",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "608 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "VVS": [
+      [
+        "Service och felsökning",
+        "Snabb hjälp hemma",
+        "ROT-avdrag"
+      ],
+      [
+        "Byte och reparation",
+        "Blandare, ventiler, beredare",
+        "ROT-avdrag"
+      ],
+      [
+        "Badrumsrenovering",
+        "Säker Vatten",
+        "ROT-avdrag"
+      ],
+      [
+        "Kök och köksrenovering",
+        "Rördragning",
+        "ROT-avdrag"
+      ]
+    ],
+    "Värme och vatten": [
+      [
+        "Värmepumpar",
+        "Bergvärme och luft",
+        "ROT-avdrag"
+      ],
+      [
+        "Värmesystem",
+        "Injustering",
+        "Offert"
+      ],
+      [
+        "Kyla och AC",
+        "Installation",
+        "Offert"
+      ],
+      [
+        "Eget vatten",
+        "Vattenrening",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "608",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Stockholm, Uppsala och Västmanland."
+    },
+    {
+      "big": "2017",
+      "titel": "startade vi",
+      "text": "Lokal rörmokare i Bålsta."
+    },
+    {
+      "big": "4,7",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    }
+  ],
+  "faq": [
+    [
+      "Var jobbar ni?",
+      "I Stockholms och Uppsala län från Bålsta, och i Västmanland från Västerås."
+    ],
+    [
+      "Är ni Säker Vatten-utbildade?",
+      "Ja, all personal är utbildad inom Säker Vatten."
+    ],
+    [
+      "Får jag ROT-avdrag?",
+      "Ja, 30 % på arbetskostnaden – vi sköter allt åt er."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 08-10 12 00 eller mejla, så får ni en offert."
+    ]
+  ],
+  "seo": {
+    "title": "Wrandings Rörmokeri – rörmokare i Bålsta, Stockholm och Västerås",
+    "description": "Allt inom VVS: service, badrum, värmepumpar och vattenrening. 4,7 på Reco med 608 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska göras?",
+    "prisNot": "Varje jobb får en egen offert – ring så kommer vi ut och tittar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer kunderna oss",
+    "varforRubrik": "Allt inom VVS",
+    "kontaktRubrik": "Behöver ni en rörmokare?",
+    "kontaktText": "Ring eller mejla, så får ni en offert.",
+    "rubrik": "Rörmokaren i Bålsta",
+    "ingress": "Service, badrum, värmepumpar och vattenrening i Stockholm, Uppsala och Västmanland. 4,7 på Reco med 608 omdömen.",
+    "pitchRubrik": "Wrandings, 608 omdömen – men Instagram-knappen går till Facebook",
+    "pitchIngress": "Ni har redan det svåraste: hundratals nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 5000,
+    "doman": "wrandings.se",
+    "idag": [
+      "Instagram- och Facebook-knapparna är omkastade",
+      "Telefonnumren går inte att trycka på",
+      "Sidan säger 4,8 på Reco, Reco säger 4,7",
+      "Inga öppettider på startsidan"
+    ],
+    "medSida": [
+      "Länkar som går rätt",
+      "Ring med ett tryck",
+      "Rätt betyg överallt",
+      "Öppettiderna syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "kontakt@wrandings.se",
+    "hej": "Mikael",
+    "ert": "företaget",
+    "iakttagelse": "Wrandings Rörmokeri har 608 omdömen på Reco, och kunderna lyfter snabb service och återkoppling.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Instagram-knappen går till Facebook och tvärtom",
+        "forbattring": "På den nya går länkarna rätt",
+        "kalla": "er hemsida 14 dec ('INSTAGRAM' → https://www.facebook.com/balstarormokeri 'FACEBOOK' → https://www.instagram.com/balstarormokeri/)"
+      },
+      {
+        "brist": "Telefonnumren på startsidan går inte att trycka på",
+        "forbattring": "På den nya ringer man direkt",
+        "kalla": "er hemsida 14 dec ('08-10 12 00' och '021-300 600' utan länk, format-detection telephone=no)"
+      }
+    ],
+    "nyttVarde": "En sak till: er sida säger 4,8 på Reco, men där står i dag 4,7 med 608 omdömen. Den nya visar alltid rätt siffra.",
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Ring med ett tryck."
+      ],
+      [
+        "Rätt länkar",
+        "Instagram och Facebook går rätt."
+      ],
+      [
+        "Omdömena först",
+        "Era 608 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "mindre än ett blandarbyte",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "28 december",
+    "amne": "Wrandings, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-1"
+  },
+  "kallor": [
+    "https://wrandings.se/ (Firecrawl 14 dec 2026) – kontakt@wrandings.se, '08-10 12 00' och '021-300 600' utan tel-länk, 'Sjövägen 20 746 31 Bålsta', 'Ängsgärdsgatan 9 721 30 Västerås', 'INSTAGRAM' → https://www.facebook.com/balstarormokeri 'FACEBOOK' → https://www.instagram.com/balstarormokeri/, 'Bålsta Rörmokeri blir nu Wrandings Rörmokeri', 'Etablerat 2017', '4,8 på RECO', 'All personal är utbildade inom Säker Vatten', '30% rot-avdrag', tjänster service/felsökning, badrum, kyla/AC, värmesystem, byte/reparation, eget vatten, värmepumpar, kök",
+    "https://www.reco.se/wrandings-rormokeri (WebFetch 14 dec 2026, kopia 8 dec) – 4,7 (608 omdömen), senaste 2026-12-02, Mån–fre 07:00–16:00, Lör–sön stängt, 08-10 12 00, Sjövägen 20 Bålsta",
+    "allabolag /what/ (Firecrawl 14 dec 2026) – Wrandings Rörmokeri AB, Bålsta, oms. 2025 25 248 tkr, 10 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-14",
+    "kopsignal": 5,
+    "signaler": "Lyft: omkastade sociala länkar + nummer ej klickbara +2, 608 omdömen +2, VVS +1 (oms. 25 Mkr, resultat ej kontrollerat)",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://wrandings.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-14",
+    "brister": [
+      "doda_lankar (Instagram → facebook.com, Facebook → instagram.com)",
+      "tel_ej_klickbar",
+      "fel_innehall (4,8 på sajten, 4,7 på Reco)"
+    ]
+  }
+}

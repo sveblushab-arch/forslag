@@ -1,5 +1,19 @@
 # Kandidatkö – leads som bara saknar 1–3 kontroller
 
+## Del A 14 dec 03:23 – 9 byggda (alla Lyft, pris-1 startad: A,B,A,B,A,B,A,B,A)
+**Lärdom 14 dec:** v.51 huvudbransch städ/fönsterputs. 3 agenter (ca 78 WebSearch + 116 WebFetch) på Reco-profiler med tider + egen sajt gav ca 44 kandidater på 3 min; huvudpasset sajtkollade 27 sajter (markdown, 1 kredit) → 9 med verifierbara brister. Bästa bristtyperna i dag: **olika telefonnummer på sajten och Reco** (Klart Rent, All Städ, Victoria Golv), olika ort/adress (Lundby: Lilla Edet vs Göteborg; Gottfridssons: två adresser på startsidan), nummer som inte går att trycka på (Wix med format-detection=no), stavfel i rubriker/knappar, omkastade sociala länkar. allabolag /what/ hittar inte alltid namn med "i" (All Städ i Malmö → sök "All Städ Malmö").
+Byggda: Klart Rent (Malmö), All Städ Malmö, Lundby Städhjälp (Göteborg), Gottfridssons Flytt & Städ (Borgholm), Villoeco Städ (Märsta), Fönsterputskompaniet (Mölndal), Victoria Golv (Solna), Clean Choice (Täby), Wrandings Rörmokeri (Bålsta).
+### Nästan klara 14 dec
+- **Öviks Städservice AB, Örnsköldsvik** (Reco 4,4/134, info@oviksstad.se, AB oms 4,9 Mkr; brister VERIFIERADE: Reco-tider "Mån: 07:00-00:00, Tis-Sön: Stängt" mot sajtens "365 dagar om året", numret i sidfoten ej klickbart, © 2023) – SAKNAR verifierbara öppettider (Reco fel, sajten inga).
+- **Stark Service Fönsterputs, Höganäs** (Reco 4,3/910, info@ssfonsterputs.se; brister: "{title}"/"{vendor_count}" mallrester, telefonen i sidfoten ej klickbar) – bolagsform EJ hittad på allabolag (sök bolaget bakom).
+- **Qasaro AB, Täby** (Reco 5,0/116, info@qasaro.se; "ITROTTANDE", blogglänkar till startsidan, språk en) – Täby städ redan byggt 14 dec (Clean Choice) → efter 28 dec.
+- **MD Badrumsrenovering i Göteborg AB** (Reco 4,9/71, kontakt@md-badrumsrenovering.se; adress Hisings Backa på sajten mot Övre Olskroksgatan på Reco, nummer/mejl ej klickbara, "El-Abete") – Göteborg bygg (Sedin 11 dec) → efter 25 dec. Bolagsform ej kollad.
+- **Promast AB / Södertörns Städ, Tumba** (Reco 4,8/68, info@promast.se) – svaga brister (namnbyte, 49A/49B).
+- **Klassiska Städ, Jönköping** (Reco 4,5/577, info@klassiskastad.se) – telefonnumret "036-207 97" verkar sakna en siffra på både sajt och Reco – verifiera innan det används.
+- **Elektrotjänst i Skåne AB** (Reco 4,7/34, info@elrenovering.se, BaseKit) – svaga brister.
+### Bortvalda 14 dec (sök inte igen)
+Moderna sajter utan brist: MTN Städ Helsingborg (ny sajt, bara Reco-nummer avviker), Putsväck, Städly, CleanHouse i Väst, Mälardalenrent, Mr Helper, FRESAB, Edenbergs VVS, Kalmar VVS. Kedja/stor: Dreamclean (= Hemfrid), Walter Hansson (Elkedjan, 40 pers), Elteknik i Lund, Städpulsen, Interputs, Såklart, Älvis. Enskild firma: Laodicea Städservice (Falun). Viking VVS (svag), Aros Flytt (4,0, svag).
+
 ## Del A 11 dec 03:23 – 11 byggda (alla Lyft, inga bilverkstäder/däck – paus t.o.m. 6 jan enligt order 10 dec)
 **Lärdom 11 dec:** Bästa källan utanför verkstäderna: Reco-profiler som VISAR öppettider + egen webbplats → Firecrawl markdown på sajten (1 kredit, onlyMainContent false, excludeTags img/svg/script/style/iframe) → allabolag /what/ (1 kredit). Agenten hittade profilerna snabbast med WebSearch allowed_domains ["reco.se"] på tidsfraser, t.ex. `"Mån-Fre: 07:00-16:00" målare AB`. Brister som höll: helgtider sajt mot Reco, nummer/mejl som länkar till startsidan eller '#', mallrester ("Big Title", "@wix", "#1 #2 #3"), "Ring oss" med fel nummer, prisfel startsida mot prislista, gamla tävlingar, olika adresser/nummer sajt–Reco–allabolag, motstridig ROT-text. Moderna sajter (Webflow, nya WordPress från webbyrå) har nästan aldrig brister – hoppa direkt.
 **Bilverkstad/däck är PAUSADE t.o.m. 6 jan 2027 (order 10 dec)** – kandidaterna nedan från 4–10 dec ligger kvar till januari. Inga kedjeadresser (adbilverkstad, mekopartner, meca, dackpartner, point-s, dackteam) och inga @telia.com som ny mottagare.

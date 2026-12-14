@@ -1,0 +1,254 @@
+{
+  "slug": "gottfridssons-borgholm",
+  "namn": "Gottfridssons Flytt & Städ",
+  "bolag": "Gottfridssons Flytt & Städ AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Gottfridssons",
+    "Flytt"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Hammarvägen 2",
+  "postnr": "387 35",
+  "stad": "Borgholm",
+  "telefon": "0485-50 25 04",
+  "telefonIntl": "+46485502504",
+  "bokning": null,
+  "instagram": null,
+  "facebook": "https://www.facebook.com/GottfridssonsFlytt",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "1 020 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Flytt": [
+      [
+        "Bohagsflytt",
+        "Hem och villa",
+        "RUT-avdrag"
+      ],
+      [
+        "Kontorsflytt",
+        "Företag och kontor",
+        "Offert"
+      ],
+      [
+        "Packning",
+        "Vi packar åt er",
+        "RUT-avdrag"
+      ],
+      [
+        "Magasinering",
+        "Förvaring av bohag",
+        "Offert"
+      ]
+    ],
+    "Städ": [
+      [
+        "Flyttstädning",
+        "Inför överlämningen",
+        "RUT-avdrag"
+      ],
+      [
+        "Hemstädning",
+        "Regelbundet",
+        "RUT-avdrag"
+      ],
+      [
+        "Fönsterputs",
+        "Hem och företag",
+        "RUT-avdrag"
+      ],
+      [
+        "Byggstädning",
+        "Efter renovering",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "1 020",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Kalmar och på Öland."
+    },
+    {
+      "big": "1988",
+      "titel": "startade firman",
+      "text": "Familjeföretag i andra generationen."
+    },
+    {
+      "big": "4,7",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    }
+  ],
+  "faq": [
+    [
+      "Var jobbar ni?",
+      "På Öland och i hela Kalmar län, med bas i Borgholm."
+    ],
+    [
+      "Kan ni ta både flytt och städ?",
+      "Ja – flytt, packning, flyttstädning och magasinering i ett."
+    ],
+    [
+      "Får jag RUT-avdrag?",
+      "Ja, på flytt, packning och flyttstädning för privatpersoner."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 0485-50 25 04 eller mejla, så får ni en offert."
+    ]
+  ],
+  "seo": {
+    "title": "Gottfridssons Flytt & Städ – flytt och städ på Öland och i Kalmar",
+    "description": "Flytt, packning, flyttstädning och magasinering från Borgholm sedan 1988. 4,7 på Reco med 1 020 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska göras?",
+    "prisNot": "Priset beror på uppdraget – ring så får ni ett prisförslag.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "flytt",
+    "enhetPlural": "flyttar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Öland oss",
+    "varforRubrik": "Flytt och städ sedan 1988",
+    "kontaktRubrik": "Dags att flytta?",
+    "kontaktText": "Ring eller mejla, så får ni en offert på flytt och städ.",
+    "rubrik": "Flytt och städ på Öland",
+    "ingress": "Flytt, packning, flyttstädning och magasinering från Borgholm. 4,7 på Reco med 1 020 omdömen.",
+    "pitchRubrik": "Gottfridssons, 1 020 omdömen – men startsidan visar två adresser",
+    "pitchIngress": "Ni har redan det svåraste: över tusen nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 6000,
+    "doman": "gottfridssonsflytt.se",
+    "idag": [
+      "Startsidan visar två olika adresser",
+      "Menyvalet Packning leder till lediga tjänster",
+      "Ett ord saknas i texten om er",
+      "Ingen öppettid på startsidan"
+    ],
+    "medSida": [
+      "En adress som stämmer",
+      "Menyn leder rätt",
+      "Genomläst text",
+      "Öppettiderna syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@gottfridssonsflytt.se",
+    "hej": "Henrik",
+    "ert": "företaget",
+    "iakttagelse": "Gottfridssons Flytt & Städ har 1 020 omdömen på Reco, och kunderna lyfter att inget skadas vid flytten.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Startsidan visar två olika adresser i Borgholm",
+        "forbattring": "Den nya visar en adress",
+        "kalla": "er hemsida 14 dec ('Hammarvägen 2, 387 35 Borgholm' och 'Energivägen 1 387 31 Borgholm')"
+      },
+      {
+        "brist": "Packning i menyn leder till lediga tjänster",
+        "forbattring": "På den nya leder menyn rätt",
+        "kalla": "er hemsida 14 dec ('Packning' → https://www.gottfridssonsflytt.se/lediga-tjanster/)"
+      }
+    ],
+    "nyttVarde": "En sak till: på er startsida står det ”Flytt- & Städfirma i har många års erfarenhet”, där ett ord fattas. Den nya är genomläst.",
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt adress",
+        "En adress, samma överallt."
+      ],
+      [
+        "Fler offerter",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Era 1 020 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som en flytt",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "28 december",
+    "amne": "Gottfridssons, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1"
+  },
+  "kallor": [
+    "https://www.gottfridssonsflytt.se/ (Firecrawl 14 dec 2026) – info@gottfridssonsflytt.se, 0485-502 504, 'Hammarvägen 2, 387 35 Borgholm' och 'Energivägen 1 387 31 Borgholm', menyn 'Packning' → /lediga-tjanster/, 'Flytt & städfirma i Kalmar och på Öland sedan 1988', 'Henrik Gottfridsson som på senare tid tagit över efter sina föräldrar', 'Gottfridssons Flytt- & Städfirma i har många års erfarenhet', tjänster bohags-/kontorsflytt, packning, packmaterial, samtransporter, studentflytt, flytt-/kontors-/byggstäd, fönsterputs, hemstäd, magasinering",
+    "https://www.reco.se/gottfridssons-flytt-stad-ab (WebFetch 14 dec 2026, kopia 9 dec) – 4,7 (1 020 omdömen), senaste 2026-12-07, Mån–Fre 08–17, Lör–Sön stängt, 0485-50 25 04, Hammarvägen 2 387 35 Borgholm",
+    "allabolag /what/ (Firecrawl 14 dec 2026) – AB, oms. 2025 11 519 tkr, 12 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-14",
+    "kopsignal": 5,
+    "signaler": "Lyft: två adresser på startsidan + fel menylänk +2, 1 020 omdömen +2, städ/flytt +1 (oms. 11,5 Mkr, resultat ej kontrollerat)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.gottfridssonsflytt.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-14",
+    "brister": [
+      "olika_adresser (Hammarvägen 2 och Energivägen 1 på startsidan)",
+      "doda_lankar ('Packning' → lediga tjänster)",
+      "stavfel ('Städfirma i har')"
+    ]
+  },
+  "stil": {
+    "acc": "#c8102e",
+    "font": "Quicksand",
+    "kalla": "https://www.gottfridssonsflytt.se/ (Firecrawl branding, mätt 2026-12-14)"
+  }
+}

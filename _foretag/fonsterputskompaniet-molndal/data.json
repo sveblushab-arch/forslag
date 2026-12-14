@@ -1,0 +1,238 @@
+{
+  "slug": "fonsterputskompaniet-molndal",
+  "namn": "Fönsterputskompaniet",
+  "bolag": "Fönsterputskompaniet Väst AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Fönsterputs",
+    "kompaniet"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Häradsgatan 26 B",
+  "postnr": "431 42",
+  "stad": "Mölndal",
+  "telefon": "073-050 50 55",
+  "telefonIntl": "+46730505055",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/fonsterputskompaniet/",
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,9",
+      "antal": "547 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Privat": [
+      [
+        "Fönsterputs",
+        "Villa och lägenhet",
+        "RUT-avdrag"
+      ],
+      [
+        "Abonnemang",
+        "Putsning med jämna mellanrum",
+        "RUT-avdrag"
+      ],
+      [
+        "Fönsterputs på öarna",
+        "Göteborgs skärgård",
+        "RUT-avdrag"
+      ]
+    ],
+    "Företag och BRF": [
+      [
+        "Fönsterputs för företag",
+        "Små och stora",
+        "Offert"
+      ],
+      [
+        "Bostadsrättsföreningar",
+        "Hela fastigheten",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "547",
+      "titel": "omdömen på Reco",
+      "text": "Kunder från Göteborg till Kungsbacka."
+    },
+    {
+      "big": "50 %",
+      "titel": "RUT-avdrag",
+      "text": "Privatpersoner betalar halva arbetskostnaden."
+    }
+  ],
+  "faq": [
+    [
+      "Var putsar ni?",
+      "I Göteborg, Mölndal och Kungsbacka med omnejd, även på öarna."
+    ],
+    [
+      "Har ni abonnemang?",
+      "Ja, från enstaka putsningar till abonnemang."
+    ],
+    [
+      "Putsar ni åt företag och BRF?",
+      "Ja, både små och stora företag och bostadsrättsföreningar."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 073-050 50 55 eller mejla, så får ni en offert."
+    ]
+  ],
+  "seo": {
+    "title": "Fönsterputskompaniet – fönsterputs i Mölndal, Göteborg och Kungsbacka",
+    "description": "Fönsterputs för privatpersoner, BRF och företag i Göteborg, Mölndal och Kungsbacka. 4,9 på Reco med 547 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska putsas?",
+    "prisNot": "Priset beror på uppdraget – ring så får ni ett prisförslag.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "putsning",
+    "enhetPlural": "putsningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Göteborg oss",
+    "varforRubrik": "Rena fönster, i tid",
+    "kontaktRubrik": "Dags för rena fönster?",
+    "kontaktText": "Ring eller mejla, så får ni en offert.",
+    "rubrik": "Fönsterputs i Mölndal",
+    "ingress": "Fönsterputs för hem, BRF och företag i Göteborg, Mölndal och Kungsbacka. 4,9 på Reco med 547 omdömen.",
+    "pitchRubrik": "Fönsterputskompaniet, 4,9 på Reco – men numret går inte att ringa från sidan",
+    "pitchIngress": "Ni har redan det svåraste: 547 nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 800,
+    "doman": "fonsterputskompaniet.se",
+    "idag": [
+      "Numret går inte att trycka på",
+      "Stavfelet RESLUTAT i en rubrik",
+      "Inga omdömen på sidan",
+      "Kampanjen tar mest plats"
+    ],
+    "medSida": [
+      "Ring med ett tryck",
+      "Genomläst text",
+      "Era 547 omdömen syns",
+      "Tjänsterna först"
+    ]
+  },
+  "mejl": {
+    "till": "info@fonsterputskompaniet.se",
+    "hej": "Pontus",
+    "ert": "företaget",
+    "iakttagelse": "Fönsterputskompaniet har 4,9 på Reco med 547 omdömen, och kunderna lyfter punktligheten.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Numret på startsidan går inte att trycka på",
+        "forbattring": "På den nya ringer man direkt",
+        "kalla": "er hemsida 14 dec ('073 - 050 50 55' utan länk, format-detection telephone=no)"
+      },
+      {
+        "brist": "En rubrik har stavfelet RESLUTAT",
+        "forbattring": "Den nya är genomläst",
+        "kalla": "er hemsida 14 dec ('FÖNSTERPUTS FÖR DIG SOM VÄRDESÄTTER RESLUTAT')"
+      }
+    ],
+    "nyttVarde": "En sak till: era 547 omdömen på Reco syns inte någonstans på er sida. På den nya står de överst.",
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Ring med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Era 547 omdömen syns direkt."
+      ],
+      [
+        "Genomläst",
+        "Inga stavfel."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två fönsterputsningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "28 december",
+    "amne": "Fönsterputskompaniet, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1"
+  },
+  "kallor": [
+    "https://www.fonsterputskompaniet.se/ (Firecrawl 14 dec 2026) – info@fonsterputskompaniet.se, '073 - 050 50 55' utan tel-länk, 'Öppettider: Vardagar 07.00 - 17.00', 'Göteborg, Mölndal, Kungsbacka', 'grundades i januari 2023', 'FÖNSTERPUTS FÖR DIG SOM VÄRDESÄTTER RESLUTAT', privatperson/öarna/Varberg/företag, abonnemang, inga omdömen på sidan",
+    "https://www.reco.se/fonsterputskompaniet-vast-ab (WebFetch 14 dec 2026, kopia 11 nov) – 4,9 (547 omdömen), senaste 2026-11-09, Mån-Fre 07:00-17:00, 073-050 50 55, Häradsgatan 431 42 Mölndal",
+    "allabolag /what/ (Firecrawl 14 dec 2026) – AB, Häradsgatan 26 b Mölndal, oms. 2025 1 680 tkr, 2 anställda, ledamot Pontus Boman"
+  ],
+  "status": {
+    "byggd": "2026-12-14",
+    "kopsignal": 5,
+    "signaler": "Lyft: nummer ej klickbart + stavfel i rubrik +2, 547 omdömen +2, fönsterputs +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.fonsterputskompaniet.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-14",
+    "brister": [
+      "tel_ej_klickbar ('073 - 050 50 55' utan länk)",
+      "stavfel ('RESLUTAT')",
+      "saknar_omdomen"
+    ]
+  },
+  "stil": {
+    "acc": "#386998",
+    "kalla": "https://www.fonsterputskompaniet.se/ (Firecrawl branding, mätt 2026-12-14)"
+  }
+}

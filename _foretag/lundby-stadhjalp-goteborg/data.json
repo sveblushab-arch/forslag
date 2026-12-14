@@ -1,0 +1,244 @@
+{
+  "slug": "lundby-stadhjalp-goteborg",
+  "namn": "Lundby Städhjälp",
+  "bolag": "Lundby Städhjälp AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Lundby",
+    "Städhjälp"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Enekullegatan 6",
+  "postnr": "418 75",
+  "stad": "Göteborg",
+  "telefon": "073-768 13 51",
+  "telefonIntl": "+46737681351",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,8",
+      "antal": "285 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Hemstädning",
+        "Samma städare varje gång",
+        "RUT-avdrag"
+      ],
+      [
+        "Storstädning",
+        "Grundligt, hela hemmet",
+        "RUT-avdrag"
+      ],
+      [
+        "Flyttstädning",
+        "Inför flytten",
+        "RUT-avdrag"
+      ],
+      [
+        "Visningsstädning",
+        "Inför försäljning",
+        "RUT-avdrag"
+      ]
+    ],
+    "Fastighet och företag": [
+      [
+        "Trappor och tvättstugor",
+        "För BRF och fastighet",
+        "Offert"
+      ],
+      [
+        "Kontorsstädning",
+        "Efter era behov",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "285",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Göteborg med omnejd."
+    },
+    {
+      "big": "15",
+      "titel": "års erfarenhet",
+      "text": "Nästan 15 år av städning."
+    }
+  ],
+  "faq": [
+    [
+      "Får jag samma städare?",
+      "Vi strävar efter att ni får en egen lokalvårdare som alltid kommer till er."
+    ],
+    [
+      "Får jag RUT-avdrag?",
+      "Ja, på hemstädning, flyttstädning, storstädning och visningsstädning."
+    ],
+    [
+      "Kan ni komma på hembesök?",
+      "Ja, hembesöket är kostnadsfritt."
+    ],
+    [
+      "Hur snabbt svarar ni?",
+      "Oftast inom 24 timmar. Ring 073-768 13 51 eller mejla."
+    ]
+  ],
+  "seo": {
+    "title": "Lundby Städhjälp – städfirma i Göteborg",
+    "description": "Hemstäd, storstäd, flyttstäd och trappstäd i Göteborg. 4,8 på Reco med 285 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring så får ni ett prisförslag.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Göteborg oss",
+    "varforRubrik": "Samma städare varje gång",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så bokar vi ett kostnadsfritt hembesök.",
+    "rubrik": "Städhjälp i Göteborg",
+    "ingress": "Hemstäd, storstäd, flyttstäd och trappstäd från Hisingen. 4,8 på Reco med 285 omdömen.",
+    "pitchRubrik": "Lundby Städhjälp, 4,8 på Reco – men er sida säger en annan ort",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder och samma städare varje gång. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2500,
+    "doman": "lundbystadhjalp.se",
+    "idag": [
+      "Sidan säger Lilla Edet, Reco säger Göteborg",
+      "Numret och mejlen går inte att trycka på",
+      "Inga öppettider på startsidan",
+      "Inga priser eller RUT-exempel"
+    ],
+    "medSida": [
+      "Rätt adress överallt",
+      "Ring eller mejla med ett tryck",
+      "Öppettiderna syns direkt",
+      "Tydligt vad som ingår"
+    ]
+  },
+  "mejl": {
+    "till": "info@lundbystadhjalp.se",
+    "hej": "Krzysztof",
+    "ert": "företaget",
+    "iakttagelse": "Lundby Städhjälp har 4,8 på Reco med 285 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Er sida säger Lilla Edet, Reco säger Göteborg",
+        "forbattring": "Den nya visar rätt adress",
+        "kalla": "er hemsida 14 dec ('Solringsvägen 20, 463 32 Lilla Edet') och Reco ('Enekullegatan 6, 418 75 Göteborg')"
+      },
+      {
+        "brist": "Numret på startsidan går inte att trycka på",
+        "forbattring": "På den nya ringer man direkt",
+        "kalla": "er hemsida 14 dec ('0737 681 351' och 'info@lundbystadhjalp.se' utan länk)"
+      }
+    ],
+    "nyttVarde": "En sak till: er startsida visar inga öppettider, fast Reco säger måndag till fredag 8–17. Den nya visar tiderna direkt.",
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt adress",
+        "Samma ort på sidan som på Reco."
+      ],
+      [
+        "Fler samtal",
+        "Ring eller mejla med ett tryck."
+      ],
+      [
+        "Omdömena först",
+        "Era 285 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "28 december",
+    "amne": "Lundby Städhjälp, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-1"
+  },
+  "kallor": [
+    "https://www.lundbystadhjalp.se/ (Firecrawl 14 dec 2026) – info@lundbystadhjalp.se, 0737 681 351 (utan länk), 'Solringsvägen 20 463 32 Lilla Edet', 'nästan 15 års erfarenhet', 'egen personlig lokalvårdare', kostnadsfritt hembesök, 'Vi svarar oftast inom 24h', tjänster hemstäd/visningsstäd/flyttstäd/storstäd/trappor-tvättstugor/kontor",
+    "https://www.reco.se/lundby-stadhjalp-ab (WebFetch 14 dec 2026, kopia 12 dec) – 4,8 (285 omdömen), senaste 2026-11-18, Mån–Fre 08–17, Lör–Sön stängt, 073-768 13 51, Enekullegatan 6 418 75 Göteborg",
+    "allabolag /what/ (Firecrawl 14 dec 2026) – AB, Enekullegatan 6 a Göteborg, oms. 2025 11 653 tkr, 16 anställda, ledamot Krzysztof Grzybowski"
+  ],
+  "status": {
+    "byggd": "2026-12-14",
+    "kopsignal": 5,
+    "signaler": "Lyft: olika ort sajt/Reco + kontaktuppgifter ej klickbara +2, 285 omdömen +2, städ +1 (oms. 11,7 Mkr, resultat ej kontrollerat)",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.lundbystadhjalp.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-14",
+    "brister": [
+      "olika_adresser (Lilla Edet på sajten, Göteborg på Reco och allabolag)",
+      "tel_ej_klickbar (nummer och mejl utan länk)",
+      "saknar_tider"
+    ]
+  },
+  "stil": {
+    "acc": "#3a5b70",
+    "font": "Roboto",
+    "kalla": "https://www.lundbystadhjalp.se/ (Firecrawl branding, mätt 2026-12-14)"
+  }
+}

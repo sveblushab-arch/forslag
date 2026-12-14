@@ -1,0 +1,259 @@
+{
+  "slug": "clean-choice-taby",
+  "namn": "Clean Choice",
+  "bolag": "Clean Choice AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Clean",
+    "Choice"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Propellervägen 4B",
+  "postnr": "183 62",
+  "stad": "Täby",
+  "telefon": "08-120 595 50",
+  "telefonIntl": "+46812059550",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/cleanchoice.se/",
+  "facebook": "https://www.facebook.com/CleanchoiceAB",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,6",
+      "antal": "518 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7.5,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7.5,
+      16.5
+    ],
+    [
+      "Fredag",
+      7.5,
+      16.5
+    ],
+    [
+      "Lördag",
+      9,
+      15
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Provstädning",
+        "Testa innan abonnemang",
+        "RUT-avdrag"
+      ],
+      [
+        "Hemstädning",
+        "Slipp städa på helgen",
+        "RUT-avdrag"
+      ],
+      [
+        "Storstädning",
+        "Med jämna mellanrum",
+        "RUT-avdrag"
+      ],
+      [
+        "Flyttstädning",
+        "Utbildad personal",
+        "RUT-avdrag"
+      ],
+      [
+        "Fönsterputs",
+        "Hem och kontor",
+        "RUT-avdrag"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Efter företagets behov",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "För BRF och fastighet",
+        "Offert"
+      ],
+      [
+        "Byggstädning",
+        "Efter renoveringen",
+        "Offert"
+      ],
+      [
+        "Visningsstädning",
+        "Inför visningen",
+        "RUT-avdrag"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "518",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i hela Storstockholm."
+    },
+    {
+      "big": "10",
+      "titel": "års erfarenhet",
+      "text": "Städföretag i Täby."
+    },
+    {
+      "big": "4,6",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    }
+  ],
+  "faq": [
+    [
+      "Kan jag testa först?",
+      "Ja, boka en provstädning innan ni bestämmer er för regelbunden hemstädning."
+    ],
+    [
+      "Var städar ni?",
+      "I hela Storstockholm, från Täby och Vallentuna till Södermalm och Huddinge."
+    ],
+    [
+      "Får jag RUT-avdrag?",
+      "Ja, vi drar det direkt på offerten eller fakturan."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 08-120 595 50 eller mejla, så bokar vi ett hembesök."
+    ]
+  ],
+  "seo": {
+    "title": "Clean Choice – städfirma i Täby och Stockholm",
+    "description": "Hemstädning, provstädning, flyttstäd och kontorsstäd i Täby och hela Storstockholm. 4,6 på Reco med 518 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Priset beror på uppdraget – ring så får ni ett prisförslag.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Täby oss",
+    "varforRubrik": "Städning med 518 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så bokar vi ett hembesök och en offert.",
+    "rubrik": "Städfirman i Täby",
+    "ingress": "Hemstäd, provstäd, flyttstäd och kontorsstäd i hela Storstockholm. 4,6 på Reco med 518 omdömen.",
+    "pitchRubrik": "Clean Choice, 518 omdömen – men en knapp på er sida heter köntakta",
+    "pitchIngress": "Ni har redan det svåraste: kunder som stannar i flera år. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2500,
+    "doman": "cleanchoice.se",
+    "idag": [
+      "En knapp heter köntakta",
+      "Om oss i menyn leder ingenstans",
+      "Jobbknappen heter Visa lediaga jobb",
+      "Telefonen saknas i sidfoten"
+    ],
+    "medSida": [
+      "Genomläst text",
+      "Menyn leder rätt",
+      "Jobbsidan lätt att hitta",
+      "Ring med ett tryck överallt"
+    ]
+  },
+  "mejl": {
+    "till": "info@cleanchoice.se",
+    "hej": "Anna",
+    "ert": "företaget",
+    "iakttagelse": "Clean Choice har 518 omdömen på Reco, och kunderna lyfter punktlighet och noggrannhet.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Knappen för att boka hembesök heter köntakta",
+        "forbattring": "Den nya är genomläst",
+        "kalla": "er hemsida 14 dec ('köntakta' → https://www.cleanchoice.se/kontakt/ under 'Boka ett hembesök')"
+      },
+      {
+        "brist": "Om oss i menyn leder ingenstans",
+        "forbattring": "På den nya leder menyn rätt",
+        "kalla": "er hemsida 14 dec ('Om oss' → https://www.cleanchoice.se/#)"
+      }
+    ],
+    "nyttVarde": "En sak till: knappen till jobbsidan på er startsida heter Visa lediaga jobb, och ni anställer ju löpande. Den nya är genomläst.",
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler bokningar",
+        "Hembesök med ett tryck."
+      ],
+      [
+        "Genomläst",
+        "Inga stavfel på knapparna."
+      ],
+      [
+        "Omdömena först",
+        "Era 518 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "28 december",
+    "amne": "Clean Choice, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1"
+  },
+  "kallor": [
+    "https://www.cleanchoice.se/ (Firecrawl 14 dec 2026) – info@cleanchoice.se, 'Ring oss direkt: 08-120 595 50', 'Propellervägen 4B,183 62 Täby', knappen 'köntakta', ''Om oss' → https://www.cleanchoice.se/#', 'Visa lediaga jobb', 'Vi anställer löpande', '10 års Erfarenhet', provstädning, hem-/stor-/flytt-/kontors-/trapp-/bygg-/visningsstädning, fönsterputs, områden i Storstockholm, VD Anna Retelewska",
+    "https://www.reco.se/clean-choice-ab-taby (WebFetch 14 dec 2026, kopia 11 dec) – 4,6 (518 omdömen), senaste 2026-12-02, 'Mån-Fre: 07:30-16:30', 'Lör: 09:00-15:00', 'Sön: Stängt', 08-120 595 50",
+    "allabolag /what/ (Firecrawl 14 dec 2026) – AB, Täby, oms. 2025 7 882 tkr, 23 anställda, ledamot Anna Maria Retelewska"
+  ],
+  "status": {
+    "byggd": "2026-12-14",
+    "kopsignal": 5,
+    "signaler": "Lyft: stavfel på knappar + död menylänk +2, 518 omdömen +2, städ +1 (anställer löpande enligt sajten, ingen daterad annons)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.cleanchoice.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-14",
+    "brister": [
+      "stavfel ('köntakta', 'lediaga')",
+      "doda_lankar ('Om oss' → '#')",
+      "saknar_tel_sidfot"
+    ]
+  },
+  "stil": {
+    "acc": "#917126",
+    "font": "Alegreya",
+    "kalla": "https://www.cleanchoice.se/ (Firecrawl branding, mätt 2026-12-14)"
+  }
+}

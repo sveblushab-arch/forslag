@@ -62,6 +62,11 @@ Mappar som börjar med `_` publiceras inte av GitHub Pages.
 - **Däckteam-sidor:** visar ofta en standardrad "Stängt 09:00 - 09:20 Samt 12:50 - 13:30" bredvid verkstadens egen lunchtid – det är mallen, inte verkstadens fel.
 - WebSearch-agenter på småbutiker/hantverkare med egen sajt ger ~0 (sajterna syns inte i indexet och WebFetch nekas) – ge dem kedjelistor och Kundernas i stället.
 
+## Källor som gav leads 14 dec (städ/fönsterputs, v.51)
+- Samma väg som 11 dec (Reco-profiler med tider + egen sajt), 3 agenter med ett geografiskt område var → ca 44 kandidater. Sajtkollen i huvudpasset: Firecrawl markdown (1 kredit), sedan allabolag /what/ (1 kredit) och branding (1 kredit) = ca 3–4 krediter per lead.
+- **Jämför alltid sajtens telefonnummer och adress med Reco-profilen** – 5 av 9 leads 14 dec hade en sådan avvikelse. Wix-sajter med `format-detection telephone=no` och nummer som ren text = numret går inte att trycka på.
+- allabolag /what/: skriv namnet utan "i"/"AB" om första sökningen ger 0 (All Städ i Malmö → All Städ Malmö).
+
 ## Källor som gav leads 11 dec (utan verkstäder – order 10 dec)
 - Reco-profiler som visar **öppettider + egen webbplats** är det snabbaste vägen till Lyft-leads i städ, måleri, bygg och VVS. Hitta dem med WebSearch `allowed_domains: ["reco.se"]` på tidsfraser: `"Mån-Fre: 07:00-16:00" målare AB`, `"Mån-Fre: 08:00-17:00" städ AB` osv. (en agent hittade 13–16 profiler på ca 20 sökningar).
 - Reco-profilen går att hämta med WebFetch; egna sajter nekas ofta av WebFetch – öppna dem med Firecrawl `formats: ["markdown"]`, `onlyMainContent: false`, `excludeTags: [img, svg, picture, script, style, iframe]` (1 kredit). Bolagsform + omsättning: Firecrawl `allabolag.se/what/<namn>` (1 kredit). Ca 3 krediter per färdigt lead.
