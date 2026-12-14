@@ -1,6 +1,6 @@
 (function(){
 const MODE=window.MD_MODE||"reservera",B=window.MD_BASE||"",SHOP=MODE==="shop",MAX=2;
-const P=(window.MD_P||[]).filter(p=>SHOP||!p.kort),H=window.MD_H,EV=window.MD_EV;
+const P=(window.MD_P||[]).filter(p=>SHOP||!p.kort),H=window.MD_H,EV=window.MD_EVS||window.MD_EV;
 // Shopify-läge (temat på mdcards.se): pris, lager och variant kommer från Shopify. Handle i Shopify = id i produkter.js.
 const SH=window.MD_SHOP,GIFT={};
 function shAp(p,s){p.v=s.v;p.pris=s.pris;p.antal=s.antal;p.status=!s.av?"s":(s.antal!=null&&s.antal<=3?"f":"i");if(s.bild){p.bild=s.bild;p.bilder=s.bilder&&s.bilder.length?s.bilder:[s.bild]}}
@@ -155,7 +155,7 @@ if(SH&&Object.keys(GIFT).length){const eg=$('#amts [data-a="eget"]');if(eg)eg.re
 const MAN=["jan","feb","mar","apr","maj","jun","jul","aug","sep","okt","nov","dec"];
 function ics(e){const d=new Date(e.d),f=x=>x.toISOString().replace(/[-:]/g,"").replace(/\.\d+/,""),t=new Date(d.getTime()+2*36e5);
  return "data:text/calendar;charset=utf-8,"+encodeURIComponent(`BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nDTSTART:${f(d)}\nDTEND:${f(t)}\nSUMMARY:MDcards: ${e.t}\nLOCATION:MDcards, Norra Stapeltorgsgatan 11, Gävle\nDESCRIPTION:${e.x}\nEND:VEVENT\nEND:VCALENDAR`)}
-const EVR=EV.filter(e=>!e.ex&&new Date(e.d)>new Date()),EVX=EVR.length?EVR:EV.filter(e=>e.ex).map((e,k)=>{const n=new Date();n.setDate(n.getDate()+[5,12,20][k%3]);const z=x=>String(x).padStart(2,"0");return {...e,d:n.getFullYear()+"-"+z(n.getMonth()+1)+"-"+z(n.getDate())+"T"+e.d.slice(11)}});const evs=EVX.filter(e=>new Date(e.d)>new Date()).sort((a,b)=>new Date(a.d)-new Date(b.d));
+const EVR=EV.filter(e=>!e.ex&&new Date(e.d)>new Date()),EVX=(EVR.length||window.MD_EVS)?EVR:EV.filter(e=>e.ex).map((e,k)=>{const n=new Date();n.setDate(n.getDate()+[5,12,20][k%3]);const z=x=>String(x).padStart(2,"0");return {...e,d:n.getFullYear()+"-"+z(n.getMonth()+1)+"-"+z(n.getDate())+"T"+e.d.slice(11)}});const evs=EVX.filter(e=>new Date(e.d)>new Date()).sort((a,b)=>new Date(a.d)-new Date(b.d));
 $("#ev").innerHTML=evs.length?evs.map((e,i)=>{const d=new Date(e.d);return `<article class="evp${i===0?" big":""}"><div class="evd"><b>${d.getDate()}</b><span>${MAN[d.getMonth()]}</span><small>kl ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}</small></div>
  <div class="evb">${e.ex?'<span class="tag">Exempel</span> ':""}<span class="tag t2">${esc(e.typ)}</span><h3>${esc(e.t)}</h3><p>${esc(e.x)}</p>${i===0?`<div class="cd" data-cd="${e.d}"></div>`:""}<a class="btn sm ghost" href="${ics(e)}" download="mdcards-event.ics">+ Lägg i kalendern</a></div></article>`}).join(""):`<p class="empty">Inga event just nu. Följ oss på Instagram så missar du inget.</p>`;
 function tick(){document.querySelectorAll("[data-cd]").forEach(el=>{let ms=new Date(el.dataset.cd)-new Date();if(ms<0)ms=0;const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,sx=Math.floor(ms/1e3)%60;
