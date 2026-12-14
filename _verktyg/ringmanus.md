@@ -27,3 +27,10 @@ Dagens lista ger varje lead en rad "Svaghet:". Öppna med den, inte med dig sjä
 - Saknar de sida: "När jag sökte [bransch] i [ort] kom [konkurrent] upp med [antal] omdömen. Er hittade jag bara i kataloger, och där står olika tider."
 - Säg aldrig att sidan är ful eller att den som byggt den gjort dåligt jobb. Prata om kunderna de tappar.
 - Bara fakta som står i listan. Gissa aldrig.
+
+## Referens: MDcards (från 14 dec, skriftligt ja i avtalet)
+- **När de frågar vem du är eller om du gjort det förut:** "Ja, senast byggde jag webbshoppen åt MDcards, Pokémonbutiken i Gävle. Den gick live 14 december, kolla gärna mdcards.se. Jag kan skicka länken till hur vi gjorde."
+- **Länk att skicka efter samtalet:** sveblush.shop/pages/case-mdcards
+- **Säg aldrig** vad MDcards betalade, och hitta inte på något de sagt. Det finns inget citat än.
+- **Butiker (kort, spel, present, cykel, kläder, hobby):** öppna med referensen: "Jag byggde nyss en webbshop åt en butik i Gävle där lagret i butiken och på nätet är samma, så kunderna kan köpa och hämta. Säljer ni något sådant online i dag?" Pris: 6 990 kr en gång + 449 kr/mån exkl. moms, Shopifys avgift tillkommer. Säljsida: sveblush.shop/pages/webbshop-foretag
+- **Gävle och Sandviken:** erbjud att ses i butiken. Ortssida: sveblush.shop/pages/hemsida-gavle
