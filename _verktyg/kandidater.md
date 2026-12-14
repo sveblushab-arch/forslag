@@ -105,6 +105,12 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 14 dec (Dagens lista, places_search – betyget BELAGT, v.51 städ/fönsterputs, ingen verkstad/däck)
+- SR Städ & Tjänster AB, Falun, städ/flytt – Google 4,8/64 – 072-760 41 81 – Google anger öppet alla dagar 07–24 (kolla mot egen sida). Konkurrent: HomeMaid Falun (kedja) 4,7/127.
+- Anderssons Städ Fönsterputs AB, Falun, fönsterputs/städ – Google 4,0/18 – 023-290 80 – mån–fre 07–16. Konkurrent: HomeMaid Falun 4,7/127; SR Städ 4,8/64.
+- Anyta Måleri, Enköping, måleri – Google 4,4/15 – 070-795 09 58 – Google säger "öppet dygnet runt" alla dagar (troligen fel tider = möjlig brist). Bolagsform okänd: kontrollera AB/HB/KB. Konkurrent: Zober Måleri AB 4,5/4.
+- Mer El AB, Kristinehamn, el – Google 4,3/11 – 0550-41 18 89 – mån–fre 07–16. Omdömen nämner att de inte ringer tillbaka (känsligt – använd inte som svaghet). Konkurrent: Elkontroll AB 4,5/2.
+
 ## Google Maps-kandidater 11 dec (Dagens lista, places_search – betyget BELAGT, order 10 dec: ingen verkstad/däck)
 Kolla för alla: egen hemsida (domänkoll eller Lyft), offentlig e-post på egen domän (inte kedja, inte telia), bolagsform (bara AB/HB/KB får mejl).
 - Eltjänst i Falköping AB, Falköping – el (även butik), Google 4,6/68, 0515-71 12 44, mån–fre 10–18, lör 10–13
