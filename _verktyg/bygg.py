@@ -86,7 +86,9 @@ def kontrollera(d):
         fel("mejl.test ska vara \"pris-1\" (A/B-test 3 från 12 dec), \"lank-2\" (gamla leads) eller saknas")
     if d.get("mejl", {}).get("variant") not in (None, "A", "B"):
         fel("mejl.variant ska vara A eller B")
-    if re.search(r"\[[A-ZÅÄÖ ]+\]|XXX|TODO|lorem", blob, re.I):
+    # 14 dec: hakparentes-kollen är skiftlägeskänslig ([SAKNAS], [NAMN]) så att citerad länktext i kallor
+    # (t.ex. [Om oss](…)) inte stoppar bygget i onödan. XXX/TODO/lorem fångas som förut oavsett skiftläge.
+    if re.search(r"\[[A-ZÅÄÖ ]+\]", blob) or re.search(r"XXX|TODO|lorem", blob, re.I):
         fel("platshållare kvar i data.json")
     # Domänkoll (26 nov, efter tre missar: MD Bilreparationer, Jockes Bilservice, Sun Nails hade egna sidor).
     # Krav för nya mejl-leads: domankoll = {"namnDoman": "<namn>.se", "status": "ledig" | "parkerad", "bevis": "..."}.
