@@ -55,6 +55,7 @@ layout = f'''<!DOCTYPE html>
 index = liq(main) + "\n" + liq(tail) + '''
 <script>window.MD_MODE="shop";window.MD_ASSET="{{ 'md-logo.webp' | asset_url | split: 'md-logo.webp' | first }}";window.MD_MEJL={{ shop.email | json }};</script>
 {% render 'md-data' %}
+<script>window.MD_EVS=[{%- for a in blogs.event.articles limit: 30 -%}{%- if a.metafields.custom.datum -%}{"t":{{ a.title | json }},"d":{{ a.metafields.custom.datum.value | date: '%Y-%m-%dT%H:%M' | json }},"typ":{{ a.tags.first | default: 'Event' | json }},"x":{{ a.excerpt_or_content | strip_html | strip | truncate: 280 | json }}},{%- endif -%}{%- endfor -%}];</script>
 <script src="{{ 'produkter.js' | asset_url }}"></script><script src="{{ 'app.js' | asset_url }}"></script><script src="{{ 'instagram.js' | asset_url }}"></script>'''
 (UT / "templates/index.liquid").write_text(index)
 (UT / "snippets/md-data.liquid").write_text('''{%- comment -%} Live från Shopify: pris, lagersaldo (om det spåras), variant och bilder per produkt. Handle = id i produkter.js. {%- endcomment -%}
@@ -92,7 +93,7 @@ for k, v in T.items(): (UT / f"templates/{k}.liquid").write_text(v)
 (UT / "templates/password.liquid").write_text('''{% layout none %}<!DOCTYPE html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MDcards öppnar snart</title>{{ 'app.css' | asset_url | stylesheet_tag }}{{ content_for_header }}</head>
 <body><main id="top"><section style="padding:64px 0"><div class="wrap" style="max-width:520px;text-align:center"><img src="{{ 'md-logo.webp' | asset_url }}" alt="MDcards" width="110" height="110" style="border-radius:50%"><h1>Webbshoppen öppnar snart</h1><p>Butiken på Norra Stapeltorgsgatan 11 i Gävle är öppen alla dagar.</p>{% if shop.password_message != blank %}<p>{{ shop.password_message }}</p>{% endif %}
 <details style="margin-top:24px"><summary>Lösenord</summary>{% form 'storefront_password' %}{{ form.errors | default_errors }}<label for="pw">Lösenord</label><input id="pw" type="password" name="password" autocomplete="current-password"> <button class="btn sm" type="submit">Gå in</button>{% endform %}</details></div></section></main></body></html>''')
-(UT / "config/settings_schema.json").write_text(json.dumps([{"name": "theme_info", "theme_name": "MDcards Signatur", "theme_version": "1.0.1", "theme_author": "SveBlush", "theme_documentation_url": "https://sveblush.shop/pages/hemsidor", "theme_support_url": "https://sveblush.shop/pages/hemsidor"}], ensure_ascii=False, indent=1))
+(UT / "config/settings_schema.json").write_text(json.dumps([{"name": "theme_info", "theme_name": "MDcards Signatur", "theme_version": "1.1.0", "theme_author": "SveBlush", "theme_documentation_url": "https://sveblush.shop/pages/hemsidor", "theme_support_url": "https://sveblush.shop/pages/hemsidor"}], ensure_ascii=False, indent=1))
 (UT / "config/settings_data.json").write_text('{"current":{}}')
 (UT / "locales/sv.default.json").write_text(json.dumps({"general": {"password_page": {"login_form_heading": "Lösenord"}}}, ensure_ascii=False))
 z = R / "shopify" / "mdcards-tema.zip"
