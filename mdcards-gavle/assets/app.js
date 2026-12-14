@@ -82,7 +82,7 @@ function res(p){dl(p,`<form id="rf"><p style="margin:0;color:var(--mut)">Vi koll
  <p style="margin:16px 0 0"><button class="btn red" type="submit" style="width:100%">Skicka reservation</button></p><p class="note" id="rOk" hidden></p></form>`);
  $("#rf").addEventListener("submit",e=>{e.preventDefault();if(SH)return skicka("Reservation: "+p.namn,{namn:$("#rNamn").value,mejl:$("#rMejl").value,tel:$("#rTel").value,text:`Vill reservera ${$("#rAnt").value} st ${p.namn} (${p.sort}). Hämtar: ${$("#rDag").value}.`},"#rOk","<b>Tack!</b> Reservationen är skickad till MDcards. De kollar lagret och mejlar dig när den är undanlagd.");const n=$("#rOk");n.hidden=false;n.classList.add("ok");n.innerHTML="<b>Förhandsvisning:</b> reservationen mejlas till MDcards. De kollar lagret och mejlar dig när den är undanlagd."})}
 function akt(a){const d=a.dataset;d.add?add(d.add):d.res?res(fp(d.res)):d.bev?bev(fp(d.bev)):d.kop?kop(d.kop):bud(fp(d.bud))}
-function kop(id){if(!C.find(x=>x.id===id))C.push({id,n:1});uppd();spark();korg(1)}
+function kop(id){if(!C.find(x=>x.id===id))C.push({id,n:1});uppd();if(SH){korg(0);return kassa()}spark();korg(1)}
 function bud(p){const min=Math.ceil(p.pris*.5);dl(p,`<form id="uf"><p style="margin:0;color:var(--mut)">Utropspris <b style="color:#fff">${kr(p.pris)}</b>. Lägg ett eget prisförslag, så svarar MDcards inom 24 timmar. Säger de ja får du en betallänk i mejlen, och kortet läggs undan åt dig i 48 timmar.</p>
 <label for="uB">Ditt prisförslag (kr)</label><input id="uB" type="number" inputmode="numeric" min="${min}" max="${p.pris-1}" required placeholder="t.ex. ${Math.round(p.pris*.85/10)*10}"><small style="color:var(--mut)">Lägst ${kr(min)}. Vill du betala fullt pris, tryck Köp nu i stället.</small>
 <label for="uN">Namn</label><input id="uN" autocomplete="name" required><label for="uM">E-post</label><input id="uM" type="email" autocomplete="email" required><label for="uT">Mobilnummer (valfritt)</label><input id="uT" type="tel" autocomplete="tel">
@@ -109,7 +109,7 @@ function uppd(){const n=C.reduce((s,x)=>s+x.n,0);document.querySelectorAll(".car
 const sum=()=>C.reduce((s,x)=>s+x.n*fp(x.id).pris,0);
 let gc=0;
 let LEV="hamta";const FRAKT=window.MD_FRAKT??79,frakt=()=>LEV==="postnord"?FRAKT:0;
-function korg(steg){if(!SHOP)return;const d=$("#drawer");d.classList.add("on");$("#shade").classList.add("on");
+function korg(steg){if(!SHOP)return;if(SH&&steg>0)return kassa();const d=$("#drawer");d.classList.add("on");$("#shade").classList.add("on");
  const st=`<div class="steps">${[0,1,2].map(i=>`<span class="${i<=steg?"on":""}"></span>`).join("")}</div>`;
  if(!C.length){$("#drB").innerHTML=st+'<p class="empty">Varukorgen är tom.</p>';$("#drF").innerHTML="";return}
  if(steg===0){$("#drB").innerHTML=st+C.map(x=>{const p=fp(x.id);return `<div class="ci"><img src="${img(p.bild)}" alt=""><div><b style="font-size:14px">${esc(p.namn)}</b><br><small>${esc(p.sort)} · ${kr(p.pris)}</small></div><div class="q"><button type="button" data-q="-1" data-id="${x.id}" aria-label="Färre">−</button><b>${x.n}</b><button type="button" data-q="1" data-id="${x.id}" aria-label="Fler">+</button></div></div>`}).join("")+`<p style="color:var(--mut);font-size:13px">Max ${MAX} av varje, så att fler hinner få.</p>`;
