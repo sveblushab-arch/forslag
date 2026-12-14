@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#070b24}
+body{font-family:Inter,sans-serif;color:#fff}
+#st{position:absolute;inset:0;overflow:hidden;background:radial-gradient(1200px 900px at 20% 10%,rgba(120,60,220,.35),transparent 60%),radial-gradient(1000px 800px at 90% 85%,rgba(30,120,255,.28),transparent 60%),linear-gradient(180deg,#0a0f33,#070b24 60%,#05081a)}
+.grid{position:absolute;left:-50%;right:-50%;bottom:-10%;height:70%;background-image:linear-gradient(rgba(255,198,26,.18) 2px,transparent 2px),linear-gradient(90deg,rgba(255,198,26,.18) 2px,transparent 2px);background-size:120px 120px;transform-origin:50% 0;transform:perspective(900px) rotateX(70deg);mask-image:linear-gradient(180deg,transparent,#000 40%);opacity:.5}
+.dot{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 14px 4px rgba(255,214,110,.7)}
+.layer{position:absolute;inset:0;perspective:1600px;opacity:0}
+.h{font-family:"Lilita One",sans-serif;line-height:.98;text-align:center;letter-spacing:.5px}
+.y{color:#ffc61a}
+.cap{position:absolute;left:0;right:0;text-align:center}
+.pill{display:inline-block;padding:14px 30px;border-radius:999px;border:2px solid rgba(255,198,26,.55);color:#ffc61a;font-weight:800;letter-spacing:3px;font-size:30px;background:rgba(7,11,36,.6)}
+.card{position:absolute;filter:drop-shadow(0 50px 60px rgba(0,0,0,.7));overflow:hidden;border-radius:4.5%/3.3%}
+.card img{display:block;width:100%}
+.shine{position:absolute;inset:-20%;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.45) 48%,rgba(150,215,255,.3) 51%,rgba(255,170,235,.22) 54%,transparent 62%);mix-blend-mode:screen}
+.phone{position:absolute;left:50%;top:470px;width:560px;height:1150px;margin-left:-280px;border-radius:80px;background:#0b0f22;padding:22px;box-shadow:0 0 0 3px #2b3156,0 0 0 10px #12162e,0 80px 120px -30px rgba(0,0,0,.85),0 0 120px rgba(255,198,26,.15);transform-style:preserve-3d}
+.phone .scr{width:100%;height:100%;border-radius:60px;overflow:hidden;position:relative;background:#070b24}
+.phone .scr img{position:absolute;left:0;top:0;width:100%}
+.notch{position:absolute;top:36px;left:50%;width:150px;height:40px;margin-left:-75px;border-radius:30px;background:#000;z-index:3}
+.win{position:absolute;left:50%;top:520px;width:1020px;margin-left:-510px;border-radius:28px;overflow:hidden;background:#0d1230;box-shadow:0 0 0 2px #2b3156,0 80px 120px -30px rgba(0,0,0,.85),0 0 100px rgba(80,140,255,.2)}
+.bar{height:66px;display:flex;align-items:center;gap:12px;padding:0 24px;background:#151a3d}
+.bar i{width:16px;height:16px;border-radius:50%;background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}
+.url{margin-left:20px;flex:1;height:40px;border-radius:20px;background:#0a0e28;display:flex;align-items:center;padding-left:22px;font-size:22px;color:#cfd6ff;font-weight:600}
+.url b{color:#28c840;margin-right:10px;font-size:18px}
+.win .vp{position:relative;height:780px;overflow:hidden}
+.win .vp img{position:absolute;left:-5%;top:0;width:135%}
+.tile{position:absolute;left:50%;top:50%;width:480px;height:620px;margin:-310px 0 0 -240px;border-radius:34px;overflow:hidden;background:#10163a;box-shadow:0 0 0 2px rgba(255,255,255,.12),0 50px 80px -30px rgba(0,0,0,.8);}
+.tile img{width:100%;height:480px;object-fit:cover;display:block}
+.tile div{padding:22px 26px;font-family:"Lilita One";font-size:46px;line-height:1.05}
+.tile small{display:block;font-family:Inter;font-weight:700;font-size:20px;color:#ffc61a;letter-spacing:2px;margin-bottom:6px}
+.feat{position:absolute;left:110px;right:110px;height:150px;border-radius:32px;background:rgba(18,24,64,.85);border:2px solid rgba(255,255,255,.1);display:flex;align-items:center;gap:34px;padding:0 40px;font-size:44px;font-weight:800;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.feat .ic{width:86px;height:86px;border-radius:24px;background:linear-gradient(135deg,#ffc61a,#ff7a1a);display:flex;align-items:center;justify-content:center;font-size:46px;flex:none}
+.feat span{font-weight:500;color:#aab3e0;font-size:30px;display:block;margin-top:4px}
+.logo{position:absolute;left:50%;width:300px;height:300px;margin-left:-150px;border-radius:50%;box-shadow:0 0 0 8px rgba(255,198,26,.6),0 0 120px rgba(255,198,26,.45)}
+</style></head><body>
+<div id="st">
+ <div class="grid" id="grid"></div>
+ <div id="dots"></div>
+
+ <!-- S1 intro -->
+ <div class="layer" id="s1">
+  <div class="card" id="c1" style="width:400px"><img src="hero-g-togepi-gx-jp.webp"><div class="shine"></div></div>
+  <div class="card" id="c2" style="width:440px"><img src="hero-k-mew.webp"><div class="shine"></div></div>
+  <div class="card" id="c3" style="width:520px"><img src="hero-k-mega-gengar.webp"><div class="shine"></div></div>
+  <div class="cap" id="s1t" style="top:150px"><div class="pill">MDCARDS · GÄVLE</div><div class="h" style="font-size:150px;margin-top:34px">Nu är vi<br><span class="y">online!</span></div></div>
+  <div class="cap" id="s1u" style="top:1660px"><div class="h" style="font-size:92px">mdcards.se</div></div>
+ </div>
+
+ <!-- S2 phone -->
+ <div class="layer" id="s2">
+  <div class="cap" id="s2t" style="top:150px"><div class="h" style="font-size:104px">Hela butiken<br><span class="y">i mobilen</span></div></div>
+  <div class="phone" id="ph"><div class="notch"></div><div class="scr"><img id="mimg" src="m_full.jpg"></div></div>
+ </div>
+
+ <!-- S3 browser -->
+ <div class="layer" id="s3">
+  <div class="cap" id="s3t" style="top:170px"><div class="h" style="font-size:100px">Handla online.<br><span class="y">Hämta i butiken.</span></div></div>
+  <div class="win" id="win"><div class="bar"><i></i><i></i><i></i><div class="url"><b>🔒</b>mdcards.se</div></div>
+   <div class="vp"><img id="w1" src="d_hero.jpg"><img id="w2" src="d_sort.jpg" style="opacity:0"><img id="w3" src="d_grad.jpg" style="opacity:0"></div></div>
+  <div class="cap" id="s3u" style="top:1480px;font-size:40px;font-weight:600;color:#cfd6ff">86 produkter · lagret uppdateras direkt</div>
+ </div>
+
+ <!-- S4 shelf carousel -->
+ <div class="layer" id="s4">
+  <div class="cap" id="s4t" style="top:170px"><div class="h" style="font-size:110px">Det här finns<br><span class="y">på hyllan</span></div></div>
+  <div id="ring" style="position:absolute;left:0;right:0;top:640px;height:900px;transform-style:preserve-3d">
+   <div class="tile"><img src="hero-g-togepi-gx-jp.webp" style="object-fit:contain;background:#0d1330;padding:14px"><div><small>PSA 10</small>Graderade kort</div></div>
+   <div class="tile"><img src="hero-k-mega-gengar.webp" style="object-fit:contain;background:#0d1330;padding:14px"><div><small>SINGLES</small>Lösa kort</div></div>
+   <div class="tile"><img src="surging.webp"><div><small>ETB</small>Elite Trainer Box</div></div>
+   <div class="tile"><img src="x-prism-bb.webp"><div><small>BUNDLES</small>Booster bundles</div></div>
+   <div class="tile"><img src="x-inferno-x.webp"><div><small>JAPAN · KINA</small>Asiatiska boxar</div></div>
+   <div class="tile"><img src="x-mega-display.webp"><div><small>DISPLAY</small>Boosterdisplayer</div></div>
+  </div>
+ </div>
+
+ <!-- S5 features -->
+ <div class="layer" id="s5">
+  <div class="cap" id="s5t" style="top:200px"><div class="h" style="font-size:110px">Enkelt att<br><span class="y">handla</span></div></div>
+  <div class="feat" id="f1" style="top:620px"><div class="ic">🏪</div><div>Hämta gratis<span>Norra Stapeltorgsgatan 11</span></div></div>
+  <div class="feat" id="f2" style="top:810px"><div class="ic">📦</div><div>Fri frakt från 470 kr<span>Skickas med PostNord</span></div></div>
+  <div class="feat" id="f3" style="top:1000px"><div class="ic">💳</div><div>Kort, Klarna, Apple Pay<span>Shopifys säkra kassa</span></div></div>
+  <div class="feat" id="f4" style="top:1190px"><div class="ic">🎁</div><div>Presentkort<span>200, 500 eller 1 000 kr</span></div></div>
+ </div>
+
+ <!-- S6 outro -->
+ <div class="layer" id="s6">
+  <img class="logo" id="lg" src="logo.webp" style="top:380px">
+  <div class="cap" id="s6a" style="top:780px"><div class="h" style="font-size:170px"><span class="y">mdcards</span>.se</div></div>
+  <div class="cap" id="s6b" style="top:1010px;font-size:46px;font-weight:700;line-height:1.5">Norra Stapeltorgsgatan 11, Gävle<br><span style="color:#ffc61a">Öppet alla dagar</span></div>
+  <div class="cap" id="s6c" style="top:1700px;font-size:28px;font-weight:600;color:#8d96c9;letter-spacing:1px">Hemsida &amp; webbshop av SveBlush</div>
+ </div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const ob=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const eo=x=>1-Math.pow(1-x,3);
+const p=(t,a,b)=>cl((t-a)/(b-a));
+const S=[[0,3.6],[3.4,9.6],[9.4,15],[14.8,20.6],[20.4,24.8],[24.6,29]];
+// dots
+const D=[];for(let i=0;i<34;i++){const d=document.createElement('div');d.className='dot';$('dots').appendChild(d);D.push({d,x:(i*277)%1080,y:(i*613)%1920,s:.4+((i*37)%10)/10,ph:i*.7})}
+function vis(id,t,[a,b]){const f=Math.min(p(t,a,a+.35),1-p(t,b-.35,b));$(id).style.opacity=f;return f}
+function card(id,t,x,y,r,ry,delay,sh){const e=$(id);const k=ob(p(t,.15+delay,1.1+delay));const fl=Math.sin((t+delay*3)*1.6)*14;
+ e.style.left=x+'px';e.style.top=(y+fl+(1-k)*500)+'px';e.style.opacity=cl(k*1.4);
+ e.style.transform=`rotate(${r+Math.sin(t*1.1+delay)*2}deg) rotateY(${ry*(1-k)+Math.sin(t*.9+delay)*8}deg) scale(${.6+.4*k})`;
+ const s=e.querySelector('.shine');const q=((t+sh)%2.6)/2.6;s.style.transform=`translateX(${-130+q*260}%)`}
+function render(t){
+ $('grid').style.backgroundPosition=`0 ${t*80}px`;
+ D.forEach(o=>{const tw=.5+.5*Math.sin(t*2.2+o.ph);o.d.style.transform=`translate(${o.x}px,${(o.y-t*30*o.s+1920)%1920}px) scale(${o.s*(.5+tw)})`;o.d.style.opacity=.25+.75*tw});
+ // S1
+ if(vis('s1',t,S[0])>0){card('c1',t,70,640,-13,60,.1,0);card('c2',t,580,600,11,-60,.25,.9);card('c3',t,280,700,-2,40,0,1.7);
+  const k=eo(p(t,.4,1.2));$('s1t').style.transform=`translateY(${(1-k)*-80}px)`;$('s1t').style.opacity=k;
+  const u=eo(p(t,1.2,1.8));$('s1u').style.opacity=u;$('s1u').style.transform=`scale(${.8+.2*u})`}
+ // S2
+ if(vis('s2',t,S[1])>0){const a=t-S[1][0];const k=eo(p(a,0,1.1));
+  $('ph').style.transform=`translateY(${(1-k)*700}px) rotateX(${8+(1-k)*25}deg) rotateY(${-16+Math.sin(a*.6)*6}deg) rotateZ(${-2*(1-k)}deg)`;
+  const sc=io(p(a,1.2,5.6));$('mimg').style.transform=`translateY(${-sc*3600}px)`;
+  $('s2t').style.opacity=eo(p(a,.2,.9));$('s2t').style.transform=`translateY(${(1-eo(p(a,.2,.9)))*-60}px)`}
+ // S3
+ if(vis('s3',t,S[2])>0){const a=t-S[2][0];const k=eo(p(a,0,1));
+  $('win').style.transform=`perspective(1600px) translateZ(${(1-k)*-900}px) rotateY(${(1-k)*35+Math.sin(a*.7)*5}deg) rotateX(${6}deg)`;$('win').style.opacity=k;
+  $('w2').style.opacity=p(a,1.9,2.3);$('w3').style.opacity=p(a,3.7,4.1);
+  $('w2').style.transform=`translateY(${-io(p(a,2.3,3.7))*200}px)`;$('w3').style.transform=`translateY(${-io(p(a,4.1,5.6))*260}px)`;
+  $('s3t').style.opacity=eo(p(a,.3,1));$('s3u').style.opacity=eo(p(a,1.4,2))}
+ // S4
+ if(vis('s4',t,S[3])>0){const a=t-S[3][0];const tiles=[...document.querySelectorAll('#ring .tile')];const c=io(p(a,.3,5.4))*5;
+  tiles.forEach((e,i)=>{const dx=i-c;const ad=Math.abs(dx);const k=eo(p(a,.05+i*.06,.7+i*.06));
+   e.style.transform=`translateX(${Math.sign(dx)*Math.min(ad,1)*330+dx*70}px) translateZ(${-ad*260+(1-k)*-800}px) rotateY(${-cl(dx,-1,1)*48}deg)`;
+   e.style.zIndex=100-Math.round(ad*10);e.style.opacity=cl(k*(1.6-ad*.45));e.style.filter=`brightness(${1-cl(ad,0,1)*.45})`});
+  $('ring').style.transform=`perspective(1700px) rotateX(-4deg)`;$('s4t').style.opacity=eo(p(a,.2,.9))}
+ // S5
+ if(vis('s5',t,S[4])>0){const a=t-S[4][0];$('s5t').style.opacity=eo(p(a,.1,.7));
+  ['f1','f2','f3','f4'].forEach((f,i)=>{const k=ob(p(a,.4+i*.32,1.1+i*.32));$(f).style.opacity=cl(k);$(f).style.transform=`perspective(1200px) translateX(${(1-k)*(i%2?600:-600)}px) rotateY(${(1-k)*(i%2?-50:50)}deg)`})}
+ // S6
+ if(vis('s6',t,S[5])>0){const a=t-S[5][0];const k=ob(p(a,.1,.9));$('lg').style.transform=`scale(${k}) rotateY(${(1-k)*180+Math.sin(a*1.5)*10}deg)`;$('lg').style.opacity=cl(k);
+  $('s6a').style.opacity=eo(p(a,.6,1.2));$('s6a').style.transform=`scale(${.85+.15*eo(p(a,.6,1.2))})`;$('s6b').style.opacity=eo(p(a,1.1,1.7));$('s6c').style.opacity=eo(p(a,1.6,2.2));
+  $('st').style.opacity=1-p(t,28.6,29)}
+}
+window.render=render;render(0);
+</script></body></html>
