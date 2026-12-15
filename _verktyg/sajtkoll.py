@@ -18,7 +18,7 @@ med viewport räknas sällan som kandidater – hoppa över dem om inget starkt 
 """
 import json, re, sys, datetime
 
-STARKA = {"ej_mobil", "osaker", "gammal_teknik", "noindex"}
+STARKA = {"ej_mobil", "osaker", "gammal_teknik", "noindex", "fel_canonical", "tel_utland", "tel_annat_nummer"}
 
 
 def koll(url, html, idag=None):
@@ -101,6 +101,34 @@ def koll(url, html, idag=None):
         add("tel_trasig", 2,
             "Trycker man på telefonnumret på er sida öppnas en webbadress i stället för ett samtal.",
             f"telefonlänk utan tel: – href=\"{trasig.group(1)}\" (öppna adressen och kontrollera att den ger fel innan det skrivs i mejlet)")
+
+    # Lärdom 15 dec (ASL Service): canonical pekade på en testdomän – Google får en annan adress som "riktig".
+    from urllib.parse import urlparse
+    vard = lambda u: (urlparse(u).hostname or "").lower().removeprefix("www.")
+    can = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)', head) or \
+        re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']', head)
+    if can and can.group(1).startswith("http") and vard(can.group(1)) != vard(url):
+        add("fel_canonical", 2,
+            "Er sida säger till Google att den riktiga adressen är en annan webbplats.",
+            f"canonical → {can.group(1)} (sidan ligger på {vard(url)})")
+
+    # Lärdom 15 dec (Polar Comfort, Projektgruppen): tel:-länken ringer ett annat nummer än det som står i texten,
+    # eller ett utländskt nummer. Läses i originalets skiftläge.
+    siffror = lambda s: re.sub(r"\D", "", s)
+    for m in re.finditer(r'<a[^>]+href=["\']tel:([^"\']+)["\'][^>]*>(.*?)</a>', html, flags=re.S | re.I):
+        href, text = m.group(1), re.sub(r"<[^>]+>", " ", m.group(2))
+        nr = siffror(href)
+        if href.strip().startswith("+") and not nr.startswith("46"):
+            add("tel_utland", 3, "Ring-knappen på er sida ringer ett utländskt nummer.", f"tel:{href} ('{text.strip()[:40]}')")
+            break
+        tm = re.search(r"\+?\d[\d \-–]{5,}\d", text)
+        tnr = siffror(tm.group(0)) if tm else ""
+        if len(tnr) >= 7:
+            a = nr[2:] if nr.startswith("46") else nr.lstrip("0")
+            b = tnr[2:] if tnr.startswith("46") else tnr.lstrip("0")
+            if a.lstrip("0") != b.lstrip("0"):
+                add("tel_annat_nummer", 3, "Numret på er sida ringer ett annat nummer än det som står.", f"'{text.strip()[:40]}' → tel:{href}")
+                break
 
     if not re.search(r'<meta[^>]+name=["\']description["\']', head):
         add("ingen_beskrivning", 1,
