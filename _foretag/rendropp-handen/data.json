@@ -1,0 +1,242 @@
+{
+  "slug": "rendropp-handen",
+  "namn": "Rendropp",
+  "bolag": "Rendropp AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Rendropp",
+    "Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Utgårdsvägen 56",
+  "postnr": "136 43",
+  "stad": "Handen",
+  "telefon": "070-444 20 26",
+  "telefonIntl": "+46704442026",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,6",
+      "antal": "128 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      18
+    ],
+    [
+      "Tisdag",
+      8,
+      18
+    ],
+    [
+      "Onsdag",
+      8,
+      18
+    ],
+    [
+      "Torsdag",
+      8,
+      18
+    ],
+    [
+      "Fredag",
+      8,
+      18
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Hemstädning",
+        "Regelbunden eller engång",
+        "från 210 kr/h"
+      ],
+      [
+        "Flyttstädning",
+        "Enligt mäklarnas riktlinjer",
+        "Offert"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Offert"
+      ],
+      [
+        "Fönsterputs",
+        "Hela Storstockholm",
+        "Offert"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Efter era behov",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "För fastigheter",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "128",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Haninge och Stockholm."
+    },
+    {
+      "big": "7",
+      "titel": "dagars städgaranti",
+      "text": "Vi kommer tillbaka om något missats."
+    },
+    {
+      "big": "210 kr",
+      "titel": "per timme",
+      "text": "Hemstädning från, efter RUT."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "I hela Stor-Stockholm, från Handen i Haninge."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 070-444 20 26 eller mejla, så får ni en offert."
+    ],
+    [
+      "Har ni städgaranti?",
+      "Ja, 7 dagars städgaranti."
+    ],
+    [
+      "Har städarna kollektivavtal?",
+      "Ja, alla städare har kollektivavtal och är försäkrade."
+    ]
+  ],
+  "seo": {
+    "title": "Rendropp – städfirma i Haninge och Stockholm",
+    "description": "Hemstädning, flyttstädning, storstädning och fönsterputs i Stor-Stockholm. 4,6 på Reco med 128 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Hemstäd från 210 kr/h efter RUT – övrigt får egen offert.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Haninge oss",
+    "varforRubrik": "Städning med 128 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni en offert inom 24 timmar.",
+    "rubrik": "Städfirman i Haninge",
+    "ingress": "Hemstäd, flyttstäd, storstäd och fönsterputs i hela Stor-Stockholm. 4,6 på Reco med 128 omdömen.",
+    "pitchRubrik": "Rendropp, 128 omdömen – men mallens text syns på sidan",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2500,
+    "doman": "rendropp.se",
+    "idag": [
+      "Lägg till din rubriktext här syns",
+      "Menyn visar en adress som namn",
+      "Omdömena syns inte i text",
+      "Flera olika timpriser"
+    ],
+    "medSida": [
+      "Genomgången rad för rad",
+      "Tydliga namn i menyn",
+      "Era 128 omdömen överst",
+      "Ett tydligt pris"
+    ]
+  },
+  "mejl": {
+    "till": "info@rendropp.se",
+    "hej": "Rebecka",
+    "ert": "företaget",
+    "iakttagelse": "Rendropp har 4,6 på Reco med 128 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Längst ned på startsidan står Lägg till din rubriktext här",
+        "forbattring": "Den nya är genomläst",
+        "kalla": "er hemsida 15 dec ('Lägg till din rubriktext här' ovanför 'Copyright © 2026 Rendropp AB')"
+      },
+      {
+        "brist": "Menyn visar hemstadning-haninge i stället för ett namn",
+        "forbattring": "Den nya har tydliga namn",
+        "kalla": "er hemsida 15 dec (menyval 'hemstadning-haninge' under Hemstädning)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Ser proffsig ut",
+        "Inga mallrester."
+      ],
+      [
+        "Tydlig meny",
+        "Rätt namn på varje sida."
+      ],
+      [
+        "Omdömena först",
+        "Era 128 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "29 december",
+    "amne": "Rendropp, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-1"
+  },
+  "kallor": [
+    "https://www.rendropp.se/ (Firecrawl 15 dec 2026) – '## Lägg till din rubriktext här' före 'Copyright © 2026 Rendropp AB', menyval 'hemstadning-haninge', 'Pris från 210 kr/timme efter RUT-avdrag', '7 dagars städgaranti', 'Kollektivavtalade och försäkrade städare', 'Mån-Fre: 08:00 - 18:00', info@rendropp.se, '070 444 20 26', 'Utgårdsvägen 56, 136 43 Handen', tjänster hem-, flytt-, stor-, kontors-, trappstädning, fönsterputs, 'Kostnadsfri offert inom 24 timmar'",
+    "https://www.reco.se/rendropp-stad-service (WebFetch 15 dec 2026) – 4,6 (128 omdömen), Mån–Fre 08:00–18:00, Lör–Sön stängt, 070-444 20 26, 'Trevligt bemötande, bra och noggrann städning.'",
+    "allabolag /what/ (Firecrawl 15 dec 2026) – Rendropp AB, Handen, oms. 2025 6 082 tkr, 7 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-15",
+    "kopsignal": 5,
+    "signaler": "Lyft: mallrest 'Lägg till din rubriktext här' + menynamn 'hemstadning-haninge' +2, 128 omdömen +2, städ +1 (oms. 6,1 Mkr, resultat ej kontrollerat)",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.rendropp.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-15",
+    "brister": [
+      "mallrester ('Lägg till din rubriktext här')",
+      "fel_innehall (menyval 'hemstadning-haninge')"
+    ]
+  },
+  "stil": {
+    "acc": "#1e786a",
+    "font": "Poppins",
+    "kalla": "https://www.rendropp.se/ (Firecrawl branding, mätt 2026-12-15)"
+  }
+}

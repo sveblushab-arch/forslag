@@ -1,0 +1,251 @@
+{
+  "slug": "smidig-flytt-365-eskilstuna",
+  "namn": "Smidig Flytt 365",
+  "bolag": "Smidig Flytt 365 AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Smidig Flytt",
+    "365"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Pressargatan 12",
+  "postnr": "632 29",
+  "stad": "Eskilstuna",
+  "telefon": "08-27 09 09",
+  "telefonIntl": "+468270909",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "120 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      9,
+      16
+    ],
+    [
+      "Söndag",
+      9,
+      16
+    ]
+  ],
+  "tjanster": {
+    "Flytt": [
+      [
+        "Bohagsflytt",
+        "Packning, bärhjälp, transport",
+        "Fast pris"
+      ],
+      [
+        "Företagsflytt",
+        "Kontor och lokaler",
+        "Offert"
+      ],
+      [
+        "Packhjälp",
+        "Säker packning",
+        "Offert"
+      ],
+      [
+        "Magasinering",
+        "Bevakade lokaler",
+        "Offert"
+      ],
+      [
+        "Bärhjälp",
+        "När det bara ska bäras",
+        "Offert"
+      ]
+    ],
+    "Städ": [
+      [
+        "Flyttstädning",
+        "Med garanti",
+        "Fast pris"
+      ],
+      [
+        "Byggstädning",
+        "Efter renovering",
+        "Offert"
+      ],
+      [
+        "Fönsterputsning",
+        "Hem och företag",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "120",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Eskilstuna och Mälardalen."
+    },
+    {
+      "big": "48 h",
+      "titel": "fri avbokning",
+      "text": "Fram till 48 timmar före."
+    },
+    {
+      "big": "7",
+      "titel": "dagar i veckan",
+      "text": "Vardagar, helger och kvällar."
+    }
+  ],
+  "faq": [
+    [
+      "Var flyttar ni?",
+      "Eskilstuna, Västerås, Örebro, Strängnäs, Nyköping, Flen, Katrineholm och resten av Mälardalen."
+    ],
+    [
+      "Får jag RUT-avdrag?",
+      "Ja, vi sköter all administration åt er."
+    ],
+    [
+      "Vad händer om hyresvärden inte godkänner flyttstädningen?",
+      "Då kommer vi tillbaka utan kostnad."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 08-27 09 09 eller begär offert – svar inom 24 timmar."
+    ]
+  ],
+  "seo": {
+    "title": "Smidig Flytt 365 – flyttfirma och flyttstädning i Eskilstuna",
+    "description": "Flytt, flyttstädning, packhjälp och magasinering i Eskilstuna och Mälardalen. 4,7 på Reco med 120 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver ni hjälp med?",
+    "prisNot": "Fast pris på flytten – kostnadsfri offert.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "flytt",
+    "enhetPlural": "flyttar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Mälardalen oss",
+    "varforRubrik": "Flytt och städ med 120 omdömen",
+    "kontaktRubrik": "Dags att flytta?",
+    "kontaktText": "Ring eller mejla, så får ni en offert inom 24 timmar.",
+    "rubrik": "Flyttfirman i Eskilstuna",
+    "ingress": "Flytt, flyttstäd, packhjälp och magasinering i Eskilstuna och Mälardalen. 4,7 på Reco med 120 omdömen.",
+    "pitchRubrik": "Smidig Flytt, 120 omdömen – men sidan visar 98",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 6000,
+    "doman": "smidigflytt365.se",
+    "idag": [
+      "Sidan och Reco visar olika tider",
+      "Sidan säger 98 omdömen, Reco 120",
+      "Två telefonnummer",
+      "Omdömena syns inte i text"
+    ],
+    "medSida": [
+      "En tid som stämmer",
+      "Rätt antal omdömen",
+      "Ett tydligt nummer",
+      "Era 120 omdömen överst"
+    ]
+  },
+  "mejl": {
+    "till": "info@smidigflytt365.se",
+    "hej": "Yelyzaveta",
+    "ert": "företaget",
+    "iakttagelse": "Smidig Flytt 365 har 4,7 på Reco med 120 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Er sida säger vardagar 8–17, Reco säger 7–19",
+        "forbattring": "Den nya visar en tid som stämmer",
+        "kalla": "er hemsida 15 dec ('Mån-Fre: 08:00-17:00 Lör-Sön: 09:00-16:00') och Reco ('Mån-Fre: 07:00-19:00, Lör-Sön: 09:00-15:00')"
+      },
+      {
+        "brist": "Er sida säger 98 omdömen på Reco, där står 120",
+        "forbattring": "Den nya visar rätt siffra",
+        "kalla": "er hemsida 15 dec ('4,7 98 omdömen på Reco') och Reco (120 omdömen)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt tider",
+        "Kunden vet när ni svarar."
+      ],
+      [
+        "Rätt siffror",
+        "Alla era omdömen räknas."
+      ],
+      [
+        "Omdömena först",
+        "Era 120 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "mindre än en flytt",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "29 december",
+    "amne": "Smidig Flytt 365, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-1"
+  },
+  "kallor": [
+    "https://www.smidigflytt365.se/ (Firecrawl 15 dec 2026) – 'Mån-Fre: 08:00-17:00 Lör-Sön: 09:00-16:00', 'Öppet Mån-Fre 08:00-17:00 | Helger 09:00-16:00', '4,7 98 omdömen på Reco', '08-27 09 09', SMS '076-178 05 52', info@smidigflytt365.se, 'Pressargatan 12 632 29 Eskilstuna', 'Fri avbokning Fram till 48h före', 'Om hyresvärden inte godkänner kommer vi tillbaka utan kostnad', 'Vi arbetar när det passar dig - vardagar, helger eller kvällar', 'återkommer inom 24 timmar', orter Eskilstuna, Västerås, Örebro, Strängnäs, Nyköping, Flen, Katrineholm",
+    "https://www.reco.se/smidig-flytt-365-ab (WebFetch 15 dec 2026) – 4,7 (120 omdömen), Mån–Fre 07:00–19:00, Lör–Sön 09:00–15:00, 08-27 09 09, 'De höll tiden bra och var noga med möblerna.'",
+    "allabolag /what/ (Firecrawl 15 dec 2026) – Smidig Flytt 365 AB, Eskilstuna, 5–9 anställda, AB registrerat 2025 (559540)"
+  ],
+  "status": {
+    "byggd": "2026-12-15",
+    "kopsignal": 7,
+    "signaler": "Lyft: olika tider sajt/Reco + inaktuellt antal omdömen +2, nystartat AB (2025) +2, 120 omdömen +2, flytt/städ +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.smidigflytt365.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-15",
+    "brister": [
+      "olika_tider (sajt vardagar 8–17, Reco 7–19)",
+      "fel_innehall (98 omdömen på sajten, 120 på Reco)"
+    ]
+  },
+  "stil": {
+    "acc": "#162f65",
+    "kalla": "https://www.smidigflytt365.se/ (Firecrawl branding, mätt 2026-12-15)"
+  }
+}

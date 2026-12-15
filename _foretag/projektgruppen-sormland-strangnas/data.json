@@ -1,0 +1,264 @@
+{
+  "slug": "projektgruppen-sormland-strangnas",
+  "namn": "Projektgruppen i Sörmland",
+  "bolag": "Projektgruppen i Sörmland AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Projektgruppen",
+    "PGS"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Lärkträdsvägen 9",
+  "postnr": "645 41",
+  "stad": "Strängnäs",
+  "telefon": "0152-44 04 80",
+  "telefonIntl": "+46152440480",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "66 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Bygg": [
+      [
+        "Renovering",
+        "Stort som smått",
+        "Offert"
+      ],
+      [
+        "Tillbyggnad",
+        "Mer yta",
+        "Offert"
+      ],
+      [
+        "Nybyggnation",
+        "Från grunden",
+        "Offert"
+      ],
+      [
+        "Totalentreprenad",
+        "Ett samlat ansvar",
+        "Offert"
+      ],
+      [
+        "Bygglovsritningar",
+        "Inför bygglovet",
+        "Offert"
+      ]
+    ],
+    "Mark och träd": [
+      [
+        "Husgrunder",
+        "Gjutning och fundament",
+        "Offert"
+      ],
+      [
+        "Marksten och murar",
+        "Trappor och plattor",
+        "Offert"
+      ],
+      [
+        "Schakt och dränering",
+        "Finplanering",
+        "Offert"
+      ],
+      [
+        "Trädfällning",
+        "Sektionsfällning",
+        "Offert"
+      ],
+      [
+        "Trädbeskärning",
+        "Arborist",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "66",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Sörmland."
+    },
+    {
+      "big": "4,7",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "3",
+      "titel": "områden, en kontakt",
+      "text": "Bygg, mark och träd."
+    }
+  ],
+  "faq": [
+    [
+      "Var jobbar ni?",
+      "I Strängnäs och Sörmland."
+    ],
+    [
+      "Vad gör ni?",
+      "Bygg, projektledning, markentreprenad och grönyteskötsel med arboristtjänster."
+    ],
+    [
+      "Kan vi boka ett möte?",
+      "Ja, ett kostnadsfritt rådgivningsmöte."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 0152-44 04 80 eller mejla, så får ni en offert."
+    ]
+  ],
+  "seo": {
+    "title": "Projektgruppen i Sörmland – bygg, mark och träd i Strängnäs",
+    "description": "Renovering, tillbyggnad, husgrunder och trädfällning i Strängnäs och Sörmland. 4,7 på Reco med 66 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska byggas?",
+    "prisNot": "Varje projekt får en egen offert – börja med ett kostnadsfritt möte.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "projekt",
+    "enhetPlural": "projekt",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Sörmland oss",
+    "varforRubrik": "Bygg, mark och träd",
+    "kontaktRubrik": "Planerar ni ett projekt?",
+    "kontaktText": "Ring eller mejla, så bokar vi ett kostnadsfritt möte.",
+    "rubrik": "Bygg och mark i Strängnäs",
+    "ingress": "Renovering, tillbyggnad, husgrunder och trädfällning i Strängnäs och Sörmland. 4,7 på Reco med 66 omdömen.",
+    "pitchRubrik": "Projektgruppen, 66 omdömen – men numret ringer fel",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 50000,
+    "doman": "pgs-ab.se",
+    "idag": [
+      "Numret ringer ett annat nummer",
+      "Google får kod som beskrivning",
+      "Två olika adresser i sidfoten",
+      "Inga öppettider"
+    ],
+    "medSida": [
+      "Rätt nummer bakom knappen",
+      "En riktig beskrivning på Google",
+      "En adress överallt",
+      "Öppettiderna syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@pgs-ab.se",
+    "hej": "Philip",
+    "ert": "företaget",
+    "iakttagelse": "Projektgruppen i Sörmland har 4,7 på Reco med 66 omdömen, och kunderna lyfter ett professionellt bemötande.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Numret 0152-440480 på er sida ringer ett annat nummer",
+        "forbattring": "Den nya ringer rätt nummer",
+        "kalla": "er hemsida 15 dec ('0152-440480' → tel:+46736959314)"
+      },
+      {
+        "brist": "Er beskrivning till Google är en rad kod, inte text",
+        "forbattring": "Den nya har en riktig beskrivning",
+        "kalla": "er hemsida 15 dec (meta description '[et_pb_image src=\"…1-Arets-unga-foretagare…\"')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Rätt nummer bakom knappen."
+      ],
+      [
+        "Syns rätt på Google",
+        "En riktig beskrivning."
+      ],
+      [
+        "Omdömena först",
+        "Era 66 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "mindre än ett dagsverke",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "29 december",
+    "amne": "Projektgruppen i Sörmland, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1",
+    "nyttVarde": "En sak till: sidfoten visar två olika adresser, Lärkträdsvägen 9 och 1–3. Den nya har en adress överallt."
+  },
+  "kallor": [
+    "https://pgs-ab.se/ (Firecrawl 15 dec 2026, via projektgruppensormland.se) – '0152-440480' → tel:+46736959314 (två gånger), sidfoten 'Lärkträdsvägen 9 645 41 Strängnäs' och 'Lärkträdsvägen 1-3 645 41 Strängnäs', info@pgs-ab.se, meta description '[et_pb_image src=\"https://pgs-ab.se/wp-content/uploads/2025/09/1-Arets-unga-foretagare-i-strangnas-Mariefred_.png\"...', 'Copyright Projektgruppen i Sörmland AB 2025', tjänster bygg (renovering, nybyggnation, tillbyggnad, totalentreprenad, delad entreprenad, bygglovsritningar), mark (husgrunder, gjutning och fundament, marksten, murar och trappor, schakt och finplanering), träd (trädfällning, beskärning, plantering, arboristtjänster, slyröjning), 'kostnadsfritt rådgivningsmöte'",
+    "https://www.reco.se/projektgruppen-i-sormland-ab-strangnas (WebFetch 15 dec 2026) – 4,7 (66 omdömen), Mån–Fre 07:00–17:00, Lör–Sön stängt, 0152-44 04 80, Lärkträdsvägen 9, 'Professionellt bemötande från första till sista mötet'",
+    "allabolag /what/ (Firecrawl 15 dec 2026) – Projektgruppen i Sörmland AB, oms. 2025 19 037 tkr, 12 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-15",
+    "kopsignal": 6,
+    "signaler": "Lyft: numret ringer annat nummer + kod som Google-beskrivning +2, 66 omdömen +2, oms. 19 Mkr +1, bygg +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://pgs-ab.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-15",
+    "brister": [
+      "tel_fel ('0152-440480' → tel:+46736959314)",
+      "fel_meta (description är Divi-kod)",
+      "olika_adresser (Lärkträdsvägen 9 och 1-3)"
+    ]
+  },
+  "stil": {
+    "acc": "#1863dc",
+    "font": "Poppins",
+    "kalla": "https://pgs-ab.se/ (Firecrawl branding, mätt 2026-12-15)"
+  }
+}

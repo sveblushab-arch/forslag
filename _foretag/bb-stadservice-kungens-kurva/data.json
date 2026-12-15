@@ -1,0 +1,259 @@
+{
+  "slug": "bb-stadservice-kungens-kurva",
+  "namn": "B&B Städservice",
+  "bolag": "B&B Service AB",
+  "bolagsform": "AB",
+  "logo": [
+    "B&B",
+    "Städservice"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Pyramidbacken 6",
+  "postnr": "141 75",
+  "stad": "Kungens Kurva",
+  "telefon": "08-740 04 44",
+  "telefonIntl": "+4687400444",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,9",
+      "antal": "173 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      9,
+      15
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Hemstädning",
+        "Abonnemang",
+        "Offert"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Offert"
+      ],
+      [
+        "Fönsterputs",
+        "Hem och kontor",
+        "Offert"
+      ],
+      [
+        "Flyttstädning",
+        "Med garanti",
+        "Offert"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Efter era behov",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "BRF och hyreshus",
+        "Offert"
+      ],
+      [
+        "Hotell- och skolstädning",
+        "Fasta tider",
+        "Offert"
+      ],
+      [
+        "Golvvård och polish",
+        "Alla golv",
+        "Offert"
+      ],
+      [
+        "Trädgårdsservice",
+        "Hem och fastighet",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "173",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Stockholm."
+    },
+    {
+      "big": "4,9",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "6",
+      "titel": "dagar i veckan",
+      "text": "Vardagar 8–17, lördag 9–15."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "I Stockholm med omnejd, från kontoret i Kungens Kurva."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 08-740 04 44 eller mejla, så får ni en offert."
+    ],
+    [
+      "Städar ni åt företag?",
+      "Ja – kontor, hotell, skolor, butiker och trapphus."
+    ],
+    [
+      "Hur snabbt kan ni börja?",
+      "Oftast svar samma dag, och första städningen inom en vecka efter hembesöket."
+    ]
+  ],
+  "seo": {
+    "title": "B&B Städservice – städfirma i Stockholm, Kungens Kurva",
+    "description": "Hemstädning, flyttstädning, fönsterputs och kontorsstädning i Stockholm. 4,9 på Reco med 173 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Varje uppdrag får en egen offert efter ett gratis besök.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Stockholm oss",
+    "varforRubrik": "Städning med 173 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla – svar oftast samma dag.",
+    "rubrik": "Städfirman i Stockholm",
+    "ingress": "Hemstäd, flyttstäd, fönsterputs och kontorsstäd i hela Stockholm. 4,9 på Reco med 173 omdömen.",
+    "pitchRubrik": "B&B, 173 omdömen – men numret i sidfoten ringer inte",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2500,
+    "doman": "bbstadservice.se",
+    "idag": [
+      "Numret i sidfoten öppnar en webbadress",
+      "Nyheterna är från 2021",
+      "Lördagstiderna saknas på sidan",
+      "Omdömena syns inte i text"
+    ],
+    "medSida": [
+      "Ring med ett tryck",
+      "Bara aktuellt innehåll",
+      "Rätt öppettider",
+      "Era 173 omdömen överst"
+    ]
+  },
+  "mejl": {
+    "till": "info@bbstadservice.se",
+    "hej": "Borko",
+    "ert": "företaget",
+    "iakttagelse": "B&B Städservice har 4,9 på Reco med 173 omdömen, och kunderna lyfter att ni är proffsiga och noggranna.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Numret i sidfoten öppnar en webbadress i stället för att ringa",
+        "forbattring": "På den nya ringer man direkt",
+        "kalla": "er hemsida 15 dec ('08 – 74 00 444' → http://08%20-%2074%2000%20444/)"
+      },
+      {
+        "brist": "Nyheterna på startsidan är från 2021, en handlar om corona",
+        "forbattring": "Den nya visar det som gäller nu",
+        "kalla": "er hemsida 15 dec ('Professionell hemstädning Stockholm' 16.04.2021, 'Coronaviruset – Covid-19' 10.03.2021)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Ring med ett tryck."
+      ],
+      [
+        "Aktuellt",
+        "Inget gammalt på startsidan."
+      ],
+      [
+        "Omdömena först",
+        "Era 173 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "29 december",
+    "amne": "B&B Städservice, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1",
+    "nyttVarde": "En sak till: Reco visar att ni har öppet lördagar 9–15, men er sida säger bara måndag–fredag. Den nya visar båda."
+  },
+  "kallor": [
+    "https://www.bbstadservice.se/ (Firecrawl 15 dec 2026) – sidfoten 'Tel: 08 – 74 00 444' → http://08%20-%2074%2000%20444/, 'Mån-Fre 08:00 – 17.00', 'B&B Service AB', 'Pyramidbacken 6', '141 75 Kungens Kurva', info@bbstadservice.se, nyheter 16.04.2021 och 10.03.2021 ('Coronaviruset – Covid-19'), tjänster hem-, stor-, flytt-, trapp-, kontors-, hotell-, skol-, butiksstädning, fönsterputs, golvvård, trädgårdsservice, 'svar oftast samma dag', 'första städningen ... inom en vecka'",
+    "https://www.reco.se/b-b-stadservice-ab (WebFetch 15 dec 2026) – 4,9 (173 omdömen), Mån–Fre 08:00–17:00, Lör 09:00–15:00, Sön stängt, 08-740 04 44, 'Proffsiga, noggranna och trevliga.'",
+    "allabolag /what/ (Firecrawl 15 dec 2026) – B&B Service AB, Kungens Kurva, oms. 2025 5 318 tkr, 8 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-15",
+    "kopsignal": 5,
+    "signaler": "Lyft: telefonlänk till webbadress + nyheter från 2021 +2, 173 omdömen +2, städ +1 (oms. 5,3 Mkr, resultat ej kontrollerat)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.bbstadservice.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-15",
+    "brister": [
+      "tel_trasig (sidfotens nummer → http://08%20-%2074%2000%20444/)",
+      "gammalt_innehall (nyheter 2021)",
+      "fel_innehall (lördag saknas jämfört med Reco)"
+    ]
+  },
+  "stil": {
+    "acc": "#39824b",
+    "font": "Antic Slab",
+    "kalla": "https://www.bbstadservice.se/ (Firecrawl branding, mätt 2026-12-15)"
+  }
+}

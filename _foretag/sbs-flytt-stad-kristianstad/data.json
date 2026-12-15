@@ -1,0 +1,247 @@
+{
+  "slug": "sbs-flytt-stad-kristianstad",
+  "namn": "SBS Flytt & Städ",
+  "bolag": "SBS flytt och städ AB",
+  "bolagsform": "AB",
+  "logo": [
+    "SBS",
+    "Flytt & Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Stridsvagnsvägen 14",
+  "postnr": "291 39",
+  "stad": "Kristianstad",
+  "telefon": "072-888 80 62",
+  "telefonIntl": "+46728888062",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "634 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      9,
+      15
+    ],
+    [
+      "Söndag",
+      9,
+      15
+    ]
+  ],
+  "tjanster": {
+    "Flytt": [
+      [
+        "Bohagsflytt",
+        "Inom Sverige",
+        "Offert"
+      ],
+      [
+        "Utlandsflytt",
+        "Hela Europa",
+        "Offert"
+      ],
+      [
+        "Dödsbo",
+        "Helhetsåtagande",
+        "Offert"
+      ],
+      [
+        "Budbil och transport",
+        "Hela Sverige",
+        "Offert"
+      ]
+    ],
+    "Städ": [
+      [
+        "Flyttstädning",
+        "Paket med flytten",
+        "Offert"
+      ],
+      [
+        "Hemstädning",
+        "Efter era behov",
+        "Offert"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Offert"
+      ],
+      [
+        "Kontorsstädning",
+        "Stora som små uppdrag",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "634",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Skåne, Blekinge och Småland."
+    },
+    {
+      "big": "10 %",
+      "titel": "rabatt på städningen",
+      "text": "När flytt och flyttstäd bokas som paket."
+    },
+    {
+      "big": "15 %",
+      "titel": "pensionärsrabatt",
+      "text": "På våra flyttjänster."
+    }
+  ],
+  "faq": [
+    [
+      "Var flyttar och städar ni?",
+      "Kristianstad, Karlskrona, Hässleholm, Kalmar, Karlshamn, Ronneby, Växjö med omnejd – och övriga Sverige."
+    ],
+    [
+      "Får jag RUT-avdrag?",
+      "Ja, vi löser RUT-avdraget åt er."
+    ],
+    [
+      "Jobbar ni på helger?",
+      "Ja, vi är tillgängliga även på helger."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 072-888 80 62 eller fyll i offerten, så får ni ett svar inom 12 timmar."
+    ]
+  ],
+  "seo": {
+    "title": "SBS Flytt & Städ – flyttfirma och städfirma i Kristianstad",
+    "description": "Bohagsflytt, flyttstädning, hemstädning och utlandsflytt från Kristianstad. 4,7 på Reco med 634 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver ni hjälp med?",
+    "prisNot": "Varje flytt får en kostnadsfri offert inom 12 timmar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "flytt",
+    "enhetPlural": "flyttar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Skåne oss",
+    "varforRubrik": "Flytt och städ med 634 omdömen",
+    "kontaktRubrik": "Dags att flytta?",
+    "kontaktText": "Ring eller mejla, så får ni en offert inom 12 timmar.",
+    "rubrik": "Flytt och städ i Kristianstad",
+    "ingress": "Bohagsflytt, flyttstäd, hemstäd och utlandsflytt från Kristianstad. 4,7 på Reco med 634 omdömen.",
+    "pitchRubrik": "SBS, 634 omdömen – men två olika öppettider",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 6000,
+    "doman": "sbsflytt.se",
+    "idag": [
+      "Sidan och Reco visar olika tider",
+      "Flera nummer att välja mellan",
+      "Omdömena syns inte i text",
+      "Städtjänsterna är svåra att hitta"
+    ],
+    "medSida": [
+      "En tid som stämmer",
+      "Ett tydligt nummer",
+      "Era 634 omdömen överst",
+      "Flytt och städ sida vid sida"
+    ]
+  },
+  "mejl": {
+    "till": "info@sbsflytt.se",
+    "hej": "Fatme",
+    "ert": "företaget",
+    "iakttagelse": "SBS Flytt & Städ har 4,7 på Reco med 634 omdömen, och kunderna lyfter att ni är punktliga och försiktiga med möblerna.",
+    "problem": "Men på er hemsida finns en sak som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Reco säger 7–20 alla dagar, er sida säger vardagar 8–17",
+        "forbattring": "Den nya visar en tid som stämmer",
+        "kalla": "er hemsida 15 dec ('Måndag – Fredag 8:00 – 17:00', 'Lördag 9:00 – 15:00', 'Söndag 9:00 – 15:00') och Reco ('Mån-Sön: 07:00-20:00')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt tider",
+        "Kunden vet när ni svarar."
+      ],
+      [
+        "Tydligt",
+        "Flytt och städ på samma sida."
+      ],
+      [
+        "Omdömena först",
+        "Era 634 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "mindre än en flytt",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "29 december",
+    "amne": "SBS Flytt & Städ, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1"
+  },
+  "kallor": [
+    "https://sbsflytt.se/ (Firecrawl 15 dec 2026) – 'Öppettider Måndag – Fredag 8:00 – 17:00 Lördag 9:00 – 15:00 Söndag 9:00 – 15:00', info@sbsflytt.se, '044-800 55', '072-88 88 062', '072-88 88 063', 'SBS Flytt & Städ AB Stridsvagnsvägen 14 291 39 Kristianstad', 'Flytt + flyttstädning – få 10 % rabatt på städningen', 'Pensionärsrabatt 15%', 'Tillgängliga även på helger', 'Löser rutavdraget åt er', 'kostnadsfri offert inom 12 timmar', orter Kristianstad, Karlskrona, Hässleholm, Kalmar, Karlshamn, Ronneby, Växjö, tjänster bohagsflytt, dödsbo, utlandsflytt, budbil, flytt-, hem-, stor-, kontorsstädning",
+    "https://www.reco.se/sbs-flytt-och-stad-ab (WebFetch 15 dec 2026) – 4,7 (634 omdömen), Mån–Sön 07:00–20:00, 072-888 80 62, 'nogranna och försiktiga med möblerna', 'Punktliga, snabba och trevliga'",
+    "allabolag /what/ (Firecrawl 15 dec 2026) – SBS flytt och städ AB, Kristianstad, oms. 2025 3 953 tkr, 5–9 anställda, AB registrerat 2024 (559451)"
+  ],
+  "status": {
+    "byggd": "2026-12-15",
+    "kopsignal": 7,
+    "signaler": "Lyft: olika tider sajt/Reco +2, nystartat AB (2024) +2, 634 omdömen +2, flytt/städ +1 (oms. 4,0 Mkr)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://sbsflytt.se/",
+    "poang": 5,
+    "kontrollerad": "2026-12-15",
+    "brister": [
+      "olika_tider (sajt vardagar 8–17 helg 9–15, Reco alla dagar 7–20)",
+      "flera_nummer (044-800 55, 072-88 88 062 och 072-88 88 063 på sajten, bara 072-888 80 62 på Reco)"
+    ]
+  },
+  "stil": {
+    "acc": "#317799",
+    "font": "Source Sans Pro",
+    "kalla": "https://sbsflytt.se/ (Firecrawl branding, mätt 2026-12-15)"
+  }
+}

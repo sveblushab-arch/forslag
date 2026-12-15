@@ -1,0 +1,244 @@
+{
+  "slug": "polar-comfort-alvsbyn",
+  "namn": "Polar Comfort Städ",
+  "bolag": "Polar Comfort Städ AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Polar Comfort",
+    "Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Soldatgatan 1",
+  "postnr": "942 36",
+  "stad": "Älvsbyn",
+  "telefon": "070-734 84 82",
+  "telefonIntl": "+46707348482",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "51 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      7,
+      17
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Hemstädning",
+        "Hem och stuga",
+        "Fast offert"
+      ],
+      [
+        "Flyttstädning",
+        "Inför flytten",
+        "Fast offert"
+      ],
+      [
+        "Fönsterputs",
+        "Hem och kontor",
+        "Fast offert"
+      ],
+      [
+        "Trädgårdshjälp",
+        "Hem och stuga",
+        "Fast offert"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Daglig eller tillfällig",
+        "Offert"
+      ],
+      [
+        "Trapphus och BRF",
+        "Lokaler och butiker",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "51",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Norrbotten."
+    },
+    {
+      "big": "4,7",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "6",
+      "titel": "dagar i veckan",
+      "text": "Måndag till lördag 7–17."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "I Älvsbyn, Boden, Luleå och Piteå."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 070-734 84 82 eller mejla, så får ni en offert."
+    ],
+    [
+      "Städar ni åt företag?",
+      "Ja – kontor, lokaler, bostadsrättsföreningar, trapphus och butiker."
+    ],
+    [
+      "Hur snabbt får jag en offert?",
+      "Svara på några korta frågor, så skickar vi en fast offert."
+    ]
+  ],
+  "seo": {
+    "title": "Polar Comfort Städ – städfirma i Älvsbyn, Boden, Luleå och Piteå",
+    "description": "Hemstädning, flyttstädning, fönsterputs och kontorsstädning i Norrbotten. 4,7 på Reco med 51 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Ni får en fast offert innan vi börjar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Norrbotten oss",
+    "varforRubrik": "Städning med 51 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni en fast offert.",
+    "rubrik": "Städfirman i Älvsbyn",
+    "ingress": "Hemstäd, flyttstäd, fönsterputs och kontorsstäd i Älvsbyn, Boden, Luleå och Piteå. 4,7 på Reco med 51 omdömen.",
+    "pitchRubrik": "Polar Comfort, 51 omdömen – men ring-knappen går utomlands",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2500,
+    "doman": "polarcomfortstad.se",
+    "idag": [
+      "Ring för pris går till ett utländskt nummer",
+      "Alla svar i FAQ är likadana",
+      "En fråga nämner Hemfrid",
+      "Menyn blandar svenska och engelska"
+    ],
+    "medSida": [
+      "Ring er med ett tryck",
+      "Riktiga svar på varje fråga",
+      "Bara ert namn",
+      "Svenska rakt igenom"
+    ]
+  },
+  "mejl": {
+    "till": "infopolarstad@gmail.com",
+    "hej": "Nazarii",
+    "ert": "företaget",
+    "iakttagelse": "Polar Comfort Städ har 4,7 på Reco med 51 omdömen, och kunderna lyfter snabb återkoppling.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Knappen Ring för pris ringer ett utländskt nummer",
+        "forbattring": "På den nya ringer den till er",
+        "kalla": "er hemsida 15 dec ('Ring för pris' → tel:+380 93 931 11 43)"
+      },
+      {
+        "brist": "Alla frågor i er FAQ har samma svar, och en nämner Hemfrid",
+        "forbattring": "Den nya svarar på varje fråga",
+        "kalla": "er hemsida 15 dec (8 frågor med samma svar 'Vi kan hjälpa dig med hemstädning, storstädning…', 'Varför ska jag välja just Hemfrid för städning?')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Rätt nummer bakom knappen."
+      ],
+      [
+        "Riktiga svar",
+        "Varje fråga har sitt svar."
+      ],
+      [
+        "Omdömena först",
+        "Era 51 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "29 december",
+    "amne": "Polar Comfort Städ, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1",
+    "nyttVarde": "En sak till: menyn på er sida säger Contacts och Call for price på engelska. Den nya är på svenska rakt igenom."
+  },
+  "kallor": [
+    "https://polarcomfortstad.se/ (Firecrawl 15 dec 2026) – 'Ring för pris' → tel:+380 93 931 11 43, 'Call for price' → tel:+380 93 931 11 43, FAQ 8 frågor med identiskt svar, 'Varför ska jag välja just Hemfrid för städning?', menyn 'Contacts', 'Soldatgatan 1, Älvsbyn 942 36', '070 734 84 82' (tel:+46707348482), infopolarstad@gmail.com, tjänster hemstädning, flyttstädning, fönsterputs, kontorsstädning, trädgårdshjälp, 'huvudkontor ... i Älvsbyn, och vi arbetar även i Boden, Luleå och Piteå', 'så skickar vi en fast offert'",
+    "https://www.reco.se/polar-comfort (WebFetch 15 dec 2026, kopia 7 dec) – 4,7 (51 omdömen), Mån–Lör 07:00–17:00, Sön stängt, 070-734 84 82, 'Snabb återkoppling vid förfrågan.'",
+    "allabolag /what/ (Firecrawl 15 dec 2026) – Polar Comfort Städ AB, Älvsbyn, oms. 2025 728 tkr, 1–4 anställda, AB registrerat 2024 (559475)"
+  ],
+  "status": {
+    "byggd": "2026-12-15",
+    "kopsignal": 7,
+    "signaler": "Lyft: ring-knapp till utländskt nummer + FAQ med samma svar och Hemfrid +2, nystartat AB (2024) +2, 51 omdömen +2, städ +1 (oms. 0,7 Mkr)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://polarcomfortstad.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-15",
+    "brister": [
+      "tel_fel ('Ring för pris' → tel:+380 93 931 11 43)",
+      "mallrester (8 FAQ-frågor med samma svar, 'Hemfrid')",
+      "blandat språk ('Contacts', 'Call for price')"
+    ]
+  },
+  "stil": {
+    "acc": "#253568",
+    "font": "Poppins",
+    "kalla": "https://polarcomfortstad.se/ (Firecrawl branding, mätt 2026-12-15)"
+  }
+}

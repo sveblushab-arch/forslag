@@ -1,0 +1,264 @@
+{
+  "slug": "stadservice-falkenberg",
+  "namn": "Städservice Falkenberg",
+  "bolag": "Städservice Falkenberg AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Falkenbergs",
+    "Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Brogatan 3C",
+  "postnr": "311 31",
+  "stad": "Falkenberg",
+  "telefon": "0346-121 08",
+  "telefonIntl": "+4634612108",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,5",
+      "antal": "380 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Flyttstädning",
+        "Inför flytten",
+        "Offert"
+      ],
+      [
+        "Hemstädning",
+        "Regelbunden",
+        "Offert"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Offert"
+      ],
+      [
+        "Fönsterputs",
+        "Hem och företag",
+        "Offert"
+      ],
+      [
+        "Flytthjälp",
+        "Med eller utan städ",
+        "Offert"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Efter era behov",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "För fastigheter",
+        "Offert"
+      ],
+      [
+        "Byggstäd",
+        "Efter renovering",
+        "Offert"
+      ],
+      [
+        "Dödsbo och tömning",
+        "Varsam hjälp",
+        "Offert"
+      ],
+      [
+        "Sanering",
+        "Vid behov",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "380",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Falkenberg med omnejd."
+    },
+    {
+      "big": "4,5",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "100 %",
+      "titel": "nöjd kund-garanti",
+      "text": "Blir något fel åtgärdar vi det kostnadsfritt."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "I Falkenberg med omnejd."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 0346-121 08 eller mejla, så får ni en offert."
+    ],
+    [
+      "Vilka produkter använder ni?",
+      "Svanenmärkta, miljövänliga produkter."
+    ],
+    [
+      "Har ni F-skatt och försäkring?",
+      "Ja, F-skatt och ansvarsförsäkring."
+    ]
+  ],
+  "seo": {
+    "title": "Städservice Falkenberg – städfirma i Falkenberg",
+    "description": "Flyttstädning, hemstädning, fönsterputs och kontorsstädning i Falkenberg. 4,5 på Reco med 380 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Varje uppdrag får en egen offert – kostnadsfritt.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Falkenberg oss",
+    "varforRubrik": "Städning med 380 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni en gratis offert.",
+    "rubrik": "Städfirman i Falkenberg",
+    "ingress": "Flyttstäd, hemstäd, fönsterputs och kontorsstäd i Falkenberg. 4,5 på Reco med 380 omdömen.",
+    "pitchRubrik": "Städservice Falkenberg, 380 omdömen – men två olika nummer",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2500,
+    "doman": "stadservicefalkenberg.se",
+    "idag": [
+      "Sidan och Reco visar olika nummer",
+      "Sidan och Reco visar olika tider",
+      "Sidfoten säger © 2022",
+      "Tjänstekorten har fel rubriker"
+    ],
+    "medSida": [
+      "Ett nummer, samma överallt",
+      "En tid som stämmer",
+      "Uppdaterad och aktuell",
+      "Rätt rubrik på varje tjänst"
+    ]
+  },
+  "mejl": {
+    "till": "info@stadservicefalkenberg.se",
+    "hej": "Leonardo",
+    "ert": "företaget",
+    "iakttagelse": "Städservice Falkenberg har 4,5 på Reco med 380 omdömen, och kunderna lyfter att ni är punktliga.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Er sida och Reco visar olika telefonnummer",
+        "forbattring": "Den nya har ett nummer överallt",
+        "kalla": "er hemsida 15 dec ('+46 346 121 08') och Reco ('072-302 08 46')"
+      },
+      {
+        "brist": "Er sida säger vardagar 7–16, Reco säger alla dagar 8–18",
+        "forbattring": "Den nya visar en tid som stämmer",
+        "kalla": "er hemsida 15 dec ('Måndag - Fredag 07:00 - 16.00') och Reco ('Mån-Sön: 08:00-18:00')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Ett nummer som stämmer överallt."
+      ],
+      [
+        "Rätt tider",
+        "Kunden vet när ni svarar."
+      ],
+      [
+        "Omdömena först",
+        "Era 380 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "29 december",
+    "amne": "Städservice Falkenberg, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1",
+    "nyttVarde": "En sak till: längst ned på er sida står fortfarande © 2022. Den nya ser uppdaterad ut från första dagen."
+  },
+  "kallor": [
+    "https://stadservicefalkenberg.se/ (Firecrawl 15 dec 2026) – '+46 346 121 08', 'Måndag - Fredag 07:00 - 16.00', 'Copyright © 2022 Städservice Falkenberg', 'Brogatan 3C - 311 31 Falkenberg', Info@stadservicefalkenberg.se, 'Leonardo Cicek VD', '100% nöjdkund-garanti', 'svanenmärkta produkter', 'F-skatt och ansvarsförsäkring', tjänster flytt-, hem-, stor-, kontors-, trappstädning, fönsterputs, flytthjälp, byggstäd, dödsbostädning & tömning, sanering",
+    "https://www.reco.se/stadservice-falkenberg-ab (WebFetch 15 dec 2026, kopia 14 dec) – 4,5 (380 omdömen), Mån–Sön 08:00–18:00, 072-302 08 46, 'Punktliga.'",
+    "allabolag /what/ (Firecrawl 15 dec 2026) – Städservice Falkenberg AB, oms. 2025 5 931 tkr, 9 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-15",
+    "kopsignal": 5,
+    "signaler": "Lyft: olika nummer + olika tider sajt/Reco +2, 380 omdömen +2, städ +1 (oms. 5,9 Mkr, resultat ej kontrollerat)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://stadservicefalkenberg.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-15",
+    "brister": [
+      "olika_nummer (0346-121 08 på sajten, 072-302 08 46 på Reco)",
+      "olika_tider (sajt vardagar 7–16, Reco alla dagar 8–18)",
+      "gammalt_ar (© 2022)"
+    ]
+  },
+  "stil": {
+    "acc": "#847529",
+    "font": "Cabin",
+    "kalla": "https://stadservicefalkenberg.se/ (Firecrawl branding, mätt 2026-12-15)"
+  }
+}
