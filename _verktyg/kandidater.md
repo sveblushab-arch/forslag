@@ -119,6 +119,13 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 15 dec (Dagens lista, places_search – betyget BELAGT, v.51 städ/fönsterputs, ingen verkstad/däck)
+- RH Gruppen i Blekinge AB Städ och Fönsterputs, Karlshamn, städ/fönsterputs – Google 4,4/16 – 0454-543 32 – mån–fre 07–16. Ett omdöme nämner otydlig faktura (känsligt, använd inte som svaghet). Konkurrent: Tingströms Hemservice AB 4,0/8, HomeMaid Karlshamn (kedja) 4,0/3.
+- Eklunds (Google-namn "Eklund plumbing"), Mora, VVS/värmepump – Google 4,7/84 – 0250-58 50 00 – mån–fre 08–12, 13–17. Bolagsform okänd: kontrollera AB/HB/KB. Konkurrent: Åke Lindkvist Rör AB 4,7/27.
+- Åke Lindkvist Rör AB, Mora, VVS – Google 4,7/27 – 0250-157 25 – mån–tor 07–16.30, fre 07–15. Konkurrent: Eklunds 4,7/84, Rörmokarn i Byn Mora AB 4,6/5.
+- Pelle Perssons Måleri i Lidköping AB, Lidköping, måleri (även färgbutik) – Google 4,7/28 – 0510-600 93 – mån–fre 08–17. Konkurrent: Sandå Sweden AB 5,0/2.
+Västervik städ: inget med 10+ omdömen och minst 4,0 (Städcentralen i Västervik AB 3,4/12, bortvald).
+
 ## Google Maps-kandidater 14 dec (Dagens lista, places_search – betyget BELAGT, v.51 städ/fönsterputs, ingen verkstad/däck)
 - SR Städ & Tjänster AB, Falun, städ/flytt – Google 4,8/64 – 072-760 41 81 – Google anger öppet alla dagar 07–24 (kolla mot egen sida). Konkurrent: HomeMaid Falun (kedja) 4,7/127.
 - Anderssons Städ Fönsterputs AB, Falun, fönsterputs/städ – Google 4,0/18 – 023-290 80 – mån–fre 07–16. Konkurrent: HomeMaid Falun 4,7/127; SR Städ 4,8/64.
