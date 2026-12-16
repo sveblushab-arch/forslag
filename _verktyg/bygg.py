@@ -70,6 +70,11 @@ def kontrollera(d):
         fel("mejl.svagheter: högst 2 punkter")
     if len((d.get("besok") if besok else d["mejl"])["fordelar"]) != 4:
         fel("mejl.fordelar ska ha 4 punkter")
+    # 16 dec: 4 av 10 sidor underkändes av kontroll.py ("mottagarens adress läcker") för att e-postadressen
+    # stod i en FAQ-rad. Fånga det redan här, före den långsamma kontrollen.
+    till = ((d.get("mejl") or {}).get("till") or "").strip().lower()
+    if till and till in json.dumps({k: v for k, v in d.items() if k not in PRIVAT}, ensure_ascii=False).lower():
+        fel(f"mottagarens adress {till} står i publik text (faq/text) – skriv 'skicka ett mejl' i stället")
     if d.get("stil"):
         stil_kontroll(d["stil"])
     if d.get("egenSida"):
