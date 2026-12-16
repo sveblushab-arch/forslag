@@ -1,0 +1,234 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Ser;src:url(node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:IT;font-weight:700;src:url(node_modules/@fontsource/inter-tight/files/inter-tight-latin-700-normal.woff2)}
+@font-face{font-family:IT;font-weight:800;src:url(node_modules/@fontsource/inter-tight/files/inter-tight-latin-800-normal.woff2)}
+@font-face{font-family:IT;font-weight:900;src:url(node_modules/@fontsource/inter-tight/files/inter-tight-latin-900-normal.woff2)}
+@font-face{font-family:In;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:In;font-weight:600;src:url(node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+@font-face{font-family:In;font-weight:700;src:url(node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+@font-face{font-family:In;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#060608}
+body{font-family:In,sans-serif;color:#f4f2ee;-webkit-font-smoothing:antialiased}
+#bg{position:absolute;left:-60px;top:-110px;width:1200px;height:2140px;background:url(img/wall.jpg) center/cover}
+#floor{position:absolute;left:-200px;top:1380px;width:1480px;height:700px;background:url(img/floor.jpg) center/cover;opacity:.8;-webkit-mask-image:linear-gradient(180deg,transparent,#000 35%)}
+#cone{position:absolute;left:90px;top:-120px;width:900px;height:1500px;background:linear-gradient(180deg,rgba(255,236,200,.08),rgba(255,236,200,.02) 55%,transparent);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%);filter:blur(36px);mix-blend-mode:screen}
+#view{position:absolute;inset:0;perspective:2200px;perspective-origin:540px 980px;overflow:hidden}
+#cam{position:absolute;left:540px;top:1000px;width:0;height:0;transform-style:preserve-3d}
+.g{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}
+.vf{position:absolute;backface-visibility:hidden}
+.bar{position:absolute;width:26px;left:-13px;border-radius:13px;background:linear-gradient(90deg,rgba(255,236,205,0),#fff8ee 30%,#fffaf2 50%,#fff8ee 70%,rgba(255,236,205,0));box-shadow:0 0 40px 10px rgba(255,214,160,.5),0 0 170px 55px rgba(255,190,120,.2)}
+/* phone */
+#phF{left:-250px;top:-515px;width:500px;height:1030px;border-radius:76px;background:#050506;box-shadow:inset 0 0 0 4px #3d3d44,inset 0 0 0 12px #050506;transform:translateZ(11px);overflow:hidden}
+#scr{position:absolute;left:12px;top:12px;width:476px;height:1006px;border-radius:64px;overflow:hidden;background:#fff}
+.sc{position:absolute;left:0;top:0;width:390px;height:824px;transform-origin:0 0;transform:scale(1.2205);color:#111}
+#phB{left:-250px;top:-515px;width:500px;height:1030px;border-radius:76px;background:linear-gradient(160deg,#3a3a40,#1a1a1e 60%,#2b2b30);transform:rotateY(180deg) translateZ(11px);display:grid;place-items:center}
+.phE{background:linear-gradient(90deg,#1b1b1f,#4a4a52 50%,#1b1b1f)}
+.isl{position:absolute;left:135px;top:11px;width:120px;height:34px;border-radius:20px;background:#000;z-index:9}
+.sb{position:absolute;left:0;right:0;top:0;height:52px;display:flex;justify-content:space-between;padding:17px 30px 0 34px;font:600 15px In;z-index:8}
+.ex{position:absolute;right:14px;top:58px;z-index:9;background:#111;color:#fff;font:700 11px In;letter-spacing:.06em;padding:4px 8px;border-radius:6px;text-transform:uppercase}
+/* google screen */
+#sA{background:#fff}
+.gq{margin:64px 14px 10px;height:46px;border-radius:23px;box-shadow:0 1px 6px rgba(0,0,0,.18);display:flex;align-items:center;gap:10px;padding:0 16px;font:500 16px In;color:#222}
+.gq i{width:16px;height:16px;border:2.5px solid #777;border-radius:50%;position:relative}
+.gq i::after{content:"";position:absolute;width:7px;height:2.5px;background:#777;right:-6px;bottom:-3px;transform:rotate(45deg)}
+.gt{display:flex;gap:18px;padding:0 20px 10px;font:500 13px In;color:#666;border-bottom:1px solid #eee}.gt b{color:#1a57d6;border-bottom:3px solid #1a57d6;padding-bottom:7px}
+.map{height:120px;margin:12px 14px;border-radius:14px;background:linear-gradient(135deg,#e8efe6,#dfe8f2);position:relative;overflow:hidden}
+.map::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(28deg,transparent 0 26px,rgba(255,255,255,.9) 26px 30px),repeating-linear-gradient(-62deg,transparent 0 40px,rgba(255,255,255,.7) 40px 43px)}
+.pin{position:absolute;width:20px;height:20px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#d93025;box-shadow:0 2px 4px rgba(0,0,0,.3)}
+.gc{margin:10px 14px;padding:14px 16px;border-radius:14px;border:1px solid #e6e6e6;background:#fff}
+.gc h4{font:700 18px In;color:#1a0dab}.gc .st{font:500 13px In;color:#555;margin-top:4px}.gc .st em{color:#e8a200;font-style:normal;letter-spacing:1px}
+.gc .op{font:600 13px In;color:#188038;margin-top:4px}
+.gb{display:flex;gap:8px;margin-top:12px}.gb span{flex:1;height:36px;border-radius:18px;border:1px solid #dadce0;display:grid;place-items:center;font:600 13px In;color:#1a57d6}
+.gb span.f{background:#1a57d6;color:#fff;border-color:#1a57d6}
+.gc.dim h4{color:#5f6368}.nos{display:inline-block;margin-top:10px;font:800 16px In;color:#d93025;background:#fde7e7;border-radius:8px;padding:6px 10px}
+#ring{position:absolute;border:4px solid #ff3b30;border-radius:14px;box-shadow:0 0 22px rgba(255,59,48,.7);pointer-events:none}
+#tap{position:absolute;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:radial-gradient(circle,rgba(26,87,214,.45),rgba(26,87,214,0) 70%);box-shadow:0 0 0 3px rgba(26,87,214,.7)}
+/* site screen */
+#sB{background:var(--bg)}
+.sh{position:absolute;left:0;right:0;top:52px;height:54px;display:flex;align-items:center;gap:10px;padding:0 16px;background:var(--bg);border-bottom:1px solid rgba(0,0,0,.06);z-index:5}
+.lg{width:30px;height:30px;border-radius:8px;background:var(--ac);display:grid;place-items:center;color:#fff;font:900 16px IT}
+.sh b{font:800 16px IT;color:var(--ink)}.sh u{margin-left:auto;width:22px;height:14px;border-top:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);position:relative}.sh u::after{content:"";position:absolute;left:0;right:0;top:3.5px;border-top:2.5px solid var(--ink)}
+.hero{position:absolute;left:0;right:0;top:106px;height:300px;background:var(--hero);padding:26px 22px;color:#fff;overflow:hidden}
+.hero .k{font:700 12px In;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.hero h2{font:400 36px/1.04 Ser;margin-top:10px}
+.hero p{font:500 14px/1.4 In;margin-top:10px;opacity:.9;max-width:300px}
+.hero .ic{position:absolute;right:-30px;bottom:-40px;width:190px;height:190px;opacity:.18}
+.cta1{position:absolute;left:18px;right:18px;top:420px;height:58px;border-radius:16px;background:var(--ac);color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;font:800 18px IT}
+.cta2{position:absolute;left:18px;right:18px;top:488px;height:50px;border-radius:14px;border:2px solid var(--ink);color:var(--ink);display:grid;place-items:center;font:700 16px IT}
+.tj{position:absolute;left:18px;right:18px;top:556px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tj div{height:74px;border-radius:14px;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.06);padding:12px;font:700 13px/1.25 In;color:var(--ink)}
+.tj div i{display:block;width:22px;height:22px;border-radius:6px;background:var(--ac2);margin-bottom:8px}
+.ot{position:absolute;left:18px;right:18px;top:732px;height:80px;border-radius:14px;background:#fff;padding:12px 14px;font:600 13px/1.6 In;color:#333;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.ot b{display:block;font:800 13px IT;color:var(--ink)}
+.ot .o{color:#188038}
+/* tiles */
+.tile{left:-235px;top:-70px;width:470px;height:140px;border-radius:30px;background:linear-gradient(160deg,rgba(38,37,43,.96),rgba(22,21,26,.96));border:2px solid rgba(255,255,255,.09);display:flex;align-items:center;gap:20px;padding:0 26px;box-shadow:0 30px 60px -24px rgba(0,0,0,.9)}
+.tile .ti{width:82px;height:82px;border-radius:22px;display:grid;place-items:center;flex:none}
+.tile b{display:block;font:800 31px/1.05 IT;color:#fff;white-space:nowrap}.tile small{display:block;font:600 21px/1.2 In;white-space:nowrap;color:#a9a6b0;margin-top:6px}
+/* overlay */
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 72% 62% at 50% 50%,transparent 42%,rgba(0,0,0,.82) 100%);pointer-events:none}
+#cap{position:absolute;left:40px;right:40px;top:285px;height:220px}
+.ct{position:absolute;left:0;right:0;top:0;text-align:center}
+.ct b{display:block;font:400 88px/1.02 Ser;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.7)}
+.ct b em{font-style:normal;color:var(--hl)}
+.ct span{display:block;font:700 44px/1.2 IT;color:rgba(240,237,245,.82);margin-top:14px}
+#end{position:absolute;left:0;right:0;top:1470px;text-align:center}
+#end .row{display:inline-flex;align-items:center;gap:16px;background:rgba(14,14,17,.85);border:2px solid rgba(255,255,255,.1);border-radius:26px;padding:16px 26px 16px 16px}
+#end .s{width:84px;height:84px;border-radius:22px;background:#121214;box-shadow:inset 0 0 0 2px rgba(255,255,255,.14);display:grid;place-items:center;font:900 52px IT;color:#f4f2ee}
+#end b{font:800 40px IT;color:#fff;text-align:left;display:block}#end small{display:block;font:600 28px In;color:#b9b6c0;text-align:left;margin-top:2px}
+#fx{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#grain{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:.07;mix-blend-mode:overlay;pointer-events:none}
+</style></head><body>
+<div id="bg"></div><div id="cone"></div>
+<div id="view"><div id="cam">
+ <div class="g" id="bars"></div>
+ <div class="g" id="floorG"><div class="vf" id="floor"></div></div>
+ <div class="g" id="ph">
+  <div class="vf" id="phF"><div id="scr">
+   <div class="sc" id="sA"><div class="sb"><span>9:41</span><span>●●● 5G</span></div><div class="isl"></div><div class="ex">Exempel</div>
+    <div class="gq"><i></i><span id="q"></span></div>
+    <div class="gt"><b>Alla</b><span>Kartor</span><span>Bilder</span><span>Nyheter</span></div>
+    <div class="map"><div class="pin" style="left:120px;top:42px"></div><div class="pin" style="left:250px;top:70px;background:#9aa0a6"></div></div>
+    <div class="gc" id="gc1"><h4 id="kn"></h4><div class="st"><em>★★★★★</em> · <span id="kb"></span></div><div class="op">Öppet · Stänger 16:00</div><div class="gb"><span class="f">Webbplats</span><span id="kr">Ring</span><span>Vägbeskrivning</span></div></div>
+    <div class="gc dim" id="gc2"><h4 id="dn"></h4><div class="st"><span id="db"></span></div><div class="nos" id="nos">Ingen webbplats</div></div>
+    <div class="gc" id="gc3"><h4 id="k2n"></h4><div class="st"><em>★★★★☆</em> · <span id="k2b"></span></div><div class="gb"><span class="f">Webbplats</span><span>Ring</span><span>Vägbeskrivning</span></div></div>
+    <div id="ring"></div><div id="tap"></div>
+   </div>
+   <div class="sc" id="sB"><div class="sb" style="color:var(--ink)"><span>9:41</span><span>●●● 5G</span></div><div class="isl"></div>
+    <div class="sh"><div class="lg" id="lgL"></div><b id="sn"></b><u></u></div>
+    <div class="hero"><div class="k" id="hk"></div><h2 id="hh"></h2><p id="hp"></p><svg class="ic" id="hic" viewBox="0 0 24 24"></svg></div>
+    <div class="cta1"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Ring oss direkt</div>
+    <div class="cta2" id="c2"></div>
+    <div class="tj" id="tj"></div>
+    <div class="ot"><b>Öppettider</b><span class="o">● Öppet nu</span> · <span id="tid"></span></div>
+    <div class="ex">Exempel</div>
+   </div>
+  </div></div>
+  <div class="vf" id="phB"><div style="width:120px;height:120px;border-radius:30px;background:#121214;box-shadow:inset 0 0 0 2px rgba(255,255,255,.16);display:grid;place-items:center;font:900 76px IT;color:#f4f2ee">S</div></div>
+  <div class="vf phE" style="left:-11px;top:-440px;width:22px;height:880px;transform:translateX(-250px) rotateY(-90deg)"></div>
+  <div class="vf phE" style="left:-11px;top:-440px;width:22px;height:880px;transform:translateX(250px) rotateY(90deg)"></div>
+  <div class="vf phE" style="left:-180px;top:-11px;width:360px;height:22px;transform:translateY(-515px) rotateX(90deg)"></div>
+  <div class="vf phE" style="left:-180px;top:-11px;width:360px;height:22px;transform:translateY(515px) rotateX(-90deg)"></div>
+ </div>
+ <div class="g" id="tiles"></div>
+</div></div>
+<canvas id="fx" width="1080" height="1920"></canvas>
+<div id="vig"></div>
+<div id="cap"></div>
+<div id="end"><div class="row"><div class="s">S</div><div><b id="eb"></b><small id="es"></small></div></div></div>
+<canvas id="grain" width="540" height="960"></canvas>
+<script>
+const $=id=>document.getElementById(id);
+const IC={
+ bolt:'<path fill="#fff" d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+ drop:'<path fill="#fff" d="M12 2s7 8 7 13a7 7 0 0 1-14 0c0-5 7-13 7-13z"/>',
+ spark:'<path fill="#fff" d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/>',
+ scis:'<path fill="#fff" d="M6 7a3 3 0 1 1 0-.1zM6 20a3 3 0 1 1 0-.1zM8.5 8.5 20 20M8.5 17.5 20 6" stroke="#fff" stroke-width="2"/>',
+ home:'<path fill="#fff" d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3z"/>',
+ bag:'<path fill="#fff" d="M6 7h12l1 14H5zM9 7a3 3 0 0 1 6 0" stroke="#fff" stroke-width="2"/>',
+ phone:'<path fill="#fff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/>',
+ clock:'<circle cx="12" cy="12" r="9" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M12 7v5l3 2" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>',
+ doc:'<path fill="none" stroke="#fff" stroke-width="2.2" d="M7 3h7l4 4v14H7zM10 12h6M10 16h6"/>',
+ pinI:'<path fill="#fff" d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>',
+ star:'<path fill="#fff" d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/>'
+};
+const CFG={
+ el:{bransch:'elektriker',ort:'Sandviken',krok:['Elektriker i <em>Sandviken</em>?','Din kund googlade dig i går.'],
+  prob:['Ingen hemsida.','Hen ringde konkurrenten.'],vand:['Så här borde', 'du synas.'],
+  konk2:'Gävleborgs Elservice (Exempel)',konk:'Norrsken El (Exempel)',konkb:'Elektriker · Sandviken',din:'Din elfirma (Exempel)',dinb:'Elektriker · Sandviken',
+  namn:'Granlunds El',hk:'Elektriker i Sandviken',hh:'Rätt el. Rätt dag.',hp:'Elinstallation, laddbox och felsökning för villa och företag.',
+  c2:'Begär offert på 1 minut',tjanster:['Laddbox','Felsökning','Belysning','Elcentral'],tid:'Mån–fre 07–16',
+  ic:'bolt',ac:'#E8A317',ac2:'#F3D27A',bg:'#F6F3EC',ink:'#1C1B19',hero:'linear-gradient(140deg,#1F2430,#3A3F4E)',hl:'#FFC94A',
+  tiles:[['phone','Ring med ett tryck','Kunden ringer dig, inte grannen'],['clock','Rätt öppettider','Samma på sidan som på Google'],['doc','Offert på 1 minut','Formulär direkt i mobilen'],['pinI','Syns på Google','När någon söker elektriker']]},
+ vvs:{bransch:'rörmokare',ort:'Gävle',krok:['Rörmokare i <em>Gävle</em>?','Läckan väntar inte på dig.'],
+  prob:['Ingen hemsida.','Hen ringde nästa på listan.'],vand:['Så här borde','du synas.'],
+  konk2:'Rör & Värme Gävle (Exempel)',konk:'Kustens VVS (Exempel)',konkb:'VVS · Gävle',din:'Din VVS-firma (Exempel)',dinb:'VVS · Gävle',
+  namn:'Strand Rör',hk:'VVS i Gävle',hh:'Läcka? Vi kommer.',hp:'Akuta läckor, badrum och värmepump. Ring, så kommer vi.',
+  c2:'Boka hembesök',tjanster:['Akut läcka','Badrum','Värmepump','Avlopp'],tid:'Mån–fre 07–16',
+  ic:'drop',ac:'#1E6FD9',ac2:'#9CC3F5',bg:'#F2F5F9',ink:'#122033',hero:'linear-gradient(140deg,#0F2A4A,#1E4F86)',hl:'#7FC1FF',
+  tiles:[['phone','Ring med ett tryck','Akuta kunder ringer direkt'],['clock','Jour som syns','Kvällar och helger tydligt'],['doc','Boka på 1 minut','Formulär direkt i mobilen'],['pinI','Syns på Google','När någon söker rörmokare']]},
+ stad:{bransch:'städfirma',ort:'Falun',krok:['Städfirma i <em>Falun</em>?','Julstädningen bokas nu.'],
+  prob:['Ingen hemsida.','De bokade någon annan.'],vand:['Så här borde','du synas.'],
+  konk2:'Dalarnas Hemservice (Exempel)',konk:'Glans Städ (Exempel)',konkb:'Städtjänst · Falun',din:'Din städfirma (Exempel)',dinb:'Städtjänst · Falun',
+  namn:'Klarblick Städ',hk:'Hemstäd i Falun',hh:'Kom hem till rent.',hp:'Hemstäd, flyttstäd och fönsterputs. Pris efter RUT direkt.',
+  c2:'Se pris efter RUT',tjanster:['Hemstäd','Flyttstäd','Fönsterputs','Storstäd'],tid:'Mån–fre 08–17',
+  ic:'spark',ac:'#2E9C6A',ac2:'#A6DEC3',bg:'#F3F6F2',ink:'#14261D',hero:'linear-gradient(140deg,#123526,#21664A)',hl:'#8FE3B8',
+  tiles:[['doc','Pris efter RUT','Kunden ser priset direkt'],['phone','Boka med ett tryck','Utan att ringa runt'],['pinI','Orter ni städar i','Syns när de söker i sin ort'],['clock','Lediga tider','Inga frågor i onödan']]},
+ frisor:{bransch:'frisör',ort:'Borlänge',krok:['Frisör i <em>Borlänge</em>?','Hen ville boka i kväll.'],
+  prob:['Ingen hemsida.','Hen bokade grannsalongen.'],vand:['Så här borde','du synas.'],
+  konk2:'Hårhörnan (Exempel)',konk:'Studio Lugg (Exempel)',konkb:'Frisörsalong · Borlänge',din:'Din salong (Exempel)',dinb:'Frisörsalong · Borlänge',
+  namn:'Salong Nova',hk:'Frisör i Borlänge',hh:'Boka på 30 sekunder.',hp:'Klipp, färg och slingor. Se lediga tider och priser direkt.',
+  c2:'Se priser',tjanster:['Klipp','Färg','Slingor','Barnklipp'],tid:'Tis–lör 09–18',
+  ic:'scis',ac:'#C2477A',ac2:'#EFB3CC',bg:'#F8F3F4',ink:'#2A1620',hero:'linear-gradient(140deg,#3A1426,#7A2E52)',hl:'#FFA6CB',
+  tiles:[['clock','Boka när som helst','Även när salongen är stängd'],['doc','Priser som syns','Inga frågor i telefon'],['phone','Ring med ett tryck','För den som vill prata'],['pinI','Syns på Google','När någon söker frisör']]},
+ bygg:{bransch:'byggfirma',ort:'Hudiksvall',krok:['Snickare i <em>Hudiksvall</em>?','Hen ville se dina jobb.'],
+  prob:['Bara en Facebook-sida.','Hen valde den med hemsida.'],vand:['Så här borde','du synas.'],
+  konk2:'Kustbygg Norr (Exempel)',konk:'Hälsinge Bygg (Exempel)',konkb:'Byggfirma · Hudiksvall',din:'Din byggfirma (Exempel)',dinb:'Byggfirma · Hudiksvall',
+  namn:'Ekholms Bygg',hk:'Bygg i Hudiksvall',hh:'Byggt för att hålla.',hp:'Tillbyggnad, altan och renovering. Se tidigare jobb och begär offert.',
+  c2:'Begär offert',tjanster:['Altan','Tillbyggnad','Kök','Tak'],tid:'Mån–fre 07–16',
+  ic:'home',ac:'#B5651D',ac2:'#E8C49C',bg:'#F6F2EC',ink:'#2A1D12',hero:'linear-gradient(140deg,#2B1D12,#5A3B22)',hl:'#FFC58A',
+  tiles:[['star','Tidigare jobb','Bilder som säljer åt dig'],['doc','Offert på 1 minut','Formulär direkt i mobilen'],['phone','Ring med ett tryck','Kunden ringer dig'],['pinI','Syns på Google','När någon söker snickare']]},
+ butik:{bransch:'butik',ort:'Mora',krok:['Butik i <em>Mora</em>?','Hen kollade öppettiderna.'],
+  prob:['Ingen hemsida.','Hen åkte till köpcentret.'],vand:['Så här borde','du synas.'],
+  konk2:'Siljans Sport (Exempel)',konk:'Dalarnas Cykel (Exempel)',konkb:'Cykelbutik · Mora',din:'Din butik (Exempel)',dinb:'Butik · Mora',
+  namn:'Mora Cykel & Fritid',hk:'Butik i Mora',hh:'Rätt tider. Rätt sortiment.',hp:'Cyklar, service och tillbehör. Se vad som finns i butiken.',
+  c2:'Se sortimentet',tjanster:['Cyklar','Service','Tillbehör','Presentkort'],tid:'Mån–fre 10–18, lör 10–14',
+  ic:'bag',ac:'#D24A2C',ac2:'#F2B5A6',bg:'#F7F3F0',ink:'#2A1610',hero:'linear-gradient(140deg,#2A140E,#6A2A1A)',hl:'#FFA48C',
+  tiles:[['clock','Rätt öppettider','Samma överallt'],['bag','Sortimentet syns','Kunden vet att ni har det'],['pinI','Hitta hit','Karta med ett tryck'],['phone','Ring med ett tryck','Frågor utan krångel']]}
+};
+const P=new URLSearchParams(location.search);const B=P.get('b')||'el';const C=CFG[B];const CTA=P.get('cta')||'dela';
+const root=document.documentElement;for(const k of ['ac','ac2','bg','ink','hero','hl'])root.style.setProperty('--'+k,C[k]);
+$('q').textContent=C.bransch+' '+C.ort.toLowerCase();$('kn').textContent=C.konk;$('kb').textContent=C.konkb;$('dn').textContent=C.din;$('k2n').textContent=C.konk2||('Andra '+C.bransch+'n (Exempel)');$('k2b').textContent=C.konkb;$('db').textContent=C.dinb;
+$('sn').textContent=C.namn;$('lgL').textContent=C.namn[0];$('hk').textContent=C.hk;$('hh').textContent=C.hh;$('hp').textContent=C.hp;$('c2').textContent=C.c2;$('tid').textContent=C.tid;
+$('hic').innerHTML=IC[C.ic];$('tj').innerHTML=C.tjanster.map(x=>`<div><i></i>${x}</div>`).join('');
+if(CTA==='dela'){$('eb').textContent='Skicka till en '+C.bransch;$('es').textContent='som behöver se det här'}else{$('eb').textContent='Testa din hemsida gratis';$('es').textContent='Länk i bio · sveblush.shop'}
+const CAPS=[[0,1.75,C.krok],[1.95,4.15,C.prob],[5.1,8.95,C.vand],[9.6,99,['Ny hemsida på 7 dagar.','Betala först när du är nöjd.']]];
+$('cap').innerHTML=CAPS.map((c,i)=>`<div class="ct" id="ct${i}"><b>${c[2][0]}</b><span>${c[2][1]}</span></div>`).join('');
+$('tiles').innerHTML=C.tiles.map((t,i)=>`<div class="g" id="tg${i}"><div class="vf tile"><div class="ti" style="background:${i%2?C.ac:'#2a2930'};box-shadow:inset 0 0 0 2px rgba(255,255,255,.08)"><svg width="46" height="46" viewBox="0 0 24 24">${IC[t[0]]}</svg></div><div><b>${t[1]}</b><small>${t[2]}</small></div></div></div>`).join('');
+// bars
+const BR=[[-470,-560,-1100,1000],[470,-560,-1100,1000],[-260,-900,-1500,700],[260,-900,-1500,700]];
+$('bars').innerHTML=BR.map((b,i)=>`<div class="g" id="br${i}"><div class="bar" style="top:0;height:${b[3]}px"></div></div>`).join('');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,a,b)=>cl((t-a)/(b-a)),sm=x=>x*x*(3-2*x),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,eo=x=>1-Math.pow(1-x,3);
+const eob=x=>{const c1=1.4,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,k)=>a+(b-a)*k;
+function keys(K,t){if(t<=K[0][0])return K[0][1];for(let i=0;i<K.length-1;i++){const[a,A]=K[i],[b,Bv]=K[i+1];if(t<=b){const k=eio((t-a)/(b-a));const o={};for(const n in A)o[n]=lerp(A[n],Bv[n],k);return o}}return K[K.length-1][1]}
+const CAM=[[0,{d:900,rx:3,ry:-4,y:0}],[1.9,{d:880,rx:3,ry:-2,y:0}],[3.2,{d:560,rx:1,ry:3,y:70}],[4.15,{d:600,rx:1,ry:2,y:60}],[5.1,{d:930,rx:2,ry:0,y:0}],[9.3,{d:880,rx:1,ry:-3,y:0}],[12,{d:900,rx:3,ry:-4,y:0}]];
+const PH=[[0,{ry:-20,rx:6,y:70,z:60}],[4.2,{ry:-8,rx:3,y:70,z:60}],[5.2,{ry:350,rx:2,y:70,z:110}],[9.0,{ry:364,rx:3,y:70,z:90}],[9.9,{ry:358,rx:5,y:-30,z:-280}],[12,{ry:352,rx:5,y:-30,z:-280}]];
+const TP=[[-250,-360,170,-12],[250,-140,200,12],[-250,100,200,-12],[250,340,170,12]];
+// grain
+const gc=$('grain').getContext('2d'),gi=gc.createImageData(540,960);
+function grain(t){let s=Math.floor(t*30)*9301+49297;for(let i=0;i<gi.data.length;i+=4){s=(s*1103515245+12345)&0x7fffffff;const v=s>>23;gi.data[i]=gi.data[i+1]=gi.data[i+2]=v;gi.data[i+3]=255}gc.putImageData(gi,0,0)}
+const fx=$('fx').getContext('2d');
+window.render=function(t){
+ const c=keys(CAM,t);
+ $('cam').style.transform=`translateZ(${-c.d+900}px) translateY(${c.y}px) rotateX(${c.rx}deg) rotateY(${c.ry}deg)`;
+ $('bg').style.transform=`translate(${-c.ry*4}px,${c.rx*3}px) scale(${1+(900-c.d)*0.00012})`;
+ BR.forEach((b,i)=>{const g=$('br'+i);g.style.transform=`translate3d(${b[0]}px,${b[1]}px,${b[2]}px)`;g.firstChild.style.opacity=(.75+.25*Math.sin(t*1.3+i)).toFixed(3)});
+ $('floorG').style.transform='translate3d(0,560px,-200px) rotateX(90deg) translate(-740px,-350px)';
+ const q=keys(PH,t);const bob=Math.sin(t*1.6)*8;
+ $('ph').style.transform=`translate3d(0,${q.y+bob}px,${q.z}px) rotateX(${q.rx}deg) rotateY(${q.ry}deg)`;
+ const site=t>=4.7;$('sA').style.opacity=site?0:1;$('sB').style.opacity=site?1:0;
+  // google interactions
+ const r1=$('gc2').getBoundingClientRect?null:null;
+ const rk=sm(p(t,2.1,2.5))*(1-sm(p(t,4.2,4.45)));const pul=1+.03*Math.sin(t*10);
+ const ring=$('ring');ring.style.left='8px';ring.style.top=($('gc2').offsetTop-4)+'px';ring.style.width='374px';ring.style.height=($('gc2').offsetHeight+8)+'px';ring.style.opacity=rk;ring.style.transform=`scale(${pul})`;
+ const kr=$('kr');const tp=$('tap');const tk=p(t,3.1,3.5);tp.style.left=(kr.offsetLeft+kr.offsetWidth/2)+'px';tp.style.top=(kr.offsetTop+kr.offsetHeight/2)+'px';
+ tp.style.opacity=(tk>0&&tk<1)?Math.sin(tk*Math.PI):0;tp.style.transform=`scale(${.6+tk*.8})`;
+ kr.style.background=t>3.25&&t<4.3?'#e8f0fe':'';
+ // tiles
+ C.tiles.forEach((_,i)=>{const a=5.25+i*.32;const k=eob(p(t,a,a+.75));const back=eio(p(t,8.95+i*.06,9.55+i*.06));const T=TP[i];const fl=Math.sin(t*1.4+i*1.7)*10;
+  const x=lerp(0,T[0],k)*(1-back),y=lerp(0,T[1],k)*(1-back)+fl*k,z=lerp(-60,T[2],k)*(1-back)-80*back,s=lerp(.35,1,Math.min(1,k))*(1-.6*back);
+  const g=$('tg'+i);g.style.transform=`translate3d(${x}px,${y}px,${z}px) rotateY(${T[3]*(1-back)}deg) scale(${s})`;g.firstChild.style.opacity=(cl(k*3)*(1-back)).toFixed(3)});
+ // captions
+ CAPS.forEach((cc,i)=>{const e=$('ct'+i);const a=i===0?1:sm(p(t,cc[0],cc[0]+.3));const o=1-sm(p(t,cc[1]-.25,cc[1]));const v=Math.min(a,o);e.style.opacity=v;e.style.transform=`translateY(${(1-a)*24-(1-o)*14}px)`});
+ const ek=eob(p(t,9.7,10.3));$('end').style.opacity=cl(ek*2);$('end').style.transform=`translateY(${(1-ek)*40}px) scale(${.92+.08*ek})`;
+ // fx: flip sweep
+ fx.clearRect(0,0,1080,1920);const fl=p(t,4.4,5.1);if(fl>0&&fl<1){const a=Math.sin(fl*Math.PI);const gx=fx.createRadialGradient(540,1000,0,540,1000,700);gx.addColorStop(0,`rgba(255,240,210,${.38*a})`);gx.addColorStop(1,'rgba(255,240,210,0)');fx.fillStyle=gx;fx.fillRect(0,0,1080,1920)}
+ grain(t);
+};
+render(0);
+</script></body></html>
