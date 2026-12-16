@@ -87,8 +87,8 @@ def kontrollera(d):
     blob = json.dumps(d, ensure_ascii=False)
     if "orgnr" in d or "personnr" in d or IDNUMMER.search(re.sub(r"\+46\d+", "", blob)):
         fel("organisations-/personnummer får aldrig skrivas i data.json – ta bort det")
-    if d.get("mejl", {}).get("test") not in (None, "lank-2", "pris-1"):
-        fel("mejl.test ska vara \"pris-1\" (A/B-test 3 från 12 dec), \"lank-2\" (gamla leads) eller saknas")
+    if d.get("mejl", {}).get("test") not in (None, "lank-2", "pris-1", "pris-2"):
+        fel("mejl.test ska vara \"pris-2\" (nya priser från 17 dec), \"pris-1\", \"lank-2\" (gamla leads) eller saknas")
     if d.get("mejl", {}).get("variant") not in (None, "A", "B"):
         fel("mejl.variant ska vara A eller B")
     # 14 dec: hakparentes-kollen är skiftlägeskänslig ([SAKNAS], [NAMN]) så att citerad länktext i kallor
@@ -259,7 +259,7 @@ Ska jag göra klart den åt er? Ett "ja" räcker.
 
 P.S. Sidan ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler mejl från mig räcker det att svara "nej tack".
 '''
-    pris1_b = m.get("variant") == "B" and m.get("test") == "pris-1"
+    pris1_b = m.get("variant") == "B" and m.get("test") in ("pris-1", "pris-2")
     if pris1_b:
         # A/B-test 3 "pris-1" (Elliots ja 12 dec 00:09): länk kvar, INGET pris och en intressefråga i
         # stället för köpfrågan (Gong 304k mejl: intresse-CTA bäst; mockup-först: inget pris i mejl 1).
@@ -325,7 +325,7 @@ P.S. Förslaget ligger uppe till {m["psDatum"]}.{kalla} Vill ni inte få fler me
     # signaturens bara domän till en andra länk). Förstamejlet får därför signaturen utan webbadress.
     if s.get("webb"):
         m1 = m1.replace(f' · {s["webb"]}', '')
-    if m.get("test") == "pris-1":
+    if m.get("test") in ("pris-1", "pris-2"):
         # Kundens perspektiv (Elliots ja 12 dec 01:02): (2) börja med dem, inte med "Jag heter …",
         # (4) ta bort deras arbete, (5) gör ett ja ofarligt (bara variant B – A är kontrollen i pristestet).
         oppning = ("Jag har tittat på er hemsida i mobilen. " if d.get("typ") == "lyft"
