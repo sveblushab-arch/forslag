@@ -22,6 +22,10 @@ def kolla(pw, slug):
     m1 = mf.read_text() if mf.exists() else (ROT / "_foretag" / slug / "besok.txt").read_text()
     if 'name="robots" content="noindex' not in html: fel.append("noindex saknas")
     if "Förhandsvisning" not in html: fel.append("bannern saknas")
+    if d.get("personlig"):
+        # Signatur Personlig 3.0 (17 dec): säljkit + egen design. Kopior av andra sidor stoppas redan i bygg.py.
+        if 'data-sbk="1"' not in html: fel.append("säljkitet saknas (bygg om med bygg.py)")
+        if 'class="bento' in html: fel.append("personlig sida får inte vara mallsidan (bento) – bygg en egen design")
     if "{{" in html: fel.append("mallfält kvar")
     # Promptbiblioteket 26 nov: klickbar telefon på mobil, och inget som markerats [SAKNAS] får nå kunden.
     if not d.get("utanTelefon") and 'href="tel:' not in html: fel.append("ingen klickbar telefonlänk (tel:)")
@@ -59,6 +63,14 @@ def kolla(pw, slug):
             if ((r.right > vw + 1 || r.left < -1) && !clipped(el)) bad.push((el.id || el.className || el.tagName).toString().slice(0, 30)); }
           return [...new Set(bad)].slice(0, 5); }""")
         if ut: fel.append(f"utanför skärmen ({namn}): {ut}")
+        if d.get("personlig"):
+            # 17 dec: kundsidans egen meny får inte täcka förhandsvisningsbannern (fast/absolut meny → top:var(--sbk-top))
+            tackt = pg.evaluate("""() => { window.scrollTo(0,0); const b = document.querySelector('.sbk-demo'); if (!b) return 'saknas'; const r = b.getBoundingClientRect();
+              for (const el of document.querySelectorAll('body *')) { if (b.contains(el) || el.closest('#sheet,.sbk-pbar,script,style,.skip')) continue;
+                const own = [...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) || /^(IMG|SVG|A|BUTTON|VIDEO|PICTURE)$/i.test(el.tagName);
+                if (!own) continue; const q = el.getBoundingClientRect(); if (!q.width || !q.height) continue; const cs = getComputedStyle(el); if (cs.visibility === 'hidden' || +cs.opacity === 0) continue;
+                if (q.top < r.bottom - 1 && q.bottom > r.top + 1 && q.left < r.right && q.right > r.left) return (el.className || el.tagName).toString().slice(0,30); } return ''; }""")
+            if tackt: fel.append(f"bannern täcks av sidans eget innehåll ({namn}): {tackt} – använd top:var(--sbk-top) på fasta menyer")
         sma = pg.evaluate("""() => [...document.querySelectorAll('a.btn, button, .dock a, .tab, summary')].filter(e => { if (e.closest('#sheet')) return false; const r = e.getBoundingClientRect(); return r.width && r.height && r.height < 43.5; }).map(e => e.textContent.trim().slice(0, 25)).slice(0, 5)""")
         if namn != "dator" and sma: fel.append(f"för små tryckytor ({namn}): {sma}")
         lit = pg.evaluate("""() => [...document.querySelectorAll('p, li, summary, .item h3, .lead')].filter(e => { if (e.closest('#sheet,.demo,footer,[aria-hidden=true]')) return false; const r = e.getBoundingClientRect(); return r.width && parseFloat(getComputedStyle(e).fontSize) < 13; }).map(e => e.textContent.trim().slice(0, 25)).slice(0, 5)""")

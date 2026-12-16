@@ -77,6 +77,8 @@ def kontrollera(d):
         fel(f"mottagarens adress {till} står i publik text (faq/text) – skriv 'skicka ett mejl' i stället")
     if d.get("stil"):
         stil_kontroll(d["stil"])
+    if d.get("personlig"):
+        personlig_kontroll(d)
     if d.get("egenSida"):
         print(f"HOPPAR ÖVER {d['slug']}: egen specialbyggd sida (egenSida) – byggs inte om med mallen")
         sys.exit(0)
@@ -179,6 +181,96 @@ def stil_tema(t, st):
         t["w"] = w
     return t
 
+# ---- Signatur Personlig 3.0 (Elliots order 17 dec): varje företag får en egen, handbyggd sida -------------------
+# Nattkörningen skriver _foretag/<slug>/sida.html (egen design, eget typsnittspar, egna färger, kundens röst) och
+# data.json "personlig": {"koncept": "...", "rubrikfont": "...", "brodfont": "...", "acc": "#hex", "bg": "#hex",
+# "hero": "...", "jamfordMed": "<slug>"}. bygg.py lägger på säljkitet (_mall/saljkit.html: banner, säljpanel,
+# ja-vägar, panel_oppnad/ja_klick), noindex, JSON-LD och besöksräknaren, och skriver <slug>/index.html.
+PERS_KRAV = ["koncept", "rubrikfont", "brodfont", "acc", "bg", "hero"]
+
+
+def personlig_kontroll(d):
+    pe = d.get("personlig")
+    if not isinstance(pe, dict):
+        fel("personlig ska vara ett objekt med " + ", ".join(PERS_KRAV))
+    for k in PERS_KRAV:
+        if not str(pe.get(k, "")).strip():
+            fel(f"personlig.{k} saknas")
+    if len(pe["koncept"].split()) < 4:
+        fel("personlig.koncept: skriv konceptet i en hel mening (t.ex. 'surdegsbageri i gamla stan: mjöl, linne och handskrift')")
+    for k in ("acc", "bg"):
+        if not HEX.match(pe[k]):
+            fel(f"personlig.{k} ska vara #rrggbb")
+    src = ROT / "_foretag" / d["slug"] / "sida.html"
+    if not src.exists():
+        fel(f"personlig sida kräver _foretag/{d['slug']}/sida.html")
+    # Aldrig kopior: samma rubriktypsnitt + samma accentfärg som en annan personlig sida i samma bransch = stopp.
+    # Samma rubriktypsnitt som någon av de 6 senaste personliga sidorna (alla branscher) = stopp.
+    andra = []
+    for f in (ROT / "_foretag").glob("*/data.json"):
+        if f.parent.name == d["slug"]:
+            continue
+        try:
+            o = json.loads(f.read_text())
+        except Exception:
+            continue
+        if isinstance(o.get("personlig"), dict):
+            andra.append((f.stat().st_mtime, f.parent.name, o.get("tema"), o["personlig"]))
+    andra.sort(reverse=True)
+    rf = pe["rubrikfont"].strip().lower()
+    for _, slug, tema, op in andra:
+        if tema == d["tema"] and str(op.get("rubrikfont", "")).strip().lower() == rf and str(op.get("acc", "")).lower() == pe["acc"].lower():
+            fel(f"för likt {slug}: samma rubriktypsnitt och accentfärg i samma bransch – välj ett eget uttryck")
+        if str(op.get("hero", "")).strip().lower() == pe["hero"].strip().lower() and tema == d["tema"]:
+            fel(f"för likt {slug}: samma hero-uppbyggnad ({pe['hero']}) i samma bransch")
+    if rf in [str(op.get("rubrikfont", "")).strip().lower() for _, _, _, op in andra[:6]]:
+        fel(f"rubriktypsnittet {pe['rubrikfont']} används redan av en av de 6 senaste personliga sidorna – välj ett annat")
+
+
+def bygg_personlig(d, s):
+    html = (ROT / "_foretag" / d["slug"] / "sida.html").read_text()
+    if "{{" in html:
+        fel("mallfält kvar i sida.html")
+    if not re.search(r"<h1[\s>]", html):
+        fel("sida.html saknar <h1>")
+    if not d.get("utanTelefon") and 'href="tel:' not in html:
+        fel("sida.html saknar klickbar telefonlänk (tel:)")
+    if re.search(r"https?://(?!fonts\.(?:googleapis|gstatic)\.com|www\.google\.com/maps|maps\.google)[^\"')\s]+\.(?:jpe?g|png|webp|gif|avif)", html, re.I):
+        fel("sida.html länkar bilder från andra sajter – bara egna filer i <slug>/bilder/ (och bara bilder vi har rätt att använda)")
+    kit = (ROT / "_mall" / "saljkit.html").read_text()
+    css, rest = kit.split("<!--SBK-TOP-->")
+    top, bottom = rest.split("<!--SBK-BOTTOM-->")
+    css = css.replace("<!--SBK-CSS-->", "").strip()
+    pe = d["personlig"]
+    acc = pe.get("knapp", pe["acc"])
+    ink = "#ffffff" if kontrast(acc, "#ffffff") >= 4.5 else "#141216"
+    if max(kontrast(acc, "#ffffff"), kontrast(acc, "#141216")) < 4.5:
+        fel("personlig.knapp/acc ger för låg kontrast för knapptext – ange personlig.knapp")
+    acc_text = acc if kontrast(acc, "#faf9f7") >= 4.5 else "#17161a"
+    css = css.replace("<style>", f"<style>:root{{--sbk-acc:{acc};--sbk-ink:{ink};--sbk-accText:{acc_text}}}", 1)
+    bottom = bottom.replace("{{SBK_DATA}}", json.dumps({"namn": d["namn"], "text": d["text"], "pitch": d["pitch"]}, ensure_ascii=False).replace("</", "<\\/"))
+    bottom = bottom.replace("{{SBK_SALJARE}}", json.dumps(s, ensure_ascii=False))
+    adr = {"@type": "PostalAddress", "streetAddress": d["adress"], "postalCode": d["postnr"], "addressLocality": d["stad"], "addressCountry": "SE"}
+    schema = {"@context": "https://schema.org", "@type": d["schemaTyp"], "name": d["namn"], "address": adr,
+              **({"telephone": d["telefonIntl"]} if d.get("telefonIntl") else {})}
+    same = [u for u in (d.get("instagram"), d.get("facebook"), d.get("bokning")) if u]
+    if same:
+        schema["sameAs"] = same
+    head = ('<meta name="robots" content="noindex,nofollow">'
+            f'<meta name="description" content="{d["seo"]["description"].replace(chr(34), "&quot;")}">'
+            f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>\n' + css)
+    if "</head>" not in html or not re.search(r"<body[^>]*>", html):
+        fel("sida.html behöver <head> och <body>")
+    html = re.sub(r'<meta name="robots"[^>]*>', "", html)
+    html = html.replace("</head>", head + "\n</head>", 1)
+    html = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + top.strip(), html, count=1)
+    html = html.replace("</body>", bottom.strip() + "\n</body>", 1)
+    if not re.search(r"<title>[^<]+</title>", html):
+        html = html.replace("</head>", f"<title>{d['seo']['title']}</title>\n</head>", 1)
+    return html
+
+
+
 def bygg_sida(d, s):
     t = stil_tema(TEMAN[d["tema"]], d.get("stil"))
     adr = f'{d["adress"]}, {d["postnr"]} {d["stad"]}'
@@ -190,8 +282,12 @@ def bygg_sida(d, s):
     same = [u for u in (d.get("instagram"), d.get("facebook"), d.get("bokning")) if u]
     if same:
         schema["sameAs"] = same
-    html = (ROT / "_mall" / "template.html").read_text()
-    rep = {"{{SEO_TITLE}}": d["seo"]["title"], "{{SEO_DESC}}": d["seo"]["description"], "{{ACCENT}}": t["acc"],
+    if d.get("personlig"):
+        html = bygg_personlig(d, s)
+        rep = {}
+    else:
+        html = (ROT / "_mall" / "template.html").read_text()
+    rep = rep if d.get("personlig") else {"{{SEO_TITLE}}": d["seo"]["title"], "{{SEO_DESC}}": d["seo"]["description"], "{{ACCENT}}": t["acc"],
            "{{ACCENT_D}}": t["acc_d"], "{{CLAY}}": t["clay"], "{{CLAY_D}}": t["clay_d"], "{{CLAY2}}": t["clay2"],
            "{{FONT_URL}}": t["font"], "{{FONT_CSS}}": t["font_css"], "{{FONT_W}}": t["w"],
            "{{TEMA}}": d["tema"], "{{SCHEMA}}": json.dumps(schema, ensure_ascii=False), "{{ILLUSTRATION}}": illustration(d["tema"]),
@@ -200,9 +296,9 @@ def bygg_sida(d, s):
     for k, v in rep.items():
         html = html.replace(k, v.replace('"', "&quot;") if k in ("{{SEO_TITLE}}", "{{SEO_DESC}}") else v)
     nav = d["text"].get("navTjanster")
-    if nav:
+    if nav and not d.get("personlig"):
         html = html.replace("Tjänster &amp; priser", nav.replace("&", "&amp;"))
-    if "{{" in html:
+    if "{{" in html and not d.get("personlig"):
         fel("mallfält kvar: " + re.search(r"\{\{\w+\}\}", html).group())
     # Besöksräknare (Elliots ja 26 nov): ett anonymt "forslag_visning" till PostHog när sidan öppnas på
     # forslag.sveblush.shop. Inga cookies, ingen lagring i webbläsaren, ingen person (IP anonymiseras i projektet).

@@ -79,6 +79,11 @@ def kontrollera(slug, nr):
     sida = ROT / slug / "index.html"
     if not sida.exists():
         fel.append("sidan saknas i repot")
+    elif data.get("personlig"):
+        # Signatur Personlig 3.0 (17 dec): egen design per företag, säljkitet måste finnas
+        txt = sida.read_text(encoding="utf-8")
+        if 'data-sbk="1"' not in txt or 'id="sheet"' not in txt:
+            fel.append("personlig sida saknar säljkitet (bygg med bygg.py)")
     elif 'class="bento' not in sida.read_text(encoding="utf-8"):
         fel.append("sidan är inte byggd med Signatur (class=\"bento\" saknas)")
     sparr = ROT / "_verktyg" / "sparrlista.txt"
