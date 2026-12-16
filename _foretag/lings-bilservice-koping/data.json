@@ -253,5 +253,6 @@
     "namnDoman": "lingsbilservice.se",
     "status": "parkerad",
     "bevis": "Firecrawl 4 dec: lingsbilservice.se saknar DNS; lings.se = Lings Städservice AB i Västerås (annat företag); domänsökning 4 dec [lingsbilservice.se, lings.se, lingsbil.se, lingsbilservice.com]: 0 träffar; Kundernas: inget webbplatsfält"
-  }
+  },
+  "prisVersion": "2026-11"
 }

@@ -437,8 +437,11 @@ if __name__ == "__main__":
     if d["slug"] != slug:
         fel("slug i data.json stämmer inte med mappen")
     kontrollera(d)
+    if d.get("prisVersion") == "2026-11" and s.get("gammal"):
+        # Elliots beslut 16 dec: leads som fått erbjudande före 17 dec behåller sitt gamla pris.
+        s.update({k: v for k, v in s["gammal"].items() if k != "not"})
     if d.get("typ") == "lyft":
-        # Lyft-priset (Elliots ja 1 dec 13:10): 6 900 kr + 349 kr/mån exkl. moms – gäller sidan och alla mejl.
+        # Lyft/förbättrad hemsida: från 17 dec 9 990 kr + 749 kr/mån exkl. moms (gamla leads 6 900 + 349).
         s["engang"], s["manad"] = s.get("lyftEngang", s["engang"]), s.get("lyftManad", s["manad"])
     sida = bygg_sida(d, s)
     if d.get("kanal") == "besok":

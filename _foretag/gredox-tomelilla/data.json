@@ -254,5 +254,6 @@
     "acc": "#167495",
     "font": "Cabin",
     "kalla": "https://gredox.se/ (Firecrawl branding, mätt 2026-12-16)"
-  }
+  },
+  "prisVersion": "2026-11"
 }

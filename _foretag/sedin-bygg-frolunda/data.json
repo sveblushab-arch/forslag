@@ -240,5 +240,6 @@
       "mallrester (menyrubriker '#1', '#2', '#3')",
       "doda_lankar (Facebook, LinkedIn till '#')"
     ]
-  }
+  },
+  "prisVersion": "2026-11"
 }

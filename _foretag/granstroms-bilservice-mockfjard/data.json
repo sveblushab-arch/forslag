@@ -223,5 +223,6 @@
     "namnDoman": "granstromsbilservice.se",
     "status": "parkerad",
     "bevis": "Firecrawl 4 dec: granstromsbilservice.se saknar DNS; domänsökning 4 dec [granstromsbilservice.se, granstroms.se, granstromsbil.se, akegranstroms.se, akegranstromsbilservice.se]: 0 träffar; Kundernas: inget webbplatsfält"
-  }
+  },
+  "prisVersion": "2026-11"
 }

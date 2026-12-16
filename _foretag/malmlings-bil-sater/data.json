@@ -241,5 +241,6 @@
     "namnDoman": "malmlingsbil.se",
     "status": "parkerad",
     "bevis": "Firecrawl 10 dec: malmlingsbil.se saknar DNS; domänsökning 10 dec [malmlingsbil.se, malmlings.se, malmlingsbilab.se, malmlingsbil.com]: 0 träffar; Kundernas 'Besök hemsidan' = AD:s verkstadssida"
-  }
+  },
+  "prisVersion": "2026-11"
 }

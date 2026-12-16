@@ -241,5 +241,6 @@
     "namnDoman": "vasterdaladack.se",
     "status": "parkerad",
     "bevis": "Firecrawl 10 dec: vasterdaladack.se saknar DNS; domänsökning 10 dec [vasterdaladack.se, vasterdaladackservice.se, vasterdaladack.com, dalajarnadack.se, dackteamd-j.se]: 0 träffar; vasterdala.se = annat bolag (Västerdala Service AB, Vansbro); Point S-sidan anger ingen egen webbplats"
-  }
+  },
+  "prisVersion": "2026-11"
 }

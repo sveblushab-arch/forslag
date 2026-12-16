@@ -258,5 +258,6 @@
     "namnDoman": "draivbilcenter.se",
     "status": "parkerad",
     "bevis": "Firecrawl 4 dec: draivbilcenter.se saknar DNS; Kundernas: hemsidelänk = adbildelar.se (kedjan); allabolag 30 nov: ingen webbplats"
-  }
+  },
+  "prisVersion": "2026-11"
 }

@@ -246,5 +246,6 @@
     "namnDoman": "hultmansgummiverkstad.se",
     "status": "parkerad",
     "bevis": "Firecrawl 3 dec: hultmansgummiverkstad.se = 404 'No site here'; domänsökning 4 dec [hultmansgummiverkstad.se, hultmans.se, hultmansgv.se, hultmansdack.se, hultmansgummiverkstad.com, hultmanstranas.se]: 0 träffar; Däckpartner: ingen extern hemsida; allabolag: ingen hemsida"
-  }
+  },
+  "prisVersion": "2026-11"
 }

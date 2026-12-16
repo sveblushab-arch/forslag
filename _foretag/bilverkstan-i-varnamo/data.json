@@ -228,5 +228,6 @@
     "namnDoman": "bilverkstanivarnamo.se",
     "status": "parkerad",
     "bevis": "Firecrawl 9 dec: bilverkstanivarnamo.se saknar DNS; domänsökning 9 dec [bilverkstanivarnamo.se, bilverkstanvarnamo.se, bilverkstan-varnamo.se, bilverkstan.se]: 0 träffar; Kundernas \"Besök hemsidan\" = AD:s verkstadssida"
-  }
+  },
+  "prisVersion": "2026-11"
 }

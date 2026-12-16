@@ -254,5 +254,6 @@
     "namnDoman": "dackarnamellerud.se",
     "status": "parkerad",
     "bevis": "Shopify 2 dec: dackarnaimellerud.se ledig; Firecrawl 4 dec: http://dackarnamellerud.se = webbhotellets standardsida 'Welcome to the home of dackarnamellerud.se – To change this page, upload your website into the public_html directory' (skapad 2021, ingen sida); dackarna.se saknar DNS (3 dec); domänsökning [dackarnamellerud.se, dackarnaimellerud.se, dackarna.se]: 0 träffar; Point S/Kundernas webbplatsfält = dackteam.se (kedjan); allabolag: ingen webbplats"
-  }
+  },
+  "prisVersion": "2026-11"
 }

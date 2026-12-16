@@ -244,5 +244,6 @@
     "acc": "#204b32",
     "font": "Manrope",
     "kalla": "https://infoasl.se/ (Firecrawl branding, mätt 2026-12-15)"
-  }
+  },
+  "prisVersion": "2026-11"
 }

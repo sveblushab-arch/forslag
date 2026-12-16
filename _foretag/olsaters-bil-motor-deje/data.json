@@ -222,5 +222,6 @@
     "namnDoman": "olsatersbil.se",
     "status": "parkerad",
     "bevis": "Firecrawl 4 dec: olsatersbil.se saknar DNS; domänsökning 4 dec [olsatersbil.se, olsaters.se, olsatersbilmotor.se, olsatersbilochmotor.se]: 0 träffar; Kundernas: webbplatsfält = AD:s kedjesida"
-  }
+  },
+  "prisVersion": "2026-11"
 }

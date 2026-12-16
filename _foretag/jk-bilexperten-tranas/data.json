@@ -246,5 +246,6 @@
     "namnDoman": "jkbilexperten.se",
     "status": "parkerad",
     "bevis": "Firecrawl 10 dec: jkbilexperten.se saknar DNS; domänsökning 10 dec [jkbilexperten.se, jkbil.se, jkbilexperten.com, jkbilexpertenitranas.se, jkbilexperten.nu, bilexpertentranas.se]: 0 träffar; Kundernas 'Besök hemsidan' = AD:s verkstadssida"
-  }
+  },
+  "prisVersion": "2026-11"
 }

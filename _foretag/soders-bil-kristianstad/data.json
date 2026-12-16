@@ -255,5 +255,6 @@
     "kopsignal": 4,
     "signaler": "Lyft: ej mobil + olika stängningstid sidan/AD +2, oms. 11 Mkr +1, verkstad +1",
     "variant": "B"
-  }
+  },
+  "prisVersion": "2026-11"
 }

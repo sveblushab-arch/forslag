@@ -240,5 +240,6 @@
     ],
     "kontrollerad": "2026-12-04",
     "detaljer": "sajtkoll.py: osaker (2), ingen_beskrivning (1); manuellt i koden: telefonlänkarna har href='#' (tel_ej_klick), sidfoten '© 2017' (gammalt_ar)"
-  }
+  },
+  "prisVersion": "2026-11"
 }

@@ -243,5 +243,6 @@
     "namnDoman": "wallonsmotor.se",
     "status": "parkerad",
     "bevis": "Firecrawl 7 dec: wallonsmotor.se saknar DNS; agentens domänsökning 7 dec [wallonsmotor.se, wallons.se, wallonsmotor.com]: 0 träffar; Kundernas webbplatsfält = AD-sidan"
-  }
+  },
+  "prisVersion": "2026-11"
 }

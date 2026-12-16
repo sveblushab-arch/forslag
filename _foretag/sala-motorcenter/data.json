@@ -247,5 +247,6 @@
     "namnDoman": "salamotorcenter.se",
     "status": "parkerad",
     "bevis": "Firecrawl 10 dec: salamotorcenter.se saknar DNS; domänsökning 10 dec [salamotorcenter.se, salamotorcenter.com, motorcentersala.se, salamotor.se]: 0 träffar; Kundernas-profilen har ingen hemsidelänk"
-  }
+  },
+  "prisVersion": "2026-11"
 }

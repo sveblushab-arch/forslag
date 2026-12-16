@@ -220,5 +220,6 @@
   "status": {
     "byggd": "2026-11-25",
     "variant": "B"
-  }
+  },
+  "prisVersion": "2026-11"
 }

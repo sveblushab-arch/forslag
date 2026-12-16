@@ -238,5 +238,6 @@
     "acc": "#1e786a",
     "font": "Poppins",
     "kalla": "https://www.rendropp.se/ (Firecrawl branding, mätt 2026-12-15)"
-  }
+  },
+  "prisVersion": "2026-11"
 }

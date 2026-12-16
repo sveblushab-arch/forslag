@@ -260,5 +260,6 @@
     "acc": "#1863dc",
     "font": "Poppins",
     "kalla": "https://pgs-ab.se/ (Firecrawl branding, mätt 2026-12-15)"
-  }
+  },
+  "prisVersion": "2026-11"
 }

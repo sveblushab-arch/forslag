@@ -255,5 +255,6 @@
     "acc": "#39824b",
     "font": "Antic Slab",
     "kalla": "https://www.bbstadservice.se/ (Firecrawl branding, mätt 2026-12-15)"
-  }
+  },
+  "prisVersion": "2026-11"
 }

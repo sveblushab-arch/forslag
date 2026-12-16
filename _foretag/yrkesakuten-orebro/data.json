@@ -277,5 +277,6 @@
     "namnDoman": "yrkesakuten.se",
     "status": "parkerad",
     "bevis": "Firecrawl 3 dec: yrkesakuten.se saknar DNS; domänsökning 1 dec: ej indexerad; Däckplatsen: webbplats = AD; allabolag: ingen hemsida"
-  }
+  },
+  "prisVersion": "2026-11"
 }

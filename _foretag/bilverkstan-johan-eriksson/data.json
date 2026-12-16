@@ -243,5 +243,6 @@
     "namnDoman": "bilverkstanjohaneriksson.se",
     "status": "parkerad",
     "bevis": "Firecrawl 4 dec: bilverkstanjohaneriksson.se saknar DNS; domänsökning 4 dec [bilverkstanjohaneriksson.se, bilverkstan.se, johanerikssonbil.se]: 0 träffar; Kundernas: inget webbplatsfält"
-  }
+  },
+  "prisVersion": "2026-11"
 }

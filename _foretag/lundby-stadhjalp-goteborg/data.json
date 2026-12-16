@@ -240,5 +240,6 @@
     "acc": "#3a5b70",
     "font": "Roboto",
     "kalla": "https://www.lundbystadhjalp.se/ (Firecrawl branding, mätt 2026-12-14)"
-  }
+  },
+  "prisVersion": "2026-11"
 }

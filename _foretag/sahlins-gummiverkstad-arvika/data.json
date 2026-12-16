@@ -258,5 +258,6 @@
     "namnDoman": "sahlinsgummiverkstad.se",
     "status": "parkerad",
     "bevis": "Firecrawl 3 dec: sahlinsgummiverkstad.se saknar DNS (ingen sida; e-post info@ på domänen finns på Däckteams sida); domänsökning 4 dec [sahlinsgummiverkstad.se, sahlins.se, sahlinsdack.se, sahlinsarvika.se, sahlinsgummi.se, sahlinsgummiverkstad.com]: 0 träffar; Däckplatsens webbplatsfält = dackteam.se/sahlins-gummiverkstad (kedjans mallsida, Firecrawl 4 dec); allabolag: ingen hemsida"
-  }
+  },
+  "prisVersion": "2026-11"
 }
