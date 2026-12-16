@@ -1,0 +1,247 @@
+{
+  "slug": "el-fast-goteborg",
+  "namn": "El-Fast Göteborg",
+  "bolag": "El-Fast Göteborg AB",
+  "bolagsform": "AB",
+  "logo": [
+    "El-Fast",
+    "Göteborg"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Solfågelsvägen 12B",
+  "postnr": "424 72",
+  "stad": "Olofstorp",
+  "telefon": "031-702 00 40",
+  "telefonIntl": "+46317020040",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,8",
+      "antal": "481 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16
+    ],
+    [
+      "Tisdag",
+      7,
+      16
+    ],
+    [
+      "Onsdag",
+      7,
+      16
+    ],
+    [
+      "Torsdag",
+      7,
+      16
+    ],
+    [
+      "Fredag",
+      7,
+      16
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Energi": [
+      [
+        "Billaddare",
+        "Hem, BRF och företag",
+        "Offert"
+      ],
+      [
+        "Solceller",
+        "Med grön teknik",
+        "Offert"
+      ],
+      [
+        "Batterier",
+        "Lagra er el",
+        "Offert"
+      ]
+    ],
+    "El": [
+      [
+        "Elinstallationer",
+        "Liten som stor",
+        "Offert"
+      ],
+      [
+        "Serviceelektriker",
+        "Felsökning och reparation",
+        "Offert"
+      ],
+      [
+        "Elcentral",
+        "Byte av gammal central",
+        "Offert"
+      ],
+      [
+        "Smart belysning",
+        "Plejd",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "481",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Göteborg med omnejd."
+    },
+    {
+      "big": "4,8",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "50 %",
+      "titel": "avdrag för grön teknik",
+      "text": "Vi hjälper er med ansökan."
+    }
+  ],
+  "faq": [
+    [
+      "Vilka jobbar ni åt?",
+      "Privatpersoner, företag och bostadsrättsföreningar."
+    ],
+    [
+      "Hjälper ni med bidraget för grön teknik?",
+      "Ja, vi hjälper er med det."
+    ],
+    [
+      "Var arbetar ni?",
+      "I Göteborg med omnejd, till exempel Lerum, Gråbo, Alingsås och Kungsbacka."
+    ],
+    [
+      "Hur når jag er?",
+      "Ring 031-702 00 40 eller skicka ett mejl."
+    ]
+  ],
+  "seo": {
+    "title": "El-Fast Göteborg – elfirma för billaddare, solceller och el",
+    "description": "Billaddare, solceller, batterier och elinstallationer i Göteborg med omnejd. 4,8 på Reco med 481 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver ni hjälp med?",
+    "prisNot": "Varje uppdrag får en egen offert – kostnadsfritt.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Göteborg oss",
+    "varforRubrik": "4,8 av 5 med 481 omdömen",
+    "kontaktRubrik": "Har ni ett jobb på gång?",
+    "kontaktText": "Ring eller mejla, så får ni en gratis offert.",
+    "rubrik": "Elfirman i Göteborg",
+    "ingress": "Billaddare, solceller, batterier och elinstallationer i Göteborg med omnejd. 4,8 på Reco med 481 omdömen.",
+    "pitchRubrik": "El-Fast, 481 omdömen – men inget nummer på startsidan",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 10000,
+    "doman": "elfastgbg.se",
+    "idag": [
+      "Startsidan har inget telefonnummer",
+      "Läs mer leder till kontaktsidan",
+      "Sidfoten säger ©2025",
+      "Inga öppettider på sidan"
+    ],
+    "medSida": [
+      "Numret överst, ett tryck",
+      "Varje länk leder rätt",
+      "Uppdaterad och aktuell",
+      "Tiderna syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@elfastgbg.se",
+    "hej": "El-Fast",
+    "ert": "företaget",
+    "iakttagelse": "El-Fast Göteborg har 4,8 på Reco med 481 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Startsidan har inget telefonnummer, bara e-post",
+        "forbattring": "Den nya har numret överst",
+        "kalla": "er hemsida 16 dec (inget telefonnummer på startsidan; Reco 031-702 00 40)"
+      },
+      {
+        "brist": "Läs mer under billaddare leder till kontaktsidan, inte till billaddare",
+        "forbattring": "Den nya leder rätt",
+        "kalla": "er hemsida 16 dec ('BILLADDARE…' Läs mer → /kontakt-1)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Numret syns överst."
+      ],
+      [
+        "Rätt länkar",
+        "Varje tjänst har sin sida."
+      ],
+      [
+        "Omdömena först",
+        "Era 481 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som en billaddarinstallation",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "30 december",
+    "amne": "El-Fast Göteborg, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-1",
+    "nyttVarde": "En sak till: längst ned på er sida står fortfarande ©2025. Den nya ser uppdaterad ut från första dagen."
+  },
+  "kallor": [
+    "https://www.elfastgbg.com/ (Firecrawl 16 dec 2026) – inget telefonnummer på startsidan, 'Solfågelsvägen 12, 424 72 Olofstorp', info@elfastgbg.se, '©2025 av El-fast göteborg', billaddare/batterier/solceller 'Läs mer' → /kontakt-1, 'Vi hjälper dig med bidraget för grön-teknik', elinstallationer, serviceelektriker, elcentral, Plejd, orter Alingsås, Kinna, Borås, Gråbo, Lerum, Kungsbacka, Kungälv",
+    "https://www.reco.se/el-fast-goteborg-ab (WebFetch 16 dec 2026, kopia 14 dec) – El-Fast Göteborg AB, 4,8 (481 omdömen), Mån–Fre 07–16, 031-702 00 40, Solfågelsvägen 12B"
+  ],
+  "status": {
+    "byggd": "2026-12-16",
+    "kopsignal": 5,
+    "signaler": "Lyft: inget telefonnummer på startsidan + fel länk +2, 481 omdömen +2, el +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.elfastgbg.com/",
+    "poang": 6,
+    "kontrollerad": "2026-12-16",
+    "brister": [
+      "tel_saknas (startsidan)",
+      "fel_lank (Läs mer billaddare → kontakt)",
+      "gammalt_ar (©2025)"
+    ]
+  },
+  "stil": {
+    "acc": "#193669",
+    "kalla": "https://www.elfastgbg.com/ (Firecrawl branding, mätt 2026-12-16)"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "slug": "homever-varmdo",
+  "namn": "Homever",
+  "bolag": "Homever AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Homever",
+    "Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Kopparmoravägen 29",
+  "postnr": "139 53",
+  "stad": "Värmdö",
+  "telefon": "070-710 23 30",
+  "telefonIntl": "+46707102330",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,8",
+      "antal": "136 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      14
+    ],
+    [
+      "Lördag",
+      9,
+      13
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Hemstädning",
+        "Varje eller varannan vecka",
+        "Offert"
+      ],
+      [
+        "Flyttstädning",
+        "Inför flytten",
+        "Offert"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Offert"
+      ],
+      [
+        "Visningsstädning",
+        "Inför försäljning",
+        "Offert"
+      ],
+      [
+        "Fönsterputs",
+        "Hem och företag",
+        "Offert"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Rent på jobbet",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "För fastigheter",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "136",
+      "titel": "omdömen på Reco",
+      "text": "Kunder på Värmdö och i Stockholm."
+    },
+    {
+      "big": "4,8",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "6 dagar",
+      "titel": "i veckan",
+      "text": "Vardagar och lördag förmiddag."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "På Värmdö och i Stockholm med omnejd."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 070-710 23 30 eller mejla, så får ni en offert."
+    ],
+    [
+      "Är ni försäkrade?",
+      "Ja, vi är fullt försäkrade."
+    ],
+    [
+      "Är ni anslutna till någon branschorganisation?",
+      "Ja, vi är medlemmar i Almega Serviceföretagen."
+    ]
+  ],
+  "seo": {
+    "title": "Homever – städfirma på Värmdö och i Stockholm",
+    "description": "Hemstädning, flyttstädning, fönsterputs och kontorsstädning på Värmdö och i Stockholm. 4,8 på Reco med 136 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Varje uppdrag får en egen offert – kostnadsfritt.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Värmdö oss",
+    "varforRubrik": "4,8 av 5 med 136 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni en gratis offert.",
+    "rubrik": "Städfirman på Värmdö",
+    "ingress": "Hemstäd, flyttstäd, fönsterputs och kontorsstäd på Värmdö och i Stockholm. 4,8 på Reco med 136 omdömen.",
+    "pitchRubrik": "Homever, 136 omdömen – men Ring-knappen ringer fel",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "homever.se",
+    "idag": [
+      "Ring oss har fel landsnummer",
+      "Numret i sidfoten öppnar mejl",
+      "Sociala ikoner går till Wix",
+      "Inga öppettider på sidan"
+    ],
+    "medSida": [
+      "Ett tryck och det ringer",
+      "Rätt länk överallt",
+      "Era egna konton",
+      "Tiderna syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@homever.se",
+    "hej": "Homever",
+    "ert": "företaget",
+    "iakttagelse": "Homever har 4,8 på Reco med 136 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Knappen Ring oss har landsnummer +70 i stället för +46",
+        "forbattring": "Den nya ringer rätt",
+        "kalla": "er hemsida 16 dec (Ring oss → tel:+70-710 23 30)"
+      },
+      {
+        "brist": "Numret i sidfoten öppnar ett mejl i stället för att ringa",
+        "forbattring": "Den nya ringer direkt",
+        "kalla": "er hemsida 16 dec ('070-710 23 30' → mailto:info@homever.se)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Varje nummer går att ringa."
+      ],
+      [
+        "Rätt länkar",
+        "Era egna konton, inte Wix."
+      ],
+      [
+        "Omdömena först",
+        "Era 136 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "30 december",
+    "amne": "Homever, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-1",
+    "nyttVarde": "En sak till: i mobilmenyn leder Instagram, Facebook och LinkedIn till Wix egna konton, inte till Homever."
+  },
+  "kallor": [
+    "https://www.homever.se/ (Firecrawl 16 dec 2026) – 'Homever AB', 'Kopparmoravägen 29, 139 53 Värmdö', info@homever.se, Ring oss → tel:+70-710 23 30, sidfotens '070-710 23 30' → mailto:info@homever.se, mobilmenyns Instagram/Facebook/LinkedIn → instagram.com/wix, facebook.com/WixStudio, linkedin.com/company/wix-com, 'fullt försäkrade', 'Almega – Serviceföretagen', 'nöjd-kund-garanti', tjänster hem-, flytt-, stor-, visnings-, kontors-, trappstädning, fönsterputs",
+    "https://www.reco.se/homever-ab (WebFetch 16 dec 2026, kopia 12 dec) – 4,8 (136 omdömen), Mån–Tor 08–17, Fre 08–14, Lör 09–13, 070-710 23 30",
+    "allabolag /what/ (Firecrawl 16 dec 2026) – Homever AB, Värmdö, oms. 2026 3 440 tkr, 5–9 anställda, städservice"
+  ],
+  "status": {
+    "byggd": "2026-12-16",
+    "kopsignal": 6,
+    "signaler": "Lyft: Ring oss +70 + sidfotsnummer → mejl +2, 136 omdömen +2, städ +1, oms. 3,4 Mkr +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.homever.se/",
+    "poang": 9,
+    "kontrollerad": "2026-12-16",
+    "brister": [
+      "tel_utland (tel:+70-710 23 30)",
+      "tel_annat (nummer → mailto)",
+      "doda_lankar (sociala → Wix)"
+    ]
+  },
+  "stil": {
+    "acc": "#766b54",
+    "kalla": "https://www.homever.se/ (Firecrawl branding, mätt 2026-12-16; knappfärg #82765D mörkad för kontrast)"
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "slug": "greenstadbyran-partille",
+  "namn": "Greenstädbyrån",
+  "bolag": "Greenstädbyrån AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Green",
+    "städbyrån"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Ögärdesvägen 13A",
+  "postnr": "433 30",
+  "stad": "Partille",
+  "telefon": "031-20 99 77",
+  "telefonIntl": "+4631209977",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,8",
+      "antal": "171 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      8,
+      17
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Hemstädning",
+        "Varje eller varannan vecka",
+        "Offert"
+      ],
+      [
+        "Flyttstädning",
+        "Inför flytten",
+        "Offert"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Offert"
+      ],
+      [
+        "Fönsterputs",
+        "Kristallklara fönster",
+        "Offert"
+      ],
+      [
+        "Dödsbohantering",
+        "Varsam hjälp",
+        "Offert"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Rent för personalen",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "För fastigheter",
+        "Offert"
+      ],
+      [
+        "Företagsstädning",
+        "Efter era behov",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "171",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Göteborg med omnejd."
+    },
+    {
+      "big": "4,8",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "6 dagar",
+      "titel": "i veckan",
+      "text": "Måndag till lördag 8–17."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "I Göteborg, Partille, Mölndal, Kungsbacka, Kungälv och Lerum."
+    ],
+    [
+      "Är det någon bindningstid?",
+      "Nej, vi binder inte våra kunder med bindningstid."
+    ],
+    [
+      "Vilka produkter använder ni?",
+      "Miljöcertifierade produkter utan miljöfarligt innehåll."
+    ],
+    [
+      "Hur bokar jag en provstädning?",
+      "Ring 031-20 99 77 eller skicka en förfrågan."
+    ]
+  ],
+  "seo": {
+    "title": "Greenstädbyrån – miljövänlig städfirma i Partille och Göteborg",
+    "description": "Hemstädning, flyttstädning, fönsterputs och kontorsstädning i Göteborg och Partille. 4,8 på Reco med 171 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Varje uppdrag får en egen offert – kostnadsfritt.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Göteborg oss",
+    "varforRubrik": "4,8 av 5 med 171 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni en gratis offert.",
+    "rubrik": "Miljövänlig städning i Partille",
+    "ingress": "Hemstäd, flyttstäd, fönsterputs och kontorsstäd i Göteborg och Partille. 4,8 på Reco med 171 omdömen.",
+    "pitchRubrik": "Greenstädbyrån, 171 omdömen – men två olika nummer",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "greenstadbyran.se",
+    "idag": [
+      "Sidan och Reco visar olika nummer",
+      "En FAQ-fråga får fel svar",
+      "Koden säger att sidan är på engelska",
+      "Stavfel i rubriker"
+    ],
+    "medSida": [
+      "Ett nummer överallt",
+      "Rätt svar på varje fråga",
+      "Rätt märkt för svenska sökningar",
+      "Korrekt text"
+    ]
+  },
+  "mejl": {
+    "till": "info@greenstadbyran.se",
+    "hej": "Greenstädbyrån",
+    "ert": "företaget",
+    "iakttagelse": "Greenstädbyrån har 4,8 på Reco med 171 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Er sida säger 031-20 99 77, Reco säger 031-361 81 09",
+        "forbattring": "Den nya har ett nummer",
+        "kalla": "er hemsida 16 dec ('031-20 99 77') och Reco ('031-361 81 09')"
+      },
+      {
+        "brist": "Frågan om provstädning är bindande besvaras med hur man bokar",
+        "forbattring": "Den nya svarar på frågan",
+        "kalla": "er hemsida 16 dec ('Är provstädning bindade?' – 'Enkelt, fyll vår intresseanmälan…')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Ett nummer som stämmer överallt."
+      ],
+      [
+        "Tydliga svar",
+        "Varje fråga får rätt svar."
+      ],
+      [
+        "Omdömena först",
+        "Era 171 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "30 december",
+    "amne": "Greenstädbyrån, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1",
+    "nyttVarde": "En sak till: koden på er sida anger engelska som språk, fast allt står på svenska. Den nya är märkt för svenska sökningar."
+  },
+  "kallor": [
+    "https://greenstadbyran.se/ (Firecrawl 16 dec 2026) – 'Greenstädbyrån AB', 'Ögärdesvägen13A, 433 30 Partille', info@greenstadbyran.se, '031-20 99 77', FAQ 'Tel: 031209977', 'Är provstädning bindade?' + samma svar som bokningsfrågan, 'Ingen Bindning', 'miljöcertifierade', områden Göteborg/Kungsbacka/Mölndal/Kungälv/Partille/Lerum, tjänster hem-, flytt-, stor-, företags-, kontors-, trappstädning, fönsterputs, dödsbohantering, html lang 'en'",
+    "https://www.reco.se/greenstadbyran (WebFetch 16 dec 2026) – Greenstädbyrån AB, 4,8 (171 omdömen), Mån–Lör 08:00–17:00, 031-361 81 09"
+  ],
+  "status": {
+    "byggd": "2026-12-16",
+    "kopsignal": 5,
+    "signaler": "Lyft: olika nummer sajt/Reco + fel FAQ-svar +2, 171 omdömen +2, städ +1",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://greenstadbyran.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-16",
+    "brister": [
+      "olika_nummer (031-20 99 77 sajt, 031-361 81 09 Reco)",
+      "fel_innehall (FAQ provstädning)",
+      "fel_sprak (lang en)"
+    ]
+  },
+  "stil": {
+    "acc": "#005152",
+    "font": "Ubuntu",
+    "kalla": "https://greenstadbyran.se/ (Firecrawl branding, mätt 2026-12-16)"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "slug": "dufab-hus-malmo",
+  "namn": "Dufab Hus",
+  "bolag": "Dufab Hus AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Dufab",
+    "Hus"
+  ],
+  "tema": "hantverk",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Rödklintsgatan 4",
+  "postnr": "218 73",
+  "stad": "Tygelsjö",
+  "telefon": "040-40 12 40",
+  "telefonIntl": "+4640401240",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,9",
+      "antal": "57 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      16.5
+    ],
+    [
+      "Tisdag",
+      7,
+      16.5
+    ],
+    [
+      "Onsdag",
+      7,
+      16.5
+    ],
+    [
+      "Torsdag",
+      7,
+      16.5
+    ],
+    [
+      "Fredag",
+      7,
+      16.5
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Renovering": [
+      [
+        "Badrumsrenovering",
+        "Tekniskt och snyggt",
+        "Offert"
+      ],
+      [
+        "Köksrenovering",
+        "En kontakt hela vägen",
+        "Offert"
+      ],
+      [
+        "Golvläggning",
+        "Inne i hemmet",
+        "Offert"
+      ],
+      [
+        "Målning och tapet",
+        "Väggar och tak",
+        "Offert"
+      ]
+    ],
+    "Bygg": [
+      [
+        "Totalentreprenad",
+        "Från plan till penseldrag",
+        "Offert"
+      ],
+      [
+        "Tillbyggnad",
+        "Mer plats hemma",
+        "Offert"
+      ],
+      [
+        "Snickeri",
+        "Inne och ute",
+        "Offert"
+      ],
+      [
+        "VVS, el och isolering",
+        "Via samarbeten",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från 57 verifierade kunder."
+    },
+    {
+      "big": "57",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Malmö med omnejd."
+    },
+    {
+      "big": "2",
+      "titel": "certifieringar",
+      "text": "Heta arbeten och våtrum."
+    }
+  ],
+  "faq": [
+    [
+      "Var arbetar ni?",
+      "I Malmö med omnejd."
+    ],
+    [
+      "Tar ni hand om hela projektet?",
+      "Ja, med totalentreprenad tar vi hand om allt från planering till sista penseldraget."
+    ],
+    [
+      "Är ni certifierade?",
+      "Ja, för heta arbeten och våtrum."
+    ],
+    [
+      "Hur får jag en offert?",
+      "Ring 040-40 12 40 eller skicka ett mejl."
+    ]
+  ],
+  "seo": {
+    "title": "Dufab Hus – bygg och renovering i Malmö",
+    "description": "Badrum, kök, tillbyggnad och totalentreprenad i Malmö med omnejd. 4,9 på Reco med 57 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver ni hjälp med?",
+    "prisNot": "Varje uppdrag får en egen offert – kostnadsfritt.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "jobb",
+    "enhetPlural": "jobb",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Malmö oss",
+    "varforRubrik": "4,9 av 5 med 57 omdömen",
+    "kontaktRubrik": "Har ni ett jobb på gång?",
+    "kontaktText": "Ring eller mejla, så får ni en gratis offert.",
+    "rubrik": "Bygg och renovering i Malmö",
+    "ingress": "Badrum, kök, tillbyggnad och totalentreprenad i Malmö med omnejd. 4,9 på Reco med 57 omdömen.",
+    "pitchRubrik": "Dufab Hus, 4,9 på Reco – men två olika adresser",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 60000,
+    "doman": "dufab.se",
+    "idag": [
+      "Sidan och Reco visar olika adresser",
+      "Två knappar går bara till startsidan",
+      "Koden säger engelska",
+      "Inga öppettider på sidan"
+    ],
+    "medSida": [
+      "En adress som stämmer",
+      "Varje knapp leder rätt",
+      "Rätt märkt för svenska sökningar",
+      "Tiderna syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@dufab.se",
+    "hej": "Dufab Hus",
+    "ert": "företaget",
+    "iakttagelse": "Dufab Hus har 4,9 på Reco med 57 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Er sida säger Tygelsjö, Reco säger Ridspögatan i Malmö",
+        "forbattring": "Den nya har en adress",
+        "kalla": "er hemsida 16 dec ('Rödklintsgatan 4, 218 73 Tygelsjö') och Reco ('Ridspögatan 10, 213 77 Malmö')"
+      },
+      {
+        "brist": "Knapparna Kvalitetssäkrat arbete och Tydliga offerter leder bara till startsidan",
+        "forbattring": "Den nya leder rätt",
+        "kalla": "er hemsida 16 dec (båda länkar till https://dufab.se/)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt adress",
+        "Kunden hittar er direkt."
+      ],
+      [
+        "Rätt länkar",
+        "Varje knapp leder vidare."
+      ],
+      [
+        "Omdömena först",
+        "Era 57 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "en bråkdel av ett badrum",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "30 december",
+    "amne": "Dufab Hus, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-1",
+    "nyttVarde": "En sak till: koden på er sida anger engelska som språk, fast allt står på svenska. Den nya är märkt för svenska sökningar."
+  },
+  "kallor": [
+    "https://dufab.se/ (Firecrawl 16 dec 2026) – 'DUFAB HUS', 'Rödklintsgatan 4, 218 73 Tygelsjö', '040 40 12 40', info@dufab.se, knapparna 'Kvalitetssäkrat arbete' och 'Tydliga offerter' → https://dufab.se/, html lang en-US, 'Certifierade Heta arbeten & våtrum', tjänster totalentreprenad, badrumsrenovering, köksrenovering, tillbyggnad, målning, snickeri, golvläggning, VVS/EL/isolering, 'Malmö med omnejd'",
+    "https://www.reco.se/dufab-hus (WebFetch 16 dec 2026) – Dufab Hus AB, 4,9 (57 omdömen), Mån–fre 07:00–16:30, 040-40 12 40, Ridspögatan 10, 213 77 Malmö"
+  ],
+  "status": {
+    "byggd": "2026-12-16",
+    "kopsignal": 5,
+    "signaler": "Lyft: olika adress sajt/Reco + döda knappar +2, 57 omdömen +2, bygg +1 (sajten från april 2026)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://dufab.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-16",
+    "brister": [
+      "olika_adress (Tygelsjö sajt, Malmö Reco)",
+      "doda_lankar (två knappar → startsidan)",
+      "fel_sprak (lang en-US)"
+    ]
+  }
+}

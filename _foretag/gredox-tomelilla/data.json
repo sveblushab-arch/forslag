@@ -1,0 +1,258 @@
+{
+  "slug": "gredox-tomelilla",
+  "namn": "GREDOX",
+  "bolag": "GREDOX AB",
+  "bolagsform": "AB",
+  "logo": [
+    "GREDOX",
+    "Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Centralgatan 7",
+  "postnr": "273 30",
+  "stad": "Tomelilla",
+  "telefon": "073-912 08 21",
+  "telefonIntl": "+46739120821",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,8",
+      "antal": "154 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      10,
+      16
+    ],
+    [
+      "Tisdag",
+      10,
+      16
+    ],
+    [
+      "Onsdag",
+      10,
+      16
+    ],
+    [
+      "Torsdag",
+      10,
+      16
+    ],
+    [
+      "Fredag",
+      10,
+      15
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Veckostädning",
+        "Återkommande",
+        "Se bokning"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Se bokning"
+      ],
+      [
+        "Flyttstädning",
+        "Pris per kvm",
+        "Se bokning"
+      ],
+      [
+        "Fönsterputs",
+        "Hem och företag",
+        "Se bokning"
+      ],
+      [
+        "Kärcher",
+        "Högtryckstvätt",
+        "Se bokning"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Rent på jobbet",
+        "Se bokning"
+      ],
+      [
+        "Byggstädning",
+        "Efter renovering",
+        "Se bokning"
+      ],
+      [
+        "Hotellstädning",
+        "Mellan gästerna",
+        "Se bokning"
+      ],
+      [
+        "BnB och Airbnb",
+        "Mellan gästerna",
+        "Se bokning"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "154",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Tomelilla och på Österlen."
+    },
+    {
+      "big": "4,8",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "10 år",
+      "titel": "sedan starten",
+      "text": "Grundat i oktober 2016."
+    }
+  ],
+  "faq": [
+    [
+      "Var finns ni?",
+      "Butiken ligger på Centralgatan 7 i Tomelilla."
+    ],
+    [
+      "Kan jag boka direkt?",
+      "Ja, välj tjänst, datum och tid och fyll i formuläret."
+    ],
+    [
+      "Städar ni hotell och Airbnb?",
+      "Ja, vi städar hotell, BnB och Airbnb mellan gästerna."
+    ],
+    [
+      "Säljer ni rengöringsprodukter?",
+      "Ja, i butiken och i webbshoppen."
+    ]
+  ],
+  "seo": {
+    "title": "GREDOX – städfirma i Tomelilla",
+    "description": "Veckostädning, flyttstädning, fönsterputs, kontors- och hotellstädning i Tomelilla. 4,8 på Reco med 154 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Varje uppdrag får en egen offert – kostnadsfritt.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Tomelilla oss",
+    "varforRubrik": "4,8 av 5 med 154 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni en gratis offert.",
+    "rubrik": "Städfirman i Tomelilla",
+    "ingress": "Veckostäd, flyttstäd, fönsterputs, kontors- och hotellstädning i Tomelilla. 4,8 på Reco med 154 omdömen.",
+    "pitchRubrik": "GREDOX, 154 omdömen – men två olika tider",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1500,
+    "doman": "gredox.se",
+    "idag": [
+      "Sidan och Reco visar olika tider",
+      "Välj städning leder till produkterna",
+      "Om oss har ett stavfel",
+      "Rubriken är på engelska"
+    ],
+    "medSida": [
+      "En tid som stämmer",
+      "Rätt länk från start",
+      "Korrekt text",
+      "Allt på svenska"
+    ]
+  },
+  "mejl": {
+    "till": "hello@gredox.se",
+    "hej": "GREDOX",
+    "ert": "företaget",
+    "iakttagelse": "GREDOX har 4,8 på Reco med 154 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Er sida säger vardagar 9–15, Reco säger mån–tor 10–16",
+        "forbattring": "Den nya visar en tid",
+        "kalla": "er hemsida 16 dec ('Mån - Fre, 9:00–15:00') och Reco ('Mån-Tor: 10:00-16:00; Fre: 10:00-15:00')"
+      },
+      {
+        "brist": "Länken Välj typ av städning leder till rengöringsprodukterna",
+        "forbattring": "Den nya leder rätt",
+        "kalla": "er hemsida 16 dec ('Välj typ av städning' → /collections/rengoringsprodukter)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt tider",
+        "Kunden vet när ni har öppet."
+      ],
+      [
+        "Enklare bokning",
+        "Varje länk leder rätt."
+      ],
+      [
+        "Omdömena först",
+        "Era 154 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "psDatum": "30 december",
+    "amne": "GREDOX, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-1",
+    "nyttVarde": "En sak till: Om oss-texten på startsidan säger 'erbjud sina kunder', ett litet stavfel som syns direkt."
+  },
+  "kallor": [
+    "https://gredox.se/ (Firecrawl 16 dec 2026) – 'Vår butik Centralgatan 7, 27330 Tomelilla Mån - Fre, 9:00–15:00', 'Välj typ av städning' → /collections/rengoringsprodukter, 'Telefonnummer: 073-912-08 21', 'Mejla: hello@gredox.se', 'Gredox grundades den 17-10-2016', 'Mitt mål var att bli ambitiös och erbjud sina kunder', tjänster veckostädning, storstädning, flyttstädning (per m2), fönsterputsning, Kärcher, byggstädning, kontorsstädning, hotellstädning, BnB/AirBnB, rengöringsprodukter",
+    "https://www.reco.se/gredox-ab (WebFetch 16 dec 2026, kopia 26 okt) – GREDOX AB, 4,8 (154 omdömen), Mån–Tor 10–16, Fre 10–15, 073-912 08 21",
+    "allabolag /what/ (Firecrawl 16 dec 2026) – GREDOX AB, Tomelilla, oms. 2025 3 340 tkr, 6 anställda"
+  ],
+  "status": {
+    "byggd": "2026-12-16",
+    "kopsignal": 6,
+    "signaler": "Lyft: olika tider sajt/Reco + bokningslänk fel +2, 154 omdömen +2, städ +1, oms. 3,3 Mkr +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://gredox.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-16",
+    "brister": [
+      "olika_tider (sajt vardagar 9–15, Reco mån–tor 10–16 fre 10–15)",
+      "fel_lank (Välj typ av städning → produkter)"
+    ]
+  },
+  "stil": {
+    "acc": "#167495",
+    "font": "Cabin",
+    "kalla": "https://gredox.se/ (Firecrawl branding, mätt 2026-12-16)"
+  }
+}
