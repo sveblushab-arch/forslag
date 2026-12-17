@@ -1,0 +1,279 @@
+{
+  "slug": "larssons-louge-gnesta",
+  "namn": "Larssons Louge",
+  "bolag": "Larsson's Louge AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Larssons",
+    "Louge"
+  ],
+  "tema": "salong",
+  "schemaTyp": "HairSalon",
+  "adress": "Kullagatan 1",
+  "postnr": "646 31",
+  "stad": "Gnesta",
+  "telefon": "0158-106 00",
+  "telefonIntl": "+4615810600",
+  "bokning": "https://www.bokadirekt.se/places/larssons-louge-43727",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Bokadirekt",
+      "snitt": "4,8",
+      "antal": "1 058 betyg"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      null,
+      null
+    ],
+    [
+      "Tisdag",
+      9,
+      20
+    ],
+    [
+      "Onsdag",
+      9,
+      20
+    ],
+    [
+      "Torsdag",
+      9,
+      20
+    ],
+    [
+      "Fredag",
+      null,
+      null
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hår": [
+      [
+        "Klippning 45 min",
+        "Dam och herr",
+        "630 kr"
+      ],
+      [
+        "Klippning 60 min",
+        "Mer tid för långt hår",
+        "840 kr"
+      ],
+      [
+        "Utväxtfärg/bottenfärg inkl. klipp",
+        "Gråhårsfärg",
+        "2 390 kr"
+      ],
+      [
+        "Slingor helt hår inkl. klipp",
+        "Folie med nyansering",
+        "2 990 kr"
+      ],
+      [
+        "Kreativ färg inkl. klipp",
+        "Block, balayage, ombre",
+        "2 990 kr"
+      ],
+      [
+        "Luggklippning",
+        "Snabbt däremellan",
+        "190 kr"
+      ]
+    ],
+    "Frans och bryn": [
+      [
+        "Brynfärgning",
+        "15 min",
+        "190 kr"
+      ],
+      [
+        "Brynfärgning inkl. plock",
+        "30 min",
+        "380 kr"
+      ],
+      [
+        "Ögonfransfärgning",
+        "15 min",
+        "190 kr"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "1 058",
+      "titel": "betyg på Bokadirekt",
+      "text": "Kunder i Gnesta med omnejd."
+    },
+    {
+      "big": "4,8",
+      "titel": "av 5 på Bokadirekt",
+      "text": "Snittbetyg från bokade besök."
+    },
+    {
+      "big": "Gesällbrev",
+      "titel": "hela teamet",
+      "text": "Utbildade frisörer med passion för yrket."
+    }
+  ],
+  "faq": [
+    [
+      "Var ligger salongen?",
+      "I centrala Gnesta, bredvid tågstationen och busstationen. Parkering finns i närheten."
+    ],
+    [
+      "Hur bokar jag?",
+      "Boka direkt online eller ring 0158-106 00."
+    ],
+    [
+      "Kan jag betala kontant?",
+      "Nej, vi är en kontantfri salong."
+    ],
+    [
+      "Säljer ni mer än frisörtjänster?",
+      "Ja, hos oss hittar du även kläder från VILA och skandinavisk heminredning."
+    ]
+  ],
+  "seo": {
+    "title": "Larssons Louge – frisör och skönhet i centrala Gnesta",
+    "description": "Klippning, färg, slingor, frans och bryn i centrala Gnesta. 4,8 på Bokadirekt med 1 058 betyg."
+  },
+  "text": {
+    "navTjanster": "Behandlingar",
+    "tjanstRubrik": "Vad vill du unna dig?",
+    "prisNot": "Priserna gäller enligt Bokadirekt – boka online eller ring.",
+    "tjanstCta": "Boka tid",
+    "enhet": "behandling",
+    "enhetPlural": "behandlingar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Gnesta oss",
+    "varforRubrik": "4,8 av 5 med 1 058 betyg",
+    "kontaktRubrik": "Dags för en stund för dig?",
+    "kontaktText": "Boka online eller ring oss.",
+    "rubrik": "Med dig i fokus",
+    "ingress": "Frisör, frans och bryn i centrala Gnesta – med kläder och inredning under samma tak. 4,8 på Bokadirekt med 1 058 betyg.",
+    "pitchRubrik": "Larssons Louge, 1 058 betyg – men tiderna syns inte på hemsidan",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 700,
+    "doman": "larssonslouge.se",
+    "idag": [
+      "Inga öppettider på sidan",
+      "Facebook och Instagram leder ingenstans",
+      "Numret går inte att trycka på",
+      "Annan adress än på Bokadirekt"
+    ],
+    "medSida": [
+      "Tiderna syns direkt",
+      "Era egna konton",
+      "Ett tryck och det ringer",
+      "Samma adress överallt"
+    ]
+  },
+  "mejl": {
+    "till": "info@larssonslouge.se",
+    "hej": "Ida",
+    "ert": "salongen",
+    "iakttagelse": "Larssons Louge har 4,8 på Bokadirekt med 1 058 betyg.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Hemsidan visar inga öppettider, fast ni har tis–tor 09–20",
+        "forbattring": "Den nya visar tiderna direkt",
+        "kalla": "er hemsida 17 dec (Kontakt: bara 'Stora Torget 5, Gnesta', e-post och '0158 – 106 00', inga tider) och Bokadirekt ('Tisdag 09:00 - 20:00')"
+      },
+      {
+        "brist": "Knapparna Följ på Facebook och Instagram leder ingenstans",
+        "forbattring": "Den nya har inga döda länkar",
+        "kalla": "er hemsida 17 dec ('Följ på Facebook' och 'Följ på Instagram' → larssonslouge.se/#)"
+      }
+    ],
+    "adressKalla": "er egen hemsida (Kontakt) och er Bokadirekt-profil",
+    "fordelar": [
+      [
+        "Tiderna syns",
+        "Kvällsöppet tis–tor står överst."
+      ],
+      [
+        "Rätt länkar",
+        "Era egna konton, inte tomma knappar."
+      ],
+      [
+        "Omdömena först",
+        "Era 1 058 betyg syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som fem klippningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Larssons Louge, jag har byggt en hemsida åt er",
+    "nyttVarde": "En sak till: hemsidan anger Stora Torget 5, medan Bokadirekt och bolagsregistret anger Kullagatan 1.",
+    "variant": "B",
+    "test": "pris-2",
+    "psDatum": "31 december"
+  },
+  "kallor": [
+    "https://larssonslouge.se/ (Firecrawl 17 dec 2026) – 'Med dig i fokus', 'Ida Larsson Frisör & fransstylist', 'Vi har alla gesällbrev', 'kontantfri salong', 'Bredvid tågstation och busstation', Kontakt: 'Stora Torget 5, Gnesta', info@larssonslouge.se (mailto), '0158 – 106 00' (ingen tel:-länk), 'Följ på Facebook'/'Följ på Instagram' → https://larssonslouge.se/#, inga öppettider på sidan, VILA Clothes, Klinta, Store factory, Joico, R+Co, 'medlemmar i Frisörföretagarna & Gnesta handel', Divi (WordPress 5.9.7)",
+    "https://www.bokadirekt.se/places/larssons-louge-43727 (Firecrawl 17 dec 2026) – 4,8 (1 058 betyg), Kullagatan 1, 646 31 Gnesta, tel 015810600, info@larssonslouge.se, Mån stängt, Tis–Tor 09:00–20:00, Fre–Sön stängt, priser (Klippning 45 min 630 kr, 60 min 840 kr, Slingor helt hår 2 990 kr, Kreativ färg 2 990 kr, Brynfärgning 190 kr m.fl.)",
+    "allabolag /what/Larsson's Louge (Firecrawl 17 dec 2026) – Larsson's Louge AB, Kullagatan 1, 646 31 Gnesta, oms. 2026 1 192 tkr, 1 anställd, ledamot Ida Kristina Larsson"
+  ],
+  "status": {
+    "byggd": "2026-12-17",
+    "kopsignal": 4,
+    "signaler": "Lyft: inga tider + sociala ikoner → '#' (+ olika adress sajt/Bokadirekt) +2, 1 058 betyg +2; oms. 1,2 Mkr (vinst ej kollad, 0)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://larssonslouge.se/",
+    "poang": 4,
+    "kontrollerad": "2026-12-17",
+    "brister": [
+      "inga_tider (Bokadirekt har tis–tor 09–20)",
+      "doda_lankar (Facebook/Instagram → #)",
+      "tel_ej_klick (0158 – 106 00 utan tel:)",
+      "spretig_adress (Stora Torget 5 mot Kullagatan 1)",
+      "ingen_beskrivning (ingen meta description)"
+    ]
+  },
+  "stil": {
+    "acc": "#866e0f",
+    "acc_d": "#f2dc88",
+    "font": "Poppins",
+    "kalla": "https://larssonslouge.se/ (Firecrawl branding, mätt 2026-12-17; primär #E1B91A mörkad för kontrast; Divi-blå #2EA3F2 = temat; knappar #E9CFC2)"
+  },
+  "underlag": {
+    "om": "Frisör- och skönhetssalong i centrala Gnesta som också säljer kläder och heminredning 'under samma tak'. Tonen är varm och personlig: 'Här på Lougen tar vi hand om dig som kund. Du står alltid i fokus.' De bjuder på 'En kopp kaffe när du kommer och en hårtvätt innan klippning'. Alla har gesällbrev ('Vi har alla gesällbrev inom vårt yrke') och använder Joico och R+Co; kläder från VILA, inredning från Klinta och Store factory. Kontantfri salong, medlem i Frisörföretagarna och Gnesta handel.",
+    "orter": "Gnesta (centrala, bredvid tåg- och busstation)",
+    "sedan": null,
+    "personer": "Ida Larsson (Frisör & fransstylist)",
+    "varumarke": "Skriver 'Larssons Louge' (bolaget 'Larsson's Louge AB'), kallar salongen 'Lougen'; guld/senapsgult #E1B91A, mörk skiffer #2D3940, rosa-beige knappar #E9CFC2, rubriker Poppins, brödtext Open Sans"
+  },
+  "personlig": {
+    "koncept": "Varm salong mitt i Gnesta där en salongsspegel med guldram ramar in deras eget löfte, i guld, skiffer och puderrosa.",
+    "rubrikfont": "DM Serif Display",
+    "brodfont": "Work Sans",
+    "acc": "#866e0f",
+    "bg": "#f5ebe5",
+    "hero": "salongsspegel med guldram",
+    "knapp": "#e1b91a",
+    "jamfordMed": "linnea"
+  }
+}

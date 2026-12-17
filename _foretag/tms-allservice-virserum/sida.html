@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TM:s Allservice – städ och allservice i Virserum</title>
+<style>
+@font-face{font-family:Bri;font-weight:600;font-display:swap;src:url(f/bricolage-grotesque-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Bri;font-weight:800;font-display:swap;src:url(f/bricolage-grotesque-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Pub;font-weight:400;font-display:swap;src:url(f/public-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Pub;font-weight:600;font-display:swap;src:url(f/public-sans-latin-600-normal.woff2) format("woff2")}
+:root{--bg:#f3f1e8;--ink:#232b16;--mut:#5a5f4c;--acc:#677f21;--accT:#4f6216;--lime:#c9e07a;--board:#b98a5c;--hole:#7d5636;--line:#dcd8c8;--card:#fbfaf5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Pub,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 18px}
+h1,h2,h3,.lg{font-family:Bri,system-ui,sans-serif;letter-spacing:-.02em}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px}
+.lg{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:21px;line-height:1}
+.lg i{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:var(--lime);font:800 15px Bri;font-style:normal;border-radius:7px;padding:7px 8px}
+nav{display:flex;align-items:center;gap:4px}
+nav a.l{display:none;text-decoration:none;font-weight:600;font-size:15px;padding:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:12px;background:var(--acc);color:#fff;font:600 17px/1.2 Bri,sans-serif;text-decoration:none;border:2px solid var(--acc);white-space:nowrap}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.s{min-height:44px;padding:9px 14px;font-size:16px}
+.hero{padding:14px 0 50px}
+.hero .w{display:grid;gap:30px}
+.kick{font:600 15px Pub;color:var(--accT)}
+h1{font-weight:800;font-size:clamp(38px,8.4vw,76px);line-height:.98;margin:10px 0 16px}
+.lead{font-size:18px;color:var(--mut);max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.rate{margin-top:18px;font-size:15px;color:var(--mut)}.rate b{color:var(--ink)}
+.board{position:relative;border-radius:16px;padding:26px 18px 22px;background-color:var(--board);
+ background-image:radial-gradient(circle,var(--hole) 0 3px,transparent 3.6px);background-size:30px 30px;background-position:15px 15px;
+ box-shadow:inset 0 0 0 8px #a57a4f,0 24px 40px -28px rgba(40,30,10,.6)}
+.pegs{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:26px 16px}
+.peg{position:relative;padding-top:20px}
+.peg::before{content:"";position:absolute;left:50%;top:0;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#e9e4d6;box-shadow:0 2px 0 #5c3f26}
+.peg a{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:14px 8px 12px;
+ transform:rotate(var(--t,0deg));transform-origin:50% -14px;box-shadow:0 10px 16px -10px rgba(40,25,10,.6);min-height:44px}
+.peg a::before{content:"";position:absolute;left:50%;top:-9px;width:2px;height:9px;margin-left:-1px;background:var(--ink)}
+.peg svg{width:40px;height:40px}
+.peg b{font:800 20px/1.1 Bri,sans-serif}
+.peg small{font-size:13px;color:var(--mut);text-align:center;line-height:1.3}
+.peg.big a{background:var(--lime)}
+.peg.big small{color:var(--ink)}
+.sw{animation:sw 1.1s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes sw{from{opacity:0;transform:rotate(-14deg)}to{opacity:1;transform:rotate(var(--t,0deg))}}
+.strip{background:var(--ink);color:#e9ecd9}
+.strip .w{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.strip div{padding:18px 10px 18px 0;font-size:15px}
+.strip b{display:block;font:800 20px/1.15 Bri;color:var(--lime)}
+.sec{padding:64px 0}
+h2{font-weight:800;font-size:clamp(30px,5vw,50px);line-height:1.05;margin-bottom:12px}
+.intro{color:var(--mut);max-width:36em;margin-bottom:28px}
+.cols{display:grid;gap:24px}
+.tag{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 20px 10px}
+.tag h3{font-weight:800;font-size:24px;padding:14px 0 8px;border-bottom:3px solid var(--acc)}
+.tag ul{list-style:none}
+.tag li{display:flex;justify-content:space-between;gap:14px;padding:14px 0;align-items:baseline}
+.tag li+li{border-top:1px solid var(--line)}
+.tag strong{font:600 18px Bri,sans-serif;display:block}
+.tag span{font-size:15px;color:var(--mut)}
+.tag em{font-style:normal;font-weight:600;font-size:15px;color:var(--accT);white-space:nowrap}
+.note{background:var(--lime);border-radius:14px;padding:22px 22px;margin-top:24px;max-width:720px}
+.note h3{font-weight:800;font-size:22px;margin-bottom:4px}
+.two{display:grid;gap:36px}
+.hours{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 18px}
+.hours li{display:flex;justify-content:space-between;padding:11px 0}
+.hours li+li{border-top:1px solid var(--line)}
+.hours b{font-weight:600}.hours span{color:var(--mut)}
+.small{font-size:14px;color:var(--mut);margin-top:12px}
+.tel{display:inline-block;font:800 clamp(30px,6vw,44px)/1.1 Bri,sans-serif;color:var(--accT);text-decoration:none;margin:4px 0 16px;min-height:44px}
+.adr p{margin-bottom:6px}
+.so{display:flex;gap:18px;margin-top:14px}
+.so a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+footer{border-top:3px solid var(--ink);padding:28px 0 44px;font-size:15px;color:var(--mut)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer b{color:var(--ink)}
+@media(max-width:400px){.lg{font-size:18px}.lg i{font-size:13px;padding:6px 7px}.btn.s{padding:9px 12px}}
+@media(min-width:720px){
+ nav a.l{display:inline-block}
+ .strip .w{grid-template-columns:repeat(4,1fr)}
+ .cols{grid-template-columns:1.2fr 1fr}
+ .two{grid-template-columns:1fr 1fr;gap:56px}
+ .pegs{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:980px){
+ .w{padding:0 32px}
+ .hero{padding:30px 0 72px}
+ .hero .w{grid-template-columns:1fr 1.05fr;align-items:center;gap:52px}
+ .board{padding:34px 28px 30px}
+ .sec{padding:88px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sw{animation:none}}
+</style></head><body>
+<header><div class="w">
+ <a class="lg" href="#top" aria-label="TM:s Allservice, till toppen"><i>TM:s</i>Allservice</a>
+ <nav><a class="l" href="#tjanster">Tjänster</a><a class="l" href="#tider">Telefontider</a><a class="btn s" href="tel:+46700631737">Ring oss</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="w">
+ <div>
+  <p class="kick">Allservice i Virserum sedan 2016</p>
+  <h1>Ett nummer för hela huset</h1>
+  <p class="lead">Vi städar, flyttar, målar, sköter trädgården och bygger. I Virserum och hela Hultsfreds kommun. Med RUT och ROT halveras arbetskostnaden.</p>
+  <div class="cta"><a class="btn" href="tel:+46700631737">Ring 070-063 17 37</a><a class="btn o" href="#tjanster">Se tjänsterna</a></div>
+  <p class="rate"><b>4,7 på Reco</b> (145 omdömen)</p>
+ </div>
+ <div class="board" aria-label="Verktygstavla med våra tjänster">
+  <ul class="pegs">
+   <li class="peg big"><a href="#tjanster" class="sw" style="--t:-3deg;animation-delay:.05s"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 15h22l-3 20H12z" fill="#fff" stroke="#232b16" stroke-width="2.5" stroke-linejoin="round"/><path d="M12 15c0-9 16-9 16 0" fill="none" stroke="#232b16" stroke-width="2.5"/><circle cx="27" cy="8" r="2.5" fill="#677f21"/><circle cx="31" cy="12" r="1.6" fill="#677f21"/></svg><b>Städ</b><small>Hem, flytt, fönster</small></a></li>
+   <li class="peg"><a href="#mer" class="sw" style="--t:2.5deg;animation-delay:.15s"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 14h28v20H6z" fill="#e8d3a6" stroke="#232b16" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 14l5-7h18l5 7M17 14v7h6v-7" fill="none" stroke="#232b16" stroke-width="2.5" stroke-linejoin="round"/></svg><b>Flytt</b><small>Packning och bärhjälp</small></a></li>
+   <li class="peg"><a href="#mer" class="sw" style="--t:-2deg;animation-delay:.25s"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="6" width="26" height="10" rx="3" fill="#677f21" stroke="#232b16" stroke-width="2.5"/><path d="M31 11h4v9H19v5" fill="none" stroke="#232b16" stroke-width="2.5" stroke-linejoin="round"/><rect x="16" y="25" width="6" height="11" rx="2" fill="#232b16"/></svg><b>Måleri</b><small>Inne och ute</small></a></li>
+   <li class="peg"><a href="#mer" class="sw" style="--t:3deg;animation-delay:.35s"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32C8 16 18 7 33 7c0 15-9 25-25 25z" fill="#c9e07a" stroke="#232b16" stroke-width="2.5" stroke-linejoin="round"/><path d="M8 32 24 16" stroke="#232b16" stroke-width="2.5"/></svg><b>Trädgård</b><small>Gräs, häck, tomt</small></a></li>
+   <li class="peg"><a href="#mer" class="sw" style="--t:-2.5deg;animation-delay:.45s"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 9h16l4 4-4 4H8z" fill="#8a8f7a" stroke="#232b16" stroke-width="2.5" stroke-linejoin="round"/><rect x="14" y="17" width="5" height="18" rx="2" fill="#e8d3a6" stroke="#232b16" stroke-width="2.5"/></svg><b>Bygg</b><small>Renovering och reparation</small></a></li>
+   <li class="peg"><a href="tel:+46700631737" class="sw" style="--t:1.5deg;animation-delay:.55s"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M12 6l5 7-3 4c2 4 5 7 9 9l4-3 7 5-3 6C20 34 6 20 6 9z" fill="#fff" stroke="#232b16" stroke-width="2.5" stroke-linejoin="round"/></svg><b>Ring oss</b><small>Offert kostnadsfritt</small></a></li>
+  </ul>
+ </div>
+</div></section>
+
+<div class="strip"><div class="w">
+ <div><b>Alla dagar 9–17</b>Telefontider</div>
+ <div><b>RUT och ROT</b>Halva arbetskostnaden</div>
+ <div><b>4,7 på Reco</b>145 omdömen</div>
+ <div><b>Virserum</b>och Hultsfreds kommun</div>
+</div></div>
+
+<section class="sec" id="tjanster"><div class="w">
+ <h2>Det här hjälper vi till med</h2>
+ <p class="intro">Varje uppdrag får en egen offert, kostnadsfritt. Ring och berätta vad som behöver göras.</p>
+ <div class="cols">
+  <div class="tag"><h3>Städ</h3><ul>
+   <li><div><strong>Hemstädning</strong><span>Löpande städhjälp</span></div><em>Offert</em></li>
+   <li><div><strong>Flyttstädning</strong><span>Inför flytten</span></div><em>Offert</em></li>
+   <li><div><strong>Storstädning</strong><span>Hela hemmet</span></div><em>Offert</em></li>
+   <li><div><strong>Fönsterputs</strong><span>Hem och företag</span></div><em>Offert</em></li>
+   <li><div><strong>Visningsstädning</strong><span>Inför försäljning</span></div><em>Offert</em></li>
+   <li><div><strong>Säsongsstädning</strong><span>Sommarstuga och säsong</span></div><em>Offert</em></li>
+  </ul></div>
+  <div class="tag" id="mer"><h3>Mer hjälp</h3><ul>
+   <li><div><strong>Flytt</strong><span>Packning, bärhjälp, transport</span></div><em>Offert</em></li>
+   <li><div><strong>Måleri</strong><span>Inne och ute</span></div><em>Offert</em></li>
+   <li><div><strong>Trädgård</strong><span>Gräs, häck, tomtskötsel</span></div><em>Offert</em></li>
+   <li><div><strong>Bygg</strong><span>Renovering och reparation</span></div><em>Offert</em></li>
+  </ul></div>
+ </div>
+ <div class="note"><h3>Flytt och flyttstäd på en gång</h3><p>Vi kan ta både flytten och städningen efteråt. Då har ni en kontakt i stället för två.</p></div>
+</div></section>
+
+<section class="sec" id="tider" style="padding-top:0"><div class="w two">
+ <div>
+  <h2>Telefontider</h2>
+  <ul class="hours">
+   <li><b>Måndag</b><span>09–17</span></li>
+   <li><b>Tisdag</b><span>09–17</span></li>
+   <li><b>Onsdag</b><span>09–17</span></li>
+   <li><b>Torsdag</b><span>09–17</span></li>
+   <li><b>Fredag</b><span>09–17</span></li>
+   <li><b>Lördag</b><span>09–17</span></li>
+   <li><b>Söndag</b><span>09–17</span></li>
+  </ul>
+  <p class="small">Då svarar vi i telefon. Själva jobben bokar vi in med er.</p>
+ </div>
+ <div class="adr">
+  <h2>Ring oss</h2>
+  <a class="tel" href="tel:+46700631737">070-063 17 37</a>
+  <p><b>TM:s Allservice AB</b></p>
+  <p>Sommarhemsvägen 3<br>577 71 Virserum</p>
+  <div class="cta"><a class="btn" href="tel:+46700631737">Ring för offert</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&amp;query=Sommarhemsv%C3%A4gen%203%2C%20577%2071%20Virserum">Visa på kartan</a></div>
+  <div class="so"><a href="https://www.instagram.com/tmsallservice/">Instagram</a><a href="https://www.facebook.com/Allservicetms/">Facebook</a></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="w"><span><b>TM:s Allservice</b> – städ, flytt, måleri, trädgård och bygg i Virserum</span><span>© 2026 TM:s Allservice AB</span></div></footer>
+</body></html>

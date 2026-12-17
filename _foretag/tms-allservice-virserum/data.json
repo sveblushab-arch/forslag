@@ -1,0 +1,283 @@
+{
+  "slug": "tms-allservice-virserum",
+  "namn": "TM:s Allservice",
+  "bolag": "TM:s Allservice AB",
+  "bolagsform": "AB",
+  "logo": [
+    "TM:s",
+    "Allservice"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Sommarhemsvägen 3",
+  "postnr": "577 71",
+  "stad": "Virserum",
+  "telefon": "070-063 17 37",
+  "telefonIntl": "+46700631737",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/tmsallservice/",
+  "facebook": "https://www.facebook.com/Allservicetms/",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "145 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      9,
+      17
+    ],
+    [
+      "Tisdag",
+      9,
+      17
+    ],
+    [
+      "Onsdag",
+      9,
+      17
+    ],
+    [
+      "Torsdag",
+      9,
+      17
+    ],
+    [
+      "Fredag",
+      9,
+      17
+    ],
+    [
+      "Lördag",
+      9,
+      17
+    ],
+    [
+      "Söndag",
+      9,
+      17
+    ]
+  ],
+  "tjanster": {
+    "Städ": [
+      [
+        "Hemstädning",
+        "Löpande städhjälp",
+        "Offert"
+      ],
+      [
+        "Flyttstädning",
+        "Inför flytten",
+        "Offert"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Offert"
+      ],
+      [
+        "Fönsterputs",
+        "Hem och företag",
+        "Offert"
+      ],
+      [
+        "Visningsstädning",
+        "Inför försäljning",
+        "Offert"
+      ],
+      [
+        "Säsongsstädning",
+        "Sommarstuga och säsong",
+        "Offert"
+      ]
+    ],
+    "Mer hjälp": [
+      [
+        "Flytt",
+        "Packning, bärhjälp, transport",
+        "Offert"
+      ],
+      [
+        "Måleri",
+        "Inne och ute",
+        "Offert"
+      ],
+      [
+        "Trädgård",
+        "Gräs, häck, tomtskötsel",
+        "Offert"
+      ],
+      [
+        "Bygg",
+        "Renovering och reparation",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "145",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Virserum och Hultsfreds kommun."
+    },
+    {
+      "big": "4,7",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "2016",
+      "titel": "sedan",
+      "text": "Kvalitet i Virserum sedan 2016."
+    }
+  ],
+  "faq": [
+    [
+      "Var arbetar ni?",
+      "I Virserum och Hultsfreds kommun."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 070-063 17 37 eller skicka en förfrågan, så får ni en offert."
+    ],
+    [
+      "Kan jag använda RUT och ROT?",
+      "Ja, RUT- och ROT-avdraget halverar arbetskostnaden."
+    ],
+    [
+      "Gör ni mer än städ?",
+      "Ja – även flytt, måleri, trädgård och bygg."
+    ]
+  ],
+  "seo": {
+    "title": "TM:s Allservice – städ och allservice i Virserum",
+    "description": "Hemstäd, flyttstäd, fönsterputs, flytt, måleri och trädgård i Virserum och Hultsfreds kommun. 4,7 på Reco med 145 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver ni hjälp med?",
+    "prisNot": "Varje uppdrag får en egen offert – kostnadsfritt.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "uppdrag",
+    "enhetPlural": "uppdrag",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Virserum oss",
+    "varforRubrik": "4,7 av 5 med 145 omdömen",
+    "kontaktRubrik": "Dags för hjälp hemma?",
+    "kontaktText": "Ring eller mejla, så får ni en gratis offert.",
+    "rubrik": "Städ och allservice i Virserum",
+    "ingress": "Hemstäd, flyttstäd, fönsterputs – och flytt, måleri och trädgård. 4,7 på Reco med 145 omdömen.",
+    "pitchRubrik": "TM:s Allservice, 145 omdömen – men numret på sidan ringer fel",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "tmsallservice.se",
+    "idag": [
+      "Numret i sidfoten ringer fel nummer",
+      "Google får fel nummer i koden",
+      "Reco visar en annan adress",
+      "Öppettiderna syns inte på sidan"
+    ],
+    "medSida": [
+      "Ett tryck och det ringer rätt",
+      "Rätt nummer till Google",
+      "Samma adress överallt",
+      "Tiderna syns direkt"
+    ]
+  },
+  "mejl": {
+    "till": "info@tmsallservice.se",
+    "hej": "TM:s Allservice",
+    "ert": "företaget",
+    "iakttagelse": "TM:s Allservice har 4,7 på Reco med 145 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Numret i sidfoten ringer 070-006 33 37, inte 070-063 17 37",
+        "forbattring": "Den nya ringer rätt nummer",
+        "kalla": "er hemsida 17 dec (sidfoten '070 063 1737' → tel:+4670 006 3337)"
+      },
+      {
+        "brist": "Sidans kod ger Google samma felaktiga nummer",
+        "forbattring": "Den nya ger Google rätt nummer",
+        "kalla": "er hemsida 17 dec (koden i sidhuvudet: \"telephone\":[\"070 006 3337\"])"
+      }
+    ],
+    "adressKalla": "er egen hemsida (startsidans sidfot och kontaktsidan)",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Varje nummer ringer rätt."
+      ],
+      [
+        "Rätt på Google",
+        "Samma nummer i koden som på sidan."
+      ],
+      [
+        "Omdömena först",
+        "Era 145 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "TM:s Allservice, jag har byggt en hemsida åt er",
+    "nyttVarde": "En sak till: på Reco står Ekeflovägen 11 som adress, på er hemsida och hos Bolagsverket Sommarhemsvägen 3.",
+    "variant": "B",
+    "test": "pris-2",
+    "psDatum": "31 december"
+  },
+  "kallor": [
+    "https://tmsallservice.se/ (Firecrawl markdown+rawHtml 17 dec 2026) – 'TM:s Allservice AB', 'Sommarhemsvägen 3 Virserum', sidfoten '070 063 1737' där länken är tel:+4670 006 3337, sidhuvudets JSON-LD \"telephone\":[\"070 006 3337\"] och openingHoursSpecification måndag–söndag 09:00–17:00, info@tmsallservice.se, 'Levererat kvalité sedan 2016.', 'Ett allserviceföretag verksamt i Virserum och Hultsfred kommun.', tjänster städ (flytt-, hem-, stor-, visnings-, säsongsstäd, fönsterputs), bygg, måleri, trädgård, flytt, Instagram/Facebook",
+    "https://tmsallservice.se/kontakt/ (Firecrawl 17 dec 2026) – 'Telefon070-063 1737' → tel:070 063 1737 (rätt), 'Sommarhemsvägen 3, 577 71 Virserum', bildtext 'Vd/Ägare Tigran'",
+    "https://www.reco.se/tm-s-allservice-ab-virserum-ekeflovagen-11-dmrpv (WebFetch 17 dec 2026) – 4,7 (145 omdömen), 070-063 17 37, 'Ekeflovägen 11, 577 71 Virserum', inga öppettider",
+    "allabolag /what/TM:s Allservice (Firecrawl 17 dec 2026) – TM:s Allservice AB, Sommarhemsvägen 3, 577 71 Virserum, oms. 2026 5 339 tkr, 3 anställda, städservice/byggmästare/flyttfirmor",
+    "https://www.reco.se/kategori/st%C3%A4dhj%C3%A4lp/kalmar-l%C3%A4n/1 (WebFetch 17 dec 2026) – Städbolaget Hultsfred 4,7/421"
+  ],
+  "status": {
+    "byggd": "2026-12-17",
+    "kopsignal": 5,
+    "signaler": "Lyft: sidfotens nummer → fel tel-länk + fel nummer i JSON-LD +2, 145 omdömen +2, digitalt aktiv (Instagram-inlägg, offertformulär) +1; oms. 5,3 Mkr men vinst ej kontrollerad (0)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://tmsallservice.se/",
+    "poang": 4,
+    "kontrollerad": "2026-12-17",
+    "brister": [
+      "tel_annat_nummer (sidfoten '070 063 1737' → tel:+4670 006 3337)",
+      "jsonld_fel_nummer (\"telephone\":[\"070 006 3337\"])",
+      "adress_olika (Reco Ekeflovägen 11 / sajt Sommarhemsvägen 3)"
+    ]
+  },
+  "stil": {
+    "acc": "#677f21",
+    "acc_d": "#d0e496",
+    "font": "Poppins",
+    "kalla": "https://tmsallservice.se/ (Firecrawl branding, mätt 2026-12-17; primär #A6CC3A mörkad för kontrast)"
+  },
+  "underlag": {
+    "om": "Allserviceföretag i Virserum som gör städ (flytt-, hem-, stor-, visnings- och säsongsstäd, fönsterputs) men också bygg, måleri, trädgård och flytt. Rubriken lyder 'TM:s Allservice AB i Virserum.' med 'Levererat kvalité sedan 2016.' och 'Med oss på Tms får ni en pålitlig partner inom fastighetsrelaterade tjänster.' Städtexten: 'Vi kan hjälpa dig med alla former av städning; flyttstädning, fönsterputsning, storstädning, lokalvård och hemstädning.' De lyfter RUT/ROT ('halvera arbetskostnaden') och har ett flyttoffertformulär på startsidan. Ton: enkel, lokal och rak.",
+    "orter": "Virserum och Hultsfreds kommun ('Din pålitliga partner för helhetslösningar i Kalmar län' i sajtens beskrivning)",
+    "sedan": "2016",
+    "personer": "Tigran (bildtext 'Vd/Ägare Tigran' på kontaktsidan – syns inte som text; använd inte i hej)",
+    "varumarke": "Skriver 'TM:s Allservice AB' och kortformen 'Tms'; limegrön #A6CC3A som primärfärg, typsnitt Poppins"
+  },
+  "personlig": {
+    "koncept": "Allservicefirman i Virserum som en verktygstavla i masonit där varje tjänst hänger som en egen skylt i deras limegröna.",
+    "rubrikfont": "Bricolage Grotesque",
+    "brodfont": "Public Sans",
+    "acc": "#677f21",
+    "bg": "#f3f1e8",
+    "hero": "verktygstavla med tjänsteskyltar",
+    "jamfordMed": "bostadsskotarna-uppsala"
+  }
+}

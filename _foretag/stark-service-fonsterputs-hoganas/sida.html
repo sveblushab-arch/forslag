@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stark Service Fönsterputs – fönsterputs från Höganäs, ring 076-088 18 81</title>
+<style>
+@font-face{font-family:An;font-weight:400;font-display:swap;src:url(f/anton-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Mr;font-weight:500;font-display:swap;src:url(f/manrope-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Mr;font-weight:700;font-display:swap;src:url(f/manrope-latin-700-normal.woff2) format("woff2")}
+:root{--hav:#0b2638;--hav2:#123a55;--glasyr:#1561a0;--ljus:#dcecf3;--sky:#9fcbe2;--lera:#a8673f;--lera2:#c98a5e;--bg:#edf1f1;--ink:#14212b;--mut:#4d5b64;--line:#cfd8db;--kort:#f8faf9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.6 Mr,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+.an{font-family:An,Impact,"Arial Narrow",sans-serif;font-weight:400}
+
+/* Hero: havet en klar dag, numret som horisont */
+.hero{background:radial-gradient(120% 70% at 78% 0%,#2a6f98 0%,rgba(42,111,152,0) 60%),linear-gradient(180deg,var(--hav2) 0%,var(--hav) 72%);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
+.head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0 0}
+.logo{text-decoration:none;line-height:1}
+.logo b{display:block;font:400 26px/1 An,sans-serif;letter-spacing:.02em}
+.logo span{display:block;font:500 14px/1.2 Mr;color:var(--sky);margin-top:5px}
+.head nav{display:flex;gap:26px;font:700 15px Mr}
+.head nav a{text-decoration:none;color:#cfe3ee;min-height:44px;display:flex;align-items:center}
+.head nav a:hover{color:#fff}
+.hero .inner{padding:44px 0 0;position:relative;z-index:2}
+.ort{font:700 15px Mr;color:var(--sky);display:flex;align-items:center;gap:10px}
+.ort i{width:10px;height:10px;border-radius:50%;background:var(--lera2);display:inline-block}
+h1{font:400 clamp(34px,5.4vw,64px)/1.12 An,sans-serif;letter-spacing:.01em;margin:14px 0 0;max-width:19ch}
+.tel{display:block;text-decoration:none;margin:30px 0 0;color:var(--ljus);position:relative;width:max-content;max-width:100%}
+.tel .num{display:block;font:400 clamp(84px,14.6vw,206px)/.92 An,Impact,sans-serif;letter-spacing:-.005em;white-space:nowrap;transition:color .25s}
+.tel .num span{display:inline}
+.tel:hover .num,.tel:focus-visible .num{color:#fff}
+.tel:focus-visible{outline:3px solid var(--lera2);outline-offset:8px}
+.tel .hint{display:inline-flex;align-items:center;gap:12px;margin-top:16px;background:var(--glasyr);color:#fff;border-radius:999px;padding:12px 22px 12px 14px;font:700 17px Mr;min-height:52px;box-shadow:0 14px 30px -16px rgba(0,0,0,.6)}
+.tel .hint svg{width:26px;height:26px;flex:none}
+.under{display:flex;flex-wrap:wrap;gap:12px 28px;margin:24px 0 0;font:500 16px Mr;color:#cfe3ee;max-width:62ch}
+.under strong{color:#fff;font-weight:700}
+.under a{color:#fff;text-underline-offset:3px}
+.kust{display:block;width:100%;height:120px;margin-top:22px}
+@media(min-width:900px){.kust{height:170px}}
+
+/* Fakta under horisonten */
+.fakta{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--kort);border:1px solid var(--line);border-radius:4px;margin-top:-34px;position:relative;z-index:3;box-shadow:0 24px 40px -30px rgba(11,38,56,.45)}
+.fakta div{padding:22px 22px 20px;border-left:1px solid var(--line)}
+.fakta div:first-child{border-left:0}
+.fakta b{display:block;font:400 26px/1.05 An,sans-serif;color:var(--hav);letter-spacing:.01em}
+.fakta p{font-size:15px;color:var(--mut);margin-top:6px;line-height:1.45}
+
+.sec{padding:88px 0 0}
+h2{font:400 clamp(36px,5vw,62px)/1 An,sans-serif;color:var(--hav);letter-spacing:.01em}
+.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:32px}
+.intro p{max-width:44ch;color:var(--mut)}
+
+/* Abonnemang som glaserade plattor */
+.plattor{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.platta{background:var(--kort);border:1px solid var(--line);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.platta .glas{background:linear-gradient(160deg,#1b6fae 0%,#124f80 55%,#0d3d63 100%);color:#fff;padding:20px 20px 16px;position:relative}
+.platta .glas::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:var(--lera)}
+.platta .glas b{display:block;font:400 82px/.9 An,sans-serif;color:var(--ljus)}
+.platta .glas span{font:700 16px Mr}
+.platta .txt{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.platta .txt p{color:var(--mut);font-size:16px}
+.platta .pris{margin-top:auto;font:700 16px Mr;color:var(--ink);border-top:1px solid var(--line);padding-top:12px}
+.platta.lugn .glas{background:linear-gradient(160deg,#6f8f9e 0%,#4f6e7e 60%,#3e5a69 100%)}
+
+.enstaka{margin-top:22px;border-top:2px solid var(--hav)}
+.rad{display:grid;grid-template-columns:1.1fr 1.4fr auto;gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.rad h3{font:400 28px/1.1 An,sans-serif;color:var(--hav);letter-spacing:.01em}
+.rad p{color:var(--mut)}
+.rad .p{font:700 16px Mr;text-align:right}
+.not{margin-top:16px;color:var(--mut);font-size:15px}
+
+/* Så går det till */
+.gang{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.gang ul{list-style:none;border-top:1px solid var(--line)}
+.gang li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.gang li svg{width:40px;height:40px}
+.gang li h3{font:700 19px/1.3 Mr;color:var(--ink)}
+.gang li p{color:var(--mut);font-size:16px;margin-top:2px}
+.citat{background:var(--hav);color:#e5f0f5;border-radius:4px;padding:34px;position:relative;overflow:hidden}
+.citat p{font:400 clamp(28px,3.4vw,40px)/1.14 An,sans-serif;color:#fff;letter-spacing:.01em;position:relative;z-index:1}
+.citat small{display:block;margin-top:14px;font:500 15px Mr;color:var(--sky);position:relative;z-index:1}
+.citat svg{position:absolute;right:-30px;bottom:-30px;width:220px;height:220px;opacity:.16}
+.regioner{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.regioner span{border:1px solid #3d6680;border-radius:999px;padding:8px 16px;font:700 15px Mr;color:#e5f0f5}
+
+/* Frågor */
+.fragor{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;border-top:2px solid var(--hav)}
+.fragor div{padding:22px 0;border-bottom:1px solid var(--line)}
+.fragor h3{font:700 19px/1.3 Mr}
+.fragor p{color:var(--mut);margin-top:6px}
+.fragor a{font-weight:700;color:var(--glasyr)}
+
+/* Kontakt */
+.kontakt{margin-top:96px;background:linear-gradient(180deg,var(--hav2),var(--hav));color:#fff;padding:72px 0 64px}
+.kgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:start}
+.kontakt h2{color:#fff}
+.kontakt .storring{display:inline-block;margin-top:22px;font:400 clamp(52px,7vw,96px)/.95 An,sans-serif;color:var(--ljus);text-decoration:none;white-space:nowrap}
+.kontakt .storring:hover{color:#fff}
+.kontakt .lead{color:#cfe3ee;margin-top:14px;max-width:44ch}
+.knappar{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:999px;font:700 17px Mr;text-decoration:none;background:var(--glasyr);color:#fff}
+.btn.ljus{background:transparent;color:#fff;border:2px solid #4b7792}
+.btn svg{width:22px;height:22px}
+.tider{background:rgba(255,255,255,.06);border:1px solid #2b5470;border-radius:4px;padding:24px 26px}
+.tider h3{font:400 28px/1 An,sans-serif;letter-spacing:.01em;margin-bottom:12px}
+.tider table{width:100%;border-collapse:collapse;font-size:16px}
+.tider td{padding:9px 0;border-bottom:1px solid #2b5470}
+.tider td:last-child{text-align:right;font-weight:700}
+.tider tr.st td{color:#8fb0c2}
+.tider tr.st td:last-child{font-weight:500}
+.adr{margin-top:18px;color:#cfe3ee;font-size:16px}
+.adr a{color:#fff;font-weight:700;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
+
+footer{background:var(--hav);color:#8fb0c2;border-top:1px solid #23465d;padding:26px 0 40px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* En orkestrerad inladdning */
+@media(prefers-reduced-motion:no-preference){
+ .hero .inner>*{animation:upp .7s cubic-bezier(.2,.7,.2,1) both}
+ .hero .inner>*:nth-child(2){animation-delay:.08s}
+ .hero .inner>*:nth-child(3){animation-delay:.18s}
+ .hero .inner>*:nth-child(4){animation-delay:.3s}
+ @keyframes upp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+}
+
+@media(max-width:900px){
+ .fakta{grid-template-columns:1fr 1fr}
+ .fakta div:nth-child(3){border-left:0}
+ .fakta div:nth-child(n+3){border-top:1px solid var(--line)}
+ .plattor{grid-template-columns:1fr 1fr}
+ .gang,.kgrid{grid-template-columns:1fr;gap:36px}
+ .fragor{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ body{font-size:16px}
+ .w{padding:0 18px}
+ .head nav{display:none}
+ .hero .inner{padding-top:34px}
+ .tel{width:auto}
+ .tel .num{font-size:clamp(82px,26.5vw,140px);line-height:.9}
+ .tel .num span{display:block}
+ .tel .hint{font-size:16px}
+ .kust{height:90px;margin-top:28px}
+ .fakta{margin-top:-22px}
+ .fakta div{padding:16px 14px}
+ .fakta b{font-size:21px}
+ .fakta p{font-size:14px}
+ .sec{padding-top:64px}
+ .intro{flex-direction:column;align-items:flex-start;gap:12px}
+ .plattor{grid-template-columns:1fr 1fr;gap:10px}
+ .platta .glas{padding:14px 14px 12px}
+ .platta .glas b{font-size:60px}
+ .platta .glas span{font-size:14px}
+ .platta .txt{padding:14px}
+ .platta .txt p,.platta .pris{font-size:14px}
+ .rad{grid-template-columns:1fr;gap:4px}
+ .rad .p{text-align:left}
+ .citat{padding:26px}
+ .kontakt{margin-top:72px;padding:56px 0 48px}
+ .kontakt .storring{font-size:clamp(50px,15.5vw,80px)}
+ .knappar .btn{flex:1 1 100%}
+ .tider{padding:20px}
+}
+</style></head>
+<body>
+
+<header class="hero" id="top">
+ <div class="w">
+  <div class="head">
+   <a class="logo" href="#top"><b>Stark Service</b><span>Fönsterputs från Höganäs</span></a>
+   <nav aria-label="Meny"><a href="#abonnemang">Abonnemang</a><a href="#sa-gar-det-till">Så går det till</a><a href="#kontakt">Kontakt</a></nav>
+  </div>
+  <div class="inner">
+   <p class="ort"><i></i>Klinkergatan 10, Höganäs</p>
+   <h1>Rena fönster med fast schema i ert område</h1>
+   <a class="tel" href="tel:+46760881881" aria-label="Ring Stark Service Fönsterputs på 076-088 18 81">
+    <span class="num"><span>076-088</span> <span>18 81</span></span>
+    <span class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Tryck på numret så ringer det</span>
+   </a>
+   <p class="under"><span><strong>Vardagar 9–16</strong></span><span>Från 297 kr efter RUT</span><span><strong>4,3</strong> på <a href="https://www.reco.se/stark-service-fonsterputs">Reco</a> (921 omdömen)</span></p>
+  </div>
+ </div>
+ <svg class="kust" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 70 C 180 58 300 62 420 66 C 560 70 640 40 760 30 C 860 22 930 46 1010 58 C 1160 78 1300 66 1440 60 L1440 170 L0 170Z" fill="#0f3249"/>
+  <path d="M0 96 C 200 86 380 104 560 96 C 760 88 940 108 1140 98 C 1260 92 1360 96 1440 92 L1440 170 L0 170Z" fill="#1561a0" opacity=".55"/>
+  <path d="M0 118 C 220 110 420 126 640 118 C 860 110 1060 128 1260 120 C 1340 117 1400 118 1440 116 L1440 170 L0 170Z" fill="#a8673f"/>
+  <path d="M0 132 L1440 132 L1440 170 L0 170Z" fill="#edf1f1"/>
+  <path d="M60 104 h90 M300 110 h60 M820 102 h120 M1180 108 h70" stroke="#dcecf3" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+ </svg>
+</header>
+
+<main>
+ <div class="w">
+  <div class="fakta">
+   <div><b>Ingen bindningstid</b><p>Pausa eller ändra abonnemanget.</p></div>
+   <div><b>Faktura efter</b><p>Ni betalar när jobbet är gjort, med RUT direkt.</p></div>
+   <div><b>Inom 2 veckor</b><p>Så snart kommer första putsningen.</p></div>
+   <div><b>Sms dagen innan</b><p>Ni vet när vi kommer.</p></div>
+  </div>
+
+  <section class="sec" id="abonnemang">
+   <div class="intro"><h2>Hur ofta ska vi putsa?</h2><p>Välj hur många gånger per år. Exakt pris räknas ut vid första putsningen.</p></div>
+   <div class="plattor">
+    <div class="platta"><div class="glas"><b>12</b><span>gånger per år</span></div><div class="txt"><p>Var 4:e vecka</p><span class="pris">Från 297 kr efter RUT</span></div></div>
+    <div class="platta"><div class="glas"><b>8</b><span>gånger per år</span></div><div class="txt"><p>Var 6–7:e vecka</p><span class="pris">Från 297 kr efter RUT</span></div></div>
+    <div class="platta"><div class="glas"><b>6</b><span>gånger per år</span></div><div class="txt"><p>Var 8–9:e vecka</p><span class="pris">Från 297 kr efter RUT</span></div></div>
+    <div class="platta lugn"><div class="glas"><b>4</b><span>gånger per år</span></div><div class="txt"><p>Fritidshus och sommarstugor</p><span class="pris">Från 297 kr efter RUT</span></div></div>
+   </div>
+   <div class="enstaka">
+    <div class="rad"><h3>En fönsterputs</h3><p>Inför högtider eller visning</p><span class="p">Från 397 kr efter RUT</span></div>
+    <div class="rad"><h3>Spröjs</h3><p>Ner- och påmontering, rengöring</p><span class="p">Offert</span></div>
+   </div>
+   <p class="not">Ingen bindningstid. Ring 076-088 18 81 för pris på just ert hus.</p>
+  </section>
+
+  <section class="sec" id="sa-gar-det-till">
+   <div class="gang">
+    <div>
+     <h2>Så går det till</h2>
+     <ul style="margin-top:26px">
+      <li><svg viewBox="0 0 40 40" fill="none" stroke="#1561a0" stroke-width="2" aria-hidden="true"><rect x="5" y="8" width="30" height="27" rx="2"/><path d="M5 15h30M12 4v8M28 4v8"/><rect x="11" y="20" width="6" height="5" fill="#a8673f" stroke="none"/></svg><div><h3>Fast putsschema</h3><p>Schemat visar ungefär vilka veckor vi putsar i ert område.</p></div></li>
+      <li><svg viewBox="0 0 40 40" fill="none" stroke="#1561a0" stroke-width="2" aria-hidden="true"><rect x="11" y="4" width="18" height="32" rx="3"/><path d="M17 31h6"/><rect x="15" y="11" width="10" height="7" rx="1" fill="#a8673f" stroke="none"/></svg><div><h3>Sms dagen innan</h3><p>Ni får ett sms dagen innan vi kommer.</p></div></li>
+      <li><svg viewBox="0 0 40 40" fill="none" stroke="#1561a0" stroke-width="2" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="1"/><path d="M20 6v28M6 20h28"/><path d="M10 14l4-4M24 28l4-4" stroke="#a8673f"/></svg><div><h3>Vi putsar</h3><p>Första putsningen inom två veckor.</p></div></li>
+      <li><svg viewBox="0 0 40 40" fill="none" stroke="#1561a0" stroke-width="2" aria-hidden="true"><path d="M9 4h17l6 6v26H9z"/><path d="M14 17h13M14 23h13M14 29h8"/><path d="M26 4v6h6" stroke="#a8673f"/></svg><div><h3>Faktura efter</h3><p>Faktura efter utfört arbete, med RUT-avdraget direkt på fakturan.</p></div></li>
+     </ul>
+    </div>
+    <div class="citat">
+     <p>Ett lokalt fönsterputsföretag med fokus på kvalitet, pålitlighet och personlig service.</p>
+     <small>Etablerade i 39 kommuner</small>
+     <div class="regioner"><span>Skåne</span><span>Halland</span><span>Blekinge</span><span>Kronoberg</span></div>
+     <svg viewBox="0 0 100 100" fill="none" stroke="#dcecf3" stroke-width="3" aria-hidden="true"><rect x="10" y="10" width="80" height="80"/><path d="M50 10v80M10 50h80"/></svg>
+    </div>
+   </div>
+  </section>
+
+  <section class="sec" id="fragor">
+   <div class="intro"><h2>Vanliga frågor</h2></div>
+   <div class="fragor">
+    <div><h3>Var putsar ni?</h3><p>I flertalet kommuner i Skåne, Halland, Blekinge och Kronoberg.</p></div>
+    <div><h3>Har ni bindningstid?</h3><p>Nej, ni kan alltid pausa eller ändra abonnemanget.</p></div>
+    <div><h3>Hur betalar jag?</h3><p>Faktura efter utfört arbete, med RUT-avdrag direkt på fakturan.</p></div>
+    <div><h3>Hur får jag ett pris?</h3><p>Ring <a href="tel:+46760881881">076-088 18 81</a> vardagar 9–16. Exakt pris räknas ut vid första putsningen.</p></div>
+   </div>
+  </section>
+ </div>
+
+ <section class="kontakt" id="kontakt">
+  <div class="w kgrid">
+   <div>
+    <h2>Dags för rena fönster?</h2>
+    <p class="lead">Ring vardagar 9–16 så bokar vi in er i schemat för ert område.</p>
+    <a class="storring" href="tel:+46760881881">076-088 18 81</a>
+    <div class="knappar">
+     <a class="btn" href="tel:+46760881881"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Ring och boka</a>
+     <a class="btn ljus" href="https://www.google.com/maps/search/?api=1&amp;query=Klinkergatan%2010%2C%20263%2039%20H%C3%B6gan%C3%A4s">Visa på kartan</a>
+    </div>
+   </div>
+   <div>
+    <div class="tider">
+     <h3>Öppettider</h3>
+     <table>
+      <tr><td>Måndag</td><td>9–16</td></tr>
+      <tr><td>Tisdag</td><td>9–16</td></tr>
+      <tr><td>Onsdag</td><td>9–16</td></tr>
+      <tr><td>Torsdag</td><td>9–16</td></tr>
+      <tr><td>Fredag</td><td>9–16</td></tr>
+      <tr class="st"><td>Lördag</td><td>Stängt</td></tr>
+      <tr class="st"><td>Söndag</td><td>Stängt</td></tr>
+     </table>
+    </div>
+    <p class="adr">Stark Service Fönsterputs<br>Klinkergatan 10, 263 39 Höganäs<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Klinkergatan%2010%2C%20263%2039%20H%C3%B6gan%C3%A4s">Öppna i Google Maps</a></p>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="w"><span>Stark Service Fönsterputs, Höganäs</span><span>© 2026 Stark Service Fönsterputs</span></div></footer>
+</body></html>

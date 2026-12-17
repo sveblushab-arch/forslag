@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bostadsskötarna – städfirma i Uppsala</title>
+<style>
+@font-face{font-family:Pop;font-weight:600;font-display:swap;src:url(f/poppins-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Pop;font-weight:700;font-display:swap;src:url(f/poppins-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Dm;font-weight:400;font-display:swap;src:url(f/dm-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Dm;font-weight:600;font-display:swap;src:url(f/dm-sans-latin-600-normal.woff2) format("woff2")}
+:root{--bg:#f4f7fa;--ink:#03364b;--mut:#4a6474;--acc:#1a74c3;--plan:#0d2f4f;--line:#d3e0ea;--sky:#90c3f0;--paper:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Dm,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.lg{font-family:Pop,system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}
+header{padding:18px 0}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.lg{font-size:22px;line-height:1;text-decoration:none;display:flex;align-items:center;gap:10px}
+.lg svg{flex:none}
+.lg span span{color:var(--acc)}
+nav{display:flex;align-items:center;gap:6px}
+nav a.l{display:none;text-decoration:none;font-weight:600;padding:12px 12px;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:10px;background:var(--acc);color:#fff;font:600 16px/1.2 Pop,sans-serif;text-decoration:none;white-space:nowrap;border:2px solid var(--acc)}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.s{min-height:44px;padding:10px 16px;font-size:15px}
+.hero{padding:18px 0 56px}
+.hero .w{display:grid;gap:34px}
+.rate{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.rate b{color:var(--acc)}
+h1{font-size:clamp(34px,7.6vw,64px);line-height:1.05;margin:18px 0 16px}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{font-size:18px;color:var(--mut);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.plan{position:relative;background:var(--plan);border-radius:18px;padding:18px 18px 14px;color:#fff;overflow:hidden;
+ background-image:linear-gradient(rgba(144,195,240,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(144,195,240,.13) 1px,transparent 1px);background-size:24px 24px;background-position:-1px -1px}
+.plan svg{display:block;width:100%;height:auto}
+.plan .stamp{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(144,195,240,.4);margin-top:10px;padding-top:10px;font-size:14px;color:#cfe3f5}
+.plan .stamp b{font-family:Pop;font-weight:600;color:#fff}
+.rm{font:600 22px Pop,sans-serif;fill:#fff}
+.nt{font:400 19px Dm,sans-serif;fill:var(--sky)}
+.r{opacity:0;animation:in .6s ease forwards}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4.6vw,44px);line-height:1.1;margin-bottom:14px}
+.intro{color:var(--mut);max-width:36em;margin-bottom:30px}
+.grp{margin-top:26px}
+.grp h3{font-size:18px;color:var(--acc);margin-bottom:6px}
+.list{list-style:none;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.list li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:16px 18px;align-items:baseline}
+.list li+li{border-top:1px dashed var(--line)}
+.list strong{font:600 18px Pop,sans-serif}
+.list span{color:var(--mut);font-size:15px;grid-column:1}
+.list em{font-style:normal;font-weight:600;font-size:15px;color:var(--acc);grid-row:1/3;grid-column:2;align-self:center}
+.facts{display:grid;gap:14px}
+.fact{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:12px;padding:20px 20px}
+.fact h3{font-size:19px;margin-bottom:4px}
+.fact p{color:var(--mut);font-size:16px}
+.two{display:grid;gap:34px}
+.hours{list-style:none;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:6px 18px}
+.hours li{display:flex;justify-content:space-between;padding:11px 0;font-size:16px}
+.hours li+li{border-top:1px solid var(--line)}
+.hours b{font-weight:600}
+.hours .h{color:var(--mut)}
+.adr p{margin-bottom:6px}
+.tel{font:700 clamp(26px,5vw,36px)/1.1 Pop,sans-serif;color:var(--acc);text-decoration:none;display:inline-block;margin:6px 0 18px;min-height:44px}
+.adr .cta{margin-top:10px}
+.small{font-size:14px;color:var(--mut);margin-top:12px}
+footer{background:var(--plan);color:#cfe3f5;padding:34px 0 46px;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer b{color:#fff;font-family:Pop;font-weight:600}
+@media(min-width:720px){
+ nav a.l{display:inline-block}
+ .facts{grid-template-columns:repeat(3,1fr)}
+ .two{grid-template-columns:1fr 1fr;gap:48px}
+ .grps{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+}
+@media(min-width:980px){
+ .w{padding:0 32px}
+ .hero{padding:34px 0 80px}
+ .hero .w{grid-template-columns:1fr 1.05fr;align-items:center;gap:56px}
+ .sec{padding:88px 0}
+}
+@media(max-width:400px){.w{padding:0 16px}.lg{font-size:18px;gap:8px}.lg svg{width:24px;height:24px}.btn.s{padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.r{animation:none;opacity:1}}
+</style></head><body>
+<header><div class="w">
+ <a class="lg" href="#top" aria-label="Bostadsskötarna, till toppen"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 14 15 4l12 10v13H3z" fill="none" stroke="#1a74c3" stroke-width="3" stroke-linejoin="round"/><path d="M11 27v-8h8v8" fill="none" stroke="#03364b" stroke-width="3"/></svg><span>Bostads<span>skötarna</span></span></a>
+ <nav><a class="l" href="#tjanster">Tjänster</a><a class="l" href="#tider">Tider</a><a class="btn s" href="tel:+4618121227">Ring oss</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="w">
+ <div>
+  <span class="rate"><b>4,9</b> på Reco (208 omdömen)</span>
+  <h1>Vi städar hemmet <em>rum för rum</em> i Uppsala</h1>
+  <p class="lead">Hemstäd, flyttstäd, fönsterputs, trapphus och kontor. Vi gör både flytten och flyttstädningen, och flyttstädningen har besiktningsgaranti.</p>
+  <div class="cta"><a class="btn" href="tel:+4618121227">Ring 018-12 12 27</a><a class="btn o" href="#tjanster">Se vad vi städar</a></div>
+ </div>
+ <figure class="plan" aria-label="Ritning av ett hem där varje rum visar vad vi städar">
+  <svg viewBox="0 0 560 400" role="img" aria-hidden="true">
+   <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="square">
+    <path d="M20 20H540V380H20Z"/>
+    <path d="M300 20V150M300 205V250M20 250H120M175 250H380M435 250H540M380 250V380M210 250V380"/>
+   </g>
+   <g fill="none" stroke="#90c3f0" stroke-width="3">
+    <path d="M70 14v12M70 20h120M190 14v12M370 14v12M370 20h120M490 14v12"/>
+    <path d="M534 300h12M534 300v50M534 350h12"/>
+    <path d="M120 250a55 55 0 0 1 55-55M300 150a55 55 0 0 1 55 55M380 250a55 55 0 0 0 55 55"/>
+   </g>
+   <g stroke="#90c3f0" stroke-width="2" stroke-dasharray="5 6" fill="none"><path d="M40 395H520"/></g>
+   <g class="r" style="animation-delay:.15s"><text class="rm" x="48" y="70">Vardagsrum</text><text class="nt" x="48" y="98">hemstädning</text></g>
+   <g class="r" style="animation-delay:.3s"><text class="rm" x="330" y="70">Kök</text><text class="nt" x="330" y="98">storstädning</text></g>
+   <g class="r" style="animation-delay:.45s"><text class="rm" x="44" y="300">Hall</text><text class="nt" x="44" y="328">flytt och flyttstäd</text></g>
+   <g class="r" style="animation-delay:.6s"><text class="rm" x="236" y="300">Sovrum</text><text class="nt" x="236" y="328">visningsstäd</text></g>
+   <g class="r" style="animation-delay:.75s"><text class="rm" x="400" y="336">Trapphus</text><text class="nt" x="400" y="362">trappstäd</text></g>
+   <g class="r" style="animation-delay:.9s"><text class="nt" x="398" y="54" fill="#fff">fönsterputs</text></g>
+  </svg>
+  <figcaption class="stamp"><span><b>Ritning</b> ett hem i Uppsala</span><span>Gröna produkter i varje rum</span></figcaption>
+ </figure>
+</div></section>
+
+<section class="sec" id="tjanster"><div class="w">
+ <h2>Det här städar vi</h2>
+ <p class="intro">Varje uppdrag får ett eget prisförslag, kostnadsfritt. Med RUT-avdraget betalar ni halva arbetskostnaden, och vi sköter ansökan.</p>
+ <div class="grps">
+  <div class="grp"><h3>Privat</h3><ul class="list">
+   <li><strong>Hemstädning</strong><span>Abonnemang eller enstaka</span><em>Offert</em></li>
+   <li><strong>Flyttstädning</strong><span>Med besiktningsgaranti</span><em>Offert</em></li>
+   <li><strong>Storstädning</strong><span>Hela hemmet</span><em>Offert</em></li>
+   <li><strong>Visningsstädning</strong><span>Inför visning</span><em>Offert</em></li>
+   <li><strong>Fönsterputs</strong><span>Abonnemang eller beställning</span><em>Offert</em></li>
+   <li><strong>Flytthjälp</strong><span>Flytt och städ samma vecka</span><em>Offert</em></li>
+  </ul></div>
+  <div class="grp"><h3>Företag och BRF</h3><ul class="list">
+   <li><strong>Företagsstädning</strong><span>Kontor och lokaler</span><em>Offert</em></li>
+   <li><strong>Trappstädning</strong><span>Hyres- och bostadsrättsföreningar</span><em>Offert</em></li>
+  </ul></div>
+ </div>
+</div></section>
+
+<section class="sec"><div class="w">
+ <h2>Så jobbar vi</h2>
+ <p class="intro">Över 2400 uppdrag i Uppsala med omnejd, och 4,9 av 5 på Reco från 208 kunder.</p>
+ <div class="facts">
+  <div class="fact"><h3>Besiktningsgaranti</h3><p>Flyttstädningen görs med besiktningsgaranti.</p></div>
+  <div class="fact"><h3>Svar inom 30 minuter</h3><p>Hör av er, så återkopplar vi med ett prisförslag.</p></div>
+  <div class="fact"><h3>Gröna produkter</h3><p>Vi använder bara gröna produkter, hemma hos er och på jobbet.</p></div>
+ </div>
+</div></section>
+
+<section class="sec" id="tider"><div class="w two">
+ <div>
+  <h2>Här når ni oss</h2>
+  <ul class="hours">
+   <li><b>Måndag</b><span class="h">08–17</span></li>
+   <li><b>Tisdag</b><span class="h">08–17</span></li>
+   <li><b>Onsdag</b><span class="h">08–17</span></li>
+   <li><b>Torsdag</b><span class="h">08–17</span></li>
+   <li><b>Fredag</b><span class="h">08–17</span></li>
+   <li><b>Lördag</b><span class="h">10–14</span></li>
+   <li><b>Söndag</b><span class="h">10–14</span></li>
+  </ul>
+ </div>
+ <div class="adr" id="kontakt">
+  <h2>Hör av er</h2>
+  <a class="tel" href="tel:+4618121227">018-12 12 27</a>
+  <p><b>Bostadsskötarna i Sverige AB</b></p>
+  <p>Torgny Segerstedts allé 93C<br>752 57 Uppsala</p>
+  <div class="cta"><a class="btn" href="tel:+4618121227">Ring för prisförslag</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&amp;query=Torgny%20Segerstedts%20all%C3%A9%2093C%2C%20752%2057%20Uppsala">Visa på kartan</a></div>
+  <p class="small">Vi städar i Uppsala med omnejd.</p>
+ </div>
+</div></section>
+</main>
+<footer><div class="w"><span><b>Bostadsskötarna</b> – städ och flytt i Uppsala</span><span>© 2026 Bostadsskötarna i Sverige AB</span></div></footer>
+</body></html>

@@ -1,0 +1,270 @@
+{
+  "slug": "umea-cleaning-crew-umea",
+  "namn": "Umeå Cleaning Crew",
+  "bolag": "Umeå Cleaning Crew AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Umeå",
+    "Cleaning Crew"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Fatvägen 1",
+  "postnr": "906 20",
+  "stad": "Umeå",
+  "telefon": "090-13 02 02",
+  "telefonIntl": "+4690130202",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/umeacleaningcrew/",
+  "facebook": "https://www.facebook.com/umeacleaningcrew/",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,5",
+      "antal": "88 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      22
+    ],
+    [
+      "Tisdag",
+      7,
+      22
+    ],
+    [
+      "Onsdag",
+      7,
+      22
+    ],
+    [
+      "Torsdag",
+      7,
+      22
+    ],
+    [
+      "Fredag",
+      7,
+      22
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hem": [
+      [
+        "Hemstädning",
+        "Varje vecka eller vid behov",
+        "Offert"
+      ],
+      [
+        "Flyttstädning",
+        "Inför flytten",
+        "Offert"
+      ],
+      [
+        "Fönsterputsning",
+        "Enstaka eller återkommande",
+        "Offert"
+      ],
+      [
+        "Dödsbostädning",
+        "Tömning och städning",
+        "Offert"
+      ]
+    ],
+    "Företag": [
+      [
+        "Kontorsstädning",
+        "Rent på jobbet",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "För trapphus",
+        "Offert"
+      ],
+      [
+        "Snöskottning",
+        "Uppfarter och gångvägar",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "88",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Umeå med omnejd."
+    },
+    {
+      "big": "4,5",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från kunder."
+    },
+    {
+      "big": "14 dagar",
+      "titel": "nöjdhetsgaranti",
+      "text": "Inte nöjd? Vi åtgärdar det."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "I Umeå med omnejd."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 090-13 02 02 eller fyll i offertformuläret, så får ni ett fast pris."
+    ],
+    [
+      "Är ni försäkrade?",
+      "Ja, alla våra tjänster är helt försäkrade."
+    ],
+    [
+      "Får jag RUT-avdrag?",
+      "Ja, 50 % RUT-avdrag dras direkt på fakturan."
+    ],
+    [
+      "Har ni kollektivavtal?",
+      "Ja, vi har kollektivavtal."
+    ]
+  ],
+  "seo": {
+    "title": "Umeå Cleaning Crew – städfirma i Umeå",
+    "description": "Hemstädning, flyttstädning, fönsterputs, kontors- och trappstädning i Umeå. 4,5 på Reco med 88 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska städas?",
+    "prisNot": "Varje uppdrag får ett fast pris – inga dolda avgifter.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Umeå oss",
+    "varforRubrik": "4,5 av 5 med 88 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni en gratis offert.",
+    "rubrik": "Städfirman i Umeå",
+    "ingress": "Hemstäd, flyttstäd, fönsterputs och kontorsstäd i Umeå. 4,5 på Reco med 88 omdömen.",
+    "pitchRubrik": "Umeå Cleaning Crew, 88 omdömen – men länkarna leder fel",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "umeacleaningcrew.se",
+    "idag": [
+      "Sidfotens länkar visar 'Page not found'",
+      "E-posten överst öppnar en webbadress",
+      "Hemstädning leder till flyttstädning",
+      "Stavfel: 'Störstädning'"
+    ],
+    "medSida": [
+      "Varje länk fungerar",
+      "Ett tryck och mejlet öppnas",
+      "Rätt sida för varje tjänst",
+      "Rätt stavat överallt"
+    ]
+  },
+  "mejl": {
+    "till": "info@umeacleaningcrew.se",
+    "hej": "Umeå Cleaning Crew",
+    "ert": "företaget",
+    "iakttagelse": "Umeå Cleaning Crew har 4,5 på Reco med 88 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Två länkar i sidfoten visar 'Page not found'",
+        "forbattring": "Den nya har inga döda länkar",
+        "kalla": "er hemsida 17 dec (sidfotens 'Flyttstädning' → /flyttstadumea/ och 'Kontorsstädning' → /kontorstadning/ ger 'Page not found')"
+      },
+      {
+        "brist": "E-postadressen överst öppnar en webbadress, inte ett mejl",
+        "forbattring": "Den nya fungerar i mobilen",
+        "kalla": "er hemsida 17 dec ('info@umeacleaningcrew.se' i toppen → http://info@umeacleaningcrew.se/)"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler förfrågningar",
+        "Varje länk leder rätt."
+      ],
+      [
+        "Enkelt att mejla",
+        "Ett tryck och mejlet öppnas."
+      ],
+      [
+        "Omdömena först",
+        "Era 88 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Umeå Cleaning Crew, jag har byggt en hemsida åt er",
+    "nyttVarde": "En sak till: rutan Hemstädning på startsidan leder till sidan om flyttstädning, och 'Störstädning' går till fönsterputs.",
+    "variant": "A",
+    "test": "pris-2",
+    "psDatum": "31 december"
+  },
+  "kallor": [
+    "https://www.umeacleaningcrew.se/ (Firecrawl 17 dec 2026) – 'UMEA CLEANING CREW AB', 'Fatvägen 1, 906 20 Umeå', '090-13 02 02', info@umeacleaningcrew.se (mailto i sidfoten; i toppen → http://info@umeacleaningcrew.se/), 'Helgfria vardagar 07:00 – 22:00', 'Kundservice öppettider: Måndag till fredag 7–22', 'Bolagsform: Aktiebolag', 'Vi har kollektivavtal', '14-dagars kundnöjdhetsgaranti', '50 % RUT-avdrag', tjänstrutor 'Hemstädning' → /flyttstadning/, 'Störstädning' → /fonsterputsning/, 'Flytthjälp' → /trappstadning/, 'Snöröjning' → /tradgardsarbete-och-snoskottning/, Facebook/Instagram umeacleaningcrew, '© 2026 … Drivs av webcomm.se'",
+    "curl 17 dec 2026 – /flyttstadumea/ 404 'Page not found', /kontorstadning/ 404, /foretagsstadning/ 404, /tradgardsarbete-och-snoskottning/ 404",
+    "https://www.reco.se/umea-cleaning-crew-ab-umea (WebFetch 17 dec 2026, kopia 15 dec) – 4,5 (88 omdömen), 0901-302 02, umeacleaningcrew.se, tider 'Mån: 00:00-00:00', 'Tis-Sön: Stängt'",
+    "allabolag /what/ (Firecrawl 17 dec 2026) – Umeå Cleaning Crew AB, Fatvägen 1 Umeå, oms. 2025 1 231 tkr, 2 anställda, städservice/flyttfirmor"
+  ],
+  "status": {
+    "byggd": "2026-12-17",
+    "kopsignal": 5,
+    "signaler": "Lyft: 404-länkar i sidfoten + e-post → http-länk + Reco-tider 'Mån 00:00-00:00, Tis–Sön stängt' mot sajtens mån–fre 7–22 +2, 88 omdömen +2, digitalt aktiv (FB/IG, offertformulär) +1; oms. 1,2 Mkr (vinst ej kollad)",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.umeacleaningcrew.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-17",
+    "brister": [
+      "doda_lankar (sidfotens Flyttstädning/Kontorsstädning → 404 'Page not found')",
+      "mejl_fel (e-post i toppen → http://info@umeacleaningcrew.se/)",
+      "fel_lankar (Hemstädning → flyttstädning, 'Störstädning' → fönsterputs)"
+    ]
+  },
+  "stil": {
+    "acc": "#337e3e",
+    "kalla": "https://www.umeacleaningcrew.se/ (Firecrawl branding, mätt 2026-12-17)",
+    "font": "Montserrat"
+  },
+  "underlag": {
+    "om": "Städfirma i Umeå för hem, kontor och företag: flytt-, hem-, trapp- och kontorsstädning, fönsterputs, snöskottning och dödsbostädning. De lyfter '100% Nöjdhetsgaranti', 'Försäkrad Städfirma' och 'Fast Pris – Inga Dolda Avgifter'. Tonen är säljande med många rubriker i versaler ('Mer än Bara Städning'). De nämner 'miljövänliga metoder', 'Vi har kollektivavtal' och att man kan höra av sig 'via e-post, SMS eller ett snabbt samtal'.",
+    "orter": "Umeå",
+    "sedan": null,
+    "personer": null,
+    "varumarke": "Skriver 'Umeå Cleaning Crew' (sidfoten även 'UMEA CLEANING CREW AB', förkortning 'UUC' i formuläret); grön profil (#337E3E/#06752E), rubriker Montserrat, brödtext Open Sans."
+  },
+  "personlig": {
+    "koncept": "Nordlig städfirma i Umeå där en djupgrön granskog möter snövitt och en checklista bockar av varje tjänst.",
+    "rubrikfont": "Montserrat",
+    "brodfont": "Karla",
+    "acc": "#337e3e",
+    "bg": "#f2f6f4",
+    "hero": "nordlig split med checklista",
+    "jamfordMed": "stalgarden"
+  }
+}

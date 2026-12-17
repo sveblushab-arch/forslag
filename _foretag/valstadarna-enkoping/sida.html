@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Välstädarna – städfirma i Enköping</title>
+<style>
+@font-face{font-family:Ub;font-weight:500;font-display:swap;src:url(f/ubuntu-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Ub;font-weight:700;font-display:swap;src:url(f/ubuntu-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Fi;font-weight:400;font-display:swap;src:url(f/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Fi;font-weight:600;font-display:swap;src:url(f/figtree-latin-600-normal.woff2) format("woff2")}
+:root{--bg:#f5eed3;--paper:#fffbee;--ink:#25301a;--mut:#5b604c;--acc:#57792b;--leaf:#82b541;--dk:#3b5419;--line:#e2d8b4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Fi,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3,.lg{font-family:Ub,system-ui,sans-serif}
+.w{max-width:1140px;margin:0 auto;padding:0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:999px;background:var(--acc);color:#fff;font:700 17px Ub,sans-serif;text-decoration:none;border:2px solid var(--acc);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.lt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn svg{width:18px;height:18px}
+
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px}
+.lg{font-size:26px;font-weight:700;text-decoration:none;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+.lg i{font-style:normal;color:var(--acc)}
+.lg svg{width:26px;height:26px;color:var(--acc)}
+header nav{display:none;gap:28px;font-weight:600}
+header nav a{text-decoration:none;padding:12px 0}
+header .btn{min-height:44px;padding:8px 18px;font-size:15px}
+
+/* hero: affisch med grön ram */
+.poster{position:relative;border:12px solid var(--acc);background:var(--paper);padding:30px 20px 26px;margin-top:6px;box-shadow:10px 10px 0 var(--dk)}
+.poster .pin{position:absolute;top:-22px;width:30px;height:30px;border-radius:50%;background:var(--dk);box-shadow:inset -4px -4px 0 rgba(0,0,0,.25)}
+.poster .pin.l{left:18px}.poster .pin.r{right:18px}
+.ort{font:500 15px Ub;color:var(--acc);display:flex;gap:8px;align-items:center}
+.ort svg{width:16px;height:16px}
+h1{font-weight:700;font-size:clamp(40px,10vw,84px);line-height:.98;letter-spacing:-.025em;margin:14px 0 18px}
+h1 span{display:block;color:var(--acc)}
+.poster .lead{font-size:18px;max-width:440px;color:var(--mut)}
+.poster .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.stamp{position:relative;margin:26px 0 0 auto;width:124px;height:124px;border-radius:50%;border:3px solid var(--acc);color:var(--acc);display:grid;place-items:center;text-align:center;transform:rotate(-10deg);font:500 13px/1.15 Ub;background:var(--paper)}
+.stamp b{display:block;font:700 30px/1 Ub}
+
+.sched{margin-top:30px;border-top:3px solid var(--ink);padding-top:16px}
+.sched h2{font-size:20px;font-weight:700;margin-bottom:4px}
+.sched .sub{font-size:15px;color:var(--mut);margin-bottom:10px}
+.sched table{width:100%;border-collapse:collapse}
+.sched td{padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px;vertical-align:middle}
+.sched td.d{width:46px;font:700 15px Ub}
+.sched td.tm{width:96px;text-align:right;font-weight:600;white-space:nowrap}
+.trk{position:relative;height:16px;background:#efe6c6;border-radius:8px;margin:0 12px;overflow:hidden}
+.trk i{position:absolute;top:0;bottom:0;left:12.5%;width:70.8%;background:var(--leaf);border-radius:8px;transform-origin:left}
+tr.st td{color:var(--mut)}
+.axis{display:flex;justify-content:space-between;margin:6px 108px 0 58px;font-size:13px;color:var(--mut)}
+
+/* tjänster */
+.sec{padding:70px 0}
+.sec h2.big{font-size:clamp(30px,6vw,50px);font-weight:700;line-height:1.05;letter-spacing:-.02em;max-width:18ch}
+.sec .intro{color:var(--mut);max-width:56ch;margin-top:12px}
+.grid{display:grid;gap:16px;margin-top:32px}
+.grid h3.grp{font-size:15px;font-weight:500;color:var(--acc);margin-top:8px}
+.tile{background:var(--paper);border:2px solid var(--ink);border-radius:4px;padding:22px;display:flex;gap:18px;align-items:flex-start}
+.tile svg{flex:none;width:44px;height:44px;color:var(--acc)}
+.tile h3{font-size:21px;font-weight:700;line-height:1.2}
+.tile p{color:var(--mut);font-size:16px;margin-top:4px}
+.tile small{display:inline-block;margin-top:10px;font:600 14px Fi;color:var(--dk)}
+
+.say{background:var(--acc);color:#fff}
+.say .w{padding-top:60px;padding-bottom:60px}
+.say p.q{font:700 clamp(26px,5vw,44px)/1.15 Ub;letter-spacing:-.015em;max-width:22ch}
+.say p.s{margin-top:14px;color:#e6f0d6;max-width:52ch}
+.facts{display:grid;gap:14px;margin-top:30px}
+.facts div{border-top:2px solid rgba(255,255,255,.45);padding-top:12px}
+.facts b{display:block;font:700 22px Ub}
+.facts span{color:#e6f0d6;font-size:16px}
+
+.kon{display:grid;gap:18px;margin-top:30px}
+.box{background:var(--paper);border:2px solid var(--ink);border-radius:4px;padding:24px}
+.box h3{font-size:20px;font-weight:700;margin-bottom:10px}
+.tel{display:block;font:700 clamp(30px,7vw,42px)/1.1 Ub;color:var(--acc);text-decoration:none;letter-spacing:-.02em;margin-bottom:16px;min-height:44px}
+.stk{display:flex;flex-direction:column;gap:10px}
+.stk .btn{width:100%}
+.box ul{list-style:none}
+.box li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}
+.box li:last-child{border-bottom:0}
+.box li b{font-weight:600}
+.box .adr{font:500 19px/1.4 Ub;margin-bottom:16px}
+.soc{display:flex;gap:16px;margin-top:14px}
+.soc a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--dk)}
+
+footer{border-top:3px solid var(--ink);padding:28px 0 46px;font-size:15px;color:var(--mut)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer b{color:var(--ink)}
+
+@media (prefers-reduced-motion:no-preference){
+ .poster{animation:drop .7s cubic-bezier(.2,.8,.2,1) both}
+ .trk i{animation:fill .9s .5s both}
+ .stamp{animation:stamp .5s 1s both}
+}
+@keyframes drop{from{opacity:0;transform:translateY(-18px) rotate(-1deg)}to{opacity:1;transform:none}}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes stamp{from{opacity:0;transform:rotate(-10deg) scale(1.5)}to{opacity:1;transform:rotate(-10deg)}}
+
+@media(max-width:560px){
+}
+@media(min-width:900px){
+ .w{padding:0 32px}
+ header nav{display:flex}
+ .poster{display:grid;grid-template-columns:1.15fr 1fr;gap:50px;padding:54px 50px 48px;border-width:16px;box-shadow:16px 16px 0 var(--dk)}
+ .stamp{position:absolute;margin:0;left:calc(53% - 62px);bottom:34px}
+ .stamp b{font-size:36px}
+ .sched{margin-top:0;border-top:0;border-left:3px solid var(--ink);padding:4px 0 0 36px}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .grid h3.grp{grid-column:1/-1}
+ .facts{grid-template-columns:repeat(3,1fr);gap:30px}
+ .kon{grid-template-columns:1.1fr 1fr 1fr}
+ .sec{padding:96px 0}
+}
+</style></head><body>
+
+<header><div class="w">
+ <a class="lg" href="#start"><svg viewBox="0 0 26 26" fill="currentColor" aria-hidden="true"><path d="M13 2c6 3 9 8 8 14-1 5-5 8-8 8s-7-3-8-8C4 10 7 5 13 2z" opacity=".25"/><path d="M13 5v18" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M13 12l-4-3M13 16l4-3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><i>Väl</i>städarna</span></a>
+ <nav><a href="#tjanster">Tjänster</a><a href="#kontakt">Kontakt</a></nav>
+ <a class="btn" href="tel:+46171660100">Ring oss</a>
+</div></header>
+
+<main id="start">
+<div class="w">
+ <section class="poster">
+  <span class="pin l"></span><span class="pin r"></span>
+  <div>
+   <p class="ort"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 15s5-4.6 5-8.5A5 5 0 0 0 3 6.5C3 10.4 8 15 8 15z"/><circle cx="8" cy="6.5" r="1.8"/></svg>Sandgatan 17, Enköping</p>
+   <h1>Rent, enkelt <span>och pålitligt.</span></h1>
+   <p class="lead">Hemstäd, storstäd, flyttstäd, fönsterputs och företagsstäd i Enköping. Vi återkopplar snabbt och håller vad vi lovar.</p>
+   <div class="cta"><a class="btn" href="tel:+46171660100">Ring 0171-66 01 00</a><a class="btn lt" href="#tjanster">Våra tjänster</a></div>
+  </div>
+  <div class="sched">
+   <h2>Veckan hos oss</h2>
+   <p class="sub">Ring eller mejla när vi har öppet.</p>
+   <table>
+    <tr><td class="d">Mån</td><td><div class="trk"><i></i></div></td><td class="tm">07:30–16:00</td></tr>
+    <tr><td class="d">Tis</td><td><div class="trk"><i></i></div></td><td class="tm">07:30–16:00</td></tr>
+    <tr><td class="d">Ons</td><td><div class="trk"><i></i></div></td><td class="tm">07:30–16:00</td></tr>
+    <tr><td class="d">Tor</td><td><div class="trk"><i></i></div></td><td class="tm">07:30–16:00</td></tr>
+    <tr><td class="d">Fre</td><td><div class="trk"><i></i></div></td><td class="tm">07:30–16:00</td></tr>
+    <tr class="st"><td class="d">Lör</td><td><div class="trk"></div></td><td class="tm">Stängt</td></tr>
+    <tr class="st"><td class="d">Sön</td><td><div class="trk"></div></td><td class="tm">Stängt</td></tr>
+   </table>
+  </div>
+  <div class="stamp"><span><b>4,6</b>på Reco<br>97 omdömen</span></div>
+ </section>
+</div>
+
+<section class="sec" id="tjanster"><div class="w">
+ <h2 class="big">Vad ska städas?</h2>
+ <p class="intro">Varje uppdrag får en egen offert, kostnadsfritt. Berätta vad du behöver, så ger vi dig ett tydligt pris.</p>
+ <div class="grid">
+  <h3 class="grp">Hemma</h3>
+  <div class="tile"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M10 16h24l-3 22H13z"/><path d="M14 16c0-6 4-10 8-10s8 4 8 10"/><path d="M17 24h10"/></svg><div><h3>Hemstädning</h3><p>Löpande städning som gör vardagen lättare.</p><small>Fråga oss om pris</small></div></div>
+  <div class="tile"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 20 22 7l16 13"/><path d="M10 17v20h24V17"/><path d="M16 30c2-3 4-4 6-4s4 1 6 4"/><path d="M22 20v-2"/></svg><div><h3>Storstädning</h3><p>Hela hemmet, från golv till tak.</p><small>Fråga oss om pris</small></div></div>
+  <div class="tile"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="6" y="14" width="22" height="20" rx="1"/><path d="M28 20h6l4 6v8H28"/><circle cx="13" cy="36" r="3"/><circle cx="33" cy="36" r="3"/></svg><div><h3>Flyttstädning</h3><p>Inför flytten, så att bostaden lämnas klar.</p><small>Fråga oss om pris</small></div></div>
+  <div class="tile"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="8" y="6" width="28" height="32" rx="1"/><path d="M22 6v32M8 22h28"/><path d="M13 12l4-3M27 28l4-3"/></svg><div><h3>Fönsterputsning</h3><p>Klara rutor utan ränder.</p><small>Fråga oss om pris</small></div></div>
+  <h3 class="grp">Företag och bygg</h3>
+  <div class="tile"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="10" y="6" width="24" height="32" rx="1"/><path d="M16 12h3M25 12h3M16 19h3M25 19h3M16 26h3M25 26h3M19 38v-6h6v6"/></svg><div><h3>Företagsstädning</h3><p>Rent och trivsamt på jobbet.</p><small>Fråga oss om pris</small></div></div>
+  <div class="tile"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 30c0-8 6-14 14-14s14 6 14 14"/><path d="M5 30h34v4H5z"/><path d="M19 16v-4h6v4"/></svg><div><h3>Bygg- och bodstädning</h3><p>Löpande under bygget och slutstäd när det är klart.</p><small>Fråga oss om pris</small></div></div>
+ </div>
+</div></section>
+
+<section class="say"><div class="w">
+ <p class="q">Vi återkopplar snabbt och håller vad vi lovar.</p>
+ <p class="s">Erfarna medarbetare med många år i branschen. Vi vill underlätta din vardag, hemma som på jobbet.</p>
+ <div class="facts">
+  <div><b>4,6 av 5</b><span>på Reco, 97 omdömen</span></div>
+  <div><b>Kostnadsfri offert</b><span>Ett tydligt pris innan vi börjar</span></div>
+  <div><b>Hem, företag, bygg</b><span>Allt från fönsterputs till slutstäd</span></div>
+ </div>
+</div></section>
+
+<section class="sec" id="kontakt"><div class="w">
+ <h2 class="big">Dags att städa?</h2>
+ <p class="intro">Ring eller mejla, så får du en kostnadsfri offert.</p>
+ <div class="kon">
+  <div class="box">
+   <h3>Ring oss</h3>
+   <a class="tel" href="tel:+46171660100">0171-66 01 00</a>
+   <div class="stk"><a class="btn" href="tel:+46171660100">Ring nu</a><a class="btn lt" href="mailto:info&#64;valstadarna.se?subject=Offertf%C3%B6rfr%C3%A5gan">Mejla oss</a></div>
+  </div>
+  <div class="box">
+   <h3>Öppettider</h3>
+   <ul>
+    <li><span>Måndag</span><b>07:30–16:00</b></li>
+    <li><span>Tisdag</span><b>07:30–16:00</b></li>
+    <li><span>Onsdag</span><b>07:30–16:00</b></li>
+    <li><span>Torsdag</span><b>07:30–16:00</b></li>
+    <li><span>Fredag</span><b>07:30–16:00</b></li>
+    <li><span>Lördag–söndag</span><span>Stängt</span></li>
+   </ul>
+  </div>
+  <div class="box">
+   <h3>Hitta hit</h3>
+   <p class="adr">Sandgatan 17<br>749 35 Enköping</p>
+   <a class="btn lt" href="https://www.google.com/maps/search/?api=1&amp;query=Sandgatan%2017%2C%20749%2035%20Enk%C3%B6ping">Visa på kartan</a>
+   <div class="soc"><a href="https://www.instagram.com/valstadarnaenkoping/">Instagram</a><a href="https://www.facebook.com/profile.php?id=100067782249483">Facebook</a></div>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="w"><span><b>Välstädarna Sverige AB</b>, Sandgatan 17, 749 35 Enköping</span><span>© 2026 Välstädarna</span></div></footer>
+</body></html>

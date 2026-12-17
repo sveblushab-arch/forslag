@@ -1,0 +1,271 @@
+{
+  "slug": "bostadsskotarna-uppsala",
+  "namn": "Bostadsskötarna",
+  "bolag": "Bostadsskötarna i Sverige AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Bostads",
+    "skötarna"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Torgny Segerstedts allé 93C",
+  "postnr": "752 57",
+  "stad": "Uppsala",
+  "telefon": "018-12 12 27",
+  "telefonIntl": "+4618121227",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,9",
+      "antal": "208 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      17
+    ],
+    [
+      "Onsdag",
+      8,
+      17
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      10,
+      14
+    ],
+    [
+      "Söndag",
+      10,
+      14
+    ]
+  ],
+  "tjanster": {
+    "Privat": [
+      [
+        "Hemstädning",
+        "Abonnemang eller enstaka",
+        "Offert"
+      ],
+      [
+        "Flyttstädning",
+        "Med besiktningsgaranti",
+        "Offert"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Offert"
+      ],
+      [
+        "Visningsstädning",
+        "Inför visning",
+        "Offert"
+      ],
+      [
+        "Fönsterputs",
+        "Abonnemang eller beställning",
+        "Offert"
+      ],
+      [
+        "Flytthjälp",
+        "Flytt och städ samma vecka",
+        "Offert"
+      ]
+    ],
+    "Företag och BRF": [
+      [
+        "Företagsstädning",
+        "Kontor och lokaler",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "Hyres- och bostadsrättsföreningar",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "208",
+      "titel": "omdömen på Reco",
+      "text": "Kunder i Uppsala med omnejd."
+    },
+    {
+      "big": "4,9",
+      "titel": "av 5 på Reco",
+      "text": "Snittbetyg från kunder."
+    },
+    {
+      "big": "2400+",
+      "titel": "uppdrag",
+      "text": "Över tio års erfarenhet."
+    }
+  ],
+  "faq": [
+    [
+      "I vilka städer finns ni?",
+      "I Uppsala med omnejd."
+    ],
+    [
+      "Kan man använda RUT-avdrag?",
+      "Ja, ni får 50 % rabatt på arbetskostnaden och vi sköter ansökan."
+    ],
+    [
+      "Hur får jag ett pris?",
+      "Ring 018-12 12 27 eller fyll i formuläret – vi återkopplar inom 30 minuter."
+    ],
+    [
+      "Gör ni både flytt och flyttstäd?",
+      "Ja, vi gör både flytten och flyttstädningen."
+    ]
+  ],
+  "seo": {
+    "title": "Bostadsskötarna – städfirma i Uppsala",
+    "description": "Hemstädning, flyttstädning, fönsterputs, trapp- och företagsstädning i Uppsala. 4,9 på Reco med 208 omdömen."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad behöver ni hjälp med?",
+    "prisNot": "Varje uppdrag får ett eget prisförslag – kostnadsfritt.",
+    "tjanstCta": "Få prisförslag",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Uppsala oss",
+    "varforRubrik": "4,9 av 5 med 208 omdömen",
+    "kontaktRubrik": "Dags att städa?",
+    "kontaktText": "Ring eller mejla, så får ni ett prisförslag.",
+    "rubrik": "Städfirman i Uppsala",
+    "ingress": "Hemstäd, flyttstäd, fönsterputs, trapp- och företagsstäd i Uppsala. 4,9 på Reco med 208 omdömen.",
+    "pitchRubrik": "Bostadsskötarna, 208 omdömen – men inga öppettider på sidan",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 2000,
+    "doman": "bostadsskotarna.se",
+    "idag": [
+      "Inga öppettider på sidan",
+      "Rubriken 'Nogrannhet' är felstavad",
+      "Reco visar ett annat nummer",
+      "Antalet omdömen (208) syns inte"
+    ],
+    "medSida": [
+      "Tiderna syns direkt",
+      "Rätt stavat överallt",
+      "Samma nummer överallt",
+      "Alla 208 omdömen nämns"
+    ]
+  },
+  "mejl": {
+    "till": "info@bostadsskotarna.se",
+    "hej": "Bostadsskötarna",
+    "ert": "företaget",
+    "iakttagelse": "Bostadsskötarna har 4,9 på Reco med 208 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Inga öppettider på hemsidan, fast Reco visar dem",
+        "forbattring": "Den nya visar tiderna direkt",
+        "kalla": "er hemsida 17 dec (inga tider på start- eller kontaktsidan) mot Reco 'Mån-Fre: 08:00-17:00', 'Lör-Sön: 10:00-14:00'"
+      },
+      {
+        "brist": "Rubriken 'Nogrannhet' på startsidan är felstavad",
+        "forbattring": "Den nya är rätt stavad",
+        "kalla": "er startsida 17 dec (rubrik 'Nogrannhet' under 'Varför välja Bostadsskötarna?')"
+      }
+    ],
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Fler samtal",
+        "Tiderna syns direkt."
+      ],
+      [
+        "Ett nummer",
+        "Samma nummer överallt."
+      ],
+      [
+        "Omdömena först",
+        "Era 208 omdömen syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som två flyttstädningar",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Bostadsskötarna, jag har byggt en hemsida åt er",
+    "nyttVarde": "En sak till: på Reco står 073-938 16 96, men på hemsidan 018-12 12 27 – kunden vet inte vilket som gäller.",
+    "variant": "A",
+    "test": "pris-2",
+    "psDatum": "31 december"
+  },
+  "kallor": [
+    "https://bostadsskotarna.se/ (Firecrawl 17 dec 2026) – 'Bostadsskötarna i Sverige AB', 'Torgny Segersteds allé 93C, 752 57 Uppsala', '018 12 12 27'/'018-12 12 27', info@bostadsskotarna.se, rubrik '<h3>Nogrannhet', '2400 +' uppdrag, '10 +' års erfarenhet, 'Besiktningsgaranti', 'återkopplar inom 30 minuter', '50% rabatt på arbetskostnaden', inga öppettider, '© Bostadsskötarna 2026'",
+    "https://bostadsskotarna.se/kontakt/ (curl 17 dec 2026) – info@bostadsskotarna.se, 018 12 12 27, inga öppettider",
+    "https://www.reco.se/bostadsskotarna-sverige-ab (WebFetch 17 dec 2026) – 4,9 (208 omdömen), 073-938 16 96, 'Mån-Fre: 08:00-17:00', 'Lör-Sön: 10:00-14:00', Torgny Segerstedts allé 93 Uppsala",
+    "allabolag /what/ (Firecrawl 17 dec 2026) – Bostadsskötarna i Sverige AB, Torgny Segerstedts Allé 93 c Uppsala, oms. 2025 4 604 tkr, 8 anställda, städservice/flyttfirmor"
+  ],
+  "status": {
+    "byggd": "2026-12-17",
+    "kopsignal": 5,
+    "signaler": "Lyft: inga tider på sajten + annat nummer på Reco + stavfel i rubrik +2, 208 omdömen +2, digitalt aktiv (SEO-titel, Reco-länk, offertformulär) +1; oms. 4,6 Mkr (vinst ej kollad). OBS: relativt modern sajt – svagare brister än de två andra.",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://bostadsskotarna.se/",
+    "poang": 3,
+    "kontrollerad": "2026-12-17",
+    "brister": [
+      "inga_tider (Reco har tider, sajten inga)",
+      "stavfel (rubrik 'Nogrannhet')",
+      "olika_nummer (Reco 073-938 16 96, sajt 018-12 12 27)"
+    ]
+  },
+  "stil": {
+    "acc": "#1a74c3",
+    "kalla": "https://bostadsskotarna.se/ (Firecrawl branding, mätt 2026-12-17; ljusblå #90C3F0 mörkad för kontrast)",
+    "font": "Poppins"
+  },
+  "underlag": {
+    "om": "Lokal städ- och flyttfirma i Uppsala för privatpersoner, företag, fastighetsägare och bostadsrättsföreningar. Rubrik: 'STÄDFIRMA I UPPSALA – För dig som förväntar dig mer än bara rent'. De lyfter 'Besiktningsgaranti', 'Tusentals nöjda kunder', '2400 +' uppdrag och 'schyssta löner och en bra arbetsmiljö'. Värdeord: kvalitet, kundnöjdhet och 'Miljötänk' ('använder endast gröna produkter'). Erbjuder både flytthjälp och flyttstädning samma vecka.",
+    "orter": "Uppsala med omnejd",
+    "sedan": null,
+    "personer": null,
+    "varumarke": "Skriver 'Bostadsskötarna' (bolaget 'Bostadsskötarna i Sverige AB'); ljusblå/mörkblå (#90C3F0, #03364B), rubriker Poppins, brödtext Inter."
+  },
+  "personlig": {
+    "koncept": "Uppsalas städfirma som ritar upp hemmet rum för rum: en blåritning i deras egen blå, rutnät och Poppins.",
+    "rubrikfont": "Poppins",
+    "brodfont": "DM Sans",
+    "acc": "#1a74c3",
+    "bg": "#f4f7fa",
+    "hero": "blåritning av ett hem",
+    "jamfordMed": "valstadarna-enkoping"
+  }
+}
