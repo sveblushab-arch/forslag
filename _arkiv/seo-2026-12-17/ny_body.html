@@ -1,0 +1,139 @@
+<p><strong>Kort svar:</strong> En enkel hemsida för ett litet företag kostar ungefär 5 000–15 000 kr att bygga enligt Offerta, plus domän och drift. Det som avgör notan är ändå åren efter: webbhotell, domän och vem som betalar för ändringar. Räkna därför på tre år. Med kalkylatorn nedan jämför du göra själv, fastprisbyrå, större byrå och SveBlush med dina egna siffror.</p>
+
+<p>Alla belopp i artikeln är exkl. moms om inget annat står. Exempelvärdena i kalkylatorn har en källa eller är märkta som antaganden du ska byta mot dina egna.</p>
+
+<h2>Kalkylator: vad kostar hemsidan på tre år?</h2>
+<p>Fyll i hur ofta du vill ändra något på sidan (nya priser, öppettider, bilder) och vad en timme av din egen tid är värd. Resten är förifyllt med källor och går att ändra under "Fler antaganden".</p>
+
+<div id="kk-kalk" style="border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:18px 20px;margin:24px 0">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px">
+<label style="display:block">Antal år<br><input id="kk-ar" type="number" min="1" max="5" step="1" value="3" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+<label style="display:block">Ändringar per år<br><input id="kk-andr" type="number" min="0" max="100" step="1" value="6" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+<label style="display:block">Din timme är värd (kr)<br><input id="kk-varde" type="number" min="0" step="50" value="500" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+</div>
+<details style="margin-top:14px"><summary style="min-height:44px;cursor:pointer">Fler antaganden</summary>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:10px">
+<label style="display:block">Timmar per ändring<br><input id="kk-tim" type="number" min="0" step="0.5" value="1" inputmode="decimal" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+<label style="display:block">Egna timmar att bygga själv<br><input id="kk-egen" type="number" min="0" step="1" value="20" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+<label style="display:block">Byggverktyg, kr per månad<br><input id="kk-verktyg" type="number" min="0" step="10" value="307" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+<label style="display:block">Fastprisbyrå, engångspris<br><input id="kk-fast" type="number" min="0" step="500" value="10000" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+<label style="display:block">Större byrå, engångspris<br><input id="kk-stor" type="number" min="0" step="500" value="20000" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+<label style="display:block">Byråns timpris (kr)<br><input id="kk-byratim" type="number" min="0" step="50" value="1000" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+<label style="display:block">Webbhotell, kr per år<br><input id="kk-hotell" type="number" min="0" step="100" value="1000" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+<label style="display:block">Domän, kr per år<br><input id="kk-doman" type="number" min="0" step="10" value="150" inputmode="numeric" style="width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0e0e10;color:#fff;font:inherit"></label>
+</div></details>
+<table style="margin-top:16px">
+<thead><tr><th>Väg</th><th id="kk-rubrik">Totalt på 3 år, exkl. moms</th></tr></thead>
+<tbody>
+<tr><td>Göra själv i byggverktyg</td><td id="kk-r1">30 502 kr</td></tr>
+<tr><td>Fastprisbyrå, enkel sida</td><td id="kk-r2">31 450 kr</td></tr>
+<tr><td>Större byrå, mellanstor sida</td><td id="kk-r3">41 450 kr</td></tr>
+<tr><td>SveBlush, ny hemsida</td><td id="kk-r4">30 804 kr</td></tr>
+</tbody></table>
+<p id="kk-slut" style="margin:12px 0 0">Med exempelvärdena ligger tre av fyra vägar runt 30 000 kr på tre år. Billigast just nu: göra själv.</p>
+<p style="margin:8px 0 0"><em>Räkneexempel, inte en offert. Byt värdena mot dina egna.</em></p>
+</div>
+
+<script>
+(function(){
+var el=function(i){return document.getElementById(i);};
+if(!el('kk-ar')){return;}
+var v=function(i){var n=parseFloat(String(el(i).value).replace(',','.'));return isFinite(n)&&n>0?n:0;};
+var kr=function(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' kr';};
+function rakna(){
+var ar=Math.min(Math.max(Math.round(v('kk-ar'))||1,1),5);
+var andr=v('kk-andr')*ar*v('kk-tim');
+var dom=v('kk-doman')*ar;
+var hotell=v('kk-hotell')*ar;
+var r=[
+['Göra själv i byggverktyg',v('kk-verktyg')*12*ar+v('kk-egen')*v('kk-varde')+andr*v('kk-varde')+dom],
+['Fastprisbyrå, enkel sida',v('kk-fast')+hotell+dom+andr*v('kk-byratim')],
+['Större byrå, mellanstor sida',v('kk-stor')+hotell+dom+andr*v('kk-byratim')],
+['SveBlush, ny hemsida',6990+649*12*ar+dom]
+];
+for(var i=0;i<4;i++){el('kk-r'+(i+1)).textContent=kr(r[i][1]);}
+el('kk-rubrik').textContent='Totalt på '+ar+(ar===1?' år':' år')+', exkl. moms';
+var b=r.slice().sort(function(a,c){return a[1]-c[1];});
+el('kk-slut').textContent='Billigast med dina siffror: '+b[0][0].toLowerCase()+' ('+kr(b[0][1])+'). Dyrast: '+b[3][0].toLowerCase()+' ('+kr(b[3][1])+').';
+}
+var f=el('kk-kalk').getElementsByTagName('input');
+for(var j=0;j<f.length;j++){f[j].addEventListener('input',rakna);}
+rakna();
+})();
+</script>
+
+<h3>Så räknar kalkylatorn</h3>
+<ul>
+<li><strong>Göra själv:</strong> verktygets månadsavgift gånger antal månader, dina timmar för att bygga och göra ändringarna gånger vad din timme är värd, plus domän. 307 kr i månaden är Wix Core, 29 dollar enligt Tech Insider, omräknat med dollarkursen 10,59 kr den 17 december 2026 (x-rates).</li>
+<li><strong>Fastprisbyrå:</strong> 10 000 kr är mitten av Offertas spann för en enkel sida (5 000–15 000 kr). Webbhotell 1 000 kr per år är den lägsta nivån i Moln1:s guide (1 000–5 000 kr per år).</li>
+<li><strong>Större byrå:</strong> 20 000 kr är den lägsta nivån för en mellanstor hemsida med anpassade funktioner enligt Offerta (20 000–50 000 kr).</li>
+<li><strong>Ändringar hos byrå:</strong> timpriset 1 000 kr ligger inom Offertas 500–1 500 kr i timmen. Att en ändring tar en timme är ett antagande.</li>
+<li><strong>Din timme:</strong> 500 kr är ett antagande, samma nivå som Offertas lägsta timpris för en utvecklare.</li>
+<li><strong>SveBlush:</strong> 6 990 kr en gång plus 649 kr i månaden. Ändringar ingår i månadsavgiften.</li>
+<li><strong>Domän:</strong> 150 kr per år, mitten av Shopifys 100–200 kr, räknas lika för alla.</li>
+</ul>
+
+<h2>Vad kalkylatorn visar</h2>
+<p>Ändringarna avgör mer än startpriset. Sätt "Ändringar per år" till 0 och fastprisbyrån blir billigast, 13 450 kr på tre år, medan SveBlush blir dyrast eftersom månadsavgiften betalar för ändringar du inte använder. Sätt den till 12 och byråerna drar iväg, för varje timme hamnar på fakturan.</p>
+<p>Därför är frågan "vad kostar en hemsida" egentligen två frågor: vad kostar den att bygga, och vad kostar det att hålla den aktuell. Offerta skriver själva att deras siffror är ungefärliga och att enda sättet att få ett exakt pris är att ta in offerter.</p>
+
+<div style="border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:18px 20px;margin:24px 0;background:#121315">
+<p style="margin:0 0 6px"><strong>Ny hemsida: 6 990 kr + 649 kr/mån (exkl. moms)</strong></p>
+<p style="margin:0 0 12px">Ändringar ingår. Du ser sidan färdig och betalar först när du är nöjd. Ska en befintlig sida göras om: 9 990 kr + 749 kr/mån.</p>
+<p style="margin:0"><a href="/pages/hemsidor" style="display:inline-block;background:#2fe06f;color:#04140a;font-weight:700;padding:10px 18px;border-radius:10px;text-decoration:none">Se vad som ingår</a></p>
+</div>
+
+<h2>De fyra vägarna, en i taget</h2>
+<h3>Göra själv i Wix eller Squarespace</h3>
+<p>Tech Insider (2026) anger Wix från 17 dollar (Light) och 29 dollar (Core) i månaden och Squarespace från 16 dollar (Personal) och 25 dollar (Business). Det blir ungefär 170–310 kr i månaden med dagens kurs. Kontrollera alltid priset i kronor på verktygets egen sida innan du bestämmer dig. Den stora posten är din tid: mall, texter, bilder, mobilversion och att Google hittar sidan.</p>
+<h3>Fastprisbyrå med offert</h3>
+<p>En enkel sida kostar 5 000–15 000 kr enligt Offerta. Fråga vad som ingår efter lanseringen. Webbhotell kostar 1 000–5 000 kr per år enligt Moln1, och ändringar debiteras ofta per timme.</p>
+<h3>Större byrå</h3>
+<p>En mellanstor hemsida med anpassade funktioner kostar 20 000–50 000 kr och en webbutik eller skräddarsydd lösning 50 000–100 000 kr eller mer, enligt Offerta. Behöver du bokningssystem, integrationer eller många undersidor är det rätt nivå.</p>
+<h3>SveBlush</h3>
+<p>En <a href="/pages/hemsidor">hemsida för företag</a> hos oss kostar 6 990 kr en gång och 649 kr i månaden (8 737,50 kr och 811,25 kr inkl. moms). Domänen registreras i ditt namn, ändringar ingår och sidan byggs för mobil och dator. Passar en salong, verkstad, städfirma eller hantverkare som vill ha en tydlig sida utan att lära sig ett verktyg. Behöver du avancerade funktioner är en större byrå ett bättre val, och det säger vi hellre nu än efter offerten.</p>
+
+<h2>Exempel: en frisör räknar på tre år</h2>
+<p><em>Påhittat exempel.</em> Salong Linnea byter priser två gånger om året, lägger upp nya bilder varje kvartal och ändrar öppettider runt jul och sommar. Det blir ungefär 8 ändringar per år. Med 8 i kalkylatorn och övriga exempelvärden blir tre år 33 502 kr att göra själv, 37 450 kr hos fastprisbyrån, 47 450 kr hos större byrå och 30 804 kr hos SveBlush. Gör Linnea i stället allt själv på kvällarna och räknar sin tid som gratis, blir verktyget billigast. Det är ett ärligt val så länge kvällarna finns.</p>
+<p>Ett riktigt bygge att titta på är <a href="/pages/case-mdcards">MDcards i Gävle</a>, en butik som fick en webbshop med lagret kopplat. Säljer du varor, läs om <a href="/pages/webbshop-foretag">webbshop för butik</a>, där priset sätts efter vad butiken behöver.</p>
+
+<h2>Det som gör en billig hemsida dyr</h2>
+<ul>
+<li><strong>Ändringar per timme.</strong> Fråga: vad kostar det när jag vill byta ett pris eller en bild?</li>
+<li><strong>Domänen i någon annans namn.</strong> Registrera den på ditt företag, annars sitter du fast vid leverantören.</li>
+<li><strong>Kampanjpris första året.</strong> Shopify varnar för att förnyelsepriset på domänen är det som gäller sedan.</li>
+<li><strong>Moms.</strong> Byråer anger ofta pris exkl. moms till företag. 25 procent moms gör 6 990 kr till 8 737,50 kr.</li>
+<li><strong>Mobilen.</strong> Har du redan en sida? <a href="/pages/sajtkoll">Testa er hemsida gratis i mobilläge</a> innan du betalar för en ny.</li>
+</ul>
+
+<h2>Branschen ändrar räkningen</h2>
+<p>En städfirma behöver visa pris före och efter rutavdrag, en verkstad behöver telefon och tider överst. Läs vad en <a href="/blogs/hemsidetips/hemsida-for-stadfirma">hemsida för städfirma</a> och en <a href="/blogs/hemsidetips/hemsida-for-bilverkstad">hemsida för bilverkstad</a> ska innehålla. Undrar du om det räcker med sociala medier: <a href="/blogs/hemsidetips/behover-foretaget-en-hemsida-om-jag-har-facebook">behöver mitt företag en hemsida om jag har Facebook?</a> Vill du ha film på sidan finns priserna i <a href="/blogs/hemsidetips/vad-kostar-en-reklamvideo-for-foretag">vad kostar en reklamvideo för företag</a>.</p>
+
+<h2>Vanliga frågor</h2>
+<h3>Vad kostar en enkel hemsida för ett litet företag?</h3>
+<p>Enligt Offerta kostar en enkel sida ungefär 5 000–15 000 kr att bygga och en mellanstor hemsida 20 000–50 000 kr. Till det kommer domän, webbhotell och ändringar.</p>
+<h3>Vad kostar en hemsida per år?</h3>
+<p>Domänen kostar 100–200 kr per år enligt Shopify och webbhotell 1 000–5 000 kr per år enligt Moln1. Ändringar kostar olika hos olika leverantörer, så fråga om de ingår.</p>
+<h3>Är det billigare att göra hemsidan själv?</h3>
+<p>Ja, om din tid är gratis. Wix och Squarespace kostar från 16–29 dollar i månaden enligt Tech Insider 2026. Räknar du din tid till 500 kr i timmen blir det ungefär lika dyrt som en fastprisbyrå på tre år.</p>
+<h3>Vad kostar en hemsida hos SveBlush?</h3>
+<p>En ny hemsida kostar 6 990 kr en gång och 649 kr i månaden, att göra om en befintlig 9 990 kr och 749 kr i månaden, allt exkl. moms. Ändringar ingår och du betalar först när du är nöjd.</p>
+<h3>Ska priset vara med eller utan moms?</h3>
+<p>Till företag anges pris oftast exkl. moms. Fråga alltid, eftersom 25 procent moms gör stor skillnad: 649 kr i månaden blir 811,25 kr.</p>
+
+<div style="border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:18px 20px;margin:24px 0;background:#121315">
+<p style="margin:0 0 6px"><strong>Vill du ha en färdig hemsida på 7 dagar?</strong></p>
+<p style="margin:0 0 12px">Elliot Bergström bygger den, du ser den färdig och betalar först när du är nöjd. Ring 079-341 57 37 eller läs mer.</p>
+<p style="margin:0"><a href="/pages/hemsidor" style="display:inline-block;background:#2fe06f;color:#04140a;font-weight:700;padding:10px 18px;border-radius:10px;text-decoration:none">Se hur det fungerar</a></p>
+</div>
+
+<h2>Källor</h2>
+<ul>
+<li><a href="https://offerta.se/guider/ovrigt/vad-kostar-webbutveckling" target="_blank" rel="noopener">Vad kostar webbutveckling?</a> (offerta.se, 27 mars 2025)</li>
+<li><a href="https://moln1.se/vad-kostar-en-hemsida/" target="_blank" rel="noopener">Vad kostar en hemsida? En guide för företag</a> (moln1.se)</li>
+<li><a href="https://tech-insider.org/sv/wix-vs-squarespace-2026/" target="_blank" rel="noopener">Wix vs Squarespace 2026</a> (tech-insider.org)</li>
+<li><a href="https://www.x-rates.com/calculator/?from=USD&amp;to=SEK&amp;amount=1" target="_blank" rel="noopener">USD till SEK, 17 december 2026</a> (x-rates.com)</li>
+<li><a href="https://www.shopify.com/se/blog/domanpriser" target="_blank" rel="noopener">Domänpriser</a> (shopify.com)</li>
+</ul>
+<p><em>Uppdaterad 17 december 2026.</em></p>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vad kostar en enkel hemsida för ett litet företag?","acceptedAnswer":{"@type":"Answer","text":"Enligt Offerta kostar en enkel sida ungefär 5 000–15 000 kr att bygga och en mellanstor hemsida 20 000–50 000 kr. Till det kommer domän, webbhotell och ändringar."}},{"@type":"Question","name":"Vad kostar en hemsida per år?","acceptedAnswer":{"@type":"Answer","text":"Domänen kostar 100–200 kr per år enligt Shopify och webbhotell 1 000–5 000 kr per år enligt Moln1. Ändringar kostar olika hos olika leverantörer, så fråga om de ingår."}},{"@type":"Question","name":"Är det billigare att göra hemsidan själv?","acceptedAnswer":{"@type":"Answer","text":"Ja, om din tid är gratis. Wix och Squarespace kostar från 16–29 dollar i månaden enligt Tech Insider 2026. Räknar du din tid till 500 kr i timmen blir det ungefär lika dyrt som en fastprisbyrå på tre år."}},{"@type":"Question","name":"Vad kostar en hemsida hos SveBlush?","acceptedAnswer":{"@type":"Answer","text":"En ny hemsida kostar 6 990 kr en gång och 649 kr i månaden, att göra om en befintlig 9 990 kr och 749 kr i månaden, allt exkl. moms. Ändringar ingår och du betalar först när du är nöjd."}},{"@type":"Question","name":"Ska priset vara med eller utan moms?","acceptedAnswer":{"@type":"Answer","text":"Till företag anges pris oftast exkl. moms. Fråga alltid, eftersom 25 procent moms gör stor skillnad: 649 kr i månaden blir 811,25 kr."}}]}</script>
