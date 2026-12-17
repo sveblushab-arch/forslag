@@ -1,0 +1,45 @@
+{
+  "slug": "animefigurer",
+  "namn": "Animefigurer.se",
+  "egenSida": true,
+  "kanal": "instagram",
+  "typ": "webbshop-omdesign + video",
+  "stad": "Stockholm (enligt deras Instagram-inlägg)",
+  "befintligSajt": {
+    "url": "https://animefigurer.se",
+    "plattform": "WordPress + WooCommerce",
+    "produkter": "titeln: över 17 000 figurer; Instagram: över 23 000 produkter"
+  },
+  "svagheter": [
+    {
+      "styrka": "stark",
+      "text": "Utvalda produkter: de två första av 20 är slutsålda, bl.a. Black Friday-lådan (17 dec)",
+      "kalla": "animefigurer.se startsida 17 dec 2026"
+    },
+    {
+      "styrka": "stark",
+      "text": "Senaste produkterna: sex Harry Potter-gosedjur och en DC-figur före första animefiguren",
+      "kalla": "animefigurer.se startsida 17 dec 2026"
+    },
+    {
+      "text": "Svenska och engelska blandas (Customer Service, Your cart is currently empty!, You May Also Like)",
+      "kalla": "startsidan"
+    },
+    {
+      "text": "Startsidans HTML 995 KB, 1,6 s att hämta från vår server",
+      "kalla": "curl 17 dec"
+    },
+    {
+      "text": "De tre fästa Instagram-inläggen ser tomma ut i rutnätet (bara bakgrund)",
+      "kalla": "Elliots skärmdump 17 dec"
+    }
+  ],
+  "pris": "Webbshop ej satt (Elliot bestämmer). Video 799/899 kr exkl. moms per order-16-dec.",
+  "personlig": {
+    "drag": "mangaspread i tusch med serier som bokryggar",
+    "rubrikfont": "Bangers",
+    "bg": "#fbf9f3",
+    "acc": "#ff3d7f"
+  },
+  "bilder": "Deras egna från animefigurer.se, länkade, Elliots beslut 17 dec 22:39. Bara i förslaget."
+}
