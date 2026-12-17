@@ -42,7 +42,7 @@ main{padding-top:calc(var(--top) + 79px)}
  background:repeating-conic-gradient(from 0deg,#d81f26 0 9deg,#f4f1ea 9deg 18deg);opacity:.95;
  -webkit-mask:radial-gradient(circle,#000 0 34%,rgba(0,0,0,.55) 52%,transparent 70%);mask:radial-gradient(circle,#000 0 34%,rgba(0,0,0,.55) 52%,transparent 70%);animation:vrid 2.4s .1s cubic-bezier(.2,.7,.2,1) both}
 @keyframes vrid{from{transform:translate(-50%,-50%) rotate(-40deg) scale(.85);opacity:0}to{transform:translate(-50%,-50%) rotate(0) scale(1);opacity:.95}}
-.hero .w{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero .w{position:relative;display:grid;gap:40px;align-items:center}
 .on{display:inline-flex;align-items:center;gap:10px;background:rgba(228,38,44,.14);border:1px solid rgba(228,38,44,.6);border-radius:999px;padding:6px 14px 6px 12px;font:700 14px Ba,sans-serif;text-transform:uppercase;letter-spacing:.06em}
 .on:before{animation:puls 1.6s ease-out infinite}
 @keyframes puls{0%{box-shadow:0 0 0 0 rgba(228,38,44,.7)}100%{box-shadow:0 0 0 10px rgba(228,38,44,0)}}
@@ -112,6 +112,45 @@ section{padding:88px 0}
 .ja small{display:block;margin-top:16px;color:var(--mut);font-size:14px}
 footer{padding:30px 0 44px;color:var(--mut);font-size:14px;border-top:1px solid #17386a}
 footer p+p{margin-top:6px}
+
+/* 3D-hero */
+.hero{padding:40px 0 70px}
+.hero .w{grid-template-columns:1fr 1fr}
+.htx h1{font-size:clamp(56px,8vw,120px);margin:18px 0 14px}
+.htx p.in{font-size:20px}
+.scen{position:relative;height:620px;display:grid;place-items:center;perspective:1100px;isolation:isolate}
+.scen .sol{width:820px;max-width:none}
+.emblem{position:absolute;width:150px;height:auto;right:2%;bottom:8%;z-index:3;transform:rotate(-10deg);filter:drop-shadow(0 14px 20px rgba(0,0,0,.6));animation:stamp .7s 1.1s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes stamp{from{transform:rotate(-30deg) scale(0);opacity:0}to{transform:rotate(-10deg) scale(1);opacity:1}}
+.p3{--rx:0deg;--ry:0deg;position:relative;z-index:2;width:250px;aspect-ratio:.42;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .12s ease-out;cursor:pointer}
+.kropp{position:absolute;inset:0;transform-style:preserve-3d;animation:sva 6s ease-in-out infinite}
+@keyframes sva{0%,100%{transform:translateY(0) rotateY(-14deg) rotateZ(-2deg)}50%{transform:translateY(-16px) rotateY(14deg) rotateZ(2deg)}}
+.fram,.topp,.bak{position:absolute;inset:0;border-radius:10px;background-size:268% auto;background-position:50% 50%;backface-visibility:hidden;box-shadow:0 40px 60px -20px rgba(0,0,0,.8)}
+.fram{clip-path:inset(11% 0 0 0 round 0 0 10px 10px)}
+.topp{clip-path:inset(0 0 89% 0 round 10px 10px 0 0);transform-origin:90% 11%;transition:transform .7s cubic-bezier(.3,.7,.3,1),opacity .7s}
+.bak{transform:rotateY(180deg);background:linear-gradient(140deg,#c0c7d4,#f4f6fa 40%,#9aa3b5 60%,#e9edf3);display:grid;place-items:center}
+.bak img{width:70%;height:auto}
+.holo{position:absolute;inset:0;border-radius:10px;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 45%,rgba(120,220,255,.35) 52%,transparent 65%);background-size:250% 100%;background-position:calc(50% + var(--ry) * 3) 0;mix-blend-mode:overlay;pointer-events:none}
+.ut{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:1}
+.flyg{position:absolute;width:150px;aspect-ratio:.42;border-radius:8px;background-size:268% auto;background-position:50% 50%;opacity:0;box-shadow:0 30px 40px -18px rgba(0,0,0,.8);transition:transform .9s cubic-bezier(.2,1.2,.3,1),opacity .4s}
+.rev .topp{transform:translate(40px,-150px) rotate(38deg);opacity:0}
+.rev .kropp{animation-play-state:paused}
+.rev .f0{opacity:1;transform:translate(-230px,-40px) rotate(-22deg)}
+.rev .f1{opacity:1;transform:translate(-120px,-140px) rotate(-10deg);transition-delay:.08s}
+.rev .f2{opacity:1;transform:translate(120px,-140px) rotate(10deg);transition-delay:.16s}
+.rev .f3{opacity:1;transform:translate(230px,-40px) rotate(22deg);transition-delay:.24s}
+.tryck{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);font:700 14px Ba,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);animation:blink 2s ease-in-out infinite}
+.rev .tryck{opacity:0}
+@keyframes blink{50%{opacity:.35}}
+.pk{transform-style:preserve-3d;perspective:700px}
+.pk .fr{transition:transform .2s ease-out}
+.pk:hover .fr{transform:rotateY(-12deg) rotateX(6deg) translateZ(10px)}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}.scen{height:500px}}
+@media(max-width:620px){.hero{padding:18px 0 40px}.htx{text-align:center}.htx .cta{justify-content:center}.htx h1{font-size:54px;margin:12px 0 8px}.htx p.in{font-size:16px;margin:0 auto}
+ .scen{height:430px;order:-1;margin-top:-6px}.htx{order:1}.hero .w{display:flex;flex-direction:column}.p3{width:150px}.flyg{width:96px}.scen .sol{width:560px}.emblem{display:none}.tryck{display:none}
+ .rev .f0{transform:translate(-112px,10px) rotate(-20deg)}.rev .f1{transform:translate(-62px,-100px) rotate(-9deg)}.rev .f2{transform:translate(62px,-100px) rotate(9deg)}.rev .f3{transform:translate(112px,10px) rotate(20deg)}
+ .htx .btn.v{display:none}}
+@media(prefers-reduced-motion:reduce){.kropp,.emblem,.tryck{animation:none!important}}
 @media(max-width:1000px){.vagg{grid-template-columns:repeat(4,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav ul{display:none}}
 @media(max-width:860px){.hero .w,.grad .w,.fs .w{grid-template-columns:1fr}.live .w{grid-template-columns:1fr 1fr}.fisk{width:min(320px,80%)}}
 @media(max-width:620px){:root{--top:52px}.w{padding:0 18px}.fv{font-size:13px;line-height:1.3;text-align:center}.fv .lg2{display:none}
@@ -135,18 +174,28 @@ footer p+p{margin-top:6px}
  <a class="btn" href="https://www.twitch.tv/theswedishfishofficial">Följ på Twitch</a>
 </div></header>
 <main id="top">
-<div class="hero"><div class="w">
- <div>
-  <span class="on">Twitch-streamer och TCG-butik</span>
-  <h1>Packen öppnas <i>live</i>. Korten skickas hem.</h1>
-  <p class="in">Pokémon, One Piece, Lorcana och sportkort. Köp ett pack, häng med i en boxbreak på Twitch eller skicka in dina kort för gradering hos PSA och Beckett.</p>
-  <div class="cta"><a class="btn r" href="#packvaggen">Se packväggen</a><a class="btn v" href="#gradering">Gradera dina kort</a></div>
+<div class="hero" id="hero"><div class="w">
+ <div class="htx">
+  <span class="on">Live på Twitch</span>
+  <h1>Riv upp<br>nästa <i>hit</i>.</h1>
+  <p class="in">Pack, boxbreaks och gradering. Från The Swedish Fish.</p>
+  <div class="cta"><button class="btn r" id="riv" type="button">Riv upp packet</button><a class="btn v" href="#packvaggen">Se packväggen</a></div>
  </div>
- <div class="fisk"><span class="sol" aria-hidden="true"></span><img src="https://theswedishfish.se/wp-content/uploads/2025/07/cropped-Nytt-projekt-2.avif" alt="The Swedish Fish" width="512" height="512"><a class="ltr" href="https://www.twitch.tv/theswedishfishofficial"><b>Twitch</b><span>theswedishfishofficial</span></a></div>
+ <div class="scen" id="scen" aria-label="Booster pack i 3D, tryck för att riva upp">
+  <span class="sol" aria-hidden="true"></span>
+  <img class="emblem" src="https://theswedishfish.se/wp-content/uploads/2025/07/cropped-Nytt-projekt-2.avif" alt="The Swedish Fish" width="512" height="512">
+  <div class="ut" aria-hidden="true"><span class="flyg f0" style="background-image:url(https://theswedishfish.se/wp-content/uploads/2026/01/ahah.webp)"></span><span class="flyg f1" style="background-image:url(https://theswedishfish.se/wp-content/uploads/2025/10/packss.webp)"></span><span class="flyg f2" style="background-image:url(https://theswedishfish.se/wp-content/uploads/2025/03/image-2.webp)"></span><span class="flyg f3" style="background-image:url(https://theswedishfish.se/wp-content/uploads/2025/01/image-3.webp)"></span></div>
+  <div class="p3" id="p3"><div class="kropp">
+   <span class="fram" style="background-image:url(https://theswedishfish.se/wp-content/uploads/2025/05/image-6.webp)"><span class="holo"></span></span>
+   <span class="topp" style="background-image:url(https://theswedishfish.se/wp-content/uploads/2025/05/image-6.webp)"></span>
+   <span class="bak"><img src="https://theswedishfish.se/wp-content/uploads/2025/07/cropped-Nytt-projekt-2.avif" alt="" width="512" height="512"></span>
+  </div></div>
+  <span class="tryck" aria-hidden="true">Tryck på packet</span>
+ </div>
 </div></div>
 
 <section id="packvaggen"><div class="w">
- <div class="rub"><div><h2>Pack<i>väggen</i></h2><p>Lösa booster packs, mest köpta först. Ta ett pack, eller tio.</p></div><a class="l" href="https://theswedishfish.se/product-category/pokemon/booster-packs/">Alla booster packs →</a></div>
+ <div class="rub"><div><h2>Pack<i>väggen</i></h2><p>Mest köpta först.</p></div><a class="l" href="https://theswedishfish.se/product-category/pokemon/booster-packs/">Alla booster packs →</a></div>
  <div class="vagg"><a class="pk" href="https://theswedishfish.se/product/destined-rivals-live-premiere-friday-20-00/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2025/05/image-6.webp" alt="Pokemon Destined Rivals Booster Pack" loading="lazy" width="300" height="300"></span><span class="lapp"><b>Destined Rivals</b><em>149 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/ascended-heroes-booster-pack/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2026/01/ahah.webp" alt="Pokemon Ascended Heroes Booster Pack" loading="lazy" width="300" height="300"></span><span class="lapp"><b>Ascended Heroes</b><em>199 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/mega-evolution-booster-pack/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2025/10/packss.webp" alt="Pokemon Mega Evolution Booster Pack" loading="lazy" width="300" height="300"></span><span class="lapp"><b>Mega Evolution</b><em>139 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/journey-together-booster-pack/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2025/03/image-2.webp" alt="Pokemon Journey Together Booster Pack" loading="lazy" width="300" height="300"></span><span class="lapp"><b>Journey Together</b><em>89 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/prismatic-evolutions-booster-pack/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2025/01/image-3.webp" alt="Pokemon Prismatic Evolutions Booster Pack" loading="lazy" width="300" height="300"></span><span class="lapp"><b>Prismatic Evolutions</b><em>229 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-30th-celebration-booster-pack/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2026/09/30th-1.webp" alt="Pokemon 30th Celebration: Booster Pack" loading="lazy" width="300" height="300"></span><span class="lapp"><b>30th Celebration</b><em>169 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-mega-dream-ex-booster-pack-japanese/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2025/12/Pok-mon-TCG-Mega-Dream-ex-Booster-Japansk-1.webp" alt="Pokemon Mega Dream Ex Booster Pack (Japanese)" loading="lazy" width="300" height="300"></span><span class="lapp"><b>Mega Dream Ex (Japanese)</b><em>149 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-delta-reign-booster-pack/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2026/11/delta-pack.webp" alt="Pokemon Delta Reign: Booster Pack" loading="lazy" width="300" height="300"></span><span class="lapp"><b>Delta Reign</b><em>89 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/surging-sparks-booster-pack/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2025/09/image-1.webp" alt="Pokemon Surging Sparks Booster Pack" loading="lazy" width="300" height="300"></span><span class="lapp"><b>Surging Sparks</b><em>129 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-storm-emeralda-booster-pack-japanese/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2026/08/storm-pc.webp" alt="Pokemon Storm Emeralda Booster Pack (Japanese)" loading="lazy" width="300" height="300"></span><span class="lapp"><b>Storm Emeralda (Japanese)</b><em>79 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-30th-celebration-booster-pack-japanese/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2026/09/packuu.webp" alt="Pokemon 30th Celebration: Booster Pack (Japanese)" loading="lazy" width="300" height="300"></span><span class="lapp"><b>30th Celebration (Japanese)</b><em>149 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-30th-celebration-booster-pack-bundle/"><span class="fr"><img src="https://theswedishfish.se/wp-content/uploads/2026/10/10-packs.webp" alt="Pokemon 30th Celebration x10 Booster Pack Bundle" loading="lazy" width="300" height="300"></span><span class="lapp"><b>30th Celebration x10 Bundle</b><em>1 599 kr</em></span></a></div>
  <a class="btn v mer" href="https://theswedishfish.se/product-category/pokemon/booster-packs/">Se alla 12 booster packs</a>
 </div></section>
@@ -157,7 +206,7 @@ footer p+p{margin-top:6px}
 </div></section>
 
 <section class="live" id="live"><div class="w">
- <div class="rub"><div><h2>Live <i>på Twitch</i></h2><p>Det som gör er butik till något mer än en butik: man kan vara med när det dras.</p></div><a class="l" href="https://www.twitch.tv/theswedishfishofficial">Till Twitch-kanalen →</a></div>
+ <div class="rub"><div><h2>Live <i>på Twitch</i></h2><p>Var med när det dras.</p></div><a class="l" href="https://www.twitch.tv/theswedishfishofficial">Till Twitch-kanalen →</a></div>
  <a class="ev" href="https://theswedishfish.se/product/pitch-black-jackpot-hunt/"><span class="tag">Jackpot</span><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2024/07/j-hunt.webp" alt="Pitch Black Jackpot Hunt" loading="lazy"></span><span class="tx"><b>Pitch Black Jackpot Hunt</b><p>Dra Mega Darkrai SIR och vinn jackpotten.</p><em>499 kr</em></span></a>
  <a class="ev" href="https://theswedishfish.se/product/star-wars-topps-chrome-2026-hobby-boxbreak-friday-18-00/"><span class="tag">Boxbreak</span><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/10/topps-chromeee.webp" alt="Star Wars Topps Chrome 2026 Hobby Boxbreak" loading="lazy"></span><span class="tx"><b>Star Wars Topps Chrome 2026</b><p>Köp en plats i boxbreaken och se boxen öppnas live.</p><em>399 kr</em></span></a>
  <a class="ev" href="https://theswedishfish.se/product/mystery-box/"><span class="tag">Mystery Box</span><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2022/09/XXL.webp" alt="Pokemon Mystery Box" loading="lazy"></span><span class="tx"><b>Pokémon Mystery Box</b><p>Välj hur stor lådan ska vara, vi packar den.</p><em>1 500–10 000 kr</em></span></a>
@@ -170,7 +219,7 @@ footer p+p{margin-top:6px}
 </div></section>
 
 <section id="sport" style="padding-top:20px"><div class="w">
- <div class="rub"><div><h2>Sport<i>kort</i></h2><p>F1, Champions League, NBA och NHL. Hobby boxar från Topps och Upper Deck.</p></div><a class="l" href="https://theswedishfish.se/product-category/sports/">Alla sportkort →</a></div>
+ <div class="rub"><div><h2>Sport<i>kort</i></h2><p>F1, Champions League, NBA.</p></div><a class="l" href="https://theswedishfish.se/product-category/sports/">Alla sportkort →</a></div>
  <div class="grid"><a class="kt" href="https://theswedishfish.se/product/topps-finest-formula-1-2026-hobby-box/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/11/f111.webp" alt="Topps Finest Formula 1 2026 - Hobby Box" loading="lazy" width="400" height="400"></span><span class="tx"><b>Topps Finest Formula 1 2026 - Hobby Box</b><span class="pr"><em>4 999 kr</em></span></span></a><a class="kt" href="https://theswedishfish.se/product/topps-stadium-club-chrome-uefa-champions-league-2025-26-hobby-box/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/11/SFACUVXC.webp" alt="Topps Stadium Club Chrome UEFA Champions League 2025/26 - Hobby Box" loading="lazy" width="400" height="400"></span><span class="tx"><b>Topps Stadium Club Chrome UEFA Champions League 2025/26 - Hobby Box</b><span class="pr"><s>3 999 kr</s><em>3 899 kr</em></span></span></a><a class="kt" href="https://theswedishfish.se/product/topps-nba-basketball-flagship-2026-27-hobby-box-pre-order/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/11/hobbybyb.webp" alt="Topps NBA Basketball Flagship 2026/27 - Hobby Box" loading="lazy" width="400" height="400"></span><span class="tx"><b>Topps NBA Basketball Flagship 2026/27 - Hobby Box</b><span class="pr"><s>2 999 kr</s><em>2 899 kr</em></span></span></a><a class="kt" href="https://theswedishfish.se/product/2025-26-upper-deck-sp-authentic-hobby-2-autographs-guaranteed/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/06/Nytt-projekt-2-1.webp" alt="2025-26 Upper Deck SP Authentic Hobby - 2 Autographs Guaranteed" loading="lazy" width="400" height="400"></span><span class="tx"><b>2025-26 Upper Deck SP Authentic Hobby - 2 Autographs Guaranteed</b><span class="pr"><em>2 999 kr</em></span></span></a></div>
 </div></section>
 
@@ -196,4 +245,9 @@ footer p+p{margin-top:6px}
 </main>
 <footer><div class="w"><p>Förslag från SveBlush, Elliot Bergström. Inte The Swedish Fish officiella webbplats. Köp sker i er riktiga butik.</p><p>Produkter, bilder och priser hämtade från theswedishfish.se den 17 december 2026 och kan ha ändrats.</p></div></footer>
 <script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){var sbId='anon-'+Math.random().toString(36).slice(2);window.sbEv=function(e,p){var q={slug:'the-swedish-fish',mobil:innerWidth<700,$current_url:location.href,$process_person_profile:false};for(var k in (p||{}))q[k]=p[k];navigator.sendBeacon('https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'phc_wP9WM2RCqjbhnnLc5vghUwTms4P7swYvSCBHRWLp5Wxh',event:e,distinct_id:sbId,properties:q}))};window.sbEv('forslag_visning',{las_saljpanel:location.hash==='#forslag'});var o=0;addEventListener('scroll',function(){if(o)return;var f=document.getElementById('forslag');if(f&&f.getBoundingClientRect().top<innerHeight*.6){o=1;window.sbEv('panel_oppnad',{hur:'scroll'})}},{passive:true});document.querySelectorAll('[data-ja]').forEach(function(a){a.addEventListener('click',function(){window.sbEv('ja_klick',{kanal:a.dataset.ja})})})}}catch(e){}</script>
+<script>(function(){var p=document.getElementById('p3'),s=document.getElementById('scen'),h=document.getElementById('hero'),b=document.getElementById('riv'),r=!1;
+function t(x,y){var q=s.getBoundingClientRect();var dx=(x-q.left)/q.width-.5,dy=(y-q.top)/q.height-.5;p.style.setProperty('--ry',(dx*36).toFixed(1)+'deg');p.style.setProperty('--rx',(-dy*24).toFixed(1)+'deg')}
+s.addEventListener('pointermove',function(e){t(e.clientX,e.clientY)});s.addEventListener('pointerleave',function(){p.style.setProperty('--ry','0deg');p.style.setProperty('--rx','0deg')});
+function riv(){r=!r;s.classList.toggle('rev',r);b.textContent=r?'Stäng packet':'Riv upp packet';if(r&&window.sbEv)window.sbEv('panel_oppnad',{hur:'riv'})}
+p.addEventListener('click',riv);b.addEventListener('click',riv)})()</script>
 </body></html>
