@@ -9,12 +9,19 @@ Referenser i den här mappen (påhittade företag, bara exempel på nivån):
 
 De två ska inte gå att förväxla. Det är hela poängen.
 
+## Designsmak (från 18 dec, skillen hemsidebyra-designsmak)
+Ladda skillen `hemsidebyra-designsmak` innan du väljer uttryck (prefix anthropic-skills: kan behövas). Finns den inte: följ punkterna här.
+- **Skriv först det självklara valet** för branschen i en rad och gå ifrån det med ett faktum om just dem (plats, material, arbetsmoment, tid på dygnet). Inte en lånad ram från en annan värld (anslag, blåritning, anteckningsblock) – det draget är redan förbrukat, se `drag.md`.
+- **Skriv `_foretag/<slug>/DESIGN.md`** från `DESIGN-mall.md` innan sida.html. Kort, men alla rubriker ifyllda.
+- **`personlig.drag`** i data.json = huvuddraget i några ord. bygg.py stoppar om det saknas, om det är samma som ett av de 6 senaste dragen, och om grunden är ljus/gräddvit när minst 4 av de 6 senaste också är det.
+- **Lägg till en rad överst i `drag.md`** när sidan är GODKÄND.
+
 ## Arbetsgång per lead
 1. **Läs av företaget** (bara verifierade uppgifter): vad de gör, vem som driver det, ort, ton, särdrag, tjänster och priser, öppettider, betyg med källa. Lyft: mät deras färger med Design DNA (`stil_fran_sajt.py`) och använd dem som utgångspunkt.
 2. **Skriv konceptet i en mening** innan du kodar, t.ex. "skandinavisk barberare med verktygsbänk, grafit och mässing". Det går i `data.json` → `personlig.koncept`.
 3. **Välj uttryck** som passar just dem: eget rubriktypsnitt (Google Fonts eller egna woff2 i `<slug>/f/`), brödtypsnitt, bakgrund, accent och hero-uppbyggnad. bygg.py stoppar om samma rubriktypsnitt + accent eller samma hero redan används i samma bransch, och om rubriktypsnittet finns bland de 6 senaste personliga sidorna.
 4. **Skriv `_foretag/<slug>/sida.html`**: en fil med egen CSS, mobil först. Texten i företagets röst (vi/jag), kort och konkret. Inga påhittade citat, omdömen, personal, siffror eller priser. Okänt pris = "Fråga oss" eller "Se bokning".
-5. **data.json**: `"personlig": {"koncept", "rubrikfont", "brodfont", "acc", "bg", "hero", "knapp" (valfri), "jamfordMed": "<slug>"}`. Övriga fält som vanligt (text, pitch, mejl, svagheter osv.).
+5. **data.json**: `"personlig": {"koncept", "drag", "rubrikfont", "brodfont", "acc", "bg", "hero", "knapp" (valfri), "jamfordMed": "<slug>"}`. Övriga fält som vanligt (text, pitch, mejl, svagheter osv.).
 6. `python3 _verktyg/bygg.py <slug>` lägger på säljkitet (`_mall/saljkit.html`: förhandsvisningsbanner, "Se förslaget", säljpanel med räknare, ja-vägar sms/ring/mejl), noindex, JSON-LD och besöksräknaren (forslag_visning, panel_oppnad, ja_klick). Skriv aldrig egen säljpanel.
 7. `python3 _verktyg/kontroll.py <slug>` ska säga GODKÄND på 1366/390/360. Titta själv på dator.png och mobil.png, och lägg dem bredvid förra personliga sidan i samma bransch (`jamfordMed`). Förväxlingsbara = gör om.
 

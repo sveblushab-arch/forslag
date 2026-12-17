@@ -225,6 +225,26 @@ def personlig_kontroll(d):
             fel(f"för likt {slug}: samma hero-uppbyggnad ({pe['hero']}) i samma bransch")
     if rf in [str(op.get("rubrikfont", "")).strip().lower() for _, _, _, op in andra[:6]]:
         fel(f"rubriktypsnittet {pe['rubrikfont']} används redan av en av de 6 senaste personliga sidorna – välj ett annat")
+    # Designsmak (Elliots order 17 dec, skillen hemsidebyra-designsmak): nya sidor måste namnge sitt huvuddrag,
+    # får inte återanvända ett av de 6 senaste dragen, och ljus/gräddvit grund spärras när den blivit ett eget default.
+    fore = ROT / "_verktyg" / "personlig_fore_18dec.txt"
+    gamla = {r.strip() for r in fore.read_text().splitlines() if r.strip() and not r.startswith("#")} if fore.exists() else set()
+    if d["slug"] not in gamla:
+        drag = str(pe.get("drag", "")).strip()
+        if len(drag.split()) < 3:
+            fel("personlig.drag saknas: skriv sidans huvuddrag i några ord (t.ex. 'tegelvägg som grund, prislista som stämplar'), se skillen hemsidebyra-designsmak")
+        senaste = andra[:6]
+        norm = lambda t: " ".join(re.findall(r"[a-zåäö0-9]+", str(t).lower()))
+        if norm(drag) in [norm(op.get("drag", "")) for _, _, _, op in senaste if op.get("drag")]:
+            fel("personlig.drag är samma som en av de 6 senaste sidorna – välj ett annat slags drag")
+        def ljus(h):
+            try:
+                r, g, b = (int(h[i:i + 2], 16) / 255 for i in (1, 3, 5))
+            except Exception:
+                return False
+            return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.8
+        if ljus(pe["bg"]) and sum(ljus(str(op.get("bg", ""))) for _, _, _, op in senaste) >= 4:
+            fel(f"ljus grund ({pe['bg']}) igen: minst 4 av de 6 senaste personliga sidorna har ljus/gräddvit grund. Ta grunden från ämnet (deras kväll, vägg, material, skylt) – se hemsidebyra-designsmak")
 
 
 def bygg_personlig(d, s):
