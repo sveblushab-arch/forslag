@@ -1,14 +1,14 @@
 ---
 version: 1
 namn: Arts TCG, Borås
-beskrivning: En svart monter där deras graderade PSA-kort ligger överst under blått ljus, och förseglat i lager står i hyllrader – för att deras dyraste varor i dag inte syns på startsidan.
+beskrivning: Arts TCG:s egen identitet (marinblått, guld, deras logga och banner-text) som hel butik: monter för PSA-korten, förhandsboka Flowing Fists, sorter, alla varor med filter och en sida per vara med deras egna bilder och texter.
 farger:
-  grund: "#0b0c10"
+  grund: "#070c22"
   yta: "#14161d"
   text: "#f4f5f8"
   dampad: "#a3a8b8"
-  accent: "#3d6bff"
-  pa-accent: "#ffffff"
+  accent: "#e7b94c"
+  pa-accent: "#1a1405"
 typsnitt:
   rubrik: "Unbounded, 700, tracking -0.03em"
   brod: "Instrument Sans, 17 px, radlängd ca 65 tecken"
@@ -19,6 +19,9 @@ radie: "6 / 14 / 999 px"
 - Det självklara valet för en Pokémonbutik vore: mörkblått eller lila, holografisk regnbåge, pokébollar och ett rutnät av lika stora produktkort (så ser deras nuvarande Horizon-tema och de flesta kortbutiker ut).
 - Vi går ifrån det därför att: deras dyraste varor är graderade PSA-kort (upp till 11 490 kr i lager 17 dec), och de syns inte alls på startsidan. Det som skiljer Arts TCG från en vanlig leksaksbutik är samlarkorten i plast med betyg.
 - Huvuddraget (samma som `personlig.drag`): graderade kort i belyst monter med etiketten som produktkort.
+
+## Version 2 (17 dec 18:30, Elliots order)
+Elliot: version 1 var för opersonlig. Nu byggd på deras egen identitet: loggan och färgerna från artstcg.se (marinblått + guld), deras rubrik "Din svenska Pokémonbutik online", deras produktbilder och produkttexter. Bilderna länkas direkt från deras Shopify-CDN (inga kopior i repot) och visas bara i förslaget (noindex). Undantag från regeln om kundbilder, beslutat av Elliot för just Arts TCG. Hel butik: index, alla.html, p/<handle>/ (50 varor).
 
 ## Färger
 Grunden är monterns svarta botten (#0b0c10), för att korten ska bära färgen. Accenten är montrarnas kalla blå ljus (#3d6bff) och bär knappar och prislänkar. Guldet ur loggan används bara i betygssiffran i montern.
@@ -40,7 +43,7 @@ Primärknapp blå med vit text, 48 px hög, radie 999 px; sekundär med blå kan
 Deras röst (vi), kort. "Förseglat och graderat, skickat i hela Sverige." "Hämta hos oss på Trandaredsgatan 6 – säg till innan." "Slut just nu – följ oss på Instagram för nästa släpp." Undviker: "Sveriges bästa", "brinner för", utropstecken.
 
 ## Bilder
-Inga. Deras produktbilder används inte utan lov. Kortens monter, etiketter och hyllor är ren CSS. Inga Pokémon-figurer eller loggor, bara produktnamnen i text.
+Version 2: deras egna produktbilder och logga från artstcg.se, länkade från deras CDN. Märkt i förslagsrutan att bilder och texter är deras och bara visas i förslaget. Vi ritar inga Pokémon själva.
 
 ## Mobil
 390/360 px: h1, ingress, knappar i full bredd, sedan montern. Telefonen klickbar i menyn högst upp. Hyllraderna bryter namnet på två rader, priset står kvar till höger.
