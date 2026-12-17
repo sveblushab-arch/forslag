@@ -255,6 +255,18 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 17 dec (Dagens lista, places_search – betyget BELAGT, v.51 städ/fönsterputs, ingen verkstad/däck)
+- Viva Puts & Städ, Kalmar, städ/fönsterputs – Google 4,9/36 – 072-004 97 02 – mån–fre 07.30–17. Bolagsform okänd: kontrollera AB/HB/KB. Konkurrent: HomeMaid Kalmar (kedja) 4,6/14, Hemfrid i Kalmar AB (kedja) 4,2/38.
+- Alma Städ Kalmar, Kalmar, städ/flytt – Google 5,0/25 – 070-493 97 33 – mån–fre 08–16. Bolagsform okänd. Google-namnet är sökordsfyllt ("Städfirma Kalmar - Flyttstäd Kalmar …"), kolla egen sajt.
+- Kalmar Städmiljö, Kalmar, städ/flytt/fönsterputs – Google 5,0/11 – 072-002 81 99 – mån–tor 07–17, fre 07–16, lör 08–15. Ett omdöme tackar "Växjö städmiljö": troligen samma ägare som Växjö Städmiljö (redan i kön), kontrollera innan något görs.
+- Paulz Städ AB, Östersund, städ/flytt – Google 4,6/107 – 070-601 82 43 – mån–tor 07–18, fre 07–16, lör 08–15. Konkurrent: Bloudan Städservice 5,0/58.
+- Bloudan Städservice, Östersund, städ/flytt – Google 5,0/58 – 070-510 19 98 – Google: alla dagar 07–20 (kolla mot egen sida). Bolagsform okänd. Konkurrent: Paulz Städ AB 4,6/107.
+- Öster Ren Städ, Östersund, städ – Google 5,0/14 – 073-959 03 02 – Google: alla dagar 07–16. Bolagsform okänd.
+- Mellansvenska Städ AB, Östersund, städ – Google 4,6/11 – 070-694 56 82 – mån–fre 07.30–16.30.
+- BN Måleri & Golv AB, Örnsköldsvik, måleri/golv – Google 4,7/14 – 0660-167 40 – inga tider på Google (möjlig brist). Konkurrent: Renmarks Måleri AB 4,5/4.
+- Sandstedt El AB, Nässjö, el (även butik) – Google 4,5/24 – 0380-51 25 10 – inga tider på Google (möjlig brist). Ett omdöme klagar på fakturor (känsligt, använd inte som svaghet). Konkurrent: Elajo El & Energiteknik AB 4,0/7.
+Östersund fönsterputs: Jämtlands Fönsterputs 3,7/3, bortvald. Örnsköldsvik måleri: övriga under 10 omdömen. Nässjö: Bravida (kedja) bortvald.
+
 ## Google Maps-kandidater 16 dec (Dagens lista, places_search – betyget BELAGT, v.51 städ/fönsterputs, ingen verkstad/däck)
 - Clean for you, Piteå, städ/fönsterputs – Google 4,9/14 – 070-255 54 46 – mån–fre 07–17. Bolagsform okänd: kontrollera AB/HB/KB (omdömena nämner en person, kan vara enskild firma). Konkurrent: Välstädat Piteå 4,5/8, Nordstäd i Piteå 4,8/4.
 - Ohlsson's Bazar & Avveckling, Ystad, butik (presenter/hem) – Google 4,1/1140 – 0411-181 91 – mån–fre 09–18, lör 09–16, sön 10–16 (avvikande tider 17–22 dec). Stor butik, kontrollera bolagsform och egen sajt (Lyft). Konkurrent: Konsthantverkarna i Ystad 4,5/40.
