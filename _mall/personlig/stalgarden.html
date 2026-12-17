@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Stålgården Bilservice – Sandviken (påhittat exempel)</title>
+<style>
+@font-face{font-family:Bc;font-weight:600;src:url(f/barlow-condensed-latin-600-normal.woff2)}@font-face{font-family:Bc;font-weight:800;src:url(f/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:In;src:url(f/inter-latin-400-normal.woff2)}@font-face{font-family:In;font-weight:500;src:url(f/inter-latin-500-normal.woff2)}@font-face{font-family:In;font-weight:600;src:url(f/inter-latin-600-normal.woff2)}@font-face{font-family:In;font-weight:700;src:url(f/inter-latin-700-normal.woff2)}
+:root{--bg:#ecebe6;--ink:#121212;--mut:#5d5b56;--or:#ff5b1f;--line:#d6d4cd;--card:#f6f5f1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 In,system-ui,sans-serif}
+img{display:block;width:100%}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
+.top{background:var(--ink);color:#fff;font:600 13px In;letter-spacing:.02em}
+.top .w{display:flex;justify-content:space-between;align-items:center;min-height:38px}
+.top b{color:var(--or)}
+nav.n{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.lg{font:800 30px/0.9 Bc,sans-serif;letter-spacing:.01em;text-transform:uppercase}.lg small{display:block;font:600 13px In;letter-spacing:.24em;color:var(--mut);margin-top:4px}
+nav.n ul{display:flex;gap:30px;list-style:none;font:600 15px In}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--or);color:#111;font:800 18px Bc;letter-spacing:.06em;text-transform:uppercase;padding:15px 24px;border-radius:6px}
+.btn.d{background:var(--ink);color:#fff}
+.hero{display:grid;grid-template-columns:1fr 1.08fr;gap:44px;align-items:stretch;padding:18px 0 56px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:600 14px In}.pill i{width:9px;height:9px;border-radius:50%;background:#1fae5b}
+h1{font:800 clamp(56px,7vw,96px)/1.0 Bc,sans-serif;text-transform:uppercase;letter-spacing:-.005em;margin:20px 0 18px}h1 span{color:var(--or)}
+.lead{font-size:19px;color:#34322e;max-width:470px}
+.book{margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;max-width:540px;box-shadow:0 20px 40px -26px rgba(0,0,0,.35)}
+.plate{display:flex;align-items:stretch;border:2px solid #111;border-radius:6px;overflow:hidden;height:52px}
+.plate em{background:#003399;color:#fff;font:700 11px In;width:26px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px;font-style:normal}
+.plate span{font:800 30px/48px Bc;letter-spacing:.08em;padding:0 14px;background:#fff}
+.sel{height:52px;border:1px solid var(--line);border-radius:6px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font:500 15px In;color:#333}
+.ph{position:relative;border-radius:14px;overflow:hidden;min-height:470px}.ph img{position:absolute;inset:0;height:100%;object-fit:cover}
+.tag{position:absolute;left:18px;bottom:18px;background:var(--ink);color:#fff;border-radius:10px;padding:14px 18px;font:500 14px In}.tag b{display:block;font:800 26px/1 Bc;text-transform:uppercase;color:var(--or);margin-bottom:4px}
+.info{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.info div{padding:22px 18px 22px 0}.info div+div{padding-left:22px;border-left:1px solid var(--line)}
+.info small{font:600 12px In;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}.info b{display:block;font:800 26px/1.1 Bc;text-transform:uppercase;margin-top:6px}
+.sec{padding:80px 0}
+h2{font:800 clamp(40px,5vw,64px)/1.0 Bc;text-transform:uppercase}
+.row{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}.row p{max-width:420px;color:var(--mut)}
+.tj{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.t{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;min-height:170px}
+.t .n{font:800 15px Bc;color:var(--or);letter-spacing:.1em}
+.t h3{font:800 28px/1 Bc;text-transform:uppercase;margin:10px 0 8px}.t p{color:var(--mut);font-size:15px}
+.t .p{margin-top:auto;padding-top:16px;font:700 16px In;display:flex;justify-content:space-between}
+.dark{background:var(--ink);color:#fff;border-radius:18px;padding:60px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:34px}
+.dark h3{font:800 30px/1 Bc;text-transform:uppercase;margin-bottom:10px}.dark h3 span{color:var(--or)}.dark p{color:#bdbbb5}
+footer{border-top:2px solid var(--ink);margin-top:80px;padding:30px 0 60px;font-size:14px;color:var(--mut)}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){
+ .w{padding:0 18px}.top .w span:last-child{display:none}nav.n ul{display:none}nav.n .btn{padding:11px 14px;font-size:15px}.lg{font-size:24px}.lg small{font-size:11px}
+ .hero{grid-template-columns:1fr;gap:22px;padding-bottom:34px}h1{font-size:58px}.lead{font-size:17px}
+ .book{grid-template-columns:1fr;padding:14px}.book .btn{justify-content:center}
+ .ph{min-height:260px}.info{grid-template-columns:1fr 1fr}.info div{padding:16px 0}.info div+div{padding-left:0;border-left:0}.info div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}.info div:nth-child(n+3){border-top:1px solid var(--line)}.info b{font-size:22px}
+ .sec{padding:54px 0}.row{flex-direction:column;align-items:flex-start}.tj{grid-template-columns:1fr}.t{min-height:0}
+ .dark{grid-template-columns:1fr;padding:30px;gap:26px}
+}
+</style></head><body>
+<div class="top"><div class="w"><span><b>●</b> Öppet nu · stänger 17:00</span><span>Alla bilmärken · Service, däck och reparationer</span></div></div>
+<div class="w">
+<nav class="n"><div class="lg">Stålgården<small>Bilservice · Sandviken</small></div><ul><li>Tjänster</li><li>Däckhotell</li><li>Om oss</li><li>Hitta hit</li></ul><a class="btn">Boka service</a></nav>
+<section class="hero">
+ <div>
+  <span class="pill"><i></i>Lediga tider i morgon</span>
+  <h1>Service på dagen. <span>Utan krångel.</span></h1>
+  <p class="lead">Service, däck och reparationer för alla bilmärken. Lämna bilen på morgonen och hämta den på eftermiddagen, med fast pris innan vi börjar.</p>
+  <div class="book"><div class="plate"><em>S</em><span>ABC 123</span></div><div class="sel">Service enligt program <span>▾</span></div><a class="btn">Boka</a></div>
+ </div>
+ <div class="ph"><img src="verkstad_hero.jpg" alt=""><div class="tag"><b>Däckhotell</b>Vi skiftar och tvättar, du slipper bära</div></div>
+</section>
+<div class="info"><div><small>Öppet</small><b>Mån–fre 7–17</b></div><div><small>Däckbyte</small><b>Drop-in fre</b></div><div><small>Lånebil</small><b>Fråga oss</b></div><div><small>Hitta hit</small><b>Sandviken</b></div></div>
+<section class="sec">
+ <div class="row"><h2>Det här<br>gör vi</h2><p>Fast pris innan vi börjar. Ringer vi om något mer behöver göras, bestämmer du.</p></div>
+ <div class="tj">
+  <div class="t"><span class="n">01</span><h3>Service</h3><p>Enligt tillverkarens program. Serviceboken stämplas.</p><div class="p"><span>från 1 995 kr</span><span>→</span></div></div>
+  <div class="t"><span class="n">02</span><h3>Däckbyte</h3><p>Skifte, balansering och tryckkoll på 30 minuter.</p><div class="p"><span>från 395 kr</span><span>→</span></div></div>
+  <div class="t"><span class="n">03</span><h3>Däckhotell</h3><p>Tvätt, förvaring och kontroll av mönsterdjup.</p><div class="p"><span>795 kr/säsong</span><span>→</span></div></div>
+  <div class="t"><span class="n">04</span><h3>Bromsar</h3><p>Skivor, belägg och bromsvätska. Vi visar slitaget.</p><div class="p"><span>Fast pris efter koll</span><span>→</span></div></div>
+  <div class="t"><span class="n">05</span><h3>AC-service</h3><p>Läcksökning och påfyllning inför sommaren.</p><div class="p"><span>från 995 kr</span><span>→</span></div></div>
+  <div class="t"><span class="n">06</span><h3>Felsökning</h3><p>Lampa i instrumentet? Vi läser av och förklarar.</p><div class="p"><span>från 650 kr</span><span>→</span></div></div>
+ </div>
+</section>
+<section class="dark">
+ <div><h3>Fast pris <span>först</span></h3><p>Du får priset innan vi skruvar. Inga överraskningar på fakturan.</p></div>
+ <div><h3>Alla <span>märken</span></h3><p>Från småbilar till transportbilar. Garantin gäller när vi följer programmet.</p></div>
+ <div><h3>Klar <span>samma dag</span></h3><p>Lämna på morgonen, hämta på eftermiddagen. Vi sms:ar när den är klar.</p></div>
+</section>
+</div>
+<footer><div class="w"><span>Stålgården Bilservice · Sandviken</span><span>Påhittat exempel av SveBlush</span></div></footer>
+</body></html>
