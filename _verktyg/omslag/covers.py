@@ -58,7 +58,7 @@ COVERS = {
     'vad-kostar-en-hemsida-for-foretag': dict(chip='Kalkylator 2027', h1='Vad kostar <span>en hemsida?</span>', sub='Räkna på tre år: själv, byrå eller fast pris.',
         art='<div class="card" style="left:720px;top:120px;width:780px;padding:40px 46px"><div style="font-size:22px;color:#a9a9a9;font-weight:600">Totalt på 3 år, exkl. moms</div><div style="font-size:17px;color:#7d7d7d;margin-top:4px">Räkneexempel med 6 ändringar per år</div>'
             + ''.join(f'<div style="margin-top:30px"><div style="display:flex;justify-content:space-between;font-size:26px;font-weight:700"><span>{n}</span><span>{v}</span></div><div style="height:22px;border-radius:999px;background:#1d1d21;margin-top:12px;overflow:hidden"><div style="height:100%;width:{w}%;border-radius:999px;background:{c}"></div></div></div>'
-                      for n, v, w, c in (('Göra själv', '30 502 kr', 74, '#e6e6e6'), ('Fastprisbyrå', '31 450 kr', 76, '#e6e6e6'), ('Större byrå', '41 450 kr', 100, '#e6e6e6'), ('SveBlush', '30 804 kr', 74, '#2fe06f')))
+                      for n, v, w, c in (('Göra själv', '30 502 kr', 74, '#e6e6e6'), ('Fastprisbyrå', '31 450 kr', 76, '#e6e6e6'), ('Större byrå', '41 450 kr', 100, '#e6e6e6'), ('SveBlush', '30 354 kr', 73, '#2fe06f')))
             + '</div>'),
     'behover-foretaget-en-hemsida-om-jag-har-facebook': dict(chip='Sociala medier', h1='Räcker <span>Facebook?</span>', sub='Vad en egen sida gör som flödet inte kan.',
         art='<div class="phone" style="left:760px;top:150px;width:300px;height:620px;transform:rotate(-5deg)"><div class="scr" style="background:#16161a;padding:24px 18px">'
