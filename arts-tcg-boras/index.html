@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Arts TCG – graderade Pokémonkort och förseglat från Borås (förslag)</title>
+<style>
+@font-face{font-family:Ub;font-weight:500;font-display:swap;src:url(f/unbounded-latin-500-normal.woff2)}@font-face{font-family:Ub;font-weight:700;font-display:swap;src:url(f/unbounded-latin-700-normal.woff2)}
+@font-face{font-family:In;font-weight:400;font-display:swap;src:url(f/instrument-sans-latin-400-normal.woff2)}@font-face{font-family:In;font-weight:600;font-display:swap;src:url(f/instrument-sans-latin-600-normal.woff2)}
+:root{--bg:#0b0c10;--yta:#14161d;--yta2:#1b1e28;--ink:#f4f5f8;--mut:#a3a8b8;--acc:#3d6bff;--acc2:#5b82ff;--guld:#e8b84a;--line:rgba(244,245,248,.1);--r:14px;--top:44px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 76px)}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 In,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:Ub,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1.05}
+h2{font-size:clamp(28px,4vw,46px)}
+p.in{color:var(--mut);max-width:62ch;margin-top:14px}
+a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;background:var(--acc);color:#fff;font:600 17px In,sans-serif;text-decoration:none;border:2px solid var(--acc);transition:transform .15s ease-out,background-color .15s}
+.btn:hover{background:var(--acc2);border-color:var(--acc2);transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.btn.o{background:transparent;border-color:rgba(244,245,248,.35)}
+.btn.o:hover{border-color:#fff;background:transparent}
+
+/* förhandsvisning */
+.fv{position:fixed;top:0;left:0;right:0;z-index:20;height:var(--top);display:flex;align-items:center;justify-content:center;gap:12px;padding:0 14px;background:#f4f5f8;color:#14161d;font-size:14px}
+.fv a{font-weight:600;color:#1d3fbf;display:inline-flex;align-items:center;min-height:44px}
+.fv .lg2{display:inline}
+/* meny */
+.nav{position:fixed;top:var(--top);left:0;right:0;z-index:10;background:rgba(11,12,16,.92);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.lg{display:inline-flex;align-items:center;min-height:44px;font:700 19px/1 Ub,sans-serif;letter-spacing:-.02em;text-decoration:none}
+.lg span{color:var(--acc2);margin-left:.28em}
+.nav ul{display:flex;gap:4px;list-style:none}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-size:15px;color:#cfd3de;text-decoration:none;border-radius:999px}
+.nav ul a:hover{color:#fff;background:var(--yta2)}
+.nav .tel{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font:600 15px In,sans-serif;text-decoration:none;white-space:nowrap}
+
+/* hero */
+.hero{padding:calc(var(--top) + 140px) 0 96px;background:radial-gradient(60% 70% at 78% 40%,rgba(61,107,255,.16),transparent 70%)}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.ort{font:600 15px In,sans-serif;color:var(--mut)}
+.hero h1{font-size:clamp(34px,5.4vw,64px);margin:14px 0 22px}
+.hero p.in{font-size:19px;color:#c9cdd8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.fakta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;font-size:15px;color:var(--mut);list-style:none}
+.fakta li b{color:var(--ink);font-weight:600}
+
+/* kapseln */
+.slab{position:relative;display:flex;flex-direction:column;text-decoration:none;border-radius:16px;padding:12px;background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 40px 70px -40px rgba(0,0,0,.9);overflow:hidden;transition:transform .2s ease-out}
+.slab:hover{transform:translateY(-2px)}
+.lab{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#eef0f4;color:#14161d;border-radius:8px;padding:10px 12px;border:2px solid #c9ced8}
+.ln{display:grid;min-width:0}
+.ln b{font:700 14px/1.2 In,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ln small{font-size:13px;color:#4a5060}
+.gr{font:700 30px/1 Ub,sans-serif;color:#14161d;text-align:right}
+.gr small{display:block;font:600 13px In,sans-serif;letter-spacing:.06em;color:#4a5060}
+.win{position:relative;display:block;margin:12px 6px 6px;aspect-ratio:63/88;border-radius:10px;background:
+ radial-gradient(120% 70% at 30% 20%,hsl(calc(225deg + var(--h)) 90% 62% / .9),transparent 60%),
+ radial-gradient(90% 60% at 80% 85%,hsl(calc(42deg + var(--h)) 85% 58% / .75),transparent 65%),
+ linear-gradient(160deg,#20263a,#0f1220);box-shadow:inset 0 0 0 6px #e9edf5,inset 0 0 0 7px rgba(0,0,0,.25);overflow:hidden}
+.win i{position:absolute;inset:-20% -60%;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.55) 50%,transparent 60%);transform:translateX(-70%);opacity:0}
+.stor .win i{animation:svep 1.6s .5s ease-out forwards}
+@keyframes svep{0%{opacity:1;transform:translateX(-70%)}100%{opacity:1;transform:translateX(70%)}}
+.pr{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 6px 2px;font:700 20px Ub,sans-serif;color:#fff}
+.pr em{font:600 15px In,sans-serif;font-style:normal;color:var(--acc2)}
+.slab:hover .pr em{text-decoration:underline;text-underline-offset:4px}
+.stor{max-width:400px;justify-self:center;width:100%}
+
+/* montern */
+section{padding:104px 0}
+.mon{background:linear-gradient(180deg,var(--bg),#0e1018 40%,var(--bg))}
+.mon .rad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px;padding-bottom:22px;border-bottom:2px solid rgba(91,130,255,.35);box-shadow:0 22px 40px -30px rgba(61,107,255,.6)}
+.not{margin-top:22px;font-size:15px;color:var(--mut)}
+.not a{color:var(--ink)}
+
+/* hyllor */
+.hyllor{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin-top:44px}
+.hy h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:20px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.hy h3 small{font:400 15px In,sans-serif;color:var(--mut);letter-spacing:0}
+.hy ul{list-style:none}
+.hy li a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:color .15s}
+.hy li a:hover{color:var(--acc2)}
+.hy li b{font:500 16px Ub,sans-serif;white-space:nowrap}
+.hy em{font-style:normal;font-size:13px;color:var(--guld);border:1px solid rgba(232,184,74,.5);border-radius:999px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+details.slut{margin-top:44px;border:1px solid var(--line);border-radius:var(--r);background:var(--yta)}
+details.slut summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:12px 22px;font-weight:600}
+details.slut summary::-webkit-details-marker{display:none}
+details.slut summary span{color:var(--mut);font-weight:400;font-size:15px}
+details.slut ul{list-style:none;padding:0 22px 18px;columns:2;column-gap:40px}
+details.slut li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--mut);break-inside:avoid}
+
+/* hämta */
+.ha .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.kort2{background:var(--yta);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.kort2 dl{display:grid;grid-template-columns:auto 1fr;gap:14px 24px}
+.kort2 dt{color:var(--mut);font-size:15px}
+.kort2 dd a{font-weight:600;text-decoration-color:rgba(244,245,248,.4);text-underline-offset:4px;display:inline-flex;min-height:44px;align-items:center}
+.kort2 dd{min-height:44px;display:flex;align-items:center}
+
+/* förslaget */
+.fs{background:#f4f5f8;color:#14161d}
+.fs p.in{color:#4a5060}
+.fs .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px}
+.fs ol{list-style:none;margin-top:30px;display:grid;gap:18px}
+.fs ol li{display:grid;grid-template-columns:36px 1fr;gap:14px;font-size:17px}
+.fs ol li b{display:block}
+.fs ol li span{color:#4a5060}
+.fs ol li:before{content:"";width:12px;height:12px;border-radius:50%;background:var(--acc);margin:8px 0 0 10px}
+.ja{background:#fff;border:1px solid #dde1ea;border-radius:var(--r);padding:32px;align-self:start}
+.ja h3{font-size:22px}
+.ja p{color:#4a5060;margin-top:10px}
+.ja .cta .btn.o{color:#14161d;border-color:#b9bfcc}
+.ja .cta .btn.o:hover{border-color:#14161d}
+.ja small{display:block;margin-top:18px;font-size:14px;color:#5a6070}
+footer{padding:36px 0 48px;color:var(--mut);font-size:14px}
+footer p+p{margin-top:6px}
+
+@media(max-width:900px){
+ .hero .w,.ha .w,.fs .w{grid-template-columns:1fr}
+ .mon .rad{grid-template-columns:1fr;max-width:400px;margin-left:auto;margin-right:auto}
+ .hyllor{grid-template-columns:1fr}
+ details.slut ul{columns:1}
+ .nav ul{display:none}
+}
+@media(max-width:600px){
+ .w{padding:0 20px}
+ :root{--top:52px}
+ .fv{font-size:13px;line-height:1.3;text-align:center}
+ .fv .lg2{display:none}
+ .hero{padding:calc(var(--top) + 104px) 0 64px}
+ section{padding:72px 0}
+ .btn{width:100%}
+ .lg{font-size:17px}
+ .nav .tel{padding:0 12px;font-size:14px}
+ .kort2,.ja{padding:22px}
+ .kort2 dl{grid-template-columns:1fr;gap:2px}
+ .kort2 dt{margin-top:10px}
+ .stor{max-width:300px}
+ .mon .rad{gap:16px}
+ .rad .slab{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px 14px;align-items:center;padding:10px}
+ .rad .win{grid-row:1/3;margin:0}
+ .rad .lab{grid-column:2;padding:8px 10px}
+ .rad .gr{font-size:24px}
+ .rad .pr{grid-column:2;padding:0 4px;font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style></head>
+<body>
+<div class="fv"><span><b>Förhandsvisning</b> – ett förslag till Arts TCG<span class="lg2">, inte er officiella webbplats</span>.</span> <a href="#forslag">Om förslaget</a></div>
+<header class="nav"><div class="w">
+ <a class="lg" href="#top">Arts <span>TCG</span></a>
+ <ul><li><a href="#montern">Graderade kort</a></li><li><a href="#forseglat">Förseglat</a></li><li><a href="#hamta">Hämta i Borås</a></li></ul>
+ <a class="tel" href="tel:+46725258258">072-525 82 58</a>
+</div></header>
+<main id="top">
+<div class="hero"><div class="w">
+ <div>
+  <p class="ort">Pokémonkort från Borås</p>
+  <h1>Graderade kort och förseglade boxar.</h1>
+  <p class="in">PSA-graderade kort och förseglat i lager, skickat i hela Sverige. Bor du nära kan du hämta hos oss på Trandaredsgatan.</p>
+  <div class="cta"><a class="btn" href="#montern">Se graderade kort</a><a class="btn o" href="#forseglat">Handla förseglat</a></div>
+  <ul class="fakta"><li><b>Fri frakt</b> över 1&nbsp;490&nbsp;kr</li><li><b>26</b> varor i lager</li><li><b>Upphämtning</b> i Borås</li></ul>
+ </div>
+ <a class="slab stor" href="https://artstcg.se/products/mega-rayquaza-ex-138-103-delta-reign-psa-10" style="--h:0deg">
+  <span class="lab"><span class="ln"><b>Mega Rayquaza ex</b><small>Delta Reign 138/103</small></span><span class="gr"><small>PSA</small>10</span></span>
+  <span class="win" aria-hidden="true"><i></i></span>
+  <span class="pr">11 490 kr<em>Se kortet</em></span>
+</a>
+</div></div>
+
+<section class="mon" id="montern"><div class="w">
+ <h2>I montern just nu</h2>
+ <p class="in">3 graderade kort i lager, alla i PSA-kapsel med betyget på etiketten. Tryck på ett kort för bilder och köp.</p>
+ <div class="rad"><a class="slab" href="https://artstcg.se/products/mega-rayquaza-ex-138-103-delta-reign-psa-10" style="--h:0deg">
+  <span class="lab"><span class="ln"><b>Mega Rayquaza ex</b><small>Delta Reign 138/103</small></span><span class="gr"><small>PSA</small>10</span></span>
+  <span class="win" aria-hidden="true"><i></i></span>
+  <span class="pr">11 490 kr<em>Se kortet</em></span>
+</a><a class="slab" href="https://artstcg.se/products/mega-charizard-x-ex-125-psa-10-phantasmal-flames" style="--h:150deg">
+  <span class="lab"><span class="ln"><b>Mega Charizard X ex</b><small>Phantasmal Flames #125</small></span><span class="gr"><small>PSA</small>10</span></span>
+  <span class="win" aria-hidden="true"><i></i></span>
+  <span class="pr">10 990 kr<em>Se kortet</em></span>
+</a><a class="slab" href="https://artstcg.se/products/pikachu-ex-276-psa-9-ascended-heroes" style="--h:300deg">
+  <span class="lab"><span class="ln"><b>Pikachu ex</b><small>Ascended Heroes #276</small></span><span class="gr"><small>PSA</small>9</span></span>
+  <span class="win" aria-hidden="true"><i></i></span>
+  <span class="pr">9 990 kr<em>Se kortet</em></span>
+</a></div>
+ <p class="not">8 graderade kort har sålt slut. De ligger under <a href="#slut">Slut just nu</a>.</p>
+</div></section>
+
+<section id="forseglat"><div class="w">
+ <h2>Förseglat i lager</h2>
+ <p class="in">Det som finns att köpa i dag, dyrast först i varje hylla. Förhandsbokningar är märkta.</p>
+ <div class="hyllor"><div class="hy"><h3>Booster Boxar<small>4 i lager</small></h3><ul><li><a href="https://artstcg.se/products/pokemon-destined-rivals-booster-box"><span>Destined Rivals Booster Box – 36 Booster Packs</span><b>4 490 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-flowing-fists-booster-box"><span>Flowing Fists Booster Box (36 Packs) <em>Förhandsbokning</em></span><b>2 999 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-pitch-black-booster-box"><span>Pitch Black Booster Box (36 Packs)</span><b>2 699 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-tcg-mega-evolution-delta-reign-booster-box-36-packs"><span>Delta Reign Booster Box (36 Packs)</span><b>2 699 kr</b></a></li></ul></div><div class="hy"><h3>Elite Trainer Boxar<small>4 i lager</small></h3><ul><li><a href="https://artstcg.se/products/pokemon-30th-celebration-elite-trainer-box-etb"><span>30th Celebration Elite Trainer Box (ETB)</span><b>1 890 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-silver-tempest-elite-trainer-box-etb"><span>Silver Tempest Elite Trainer Box (ETB)</span><b>1 890 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-destined-rivals-elite-trainer-box-etb"><span>Destined Rivals Elite Trainer Box (ETB)</span><b>1 390 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-flowing-fists-elite-trainer-box"><span>Flowing Fists Elite Trainer Box (ETB) <em>Förhandsbokning</em></span><b>999 kr</b></a></li></ul></div><div class="hy"><h3>Kollektioner<small>6 i lager</small></h3><ul><li><a href="https://artstcg.se/products/pokemon-30th-celebration-upc-day-night-bundle"><span>30th Celebration Ultra-Premium Collection (UPC) – Day &amp; Night Bundle (Espeon &amp; Umbreon)</span><b>7 990 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-30th-celebration-upc-night-umbreon"><span>30th Celebration Ultra-Premium Collection (UPC) – Night (Umbreon)</span><b>3 990 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-30th-celebration-upc-day-espeon"><span>30th Celebration Ultra-Premium Collection (UPC) – Day (Espeon)</span><b>3 990 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-tcg-prismatic-evolutions-super-premium-collection-spc"><span>Prismatic Evolutions Super-Premium Collection (SPC)</span><b>2 990 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-tcg-30th-celebration-mew-figure-collection"><span>30th Celebration – Mew Figure Collection</span><b>699 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-tcg-30th-celebration-mewtwo-figure-collection"><span>30th Celebration – Mewtwo Figure Collection</span><b>699 kr</b></a></li></ul></div><div class="hy"><h3>Bundles<small>4 i lager</small></h3><ul><li><a href="https://artstcg.se/products/crown-zenith-booster-bundle"><span>Crown Zenith Booster Bundle (6 Packs)</span><b>3 199 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-silver-tempest-booster-bundle"><span>Silver Tempest Booster Bundle (6 Booster Packs)</span><b>1 199 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-flowing-fists-booster-bundle"><span>Flowing Fists Booster Bundle <em>Förhandsbokning</em></span><b>699 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle"><span>Delta Reign Booster Bundle</span><b>549 kr</b></a></li></ul></div><div class="hy"><h3>Lösa paket<small>5 i lager</small></h3><ul><li><a href="https://artstcg.se/products/pokemon-silver-tempest-booster-pack"><span>Silver Tempest Booster Pack</span><b>199 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-tcg-30th-celebration-booster-pack"><span>30th Celebration – Booster Pack</span><b>125 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-flowing-fists-booster-pack"><span>Flowing Fists Booster Pack <em>Förhandsbokning</em></span><b>99 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-pitch-black-booster-pack"><span>Pitch Black – Booster Pack</span><b>79 kr</b></a></li><li><a href="https://artstcg.se/products/pokemon-tcg-mega-evolution-delta-reign-booster-pack"><span>Delta Reign Booster Pack</span><b>79 kr</b></a></li></ul></div></div>
+ <details class="slut" id="slut"><summary>Slut just nu <span>24 varor · följ oss på Instagram för nästa släpp</span></summary><ul><li><span>Charizard #4 – 30th Celebration Classic Collection – PSA 10</span><b>16 490 kr</b></li><li><span>Lugia #149 – 30th Celebration Classic Collection – PSA 10</span><b>14 990 kr</b></li><li><span>Mew ex #152 – 30th Celebration – Special Illustration Rare – PSA 10</span><b>14 490 kr</b></li><li><span>Lugia #149 – 30th Celebration Classic Collection – PSA 10</span><b>9 490 kr</b></li><li><span>Mewtwo ex #157 – 30th Celebration – Futuristic Rare – PSA 10</span><b>6 990 kr</b></li><li><span>Mewtwo ex #151 – 30th Celebration – Special Illustration Rare – PSA 10</span><b>6 490 kr</b></li><li><span>Lugia #149 – 30th Celebration Classic Collection – PSA 10</span><b>5 990 kr</b></li><li><span>Phantasmal Flames Booster Box (36 Packs)</span><b>4 390 kr</b></li><li><span>Mew ex #158 – 30th Celebration – Futuristic Rare – PSA 9</span><b>2 990 kr</b></li><li><span>Lost Origin Elite Trainer Box (ETB)</span><b>2 190 kr</b></li><li><span>Scarlet &amp; Violet 151 – Booster Bundle (6 Booster Packs)</span><b>1 990 kr</b></li><li><span>Ascended Heroes Elite Trainer Box (ETB)</span><b>1 990 kr</b></li><li><span>Prismatic Evolutions Elite Trainer Box (ETB)</span><b>1 899 kr</b></li><li><span>Pokémon: Ascended Heroes - Booster Bundle</span><b>1 149 kr</b></li><li><span>30th Celebration – Ditto Premium Collection</span><b>899 kr</b></li><li><span>Delta Reign Elite Trainer Box</span><b>899 kr</b></li><li><span>First Partner Illustration Collection – Series 1</span><b>749 kr</b></li><li><span>30th Celebration – Classic Collection Booster Pack</span><b>739 kr</b></li><li><span>30th Celebration Booster Bundle (6 Packs)</span><b>699 kr</b></li><li><span>First Partner Illustration Collection – Series 3</span><b>499 kr</b></li><li><span>First Partner Illustration Collection – Series 2</span><b>499 kr</b></li><li><span>Scarlet &amp; Violet 151 – Booster Pack</span><b>329 kr</b></li><li><span>Phantasmal Flames Booster Pack</span><b>129 kr</b></li><li><span>Delta Reign Sleeved Booster Pack</span><b>89 kr</b></li></ul></details>
+</div></section>
+
+<section class="ha" id="hamta"><div class="w">
+ <div>
+  <h2>Hämta i Borås</h2>
+  <p class="in">Vi skickar i hela Sverige. Vill du hämta själv går det bra enligt överenskommelse: ring eller skriv till oss på Instagram innan du kommer.</p>
+  <div class="cta"><a class="btn" href="tel:+46725258258">Ring 072-525 82 58</a><a class="btn o" href="https://www.instagram.com/artstcg.se/">Instagram</a></div>
+ </div>
+ <div class="kort2"><dl>
+  <dt>Adress</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Trandaredsgatan+6%2C+507+62+Bor%C3%A5s">Trandaredsgatan 6, 507 62 Borås</a></dd>
+  <dt>Telefon</dt><dd><a href="tel:+46725258258">072-525 82 58</a></dd>
+  <dt>Instagram</dt><dd><a href="https://www.instagram.com/artstcg.se/">@artstcg.se</a></dd>
+  <dt>Frakt</dt><dd>Fri frakt över 1&nbsp;490&nbsp;kr</dd>
+ </dl></div>
+</div></section>
+
+<section class="fs" id="forslag"><div class="w">
+ <div>
+  <h2>Om förslaget</h2>
+  <p class="in">Hej! Jag heter Elliot och bygger webbshoppar och hemsidor via SveBlush. Den här sidan är ett förslag jag gjort till er utan att ni bett om det. Varor, priser och länkar kommer från artstcg.se den 17 december, och knapparna leder till er riktiga butik.</p>
+  <ol>
+   <li><div><b>Det som finns i lager syns först.</b><span>I dag är 7 av 12 varor i startsidans karuseller slutsålda.</span></div></li>
+   <li><div><b>De graderade korten får en egen monter.</b><span>I dag syns de inte på startsidan, fast det är era dyraste varor.</span></div></li>
+   <li><div><b>Adress och upphämtning står på sidan.</b><span>I dag finns bara ett formulär på kontaktsidan.</span></div></li>
+  </ol>
+  <p class="in">Det byggs i er nuvarande Shopify. Produkter, kassa och ordrar ligger kvar som i dag; det är utseendet och ordningen som ändras.</p>
+ </div>
+ <div class="ja">
+  <h3>Vill ni ha det så här?</h3>
+  <p>Svara på Instagram, sms:a eller ring. Priset beror på vad ni vill ha med, det tar vi i ett kort samtal.</p>
+  <div class="cta"><a class="btn" href="sms:+46793415737" data-ja="sms">Sms:a Elliot</a><a class="btn o" href="tel:+46793415737" data-ja="ring">Ring 079-341 57 37</a></div>
+  <small>Korten i montrarna är ritade platshållare. Era egna produktbilder läggs in när ni sagt ja.</small>
+ </div>
+</div></section>
+</main>
+<footer><div class="w"><p>Förslag från SveBlush, Elliot Bergström. Inte Arts TCG:s officiella webbplats.</p><p>Priser och lagerstatus från artstcg.se 17 december 2026 och kan ha ändrats.</p></div></footer>
+<script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){var sbId='anon-'+Math.random().toString(36).slice(2);window.sbEv=function(e,p){var q={slug:'arts-tcg-boras',mobil:innerWidth<700,$current_url:location.href,$process_person_profile:false};for(var k in (p||{}))q[k]=p[k];navigator.sendBeacon('https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'phc_wP9WM2RCqjbhnnLc5vghUwTms4P7swYvSCBHRWLp5Wxh',event:e,distinct_id:sbId,properties:q}))};window.sbEv('forslag_visning',{las_saljpanel:location.hash==='#forslag'});var o=0;addEventListener('scroll',function(){if(o)return;var f=document.getElementById('forslag');if(f&&f.getBoundingClientRect().top<innerHeight*.6){o=1;window.sbEv('panel_oppnad',{hur:'scroll'})}},{passive:true});document.querySelectorAll('[data-ja]').forEach(function(a){a.addEventListener('click',function(){window.sbEv('ja_klick',{kanal:a.dataset.ja})})})}}catch(e){}</script>
+</body></html>

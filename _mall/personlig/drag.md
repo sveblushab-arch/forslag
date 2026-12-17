@@ -9,6 +9,7 @@ Lägg till en rad överst när sidan är byggd: `datum · slug · drag i några 
 - **Lånad ram från en annan värld:** anslagstavla, verktygstavla, anteckningsblock, blåritning, salongsspegel. Det är ett och samma slags drag fem gånger. Nästa sida tar sitt drag från något annat: företagets eget material, plats, tid på dygnet eller arbetsmoment, inte en metafor-ram.
 
 ## Logg (nyast överst)
+- 2026-12-17 · arts-tcg-boras · graderade kort i belyst monter, etiketten som produktkort (egenSida, webbshop) · mörk
 - 2026-12-17 · alles-fonsterputs-varberg · västkustkväll med en ren ruta · mörk
 - 2026-12-17 · adra-flytt-stad-uddevalla · kvm-väljare på flyttkartong, mörkblå tejp · färg (kartongbrun)
 - 2026-12-17 · solid-el-saltsjobaden · tjänsterna som märkta säkringar i ett elskåp · mörk

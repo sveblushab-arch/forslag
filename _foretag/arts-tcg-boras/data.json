@@ -1,0 +1,55 @@
+{
+  "slug": "arts-tcg-boras",
+  "namn": "Arts TCG",
+  "bolag": "Arts Tcg i Borås AB",
+  "bolagsform": "AB",
+  "egenSida": true,
+  "kanal": "instagram",
+  "typ": "webbshop-omdesign",
+  "stad": "Borås",
+  "adress": "Trandaredsgatan 6",
+  "postnr": "507 62",
+  "telefon": "072-525 82 58",
+  "telefonIntl": "+46725258258",
+  "instagram": "https://www.instagram.com/artstcg.se/",
+  "befintligSajt": {
+    "url": "https://artstcg.se",
+    "plattform": "Shopify, temat Horizon",
+    "poang": 0,
+    "not": "Tekniskt bra (mobil, https). Svagheterna gäller innehåll och ordning, se svagheter."
+  },
+  "svagheter": [
+    {
+      "styrka": "stark",
+      "text": "Startsidans två karuseller: 7 av 12 olika varor slutsålda",
+      "kalla": "artstcg.se startsida 17 dec 2026"
+    },
+    {
+      "styrka": "stark",
+      "text": "De graderade PSA-korten (dyraste varorna, upp till 11 490 kr i lager) syns inte på startsidan",
+      "kalla": "artstcg.se startsida 17 dec 2026"
+    },
+    {
+      "text": "Kontaktsidan har bara ett formulär, ingen adress eller upphämtningsinfo; startsidan säger 'samma dag', policysidan 'enligt överenskommelse'",
+      "kalla": "artstcg.se/pages/contact och /policies/contact-information"
+    },
+    {
+      "text": "Instagram-bion säger singelkort, shoppen har inga ograderade singelkort; kategorin 'Sälj dina kort' är tom",
+      "kalla": "artstcg.se/collections.json 17 dec 2026"
+    }
+  ],
+  "pris": "Ej satt. Webbshop-pris inte omprövat (order-16-dec). Elliot bestämmer innan pris nämns.",
+  "personlig": {
+    "koncept": "svart monter där de graderade korten ligger överst och förseglat står i hyllrader",
+    "drag": "graderade kort i belyst monter med etiketten som produktkort",
+    "rubrikfont": "Unbounded",
+    "brodfont": "Instrument Sans",
+    "acc": "#3d6bff",
+    "bg": "#0b0c10",
+    "hero": "PSA-kapsel med ljussvep"
+  },
+  "status": {
+    "byggd": "2026-12-17",
+    "kontakt": "Instagram-DM av Elliot"
+  }
+}
