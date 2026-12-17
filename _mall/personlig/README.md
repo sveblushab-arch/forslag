@@ -30,3 +30,4 @@ De två ska inte gå att förväxla. Det är hela poängen.
 - Aldrig kundens bilder utan skriftligt lov, aldrig bilder hämtade från andra sajter, aldrig stockfoton.
 - Utan egna bilder bär typografi, färg, CSS och SVG sidan. Det räcker för en premiumkänsla.
 - Genererade bilder får bara visa miljö eller material (mjöl, verktyg, trä), aldrig personer, lokaler eller arbeten som ser ut att vara företagets. Då står "Exempelbilder – era egna bilder läggs in när ni sagt ja." synligt nära bilden. Spara under `<slug>/bilder/`, högst 300 kB styck.
+- `stalgarden.html` – Stålgården Bilservice, Sandviken (påhittad verkstad). Barlow Condensed + Inter, betonggrått och signalorange, regnummerskylt i bokningen. Visar att verkstad ska kännas helt annorlunda än bageri och barberare.
