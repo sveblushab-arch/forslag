@@ -31,3 +31,10 @@ De två ska inte gå att förväxla. Det är hela poängen.
 - Utan egna bilder bär typografi, färg, CSS och SVG sidan. Det räcker för en premiumkänsla.
 - Genererade bilder får bara visa miljö eller material (mjöl, verktyg, trä), aldrig personer, lokaler eller arbeten som ser ut att vara företagets. Då står "Exempelbilder – era egna bilder läggs in när ni sagt ja." synligt nära bilden. Spara under `<slug>/bilder/`, högst 300 kB styck.
 - `stalgarden.html` – Stålgården Bilservice, Sandviken (påhittad verkstad). Barlow Condensed + Inter, betonggrått och signalorange, regnummerskylt i bokningen. Visar att verkstad ska kännas helt annorlunda än bageri och barberare.
+
+## Lärdomar från första dagen (17 dec, 8 sidor)
+- **Ingen mailto i sida.html.** kontroll.py stoppar mottagarens e-post även inuti en `mailto:`-href. Använd tel:, kartlänk och (om den finns) bokningslänk. Skriv därför aldrig en svaghet vars förbättring är "Den nya öppnar mejlet" – den blir osann.
+- **Telefonnummer med mellanslag i kallor/svagheter** ("tel:076-022 66 70", inte "tel:0760226670") – tio siffror i rad stoppas av bygg.py:s ID-nummerspärr.
+- **En lyft-lead behöver befintligSajt.poang ≥ 3.** Bygg aldrig den personliga sidan innan poängen är kontrollerad (Lindström Barbershop byggdes i onödan).
+- **Byggordning som fungerade:** 3 research-agenter (Reco + Firecrawl, ca 20 krediter var) → leveransfiler i scratch → huvudsessionen sätter variant/test/psDatum → en bygg-agent per 1–2 leads med tilldelat rubriktypsnitt och hero-namn (så att kopiespärren inte krockar mellan parallella agenter) → en gemensam kontroll.py och kontaktark med dator+mobil bredvid varandra.
+- Typsnitt: `npm pack @fontsource/<namn>` fungerar från molnet; kopiera woff2 till `<slug>/f/`.
