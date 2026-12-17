@@ -1,5 +1,20 @@
 # Kandidatkö – leads som bara saknar 1–3 kontroller
 
+## Eftermiddagsjakt 17 dec 15:41 – 3 byggda (Klar att skicka till 18 dec), pris-2: B, A, B → nästa nya lead: A
+**Lärdom 17 dec em:** Firecrawl slut → Apify web-fetch (raw) + sajtkoll.py fungerade, men WebFetch läser nu Reco-profiler och många egna sajter gratis – använd WebFetch först och spara Apify till sidkod för sajtkoll. sajtkoll.py:s tel_annat_nummer ger falsklarm när numret skrivs med icke-brytande bindestreck (Interputs, Flyttservice Kalmar) eller avslutande %20 (Ett VVS). #003388 i stil_fran_sajt.py dök upp på två olika WordPress-sajter = temastandard, inte kundens färg.
+Byggda: Solid El (Saltsjöbaden, el, B), Adra Flytt & Städ (Uddevalla, flytt/flyttstäd, A), Alles Fönsterputs (Varberg, B).
+### Nästan klara 17 dec em
+- **Hårfin, Jönköping** (Bokadirekt 4,9 med 5 072 betyg, info@harfin.com, 036-37 81 21, Borgmästargränd 3) – brister VERIFIERADE 17 dec: veckodagarna på engelska på sajten; "hårfin • sedan 1989" och "hårfin • sedan 1994" på samma sida; fredag 8–18 på sajten mot 09–18 på Bokadirekt, lördag "Varierande" mot "Stängt". SAKNAR bolagsform (Borgmästargränd-sökning gav bara andra bolag; hitta.se på numret gav inget). v.52 skönhet: hitta bolaget bakom, sedan klar.
+- **Saba Städtjänst AB, Jönköping** (Reco 4,6/11, info@sabastad.se, © Saba Städtjänst AB; flera knappar → '#', "omnjed" ×3 enligt agent) – SAKNAR öppettider.
+- **Linneby Städ AB, Uddevalla** – saknar tider, hotmail (se 11 dec). Uddevalla städ nu använd 17 dec → efter 31 dec.
+- **Sam Logistik & Städ AB, Nybro** (Reco "Sam Städ AB" 4,7/118, info@samlogistik.se, sajten Mån–Sön 08–18) – bara en brist (adress Reco/sajt), modern sajt.
+- **Daniels Städtjänster Sverige AB, Kungsbacka** (Reco 4,8/108, danielsstad.eu med RUT-regler från 2015/2016) – telefon, e-post och tider ej lästa.
+- **Elektrikern i Karlstad AB** (Reco 4,9/140) – fortfarande inga öppettider (WebSearch 17 dec gav inget).
+- Ej lästa (WebFetch robots): Närke Städ, TIQQE (Örebro), Rainbow Städ (Linköping), Stök Sundsvall, Besas Städ (Trollhättan, 4,9/51).
+### Bortvalda 17 dec em (sök inte igen)
+Moderna/utan brist: Karlskrona Städ & Flytt (sajtkoll 0), GSD Service (båda numren på sajten, inga tider), Wasa Städ, Interputs, Flyttservice Kalmar, Ett VVS, Lova Städ (inga tider), Warmia Snickeri (bara Wix-nummer). Kedja/flera kontor: Städbolaget Kalmar (= Städbolaget Hultsfred, 020-nummer), Virent, Älvis Städ (Umeå/Sundsvall). Spärrad ort: Putsväck (Höganäs), Trygg Flytt (Norrköping). Dreamclean = Hemfrid.
+
+
 ## Del A 17 dec 03:23 – 8 byggda, FÖRSTA DAGEN MED SIGNATUR PERSONLIG 3.0 (egen sida.html per företag), pris-2: A,B,A,B,B,A,A + Maximalt B, Stark A → nästa nya lead: B
 **Lärdom 17 dec:** kontroll.py stoppar mottagarens e-post även i en mailto-href → personliga sidor har ingen mailto (bara tel: + karta); skriv aldrig "Den nya öppnar mejlet" i en svaghet. 10-siffriga nummer utan mellanslag i kallor (tel:0760226670) triggar bygg.py:s ID-nummerspärr → skriv med mellanslag. hitta.se-profilens JSON-LD (openingHoursSpecification, 1 Firecrawl-kredit) kan ge öppettider när Reco saknar dem (Maximalt Rent).
 Byggda: Umeå Cleaning Crew (Umeå), Välstädarna (Enköping), Bostadsskötarna (Uppsala), Larssons Louge (Gnesta, frisör), TM:s Allservice (Virserum), Pedanten (Borås), Maximalt Rent (Helsingborg, fönsterputs), Stark Service Fönsterputs (Höganäs).

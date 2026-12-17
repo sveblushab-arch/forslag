@@ -1,0 +1,297 @@
+{
+  "slug": "adra-flytt-stad-uddevalla",
+  "namn": "Adra Flytt & Städ",
+  "bolag": "Adra Flytt & Städ AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Adra",
+    "Flytt & Städ"
+  ],
+  "tema": "stad",
+  "schemaTyp": "MovingCompany",
+  "adress": "Gräskärrsvägen 19A",
+  "postnr": "451 55",
+  "stad": "Uddevalla",
+  "telefon": "070-969 96 07",
+  "telefonIntl": "+46709699607",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "219 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      18
+    ],
+    [
+      "Tisdag",
+      7,
+      18
+    ],
+    [
+      "Onsdag",
+      7,
+      18
+    ],
+    [
+      "Torsdag",
+      7,
+      18
+    ],
+    [
+      "Fredag",
+      7,
+      18
+    ],
+    [
+      "Lördag",
+      10,
+      16
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Flyttstädning (från-pris)": [
+      [
+        "0–39 kvm",
+        "Flyttstädning med garanti",
+        "från 2 600 kr"
+      ],
+      [
+        "40–49 kvm",
+        "Flyttstädning med garanti",
+        "från 2 700 kr"
+      ],
+      [
+        "50–59 kvm",
+        "Flyttstädning med garanti",
+        "från 3 000 kr"
+      ],
+      [
+        "60–69 kvm",
+        "Flyttstädning med garanti",
+        "från 3 200 kr"
+      ],
+      [
+        "70–79 kvm",
+        "Flyttstädning med garanti",
+        "från 3 400 kr"
+      ],
+      [
+        "80–89 kvm",
+        "Flyttstädning med garanti",
+        "från 3 600 kr"
+      ],
+      [
+        "90–99 kvm",
+        "Flyttstädning med garanti",
+        "från 3 800 kr"
+      ],
+      [
+        "100+ kvm",
+        "Pris efter storlek",
+        "Offert"
+      ]
+    ],
+    "Flytt och mer": [
+      [
+        "Flytt",
+        "Packning och möbelmontering",
+        "Offert"
+      ],
+      [
+        "Transport",
+        "Enskilda möbler och gods",
+        "Offert"
+      ],
+      [
+        "Dödsbo",
+        "Tömning och värdering",
+        "Offert"
+      ],
+      [
+        "Utlandsflytt",
+        "Flytt över gränsen",
+        "Offert"
+      ],
+      [
+        "Magasinering",
+        "Säker förvaring av möbler",
+        "Offert"
+      ],
+      [
+        "Bortforsling",
+        "Till återvinning eller second hand",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "på Reco",
+      "text": "Snittbetyg från 219 omdömen."
+    },
+    {
+      "big": "20 %",
+      "titel": "rabatt på städningen",
+      "text": "När ni anlitar oss för flytten."
+    },
+    {
+      "big": "2019",
+      "titel": "etablerade",
+      "text": "Flytt och flyttstäd i Uddevalla."
+    }
+  ],
+  "faq": [
+    [
+      "Vad kostar flyttstädning?",
+      "Från 2 600 kr för 0–39 kvm och från 3 200 kr för 60–69 kvm. Över 100 kvm får ni ett pris efter storlek."
+    ],
+    [
+      "Finns det tillägg?",
+      "Inglasad balkong +1 400 kr, halvinglasad +1 200 kr, garage +1 100 kr, källarförråd +1 100 kr, persienner +35 kr styck."
+    ],
+    [
+      "Blir det billigare med flytt?",
+      "Ja, anlitar ni oss för flytten får ni 20 % rabatt på flyttstädningen."
+    ],
+    [
+      "Har ni garanti?",
+      "Ja, flyttstädningen har garanti."
+    ]
+  ],
+  "seo": {
+    "title": "Adra Flytt & Städ – flytt och flyttstädning i Uddevalla",
+    "description": "Flyttstädning med fasta från-priser per kvm, flytt, transport, dödsbo och magasinering i Uddevalla. 4,7 på Reco efter 219 omdömen."
+  },
+  "text": {
+    "navTjanster": "Priser",
+    "tjanstRubrik": "Hur stor är bostaden?",
+    "prisNot": "Från-priser för flyttstädning, före RUT-avdrag. Flytt och transport får offert.",
+    "tjanstCta": "Ring och boka",
+    "enhet": "flyttstädning",
+    "enhetPlural": "flyttstädningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Uddevalla oss",
+    "varforRubrik": "4,7 på Reco efter 219 omdömen",
+    "kontaktRubrik": "Ska ni flytta?",
+    "kontaktText": "Ring vardagar 07–18 eller lördag 10–16.",
+    "rubrik": "Flytt och flyttstädning i Uddevalla",
+    "ingress": "Flyttstädning från 2 600 kr, med garanti. Flytt, transport och dödsbo. 4,7 på Reco.",
+    "pitchRubrik": "Adra Flytt & Städ, 4,7 på Reco – men hemsidan och Reco säger olika saker",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 3200,
+    "doman": "adra-flytt.se",
+    "idag": [
+      "Olika lördagstider på hemsidan och Reco",
+      "'15+ år' och 'Etablerat 2019' på samma sida",
+      "Olika adress på hemsidan och Reco",
+      "Menyn Tjänster leder ingenstans"
+    ],
+    "medSida": [
+      "En tid överallt",
+      "En sanning om er",
+      "En adress överallt",
+      "Varje knapp leder rätt"
+    ]
+  },
+  "mejl": {
+    "till": "info@adra-flytt.se",
+    "hej": "Adra Flytt & Städ",
+    "ert": "företaget",
+    "iakttagelse": "Ni har 4,7 på Reco efter 219 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Hemsidan säger lördag 10–16, Reco säger lördag 11–14",
+        "forbattring": "Den nya visar en tid överallt",
+        "kalla": "er hemsida 17 dec ('Lördag: 10:00 - 16:00') och Reco 17 dec ('Lör: 11:00-14:00')"
+      },
+      {
+        "brist": "Startsidan säger 15+ års erfarenhet, sidfoten 'Etablerat 2019'",
+        "forbattring": "Den nya säger samma sak överallt",
+        "kalla": "er hemsida 17 dec ('15+ År av erfarenhet', 'Trygg flytt sedan 2019', 'Etablerat 2019')"
+      }
+    ],
+    "nyttVarde": "En sak till: Reco visar adressen Aftonbrisvägen 8 B, men hemsidan Gräskärrsvägen 19A.",
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt tider",
+        "Samma lördagstid som på Reco."
+      ],
+      [
+        "Priset direkt",
+        "Välj kvm och se från-priset."
+      ],
+      [
+        "En sanning",
+        "Samma fakta på varje sida."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som tre flyttstädningar på 60 kvm",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Adra Flytt & Städ, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-2",
+    "psDatum": "31 december"
+  },
+  "kallor": [
+    "https://www.adra-flytt.se/ (Apify raw + WebFetch 17 dec 2026) – '070-969 96 07' (Kundservice & Bokning), '070-471 96 07' (Växel / Företagskontakt), 'info@adra-flytt.se', 'Gräskärrsvägen 19A, 451 55 Uddevalla', 'Måndag - Fredag: 07:00 - 18:00', 'Lördag: 10:00 - 16:00', 'Söndag: Stängt', '15+ År av erfarenhet', 'Trygg flytt sedan 2019', 'Etablerat 2019', 'Över 170+ recensioner', flyttstädning från 2600 kr (0-39 kvm) till 3800 kr (90-99 kvm), tillägg Inglasad balkong +1400 kr, Garage +1100 kr, Källarförråd +1100 kr, Halvinglasad balkong +1200 kr, Persienner +35 kr/styck, 'När du anlitar oss för din flytt får du 20% rabatt på flyttstädningen!', 'Reokmmendation från vän/familj', menyn Tjänster href '#', '© Adra Flytt & Städ AB'",
+    "https://www.reco.se/adra-flytt-stad-ab (WebFetch 17 dec 2026) – ADRA FLYTT & STÄD AB, 4,7 (219 omdömen), Mån-Fre 07:00-18:00, Lör 11:00-14:00, Sön stängt, 070-471 96 07, 'AFTONBRISVÄGEN 8 B, 451 61 Uddevalla'"
+  ],
+  "status": {
+    "byggd": "2026-12-17",
+    "kopsignal": 5,
+    "signaler": "Lyft: olika lördagstider och adress sajt/Reco + motsägelse 15+ år/2019 +2, 219 omdömen på Reco +2, bransch där kunder söker själva +1",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.adra-flytt.se/",
+    "poang": 7,
+    "kontrollerad": "2026-12-17",
+    "brister": [
+      "tider_olika (sajt Lördag 10–16 / Reco Lör 11–14)",
+      "adress_olika (sajt Gräskärrsvägen 19A / Reco Aftonbrisvägen 8 B)",
+      "motsagelse ('15+ År av erfarenhet' / 'Etablerat 2019')",
+      "doda_lankar (menyn Tjänster → '#')",
+      "gammalt_ar (sajtkoll ©-år 2023)"
+    ]
+  },
+  "underlag": {
+    "om": "Flyttfirma och flyttstäd i Uddevalla, etablerad 2019. Flyttstädning med garanti och fasta från-priser per kvm, 20 % rabatt på städningen vid flytt. Flytt med packning och möbelmontering, transport, dödsbo, utlandsflytt, magasinering och bortforsling.",
+    "orter": "Uddevalla",
+    "personer": null,
+    "varumarke": "Mörkblå och rosa på sajten (byggd av Svensk Media Partner)"
+  },
+  "personlig": {
+    "koncept": "Adra mäter en flyttstädning i kvadratmeter: sidan är brun flyttkartong med en kvm-väljare som visar deras egna från-priser, tejpad med mörkblått.",
+    "drag": "kvm-väljare på flyttkartong",
+    "rubrikfont": "Familjen Grotesk",
+    "brodfont": "Inter",
+    "acc": "#1d2f4f",
+    "bg": "#b98d5e",
+    "hero": "kartong med kvm-väljare",
+    "knapp": "#1d2f4f",
+    "jamfordMed": "gefleborgs-flyttservice-gavle"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "slug": "alles-fonsterputs-varberg",
+  "namn": "Alles Fönsterputs",
+  "bolag": "Alles Fönsterputs AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Alles",
+    "Fönsterputs"
+  ],
+  "tema": "stad",
+  "schemaTyp": "LocalBusiness",
+  "adress": "Västgötagatan 98",
+  "postnr": "432 39",
+  "stad": "Varberg",
+  "telefon": "076-047 30 89",
+  "telefonIntl": "+46760473089",
+  "bokning": null,
+  "instagram": "https://www.instagram.com/allesfonsterputs",
+  "facebook": "https://www.facebook.com/allesfonsterputs",
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "23 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7,
+      17
+    ],
+    [
+      "Tisdag",
+      7,
+      17
+    ],
+    [
+      "Onsdag",
+      7,
+      17
+    ],
+    [
+      "Torsdag",
+      7,
+      17
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Det vi putsar": [
+      [
+        "Fönster ute och inne",
+        "Utvändigt och invändigt",
+        "Fastpris"
+      ],
+      [
+        "Inglasade altaner och uterum",
+        "Balkonger, altaner, uterum",
+        "Fastpris"
+      ],
+      [
+        "Växthus och orangerier",
+        "Glas runt om",
+        "Fastpris"
+      ],
+      [
+        "Butiksfönster och kontor",
+        "För företag",
+        "Fastpris"
+      ],
+      [
+        "Glasräcken",
+        "Och andra glasytor",
+        "Fastpris"
+      ],
+      [
+        "Entrétak i glas",
+        "Ovanför dörren",
+        "Fastpris"
+      ]
+    ],
+    "Särskilda jobb": [
+      [
+        "Byggarbetsplatser",
+        "Före slutbesiktning eller inflytt",
+        "Fastpris"
+      ],
+      [
+        "Hög höjd",
+        "Upp till 18 meter utan stege",
+        "Fastpris"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "på Reco",
+      "text": "Snittbetyg från verifierade kunder."
+    },
+    {
+      "big": "0",
+      "titel": "abonnemang",
+      "text": "Boka när ni behöver, ingen bindningstid."
+    },
+    {
+      "big": "18 m",
+      "titel": "utan stege",
+      "text": "Renvatten och lång stång för höga fönster."
+    }
+  ],
+  "faq": [
+    [
+      "Var putsar ni?",
+      "I Halland och Västra Götaland, för privatpersoner och företag."
+    ],
+    [
+      "Måste jag ha abonnemang?",
+      "Nej. Inga abonnemang, bindningstider eller dolda avgifter."
+    ],
+    [
+      "Hur vet jag vad det kostar?",
+      "Ni får ett fast pris innan vi kommer."
+    ],
+    [
+      "Drar ni RUT?",
+      "Ja, RUT-avdraget görs direkt på fakturan."
+    ]
+  ],
+  "seo": {
+    "title": "Alles Fönsterputs – fönsterputs i Varberg och Halland",
+    "description": "Fönsterputs utan abonnemang i Halland och Västra Götaland. Fastpris innan vi kommer, RUT direkt på fakturan. 4,7 på Reco."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Vad ska bli rent?",
+    "prisNot": "Fast pris innan vi kommer. RUT-avdraget görs direkt på fakturan.",
+    "tjanstCta": "Ring och boka",
+    "enhet": "putsning",
+    "enhetPlural": "putsningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Halland oss",
+    "varforRubrik": "4,7 på Reco",
+    "kontaktRubrik": "Dags för rena fönster?",
+    "kontaktText": "Ring vardagar 07–17 så får ni ett fast pris.",
+    "rubrik": "Fönsterputs i Varberg och Halland",
+    "ingress": "Utan abonnemang. Fast pris innan vi kommer, RUT direkt på fakturan. 4,7 på Reco.",
+    "pitchRubrik": "Alles Fönsterputs, 4,7 på Reco – men kontaktknappen säger 'KONTAKTA 0SS'",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 900,
+    "doman": "allesfonsterputs.com",
+    "idag": [
+      "Knappen säger 'KONTAKTA 0SS' med en nolla",
+      "Testtext 'some-randome-random' i formuläret",
+      "'Om oss' leder tillbaka till startsidan",
+      "Ingen adress på sidan"
+    ],
+    "medSida": [
+      "Rätt stavat",
+      "Inga testtexter",
+      "Varje länk leder rätt",
+      "Adressen synlig"
+    ]
+  },
+  "mejl": {
+    "till": "info@allesfonsterputs.com",
+    "hej": "Alles Fönsterputs",
+    "ert": "företaget",
+    "iakttagelse": "Alles Fönsterputs har 4,7 på Reco.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Kontaktknappen säger 'KONTAKTA 0SS', med en nolla",
+        "forbattring": "Den nya är rätt stavad",
+        "kalla": "er hemsida 17 dec (knappen 'KONTAKTA 0SS' på startsidan och på /kontakta-oss)"
+      },
+      {
+        "brist": "I formuläret står testtexten 'some-randome-random'",
+        "forbattring": "Den nya har inga testtexter",
+        "kalla": "er hemsida 17 dec (/kontakta-oss: 'some-randome-random' ovanför 'Ja, jag vill få nyheter om kampanjer.')"
+      }
+    ],
+    "nyttVarde": "En sak till: båda länkarna 'Om oss' leder tillbaka till startsidan, och adressen från Reco står ingenstans på sidan.",
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Förtroende",
+        "Inga stavfel eller testtexter."
+      ],
+      [
+        "Om er",
+        "En riktig sida om er två."
+      ],
+      [
+        "Adressen synlig",
+        "Samma som på Reco."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Alles Fönsterputs, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-2",
+    "psDatum": "31 december"
+  },
+  "kallor": [
+    "https://allesfonsterputs.com (WebFetch 17 dec 2026) – telefon 076-047 30 89 (tel-länk), info@allesfonsterputs.com, 'Fönsterputs - på dina villkor.', 'Inga abonnemang, bindningstider eller dolda avgifter.', 'Fastpris innan vi kommer', 'RUT-avdrag direkt på fakturan', 'hela Halland och Västra Götaland', knappen 'KONTAKTA 0SS', rubriken 'Personerna bakom Alles Fönsterputs', ingen adress och ingen ©-rad",
+    "https://allesfonsterputs.com/kontakta-oss (Apify raw + WebFetch 17 dec 2026) – 'Öppettider Måndag - Fredag 07:00 - 17:00 Lördag - Söndag Stängt', 'some-randome-random' ovanför 'Ja, jag vill få nyheter om kampanjer.', 'KONTAKTA 0SS', båda 'Om oss'-länkarna → /startsida",
+    "https://allesfonsterputs.com/tj-nster (WebFetch 17 dec 2026) – Utvändiga och invändiga fönster, Inglasade altaner balkonger och uterum, Växthus och orangerier, Butiksfönster och kontorslokaler, Glasräcken och andra glasytor, Entrétak i glas, byggarbetsplatser, hög höjd upp till 18 meter med renvatten utan stege",
+    "https://www.reco.se/alles-fonsterputs-ab (agent WebFetch 17 dec 2026) – Alles Fönsterputs AB, 4,7 (23 omdömen), 076-047 30 89, Västgötagatan 98, 432 39 Varberg, inga tider",
+    "bolagsfakta.se sökträff 17 dec 2026 – 'Alles Fonsterputs AB'"
+  ],
+  "status": {
+    "byggd": "2026-12-17",
+    "kopsignal": 4,
+    "signaler": "Lyft: stavfel i knappen + testtext + Om oss → startsidan +2, digitalt aktiv (Instagram/Facebook, bokningsformulär) +1, bransch där kunder söker själva +1; 23 omdömen 0",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://allesfonsterputs.com/",
+    "poang": 7,
+    "kontrollerad": "2026-12-17",
+    "brister": [
+      "stavfel ('KONTAKTA 0SS')",
+      "mallrest ('some-randome-random' i formuläret)",
+      "doda_lankar ('Om oss' → /startsida)",
+      "ingen_beskrivning (sajtkoll)"
+    ]
+  },
+  "underlag": {
+    "om": "Fönsterputs i Halland och Västra Götaland för privatpersoner och företag, utan abonnemang. Fastpris innan de kommer, RUT direkt på fakturan, miljövänliga medel, renvatten och lång stång upp till 18 meter. Grundare Valmir Sahiti (23) och Altin Malsiu (25) enligt sajten.",
+    "orter": "Varberg, Halland, Västra Götaland",
+    "personer": "Valmir och Altin (grundare)",
+    "varumarke": "Blått på sajten (one.com)"
+  },
+  "personlig": {
+    "koncept": "Alles Fönsterputs putsar längs Hallandskusten: sidan är en vinterkväll över Kattegatt i djupblått, där en enda ren ruta i solnedgångsorange bär numret och fastpriset.",
+    "drag": "västkustkväll med en ren ruta",
+    "rubrikfont": "Syne",
+    "brodfont": "Nunito Sans",
+    "acc": "#f08a4b",
+    "bg": "#14213d",
+    "hero": "kväll över Kattegatt",
+    "knapp": "#f08a4b",
+    "jamfordMed": "stark-service-fonsterputs-hoganas"
+  }
+}
