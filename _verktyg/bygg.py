@@ -68,6 +68,13 @@ def kontrollera(d):
             fel("mejl.svagheter: varje punkt behöver brist, forbattring och kalla")
     if len((d.get("mejl") or {}).get("svagheter") or []) > 2:
         fel("mejl.svagheter: högst 2 punkter")
+    # Stark brist för Lyft (Elliots ja 17 dec 16:20) – samma regel som sista_kontroll.py
+    _fore = ROT / "_verktyg" / "personlig_fore_18dec.txt"
+    _undantag = {r.strip() for r in _fore.read_text().splitlines() if r.strip() and not r.startswith("#")} if _fore.exists() else set()
+    _sv = (d.get("mejl") or {}).get("svagheter") or []
+    if d.get("typ") == "lyft" and not d.get("prisVersion") and d.get("slug") not in _undantag and not besok:
+        if not _sv or str(_sv[0].get("styrka", "")).strip().lower() != "stark":
+            fel("Lyft kräver en stark brist först: mejl.svagheter[0].styrka = \"stark\" (stavfel eller en saknad rad räcker inte) – se kallor-och-svagheter.md")
     if len((d.get("besok") if besok else d["mejl"])["fordelar"]) != 4:
         fel("mejl.fordelar ska ha 4 punkter")
     # 16 dec: 4 av 10 sidor underkändes av kontroll.py ("mottagarens adress läcker") för att e-postadressen

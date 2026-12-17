@@ -71,6 +71,13 @@ def kontrollera(slug, nr):
         sv = (data.get("mejl") or {}).get("svagheter") or []
         if not (1 <= len(sv) <= 2) or not all(x.get("brist") and x.get("forbattring") and x.get("kalla") for x in sv):
             fel.append("mejl.svagheter saknas eller ofullständig (1–2 punkter med brist, forbattring, kalla)")
+        # Stark brist för Lyft (Elliots ja 17 dec 16:20): nya Lyft-leads (utan prisVersion, inte 17 dec-leaden)
+        # måste ha en stark brist först – två småsaker (stavfel, saknad rad) räcker inte för priset.
+        fore = ROT / "_verktyg" / "personlig_fore_18dec.txt"
+        undantag = {r.strip() for r in fore.read_text().splitlines() if r.strip() and not r.startswith("#")} if fore.exists() else set()
+        if data.get("typ") == "lyft" and not data.get("prisVersion") and slug not in undantag:
+            if not sv or str(sv[0].get("styrka", "")).strip().lower() != "stark":
+                fel.append("Lyft utan stark brist först (mejl.svagheter[0].styrka = \"stark\") – se 'STARK BRIST KRÄVS FÖR LYFT' i kallor-och-svagheter.md; sätt stage 'Väntar (svag Lyft)'")
         ord_ = len(re.sub(r"https?://\S+", "", body.split("Varma hälsningar")[0]).split())
         if ord_ > 150:
             fel.append(f"förstamejlet har {ord_} ord före signaturen – högst 150")
