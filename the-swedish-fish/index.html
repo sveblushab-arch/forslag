@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Swedish Fish – TCG-butiken som öppnar packen live (förslag)</title>
+<link rel="preconnect" href="https://theswedishfish.se">
+<style>
+@font-face{font-family:An;font-display:swap;src:url(f/anton-latin-400-normal.woff2)}
+@font-face{font-family:Ba;font-weight:500;font-display:swap;src:url(f/barlow-latin-500-normal.woff2)}@font-face{font-family:Ba;font-weight:700;font-display:swap;src:url(f/barlow-latin-700-normal.woff2)}
+:root{--bg:#06162d;--yta:#0c2346;--ink:#fff;--mut:#b5c3dc;--rod:#e4262c;--gul:#ffcd00;--bla:#1f6fd1;--top:44px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 80px)}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.6 Ba,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3,.an{font-family:An,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.98}
+h2{font-size:clamp(38px,5.4vw,68px)}
+h2 i{font-style:normal;color:var(--gul)}
+.rub{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:34px}
+.rub p{color:var(--mut);max-width:56ch;margin-top:10px}
+.rub a.l{font-weight:700;color:var(--gul);text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.rub a.l:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--gul);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;background:var(--gul);color:#111;font:700 18px Ba,sans-serif;text-decoration:none;border-radius:6px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:transform .12s ease-out}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(1px)}
+.btn.r{background:var(--rod);color:#fff}.btn.v{background:#fff;color:#111}
+.fv{position:fixed;top:0;left:0;right:0;z-index:30;height:var(--top);display:flex;align-items:center;justify-content:center;gap:12px;padding:0 14px;background:var(--gul);color:#111;font-size:14px}
+.fv a{font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.nav{position:fixed;top:var(--top);left:0;right:0;z-index:20;background:rgba(6,22,45,.94);border-bottom:3px solid var(--rod)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:76px}
+.lg{display:flex;align-items:center;gap:10px;text-decoration:none}
+.lg img{width:62px;height:62px}
+.lg span{font:400 22px/1 An,sans-serif;text-transform:uppercase;color:var(--gul)}
+.nav ul{display:flex;gap:2px;list-style:none}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-weight:700;font-size:15px;text-decoration:none;border-radius:6px;color:#dce5f5}
+.nav ul a:hover{background:var(--yta);color:#fff}
+.nav .btn{min-height:44px;font-size:15px;padding:0 18px;background:#9146ff;color:#fff}
+main{padding-top:calc(var(--top) + 79px)}
+/* hero: sändningsbild */
+.hero{position:relative;overflow:hidden;padding:56px 0 80px}
+.sol{position:absolute;right:-12%;top:50%;width:min(1100px,120vw);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;
+ background:repeating-conic-gradient(from 0deg,#d81f26 0 9deg,#f4f1ea 9deg 18deg);opacity:.95;
+ -webkit-mask:radial-gradient(circle,#000 0 34%,rgba(0,0,0,.55) 52%,transparent 70%);mask:radial-gradient(circle,#000 0 34%,rgba(0,0,0,.55) 52%,transparent 70%);animation:vrid 2.4s .1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes vrid{from{transform:translateY(-50%) rotate(-40deg) scale(.85);opacity:0}to{transform:translateY(-50%) rotate(0) scale(1);opacity:.95}}
+.hero .w{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.on{display:inline-flex;align-items:center;gap:10px;background:#000;border:2px solid var(--rod);padding:6px 14px 6px 10px;font:700 15px Ba,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.on:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--rod)}
+.hero h1{font-size:clamp(48px,7vw,98px);margin:18px 0 18px;text-shadow:0 4px 0 rgba(0,0,0,.35)}
+.hero h1 i{font-style:normal;color:var(--gul)}
+.hero p.in{font-size:20px;color:#dbe4f4;max-width:44ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.fisk{position:relative;justify-self:center;width:min(440px,90%)}
+.fisk img{width:100%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.ltr{position:absolute;left:-8%;bottom:6%;display:flex;min-height:44px;text-decoration:none;align-items:stretch;font:700 15px Ba,sans-serif;text-transform:uppercase;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.ltr b{display:flex;align-items:center;background:var(--rod);padding:10px 14px;letter-spacing:.05em}
+.ltr span{display:flex;align-items:center;background:#fff;color:#111;padding:10px 16px}
+/* packväggen */
+section{padding:92px 0}
+.vagg{background:#0a1d3a;background-image:radial-gradient(rgba(255,255,255,.07) 2px,transparent 2.5px);background-size:28px 28px;border:3px solid #153563;border-radius:14px;padding:34px 28px 22px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 20px}
+.pk{position:relative;text-decoration:none;display:grid;justify-items:center;gap:10px;padding-top:14px;transition:transform .15s ease-out}
+.pk:hover{transform:translateY(-4px) rotate(-1.5deg)}
+.krok{position:absolute;top:0;left:50%;width:34px;height:12px;margin-left:-17px;border:3px solid #9fb1cf;border-bottom:0;border-radius:10px 10px 0 0}
+.pk img{width:100%;aspect-ratio:1;object-fit:contain;mix-blend-mode:lighten}
+.lapp{display:grid;justify-items:center;text-align:center;background:#fff;color:#111;border-radius:4px;padding:6px 8px;width:100%;line-height:1.25}
+.lapp b{font-size:14px}.lapp em{font:400 20px An,sans-serif;font-style:normal;color:var(--rod)}
+/* kort */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.kt{display:flex;flex-direction:column;text-decoration:none;background:var(--yta);border-radius:12px;overflow:hidden;border:2px solid #17386a;transition:transform .15s ease-out,border-color .15s}
+.kt:hover{transform:translateY(-3px);border-color:var(--gul)}
+.kt .bi{display:block;aspect-ratio:1;background:#000;overflow:hidden}
+.kt img{width:100%;height:100%;object-fit:cover}
+.kt .tx{display:grid;gap:6px;padding:14px 16px 16px;flex:1;align-content:start}
+.kt b{font-size:16px;line-height:1.3}
+.kt .pr{display:flex;gap:10px;align-items:baseline;margin-top:auto;padding-top:6px}
+.kt em{font:400 24px An,sans-serif;font-style:normal;color:var(--gul)}
+.kt s{color:var(--mut);font-size:15px}
+/* live */
+.live{background:linear-gradient(180deg,#0b0b12,#160b24)}
+.live .w{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.live .rub{grid-column:1/-1;margin-bottom:10px}
+.ev{position:relative;border-radius:12px;overflow:hidden;border:2px solid #3a2a5e;text-decoration:none;display:flex;flex-direction:column;background:#120d22}
+.ev .bi{aspect-ratio:1;background:#000}.ev img{width:100%;height:100%;object-fit:cover}
+.ev .tx{padding:16px}.ev b{font:400 26px/1.05 An,sans-serif;text-transform:uppercase}
+.ev p{color:#cbbfe6;font-size:15px;margin-top:6px}.ev em{display:block;font:400 26px An,sans-serif;font-style:normal;color:var(--gul);margin-top:8px}
+.ev .tag{position:absolute;top:12px;left:12px;background:#9146ff;color:#fff;font:700 13px Ba,sans-serif;text-transform:uppercase;padding:4px 10px;border-radius:4px;letter-spacing:.05em}
+/* gradering */
+.grad .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.biljetter{display:grid;gap:16px}
+.bilj{display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:18px;background:#fff;color:#111;border-radius:10px;padding:14px 20px 14px 14px;text-decoration:none;position:relative;transition:transform .15s ease-out}
+.bilj:hover{transform:translateX(4px)}
+.bilj:after{content:"";position:absolute;right:120px;top:10px;bottom:10px;border-left:2px dashed #c8cfdb}
+.bilj img{width:96px;height:96px;object-fit:cover;border-radius:6px}
+.bilj b{font-size:18px}.bilj small{display:block;color:#555;font-size:14px}
+.bilj em{font:400 30px An,sans-serif;font-style:normal;color:var(--rod);min-width:90px;text-align:right}
+/* förslag */
+.fs{background:#fff;color:#111}
+.fs .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px}
+.fs h2{color:#111}
+.fs p.in{color:#4a5466;margin-top:14px;max-width:62ch}
+.fs ol{list-style:none;margin-top:26px;display:grid;gap:16px}
+.fs li{display:grid;grid-template-columns:40px 1fr;gap:12px}
+.fs li:before{content:"";width:28px;height:28px;margin-top:2px;background:var(--rod);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.fs li b{display:block}.fs li span{color:#4a5466}
+.fs code{background:#fff3c2;padding:1px 6px;border-radius:4px;font-family:inherit;font-weight:700}
+.ja{background:var(--bg);color:#fff;border-radius:14px;padding:30px;align-self:start}
+.ja h3{font-size:34px}.ja p{color:var(--mut);margin-top:10px}
+.ja small{display:block;margin-top:16px;color:var(--mut);font-size:14px}
+footer{padding:30px 0 44px;color:var(--mut);font-size:14px;border-top:1px solid #17386a}
+footer p+p{margin-top:6px}
+@media(max-width:1000px){.vagg{grid-template-columns:repeat(4,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav ul{display:none}}
+@media(max-width:860px){.hero .w,.grad .w,.fs .w{grid-template-columns:1fr}.live .w{grid-template-columns:1fr 1fr}.fisk{width:min(320px,80%)}.sol{right:-50%;top:62%}}
+@media(max-width:620px){:root{--top:52px}.w{padding:0 16px}.fv{font-size:13px;line-height:1.3;text-align:center}.fv .lg2{display:none}
+ .lg span{display:none}.lg img{width:52px;height:52px}section{padding:64px 0}.hero{padding:30px 0 60px}.btn{width:100%;clip-path:none}.nav .btn{width:auto}
+ .vagg{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px;padding:22px 12px 14px}.lapp b{font-size:13px}.lapp em{font-size:17px}
+ .grid{gap:10px}.kt .tx{padding:10px}.kt b{font-size:14px}.kt em{font-size:20px}.live .w{grid-template-columns:1fr}
+ .bilj{grid-template-columns:64px 1fr auto;gap:12px;padding:10px 14px 10px 10px}.bilj img{width:64px;height:64px}.bilj:after{display:none}.bilj b{font-size:16px}.bilj em{font-size:24px;min-width:0}.ja{padding:22px}.ltr{left:0;font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="fv"><span><b>Förhandsvisning</b> – förslag till The Swedish Fish<span class="lg2">, inte er officiella webbplats</span>.</span><a href="#forslag">Om förslaget</a></div>
+<header class="nav"><div class="w">
+ <a class="lg" href="#top"><img src="https://theswedishfish.se/wp-content/uploads/2025/07/cropped-Nytt-projekt-2.avif" alt="The Swedish Fish" width="512" height="512"><span>The Swedish Fish</span></a>
+ <ul><li><a href="#packvaggen">Booster packs</a></li><li><a href="#boxar">ETB och boxar</a></li><li><a href="#live">Live</a></li><li><a href="#gradering">Gradering</a></li><li><a href="#sport">Sportkort</a></li></ul>
+ <a class="btn" href="https://www.twitch.tv/theswedishfishofficial">Följ på Twitch</a>
+</div></header>
+<main id="top">
+<div class="hero"><span class="sol" aria-hidden="true"></span><div class="w">
+ <div>
+  <span class="on">Twitch-streamer och TCG-butik</span>
+  <h1>Packen öppnas <i>live</i>. Korten skickas hem.</h1>
+  <p class="in">Pokémon, One Piece, Lorcana och sportkort. Köp ett pack, häng med i en boxbreak på Twitch eller skicka in dina kort för gradering hos PSA och Beckett.</p>
+  <div class="cta"><a class="btn r" href="#packvaggen">Se packväggen</a><a class="btn v" href="#gradering">Gradera dina kort</a></div>
+ </div>
+ <div class="fisk"><img src="https://theswedishfish.se/wp-content/uploads/2025/07/cropped-Nytt-projekt-2.avif" alt="The Swedish Fish" width="512" height="512"><a class="ltr" href="https://www.twitch.tv/theswedishfishofficial"><b>Twitch</b><span>theswedishfishofficial</span></a></div>
+</div></div>
+
+<section id="packvaggen"><div class="w">
+ <div class="rub"><div><h2>Pack<i>väggen</i></h2><p>Lösa booster packs, mest köpta först. Ta ett pack, eller tio.</p></div><a class="l" href="https://theswedishfish.se/product-category/pokemon/booster-packs/">Alla booster packs →</a></div>
+ <div class="vagg"><a class="pk" href="https://theswedishfish.se/product/destined-rivals-live-premiere-friday-20-00/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2025/05/image-6.webp" alt="Pokemon Destined Rivals Booster Pack" loading="lazy" width="300" height="300"><span class="lapp"><b>Destined Rivals</b><em>149 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/ascended-heroes-booster-pack/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2026/01/ahah.webp" alt="Pokemon Ascended Heroes Booster Pack" loading="lazy" width="300" height="300"><span class="lapp"><b>Ascended Heroes</b><em>199 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/mega-evolution-booster-pack/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2025/10/packss.webp" alt="Pokemon Mega Evolution Booster Pack" loading="lazy" width="300" height="300"><span class="lapp"><b>Mega Evolution</b><em>139 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/journey-together-booster-pack/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2025/03/image-2.webp" alt="Pokemon Journey Together Booster Pack" loading="lazy" width="300" height="300"><span class="lapp"><b>Journey Together</b><em>89 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/prismatic-evolutions-booster-pack/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2025/01/image-3.webp" alt="Pokemon Prismatic Evolutions Booster Pack" loading="lazy" width="300" height="300"><span class="lapp"><b>Prismatic Evolutions</b><em>229 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-30th-celebration-booster-pack/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2026/09/30th-1.webp" alt="Pokemon 30th Celebration: Booster Pack" loading="lazy" width="300" height="300"><span class="lapp"><b>30th Celebration:</b><em>169 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-mega-dream-ex-booster-pack-japanese/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2025/12/Pok-mon-TCG-Mega-Dream-ex-Booster-Japansk-1.webp" alt="Pokemon Mega Dream Ex Booster Pack (Japanese)" loading="lazy" width="300" height="300"><span class="lapp"><b>Mega Dream Ex (Japanese)</b><em>149 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pitch-black-jackpot-hunt/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2024/07/j-hunt.webp" alt="Pitch Black Jackpot Hunt" loading="lazy" width="300" height="300"><span class="lapp"><b>Pitch Black Jackpot Hunt</b><em>499 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-delta-reign-booster-pack/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2026/11/delta-pack.webp" alt="Pokemon Delta Reign: Booster Pack" loading="lazy" width="300" height="300"><span class="lapp"><b>Delta Reign:</b><em>89 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/surging-sparks-booster-pack/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2025/09/image-1.webp" alt="Pokemon Surging Sparks Booster Pack" loading="lazy" width="300" height="300"><span class="lapp"><b>Surging Sparks</b><em>129 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-storm-emeralda-booster-pack-japanese/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2026/08/storm-pc.webp" alt="Pokemon Storm Emeralda Booster Pack (Japanese)" loading="lazy" width="300" height="300"><span class="lapp"><b>Storm Emeralda (Japanese)</b><em>79 kr</em></span></a><a class="pk" href="https://theswedishfish.se/product/pokemon-30th-celebration-booster-pack-japanese/"><span class="krok"></span><img src="https://theswedishfish.se/wp-content/uploads/2026/09/packuu.webp" alt="Pokemon 30th Celebration: Booster Pack (Japanese)" loading="lazy" width="300" height="300"><span class="lapp"><b>30th Celebration: (Japanese)</b><em>149 kr</em></span></a></div>
+</div></section>
+
+<section id="boxar" style="padding-top:0"><div class="w">
+ <div class="rub"><div><h2>ETB och <i>boxar</i></h2><p>Elite Trainer Boxar på rea just nu.</p></div><a class="l" href="https://theswedishfish.se/product-category/pokemon/etbs-and-boxes/">Alla ETB och boxar →</a></div>
+ <div class="grid"><a class="kt" href="https://theswedishfish.se/product/pokemon-151-etb/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/07/etbb.webp" alt="Pokemon 151 ETB" loading="lazy" width="400" height="400"></span><span class="tx"><b>Pokemon 151 ETB</b><span class="pr"><s>5 799 kr</s><em>5 699 kr</em></span></span></a><a class="kt" href="https://theswedishfish.se/product/pokemon-ascended-heroes-etb/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/02/asdas.webp" alt="Pokemon Ascended Heroes ETB" loading="lazy" width="400" height="400"></span><span class="tx"><b>Pokemon Ascended Heroes ETB</b><span class="pr"><s>2 299 kr</s><em>2 199 kr</em></span></span></a><a class="kt" href="https://theswedishfish.se/product/pokemon-30th-celebrations-etb/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/11/30thh.webp" alt="Pokemon 30th Celebrations ETB" loading="lazy" width="400" height="400"></span><span class="tx"><b>Pokemon 30th Celebrations ETB</b><span class="pr"><s>1 799 kr</s><em>1 699 kr</em></span></span></a><a class="kt" href="https://theswedishfish.se/product/pokemon-destined-rivals-etb/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/08/drdr.webp" alt="Pokemon Destined Rivals ETB" loading="lazy" width="400" height="400"></span><span class="tx"><b>Pokemon Destined Rivals ETB</b><span class="pr"><s>1 599 kr</s><em>1 499 kr</em></span></span></a></div>
+</div></section>
+
+<section class="live" id="live"><div class="w">
+ <div class="rub"><div><h2>Live <i>på Twitch</i></h2><p>Det som gör er butik till något mer än en butik: man kan vara med när det dras.</p></div><a class="l" href="https://www.twitch.tv/theswedishfishofficial">Till Twitch-kanalen →</a></div>
+ <a class="ev" href="https://theswedishfish.se/product/pitch-black-jackpot-hunt/"><span class="tag">Jackpot</span><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2024/07/j-hunt.webp" alt="Pitch Black Jackpot Hunt" loading="lazy"></span><span class="tx"><b>Pitch Black Jackpot Hunt</b><p>Dra Mega Darkrai SIR och vinn jackpotten.</p><em>499 kr</em></span></a>
+ <a class="ev" href="https://theswedishfish.se/product/star-wars-topps-chrome-2026-hobby-boxbreak-friday-18-00/"><span class="tag">Boxbreak</span><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/10/topps-chromeee.webp" alt="Star Wars Topps Chrome 2026 Hobby Boxbreak" loading="lazy"></span><span class="tx"><b>Star Wars Topps Chrome 2026</b><p>Köp en plats i boxbreaken och se boxen öppnas live.</p><em>399 kr</em></span></a>
+ <a class="ev" href="https://theswedishfish.se/product/mystery-box/"><span class="tag">Mystery Box</span><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2022/09/XXL.webp" alt="Pokemon Mystery Box" loading="lazy"></span><span class="tx"><b>Pokémon Mystery Box</b><p>Välj hur stor lådan ska vara, vi packar den.</p><em>1 500–10 000 kr</em></span></a>
+</div></section>
+
+<section class="grad" id="gradering"><div class="w">
+ <div><h2>Gradera <i>dina kort</i></h2><p class="in" style="color:var(--mut);margin-top:14px;max-width:46ch">Skicka in via oss till PSA eller Beckett. Låt oss rengöra ytan först om kortet behöver det.</p>
+  <div class="cta"><a class="btn" href="https://theswedishfish.se/product-category/grading/">Till gradering</a></div></div>
+ <div class="biljetter"><a class="bilj" href="https://theswedishfish.se/product/psa-grading/"><img src="https://theswedishfish.se/wp-content/uploads/2026/09/psapsa.webp" alt="" loading="lazy"><span><b>PSA Grading - Value</b><small>Pokémon och sportkort</small></span><em>749 kr</em></a><a class="bilj" href="https://theswedishfish.se/product/beckett-grading/"><img src="https://theswedishfish.se/wp-content/uploads/2025/09/beckett.webp" alt="" loading="lazy"><span><b>Beckett Grading (TCG ONLY)</b><small>Bara TCG</small></span><em>449 kr</em></a><a class="bilj" href="https://theswedishfish.se/product/pre-grading-surface-clean/"><img src="https://theswedishfish.se/wp-content/uploads/2026/11/gradidd.webp" alt="" loading="lazy"><span><b>Pre-Grading Surface Clean</b><small>Före inskick</small></span><em>50 kr</em></a></div>
+</div></section>
+
+<section id="sport" style="padding-top:20px"><div class="w">
+ <div class="rub"><div><h2>Sport<i>kort</i></h2><p>F1, Champions League, NBA och NHL. Hobby boxar från Topps och Upper Deck.</p></div><a class="l" href="https://theswedishfish.se/product-category/sports/">Alla sportkort →</a></div>
+ <div class="grid"><a class="kt" href="https://theswedishfish.se/product/topps-finest-formula-1-2026-hobby-box/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/11/f111.webp" alt="Topps Finest Formula 1 2026 - Hobby Box" loading="lazy" width="400" height="400"></span><span class="tx"><b>Topps Finest Formula 1 2026 - Hobby Box</b><span class="pr"><em>4 999 kr</em></span></span></a><a class="kt" href="https://theswedishfish.se/product/topps-stadium-club-chrome-uefa-champions-league-2025-26-hobby-box/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/11/SFACUVXC.webp" alt="Topps Stadium Club Chrome UEFA Champions League 2025/26 - Hobby Box" loading="lazy" width="400" height="400"></span><span class="tx"><b>Topps Stadium Club Chrome UEFA Champions League 2025/26 - Hobby Box</b><span class="pr"><s>3 999 kr</s><em>3 899 kr</em></span></span></a><a class="kt" href="https://theswedishfish.se/product/topps-nba-basketball-flagship-2026-27-hobby-box-pre-order/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/11/hobbybyb.webp" alt="Topps NBA Basketball Flagship 2026/27 - Hobby Box" loading="lazy" width="400" height="400"></span><span class="tx"><b>Topps NBA Basketball Flagship 2026/27 - Hobby Box</b><span class="pr"><s>2 999 kr</s><em>2 899 kr</em></span></span></a><a class="kt" href="https://theswedishfish.se/product/2025-26-upper-deck-sp-authentic-hobby-2-autographs-guaranteed/"><span class="bi"><img src="https://theswedishfish.se/wp-content/uploads/2026/06/Nytt-projekt-2-1.webp" alt="2025-26 Upper Deck SP Authentic Hobby - 2 Autographs Guaranteed" loading="lazy" width="400" height="400"></span><span class="tx"><b>2025-26 Upper Deck SP Authentic Hobby - 2 Autographs Guaranteed</b><span class="pr"><em>2 999 kr</em></span></span></a></div>
+</div></section>
+
+<section class="fs" id="forslag"><div class="w">
+ <div>
+  <h2>Om förslaget</h2>
+  <p class="in">Hej! Jag heter Elliot och bygger webbshoppar, hemsidor och reklamvideor via SveBlush. Den här sidan är ett förslag jag gjort till er utan att ni bett om det. Loggan, produkterna, bilderna och priserna är era egna från theswedishfish.se den 17 december, och allt länkar till er riktiga butik.</p>
+  <ol>
+   <li><div><b>Riktiga kontaktuppgifter.</b><span>I dag står mallens exempeltext kvar i sidfoten: <code>Paradise city Rainbow road 555</code>, <code>info@example.com</code> och <code>+55 5555 555</code>. Samma mejl står överst på sidan.</span></div></li>
+   <li><div><b>Produkterna i första skärmen.</b><span>På mobilen syns i dag sökrutan, loggan och rea-bilden först. Första produkten kommer längre ned.</span></div></li>
+   <li><div><b>En Pokémon-kategori.</b><span>I dag finns både "Pokemon" (43 varor) och "Pokémon" (42 varor).</span></div></li>
+   <li><div><b>Livet syns.</b><span>Twitch, boxbreaks och jackpot är det som skiljer er från andra kortbutiker. Här får de en egen plats.</span></div></li>
+  </ol>
+  <p class="in">Det byggs ovanpå er nuvarande WooCommerce. Produkter, kassa och ordrar ligger kvar; det är utseendet och ordningen som ändras. Jag gör också reklamvideor för Instagram och TikTok, som den jag gjorde åt TCGSwap på tre språk.</p>
+ </div>
+ <div class="ja">
+  <h3>Vill ni ha den så här?</h3>
+  <p>Svara på Instagram, sms:a eller ring. Vi tar upplägg och pris i ett kort samtal.</p>
+  <div class="cta"><a class="btn" href="sms:+46793415737" data-ja="sms">Sms:a Elliot</a><a class="btn v" href="tel:+46793415737" data-ja="ring">Ring 079-341 57 37</a></div>
+  <small>Logga, bilder och texter är era egna från theswedishfish.se och visas bara i det här förslaget.</small>
+ </div>
+</div></section>
+</main>
+<footer><div class="w"><p>Förslag från SveBlush, Elliot Bergström. Inte The Swedish Fish officiella webbplats. Köp sker i er riktiga butik.</p><p>Produkter, bilder och priser hämtade från theswedishfish.se den 17 december 2026 och kan ha ändrats.</p></div></footer>
+<script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){var sbId='anon-'+Math.random().toString(36).slice(2);window.sbEv=function(e,p){var q={slug:'the-swedish-fish',mobil:innerWidth<700,$current_url:location.href,$process_person_profile:false};for(var k in (p||{}))q[k]=p[k];navigator.sendBeacon('https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'phc_wP9WM2RCqjbhnnLc5vghUwTms4P7swYvSCBHRWLp5Wxh',event:e,distinct_id:sbId,properties:q}))};window.sbEv('forslag_visning',{las_saljpanel:location.hash==='#forslag'});var o=0;addEventListener('scroll',function(){if(o)return;var f=document.getElementById('forslag');if(f&&f.getBoundingClientRect().top<innerHeight*.6){o=1;window.sbEv('panel_oppnad',{hur:'scroll'})}},{passive:true});document.querySelectorAll('[data-ja]').forEach(function(a){a.addEventListener('click',function(){window.sbEv('ja_klick',{kanal:a.dataset.ja})})})}}catch(e){}</script>
+</body></html>
