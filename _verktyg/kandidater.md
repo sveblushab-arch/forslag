@@ -92,6 +92,36 @@ Tips: hitta.se-profilens JSON-LD (Firecrawl scrape av /verksamhet/-sidan, 1 kred
 Kalmar län städ: Gottfridssons 4,7/1 027, Städbolaget Hultsfred 4,7/421. Borås städ: Ekbergs 4,4/383 (flest ej sponsrade). Karlskrona: Karlskrona Städ & Flytt 4,8/359 flest.
 
 
+### Kö runda3 (17 dec 2026) – el/måleri/golv/bygg
+
+Resultat: 0 färdiga leads. Budget använd: 27 WebSearch, 13 Firecrawl-krediter.
+
+## Nästan (saknar en sak)
+- **Elektrikern i Karlstad AB**, Brikettgatan 2, Karlstad – Reco 4,9/139 (senaste omdöme 14 dec). E-post info@elektrikernkarlstad.se (egen sajt). Tel 054-678 04 48. AB, oms. 6 685 tkr, rörelseresultat 435 tkr, 4 anställda (hitta.se, inget år angivet). Starka brister, verifierade 17 dec (Firecrawl):
+  1. Kontaktsidan: 'TEL: 054-678 04 48' länkar till https://elektrikernkarlstad.se/kontakt/0546780448 (en webbadress, inte tel:) – nummer → http.
+  2. Rubrik på startsidan: 'TJÄNSTER – Service & Installtion' (stavfel), och 'Förtaget bedriver sin verksamhet …' står 4 gånger.
+  Ägare/delägare på sajten: Alexander Prestberg Seth, Marcus Svensson.
+  **Saknas: öppettider** – finns inte på Reco, hitta.se (ingen openingHoursSpecification), Eniro eller egen sajt. Om tider kan beläggas (t.ex. ringa/Facebook) är det ett klart lead (köpsignal ca 4: 139 omdömen +2, oms 6,7 Mkr med vinst +1, Facebook/Aktuellt +1).
+
+## Bortvalda
+- Krafft Måleri AB, Örebro (Reco 4,6/553) – "en del av Layer Group" = koncern; inga Reco-tider.
+- Halmstad Värmepumpcenter AB, Eldsberga (4,8/192, tider finns, bra brister: e-postlänk → mailto:#, produkter "0 kr") – ägs av Servly Group AB / KEYTO Group (pressmeddelande 18 dec 2025) = koncern.
+- Davidssons Måleri & Golv, Vadstena (4,6/183) – "En del av Nordisk Yta" = koncern.
+- VME Måleri, Stora Höga – redan sagt nej tack 11 dec (sparrlista).
+- Elteknik i Lund (4,4/493) – "Störst på el … hela sydsverige", stort; sajtkollens 'fel nummer' var falsklarm (tel:00464653111 = 046-531 11).
+- FRESAB, Västerås (4,7/155) – modern Astro-sajt, tider och allt korrekt.
+- Drakel AB, Vintrosa/Örebro (5,0/67) – modern sajt utan brist, inga tider.
+- Norrköpings Betonghåltagning AB (4,8/43) – allabolag visar både AB och EF med samma namn (Vikbolandet) = oklart; dessutom B2B-inriktad, aktivt underhållen sajt.
+- SB Grävtjänst AB, Kållekärr/Tjörn (4,8/157) – förlust 2025 (−216 tkr) → köpsignal 0; svaga brister (bara icke-klickbart nummer + saknade tider).
+- Kalmar VVS- & El-Montage AB, Färjestaden (4,5/58, anställer) – modern egen WordPress-tema, inga brister.
+- Karlstad el (EL & Belysningsteknik 4,8/77, MH EL-Idé 4,9/43), Vätterkraft Jönköping (4,8/29) – inga Reco-tider, ej vidare. HBM Karlstad – Reco-tid "Mån: 00:00-00:00" felinlagd, ingen sajt.
+- Små/irrelevanta Reco-träffar (1–7 omdömen eller <4,0): Örebro Måleri, Måleribolaget i Jönköping, KV bygg & måleri, JOODIN, J.K.S Golv, KH Måleri, Örnebrings Måleri, Golvteamet/Golvservice Halmstad, Gus Mur & Kakel, Sydsvensk Golvslipning (2,6).
+- Kallhälls Måleri (Skänninge) – redan bortvald i kandidater.md.
+
+## Lärdom
+Måleri med 150+ Reco-omdömen i mellanstora orter är ofta uppköpta (Layer Group, Nordisk Yta). Elektriker i Värmland/Småland har sällan Reco-tider.
+
+
 ## Del A 16 dec 03:23 – 10 byggda (alla Lyft, pris-1: A,B,A,B,A,B,A,B,A,B → nästa nya lead: A)
 **Lärdom 16 dec:** 4 agenter på Reco (städ norr/syd/väst+Sthlm, hantverk) gav ca 50 profiler med tider + egen sajt; huvudpasset sajtkollade 27 (markdown 1 kredit) → 10 med verifierbara brister. Starkast: **länkar och nummer i koden** (Homever: Ring oss → tel:+70…, sidfotens nummer → mailto; El-Strandh: '[trustindex …]'-kod synlig + JSON-LD kallar dem 'VVS Montage'; El-Fast: inget telefonnummer på startsidan). **Divi-standardblå #2EA3F2 = inte kundens färg** (SeniorProffsen, Dufab: behöll temat). allabolag /what/ visar ofta både en enskild firma och ett AB med samma namn – då är det oklart vem som driver verksamheten → kön.
 Byggda: Benika Städ & Design (Södertälje), Greenstädbyrån (Partille), Homever (Värmdö), SeniorProffsen (Västerås), GREDOX (Tomelilla), Gefleborgs Flyttservice (Gävle), ITA Elteknik (Ekerö), El-Strandh (Västerhaninge), El-Fast Göteborg (Olofstorp), Dufab Hus (Malmö/Tygelsjö).
