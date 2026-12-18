@@ -194,12 +194,14 @@
       {
         "brist": "Hemsidan säger vardagar 7–16, Reco säger 7.30–17 och lördagar",
         "forbattring": "Den nya visar en tid överallt",
-        "kalla": "er hemsida 17 dec ('Arbetstider Vardagar 07:00 – 16:00') och Reco 17 dec ('Mån-Fre: 07:30-17:00', 'Lör: 08:30-15:00')"
+        "kalla": "er hemsida 17 dec ('Arbetstider Vardagar 07:00 – 16:00') och Reco 17 dec ('Mån-Fre: 07:30-17:00', 'Lör: 08:30-15:00')",
+        "styrka": "stark"
       },
       {
         "brist": "Hemsidan visar 073-755 60 92, Reco visar 08-509 215 09",
         "forbattring": "Den nya har samma nummer överallt",
-        "kalla": "er hemsida 17 dec ('073-755 60 92', tel-länken samma nummer) och Reco 17 dec ('08-509 215 09')"
+        "kalla": "er hemsida 17 dec ('073-755 60 92', tel-länken samma nummer) och Reco 17 dec ('08-509 215 09')",
+        "styrka": "stark"
       }
     ],
     "nyttVarde": "En sak till: på startsidan står det 'eller b oka videomöte', med ett mellanslag mitt i ordet.",

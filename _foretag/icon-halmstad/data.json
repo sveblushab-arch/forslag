@@ -1,0 +1,284 @@
+{
+  "slug": "icon-halmstad",
+  "namn": "ICON Hairstudio & Barber",
+  "bolag": "KSE Cosmetics AB",
+  "bolagsform": "AB",
+  "logo": [
+    "ICON",
+    "Hairstudio"
+  ],
+  "tema": "salong",
+  "schemaTyp": "HairSalon",
+  "adress": "Storgatan 48",
+  "postnr": "302 43",
+  "stad": "Halmstad",
+  "telefon": "035-10 21 71",
+  "telefonIntl": "+4635102171",
+  "bokning": "https://bokadirekt.se/places/icon-halmstad-39394",
+  "instagram": "https://www.instagram.com/iconhalmstad",
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Bokadirekt",
+      "snitt": "4,9",
+      "antal": "2 186 betyg"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      9,
+      18
+    ],
+    [
+      "Tisdag",
+      9,
+      18
+    ],
+    [
+      "Onsdag",
+      8,
+      18
+    ],
+    [
+      "Torsdag",
+      9,
+      18
+    ],
+    [
+      "Fredag",
+      9,
+      18
+    ],
+    [
+      "Lördag",
+      9,
+      13
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hår": [
+      [
+        "Klippning (Dam & Herr)",
+        "",
+        "810 kr"
+      ],
+      [
+        "Klippning extra tid / stor förändring",
+        "90 min",
+        "1 350 kr"
+      ],
+      [
+        "Olaplex treatment",
+        "",
+        "450 kr"
+      ],
+      [
+        "Oribe treatment",
+        "",
+        "450 kr"
+      ],
+      [
+        "Scalp spa – hårbottensbehandling",
+        "",
+        "450 kr"
+      ],
+      [
+        "KMX/Prepp – detox & inpackning",
+        "",
+        "450 kr"
+      ],
+      [
+        "K18",
+        "",
+        "250 kr"
+      ]
+    ],
+    "Bryn": [
+      [
+        "Brynfärgning",
+        "",
+        "220 kr"
+      ],
+      [
+        "Brynfärg och plockning av bryn",
+        "",
+        "390 kr"
+      ]
+    ],
+    "Mer hos oss": [
+      [
+        "Barbering",
+        "",
+        "Se bokning"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "på Bokadirekt",
+      "text": "Snittbetyg från bokade besök."
+    },
+    {
+      "big": "2 186",
+      "titel": "betyg",
+      "text": "Från kunder som bokat på Bokadirekt."
+    },
+    {
+      "big": "10 dagar",
+      "titel": "för reklamation",
+      "text": "Hör av dig inom tio dagar om något inte blev rätt."
+    }
+  ],
+  "faq": [
+    [
+      "Var ligger ni?",
+      "På Storgatan 48 mitt i centrala Halmstad."
+    ],
+    [
+      "Hur bokar jag?",
+      "På Bokadirekt eller genom att ringa 035-10 21 71."
+    ],
+    [
+      "Vad händer om jag får förhinder?",
+      "Återbud senare än 24 timmar före bokad tid debiteras med 75 % av behandlingen."
+    ],
+    [
+      "Blev något inte som du tänkt?",
+      "Hör av dig inom 10 dagar efter behandlingen. Reklamationer som kommer senare kan vi inte rätta kostnadsfritt."
+    ]
+  ],
+  "seo": {
+    "title": "ICON Hairstudio & Barber – frisör och barberare på Storgatan i Halmstad",
+    "description": "Frisör och barberare på Storgatan 48 i Halmstad. Klippning, behandlingar och bryn. 4,9 på Bokadirekt med 2 186 betyg."
+  },
+  "text": {
+    "navTjanster": "Priser",
+    "tjanstRubrik": "Klipp, behandling och bryn",
+    "prisNot": "Priserna är från vår Bokadirekt-sida. Boka online eller ring.",
+    "tjanstCta": "Boka tid",
+    "enhet": "behandling",
+    "enhetPlural": "behandlingar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Halmstad oss",
+    "varforRubrik": "4,9 av 5 med 2 186 betyg",
+    "kontaktRubrik": "Dags att klippa?",
+    "kontaktText": "Boka på Bokadirekt eller ring oss.",
+    "rubrik": "Frisör och barberare på Storgatan",
+    "ingress": "En avskalad, industriell studio mitt i Halmstad. 4,9 på Bokadirekt med 2 186 betyg.",
+    "pitchRubrik": "ICON, 2 186 betyg – men menyvalet Butik leder till en sida som inte finns",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 810,
+    "doman": "iconhalmstad.se",
+    "idag": [
+      "'Butik' leder till en sida som inte finns",
+      "Andra öppettider än på Bokadirekt",
+      "Kodresten '? } ?>' bredvid menyn",
+      "Numret går inte att trycka på"
+    ],
+    "medSida": [
+      "Varje menyval fungerar",
+      "Samma tider överallt",
+      "Ren kod",
+      "Ett tryck och det ringer"
+    ]
+  },
+  "mejl": {
+    "till": "info@iconhalmstad.se",
+    "hej": "ICON Hairstudio & Barber",
+    "ert": "salongen",
+    "iakttagelse": "ICON har 4,9 på Bokadirekt med 2 186 betyg.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Menyvalet 'Butik' leder till en sida som inte finns",
+        "forbattring": "Fungerande meny utan döda sidor",
+        "kalla": "iconhalmstad.se 18 dec: menyn 'Butik' → https://www.iconhalmstad.se/store som svarar 404 med texten 'Oj då, den här sidan finns inte'",
+        "styrka": "stark"
+      },
+      {
+        "brist": "Hemsidan visar andra öppettider än Bokadirekt",
+        "forbattring": "Samma tider överallt",
+        "kalla": "iconhalmstad.se/kontakt 18 dec: 'ÖPPETTIDER: MÅN - ONS : 8:45 - 18:00 TOR - FRE : 9:00 - 18:00 LÖR : 9:00 - 13: 00' mot Bokadirekt 18 dec: Måndag 09:00 - 18:00, Tisdag 09:00 - 18:00, Onsdag 08:00 - 18:00",
+        "styrka": "stark"
+      }
+    ],
+    "nyttVarde": "En sak till: högst upp på startsidan syns kodresten '? } ?>' bredvid menyn.",
+    "adressKalla": "er egen hemsida (Kontakt) och er Bokadirekt-profil",
+    "fordelar": [
+      [
+        "Rätt tider",
+        "Samma som på Bokadirekt."
+      ],
+      [
+        "Ingen död meny",
+        "Varje val leder rätt."
+      ],
+      [
+        "Omdömena syns",
+        "Era 2 186 betyg överst."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "ICON Hairstudio & Barber, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-2",
+    "psDatum": "1 januari"
+  },
+  "kallor": [
+    "https://www.bokadirekt.se/places/icon-halmstad-39394 (18 dec)",
+    "https://www.iconhalmstad.se/ , /kontakt-26974010 , /boka-tid-26986328 , /store (curl 18 dec)",
+    "allabolag.se KSE Cosmetics AB (Halmstad, oms 3 845 tkr, res 408 tkr) – kopplat via Bokadirekts tjänstedata"
+  ],
+  "status": {
+    "byggd": "2026-12-18",
+    "kopsignal": 7,
+    "signaler": "+2 2 186 betyg på Bokadirekt; +2 spretig info (tider sajt ≠ Bokadirekt); +1 digitalt aktiv (Instagram, egen fotosida); +1 oms 3,8 Mkr med vinst 408 tkr; +1 kunder bokar själva (Bokadirekt)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.iconhalmstad.se/",
+    "poang": 6,
+    "kontrollerad": "2026-12-18",
+    "brister": [
+      "doda_lankar ('Butik' → /store 404 'Oj då, den här sidan finns inte')",
+      "fel_info (tider mån–ons 8:45 mot Bokadirekt mån–tis 09, ons 08)",
+      "mallrest (synlig kod '? } ?>' i sidhuvudet)",
+      "gammal_teknik (jQuery 1.7, Hemsida24)",
+      "tel_ej_klick (035- 10 21 71 utan tel:-länk på start och kontakt)",
+      "stavfel ('konstnadsfritt' i sidfoten)"
+    ]
+  },
+  "underlag": {
+    "om": "Frisör- och barberarstudio på Storgatan 48 mitt i Halmstad, 'avskalad, modern och industriell miljö' (sajten). Instagram @iconhalmstad. KSE Cosmetics AB: oms 3,8 Mkr, vinst 408 tkr, 3 anställda (allabolag). Sajten: 'STUDION MITT I CENTRALA HALMSTAD MED FRISÖR OCH BARBERARVERKSAMHET', 'avskalad, modern och industriell miljö', återbud senare än 24 timmar debiteras 75 %, reklamationer senare än 10 dagar efter behandling korrigeras inte kostnadsfritt.",
+    "orter": "Halmstad (Storgatan 48, centrum)",
+    "sedan": null,
+    "personer": null,
+    "varumarke": "Hemsida24-sajt, svart/vit/grå, loggan skriven 'I C O N'. Uppmätt blått #0087E8 och rött #FF0000 kommer från mallen och används inte."
+  },
+  "personlig": {
+    "koncept": "ICON beskriver sin studio på Storgatan som avskalad och industriell och har en egen photoshoot-sida, så sidan är en mörk fotostudio i betonggrått där en ljus fotobakgrund tänds och betyget står i ljuset.",
+    "drag": "fotostudio där ljuset tänds över betyget",
+    "rubrikfont": "Unbounded",
+    "brodfont": "Instrument Sans",
+    "acc": "#f0a88a",
+    "bg": "#242423",
+    "hero": "fotobakgrund i studioljus",
+    "knapp": "#f0a88a",
+    "jamfordMed": "larssons-louge-gnesta"
+  }
+}

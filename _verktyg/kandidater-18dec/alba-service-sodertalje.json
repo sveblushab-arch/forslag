@@ -1,0 +1,226 @@
+{
+ "slug": "alba-service-sodertalje",
+ "typ": "lyft",
+ "namn": "Alba Service",
+ "bolag": "Alba Service AB",
+ "bolagsform": "AB",
+ "bolagNotering": "hitta.se 18 dec: aktiebolag aktivt sedan 2017 (registreringsdatum 2017-12-12), Wedavägen 2A, oms 4 750 tkr, rörelseresultat 151 tkr, 11 anställda 2025. Sidfoten: '© 2026 Alba Service AB', 'Godkänd för F-Skatt'. Ingen enskild firma med namnet sedd på hitta.",
+ "adress": "Wedavägen 2 A",
+ "postnr": "152 42",
+ "stad": "Södertälje",
+ "adressNot": "Reco och hitta: Wedavägen 2 A, 152 42. Sajten: Grödingevägen 19, 152 70 – se svagheter.",
+ "telefon": "072-003 86 00",
+ "telefonIntl": "+46720038600",
+ "epost": "info@albaservice.se",
+ "epostKalla": "https://www.albaservice.se/ 18 dec, sidhuvud och sidfot: 'Kundservice 072-00 386 00 info@albaservice.se' (mailto:info@albaservice.se); även kundtjanst@albaservice.se för bokning",
+ "webbplats": "https://www.albaservice.se/",
+ "betyg": {
+  "kalla": "Reco https://www.reco.se/alba-service 18 dec: '<title>Alba Service, Södertälje – 4,7/5 (57 omdömen) - Reco', ratingCount 57",
+  "snitt": 4.7,
+  "antal": 57
+ },
+ "oppettider": [
+  [
+   "Måndag",
+   9,
+   16
+  ],
+  [
+   "Tisdag",
+   9,
+   16
+  ],
+  [
+   "Onsdag",
+   9,
+   16
+  ],
+  [
+   "Torsdag",
+   9,
+   16
+  ],
+  [
+   "Fredag",
+   9,
+   16
+  ],
+  [
+   "Lördag",
+   null,
+   null
+  ],
+  [
+   "Söndag",
+   null,
+   null
+  ]
+ ],
+ "oppettiderKalla": "Reco-profilen 18 dec: openingHours [\"09:00-16:00\"] mån–fre, lör–sön tomt. OBS hitta.se anger mån–fre 08:00–16:00. Inga tider på sajten.",
+ "tjanster": [
+  {
+   "namn": "Hemstädning",
+   "text": "'Våra priser börjar från endast 255 kr/tim inklusive moms efter RUT-avdraget' (startsidan 18 dec; inkl. moms enligt sajten)"
+  },
+  {
+   "namn": "Storstädning",
+   "text": ""
+  },
+  {
+   "namn": "Flyttstädning",
+   "text": ""
+  },
+  {
+   "namn": "Visningsstädning",
+   "text": ""
+  },
+  {
+   "namn": "Kontorsstädning",
+   "text": ""
+  },
+  {
+   "namn": "Byggstädning",
+   "text": ""
+  },
+  {
+   "namn": "Butiksstädning",
+   "text": ""
+  },
+  {
+   "namn": "Skolstädning",
+   "text": ""
+  },
+  {
+   "namn": "Trapphusstädning",
+   "text": ""
+  },
+  {
+   "namn": "Garagestädning",
+   "text": ""
+  },
+  {
+   "namn": "Dödsbostädning",
+   "text": ""
+  },
+  {
+   "namn": "Höghöjdsstädning",
+   "text": "'räckvid upp till 18m'"
+  },
+  {
+   "namn": "Golvvård (trägolv, stengolv, linoleum/plast)",
+   "text": ""
+  },
+  {
+   "namn": "Altantvätt",
+   "text": ""
+  },
+  {
+   "namn": "Mattrengöring",
+   "text": ""
+  }
+ ],
+ "tjansterKalla": "albaservice.se meny och startsida 18 dec",
+ "om": "Lokal städfirma i Södertälje sedan 2017 med kollektivavtal och försäkring ('✓ Kollektivavtal ✓ Försäkrat ✓ Hållbara tjänster ✓ Lokal entreprenör'). Privat och företag, 11 anställda (hitta). Har blogg och FAQ med ett tiotal artiklar.",
+ "orter": [
+  "Södertälje",
+  "Nykvarn",
+  "Järna",
+  "Hölö",
+  "Tystberga",
+  "Strängnäs"
+ ],
+ "sajtkoll": {
+  "url": "https://www.albaservice.se/",
+  "poang": 0,
+  "lyftKandidat": false,
+  "modernByggare": false,
+  "generator": "one.com web editor",
+  "brister": []
+ },
+ "svagheter": [
+  {
+   "brist": "Sajten visar en annan adress än Reco och hitta",
+   "forbattring": "Samma adress överallt",
+   "kalla": "albaservice.se 18 dec sidhuvud/sidfot: 'Alba Service AB, Grödingevägen 19, 15270 Södertälje'; Reco 18 dec: \"streetAddress\":\"WEDAVÄGEN 2 A\", \"postalCode\":\"15242\"; hitta 18 dec: 'Wedavägen 2A i Södertälje'",
+   "styrka": "stark"
+  },
+  {
+   "brist": "Olika öppettider på Reco och hitta, inga på sajten",
+   "forbattring": "Tydliga tider på egna sidan",
+   "kalla": "Reco 18 dec: openingHours mån–fre \"09:00-16:00\"; hitta 18 dec: openingHoursSpecification Monday–Friday opens \"08:00\" closes \"16:00\"; sajtens text innehåller inga öppettider",
+   "styrka": "medel"
+  }
+ ],
+ "nyttVarde": "En sak till: rubriken ”Vad säger våra kunder om oss?” på startsidan följs inte av några omdömen, trots 57 på Reco.",
+ "nyttVardeKalla": "albaservice.se startsida 18 dec (curl, sidkod utan JS): efter 'VAD SÄGER VÅRA KUNDER OM OSS?' kommer direkt 'Få hjälp med städningen i Södertälje idag!'. OBS: kan vara en widget som laddas med JavaScript – kontrollera i webbläsare innan det används.",
+ "kopsignal": 6,
+ "signaler": [
+  "+2 57 omdömen på Reco",
+  "+2 spretig info (adress sajt ≠ Reco/hitta, tider Reco ≠ hitta)",
+  "+1 oms 4,75 Mkr med rörelseresultat +151 tkr (hitta)",
+  "+1 digitalt aktiv (blogg, FAQ, jobbsida)"
+ ],
+ "kopsignalNot": "Jobbannons 'Städare/Lokalvårdare' på /om-oss/jobb men utan datum – inte räknad som +3.",
+ "befintligSajt": {
+  "url": "https://www.albaservice.se/",
+  "poang": 0,
+  "kontrollerad": "2026-12-18",
+  "brister": [
+   "fel_info (adress Grödingevägen 19 mot Reco/hitta Wedavägen 2 A)",
+   "spretig_info (tider Reco 09–16, hitta 08–16, sajten inga)",
+   "tom_sektion ('Vad säger våra kunder om oss?' utan innehåll i sidkoden)",
+   "one.com web editor"
+  ],
+  "poangNot": "sajtkoll.py gav 0; bristerna är manuellt belagda"
+ },
+ "designDna": {
+  "branding": {
+   "primary": "#92CB59",
+   "secondary": "#448844",
+   "accent": "#405A8A",
+   "background": "#FEFEFE",
+   "textPrimary": "#4D4D4D",
+   "link": "#405A8A"
+  },
+  "fonter": [
+   {
+    "family": "One Montserrat",
+    "role": "body"
+   },
+   {
+    "family": "Outfit",
+    "role": "heading"
+   },
+   {
+    "family": "Montserrat",
+    "role": "body"
+   }
+  ],
+  "stil": {
+   "acc": "#558128",
+   "acc_d": "#bde198",
+   "font": "Outfit",
+   "kalla": "https://www.albaservice.se/ (Firecrawl branding, mätt 2026-12-18; säkerhet 0.98). Grönt + blått."
+  }
+ },
+ "designDnaFil": "alba-service-sodertalje-branding.json",
+ "konkurrent": "Södertälje på Reco 18 dec: Benika Städ & Design AB 4,98/52, Cleaning Bees 4,95/78, Lanolia Städ & Service AB 4,45/1 117.",
+ "kallor": [
+  {
+   "url": "https://www.albaservice.se/",
+   "vad": "curl 18 dec: adress, telefon, e-post, tjänster, pris från 255 kr/tim, sajtkoll 0 (57 interna länkar kontrollerade, alla 200)"
+  },
+  {
+   "url": "https://www.albaservice.se/om-oss/jobb",
+   "vad": "jobbannons Städare/Lokalvårdare, utan datum"
+  },
+  {
+   "url": "https://www.reco.se/alba-service",
+   "vad": "4,7/5 (57 omdömen), 072-003 86 00, WEDAVÄGEN 2 A 15242, mån–fre 09:00–16:00"
+  },
+  {
+   "url": "https://www.hitta.se/verksamhet/alba-service-ab-mmsuealo",
+   "vad": "AB sedan 2017, Wedavägen 2A, mån–fre 08–16, oms 4 750 tkr, rörelseresultat 151 tkr, 11 anställda"
+  }
+ ]
+}

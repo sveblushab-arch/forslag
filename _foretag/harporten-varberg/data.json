@@ -1,0 +1,309 @@
+{
+  "slug": "harporten-varberg",
+  "namn": "Hårporten",
+  "bolag": "Hårporten - Galleri AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Hår",
+    "porten"
+  ],
+  "tema": "salong",
+  "schemaTyp": "HairSalon",
+  "adress": "Torggatan 5",
+  "postnr": "432 41",
+  "stad": "Varberg",
+  "telefon": "0340-67 65 55",
+  "telefonIntl": "+46340676555",
+  "bokning": "https://www.bokadirekt.se/places/harporten-46409",
+  "instagram": "https://www.instagram.com/harportenvarberg",
+  "facebook": "https://www.facebook.com/harporten.varberg",
+  "betyg": [
+    {
+      "kalla": "Bokadirekt",
+      "snitt": "4,9",
+      "antal": "1 622 betyg"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8.5,
+      18
+    ],
+    [
+      "Tisdag",
+      8.5,
+      18
+    ],
+    [
+      "Onsdag",
+      8.5,
+      18
+    ],
+    [
+      "Torsdag",
+      8.5,
+      18
+    ],
+    [
+      "Fredag",
+      8.5,
+      18
+    ],
+    [
+      "Lördag",
+      9,
+      13
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Färg och klipp": [
+      [
+        "Klippning + 1 Färg (ej blekning)",
+        "",
+        "1 990 kr"
+      ],
+      [
+        "Klippning + 2 Färger",
+        "",
+        "2 190 kr"
+      ],
+      [
+        "Bottenfärg + klippning",
+        "",
+        "1 940 kr"
+      ],
+      [
+        "Klippning + Folieslingor + nyansering",
+        "",
+        "2 545 kr"
+      ],
+      [
+        "Klippning + Helblondering och Nyansering",
+        "",
+        "2 645 kr"
+      ],
+      [
+        "Olaplex",
+        "",
+        "260 kr"
+      ],
+      [
+        "Vårdande kur",
+        "",
+        "250 kr"
+      ]
+    ],
+    "Frans och bryn": [
+      [
+        "Färg Ögonbryn",
+        "",
+        "150 kr"
+      ],
+      [
+        "Plockning Bryn",
+        "",
+        "150 kr"
+      ],
+      [
+        "Plockning & färgning av bryn",
+        "",
+        "300 kr"
+      ],
+      [
+        "Färg Ögonfransar",
+        "",
+        "300 kr"
+      ]
+    ],
+    "Mer hos oss": [
+      [
+        "Barbershop",
+        "",
+        "Se bokning"
+      ],
+      [
+        "Brud och bal",
+        "",
+        "Fråga oss"
+      ],
+      [
+        "Uppsättning och BHBD extensions",
+        "",
+        "Fråga oss"
+      ],
+      [
+        "Drybar",
+        "",
+        "Fråga oss"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "på Bokadirekt",
+      "text": "Snittbetyg från 1 622 betyg."
+    },
+    {
+      "big": "1991",
+      "titel": "sedan dess",
+      "text": "Lars Lennartsson har drivit Hårporten sedan 1991."
+    },
+    {
+      "big": "4",
+      "titel": "frisörer",
+      "text": "Flera av oss klipper också som barberare."
+    }
+  ],
+  "faq": [
+    [
+      "Vill du blondera eller göra en stor färgförändring?",
+      "Rådfråga gärna någon av våra frisörer först, så bokar vi rätt behandling."
+    ],
+    [
+      "Har du väldigt långt eller extra tjockt hår?",
+      "Ring oss på 0340-67 65 55 så hjälper vi dig att boka rätt tid."
+    ],
+    [
+      "Hur avbokar jag?",
+      "Senast 24 timmar innan, helst via telefon. Ej avbokad tid debiteras med 100 %."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag till fredag 08.30–18.00 och lördag 09.00–13.00."
+    ]
+  ],
+  "seo": {
+    "title": "Hårporten – frisör på Torggatan i Varberg sedan 1991",
+    "description": "Klippning, färg, slingor, blondering, frans och bryn på Torggatan 5 i Varberg. 4,9 på Bokadirekt med 1 622 betyg."
+  },
+  "text": {
+    "navTjanster": "Priser",
+    "tjanstRubrik": "Färg, klipp och bryn",
+    "prisNot": "Priserna är från vår Bokadirekt-sida. Boka online eller ring.",
+    "tjanstCta": "Boka tid",
+    "enhet": "behandling",
+    "enhetPlural": "behandlingar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför väljer Varberg oss",
+    "varforRubrik": "4,9 av 5 med 1 622 betyg",
+    "kontaktRubrik": "Dags för en ny färg?",
+    "kontaktText": "Boka på Bokadirekt eller ring oss.",
+    "rubrik": "Din frisör i Varberg",
+    "ingress": "Klipp, färg och slingor på Torggatan 5 sedan 1991. 4,9 på Bokadirekt med 1 622 betyg.",
+    "pitchRubrik": "Hårporten, 1 622 betyg – men en bokningsknapp leder till ett system som inte finns",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1990,
+    "doman": "harporten.se",
+    "idag": [
+      "'Boka tid online' leder till ett system som inte finns",
+      "Två olika bokningssystem",
+      "Stavfelet 'välkomen'",
+      "Annons för en annan webbyrå på prislistan"
+    ],
+    "medSida": [
+      "Alla knappar till Bokadirekt",
+      "Ett ställe att boka",
+      "Rätt stavat",
+      "Bara er egen text"
+    ]
+  },
+  "mejl": {
+    "till": "info@harporten.se",
+    "hej": "Hårporten",
+    "ert": "salongen",
+    "iakttagelse": "Hårporten har 4,9 på Bokadirekt med 1 622 betyg.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "En 'Boka tid online'-knapp leder till ett bokningssystem som inte finns",
+        "forbattring": "Alla bokningsknappar går till Bokadirekt",
+        "kalla": "harporten.se startsidan 18 dec: knappen 'BOKA TID ONLINE' under 'Öppettider' länkar till https://boka.itsperfect.se/27022812/Kund/Loggain – domänen itsperfect.se finns inte (DNS NXDOMAIN via dns.google 18 dec); den andra knappen går till bokadirekt.se/places/hårporten-46409",
+        "styrka": "stark"
+      },
+      {
+        "brist": "Siffrorna i rutan 'Arbetsplatsen' hamnar vid fel rubrik",
+        "forbattring": "Tydliga fakta om salongen",
+        "kalla": "harporten.se startsidan 18 dec, ordagrant i följd: 'ARBETSPLATSEN 62 MÅNGA 35 BEHANDLINGAR ÅTERKOMMANDE KUNDER ÅRS ERFARENHET' (räknarna står inte vid rätt rubrik i sidtexten); även stavfelet 'välkomen'",
+        "styrka": "svag"
+      }
+    ],
+    "nyttVarde": "En sak till: längst ner på er prislista står en annons för en annan webbyrå, 'Gratis skiss på din hemsida? Testa …', som era kunder ser.",
+    "adressKalla": "er egen hemsida (Kontakt) och er Bokadirekt-profil",
+    "fordelar": [
+      [
+        "Ett ställe att boka",
+        "Varje knapp går till Bokadirekt."
+      ],
+      [
+        "Prislistan först",
+        "Färg och klipp med pris direkt."
+      ],
+      [
+        "Omdömena syns",
+        "Era 1 622 betyg överst."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Hårporten, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-2",
+    "psDatum": "1 januari"
+  },
+  "kallor": [
+    "https://www.bokadirekt.se/places/harporten-46409 (jsonLd + sidtext, 18 dec)",
+    "https://www.harporten.se/ , /prislista , /medarbetare (curl/Apify raw, 18 dec)",
+    "https://www.allabolag.se – sök 'hårporten' (Hårporten - Galleri AB, Torggatan 5 Varberg, oms 4 269 tkr, res 153 tkr)",
+    "https://dns.google/resolve?name=itsperfect.se (NXDOMAIN, 18 dec)",
+    "Bokadirekt-profilen anger e-post harporten.varberg@gmail.com; mejlet går till info@harporten.se från sajtens prislista"
+  ],
+  "status": {
+    "byggd": "2026-12-18",
+    "kopsignal": 5,
+    "signaler": "+2 1 622 betyg på Bokadirekt; +1 kunder bokar själva online (Bokadirekt); +1 digitalt aktiv (Instagram, Facebook); +1 oms 4,3 Mkr med vinst 153 tkr (allabolag)",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.harporten.se/",
+    "poang": 4,
+    "kontrollerad": "2026-12-18",
+    "brister": [
+      "trasig_bokning ('BOKA TID ONLINE' → boka.itsperfect.se, domänen finns inte)",
+      "dubbla_bokningssystem (en knapp Bokadirekt, en itsperfect)",
+      "stavfel ('välkomen')",
+      "mallrest (annons 'Gratis skiss på din hemsida? Testa Weblify.se' i sidfoten på /prislista)"
+    ]
+  },
+  "underlag": {
+    "om": "Frisörsalong i centrala Varberg. Lars Lennartsson har drivit Hårporten sedan 1991 (sajten 'Vårt team'); fyra frisörer listade, flera jobbar även som barberare. Medlem i Frisörföretagarna (Bokadirekt). Oms. 4,3 Mkr, vinst 153 tkr (allabolag). Sajten råder: rådfråga en frisör före blondering eller större färgförändring, ring vid väldigt långt eller tjockt hår, avbokning senast 24 timmar innan (100 % debiteras).",
+    "orter": "Varberg (Torggatan 5, centrum)",
+    "sedan": "1991",
+    "personer": "Lars Lennartsson (driver salongen sedan 1991)",
+    "varumarke": "Wix-sajt, skiffergrå #445166, turkos #34D1B6, rubriker Playfair Display. Sidan tar inte över dem: grunden kommer från färgarbetet."
+  },
+  "personlig": {
+    "koncept": "Hårporten har färgat hår på Torggatan i Varberg sedan 1991 och prislistan är nästan bara färgarbeten, så sidan är en provkarta av hårslingor från mörk kastanj till honungsblond där varje pris har sitt färgprov.",
+    "drag": "färgprover i hårslingor från kastanj till blond",
+    "rubrikfont": "Bodoni Moda",
+    "brodfont": "Mulish",
+    "acc": "#e8bd6c",
+    "bg": "#2e1813",
+    "hero": "provkarta med sju hårslingor",
+    "knapp": "#e8bd6c",
+    "jamfordMed": "larssons-louge-gnesta"
+  }
+}

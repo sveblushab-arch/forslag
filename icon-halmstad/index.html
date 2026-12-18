@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ICON Hairstudio &amp; Barber – frisör och barberare på Storgatan i Halmstad</title>
+<style>
+@font-face{font-family:Ub;font-weight:500;font-display:swap;src:url(f/unbounded-latin-500-normal.woff2)}
+@font-face{font-family:Ub;font-weight:700;font-display:swap;src:url(f/unbounded-latin-700-normal.woff2)}
+@font-face{font-family:Is;font-weight:400;font-display:swap;src:url(f/instrument-sans-latin-400-normal.woff2)}
+@font-face{font-family:Is;font-weight:600;font-display:swap;src:url(f/instrument-sans-latin-600-normal.woff2)}
+:root{--bg:#242423;--yta:#2f2f2d;--ink:#f2efea;--mut:#b9b4ad;--acc:#f0a88a;--line:rgba(242,239,234,.13);--pap:#d9d6d0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Is,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.w{max-width:1180px;margin:0 auto;padding:0 32px}
+nav{position:absolute;top:var(--sbk-top,0px);left:0;right:0;z-index:5}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px}
+.lg{font:700 20px/1 Ub,sans-serif;letter-spacing:.32em;text-decoration:none;padding:12px 0}
+nav ul{display:flex;align-items:center;gap:26px;list-style:none}
+nav ul a{text-decoration:none;font-size:15px;color:var(--mut);display:inline-block;padding:12px 0}
+nav ul a:hover{color:var(--ink)}
+nav ul a.tl{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;background:var(--acc);color:var(--bg);font:600 16px Is,sans-serif;text-decoration:none;border:1px solid var(--acc);transition:transform .15s ease-out,background .15s}
+.btn:hover{background:#f6bea6}.btn:active{transform:translateY(1px)}
+.btn.o{background:transparent;color:var(--ink);border-color:rgba(242,239,234,.38)}.btn.o:hover{border-color:var(--ink)}
+/* hero */
+.hero{padding:124px 0 80px}
+.hg{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center}
+h1 .b{display:block;font:700 clamp(64px,11vw,140px)/.9 Ub,sans-serif;letter-spacing:.06em;margin-left:-.04em}
+h1 .s{display:block;font:500 clamp(20px,2.3vw,27px)/1.3 Ub,sans-serif;letter-spacing:-.02em;margin-top:22px;max-width:460px}
+.ing{font-size:18px;color:var(--mut);max-width:440px;margin:18px 0 30px}
+.hb{display:flex;flex-wrap:wrap;gap:12px}
+.rt{margin-top:26px;font-size:15px;color:var(--mut)}.rt b{color:var(--ink);font-weight:600}.rt a{color:var(--acc)}
+/* studion */
+.st{position:relative;aspect-ratio:5/5.4;background:var(--yta);overflow:hidden}
+.roll{position:absolute;top:7%;left:14%;right:6%;height:20px;border-radius:10px;background:linear-gradient(180deg,#e9e6e1,#9d9993 70%,#6f6c67)}
+.pap{position:absolute;top:calc(7% + 12px);left:17%;right:9%;bottom:0;background:linear-gradient(180deg,#b3afa8 0%,#cac6bf 52%,#e2dfd9 76%,#d0ccc5 100%)}
+.ljus{position:absolute;inset:0;background:radial-gradient(70% 55% at 42% 52%,rgba(255,236,224,.85) 0%,rgba(255,236,224,.25) 45%,transparent 72%);opacity:1;animation:tand 1.4s .35s ease-out both}
+.skugga{position:absolute;left:17%;right:9%;top:calc(7% + 12px);bottom:0;background:rgba(36,36,35,.62);opacity:0;animation:slack 1.4s .35s ease-out both}
+@keyframes tand{from{opacity:0}to{opacity:1}}
+@keyframes slack{from{opacity:1}to{opacity:0}}
+.sb{position:absolute;left:-4%;top:18%;width:34%;height:auto;z-index:2}
+.bt{position:absolute;left:24%;right:12%;top:38%;z-index:3;color:#242423;text-align:center}
+.bt b{display:block;font:700 clamp(64px,8vw,104px)/1 Ub,sans-serif;letter-spacing:-.03em}
+.bt span{display:block;font-size:16px;margin-top:10px;color:#3d3c39}
+.bt a{color:#242423;font-weight:600}
+.cap a{color:var(--acc);display:inline-block;padding:12px 0}
+.cap{margin-top:2px;font-size:14px;color:var(--mut);text-align:right}
+/* info */
+.info{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.info div{padding:22px 0}.info div+div{padding-left:28px;border-left:1px solid var(--line)}
+.info small{display:block;color:var(--mut);font-size:14px}.info b{font:500 18px/1.35 Ub,sans-serif;letter-spacing:-.02em}
+.info a{text-decoration:none}.info a:hover{color:var(--acc)}
+/* sektioner */
+.sec{padding:100px 0}
+h2{font:700 clamp(30px,5vw,54px)/1.05 Ub,sans-serif;letter-spacing:-.03em}
+.lead{font-size:18px;color:var(--mut);max-width:560px;margin-top:14px}
+.pl{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;margin-top:48px}
+h3{font:500 17px Ub,sans-serif;letter-spacing:-.01em;color:var(--acc);margin-bottom:6px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:17px 0;border-bottom:1px solid var(--line)}
+.row b{font-weight:400;font-size:17px}.row small{display:block;color:var(--mut);font-size:14px}
+.row em{font:500 18px Ub,sans-serif;font-style:normal;white-space:nowrap;letter-spacing:-.02em}
+.row em.f{font:400 15px Is,sans-serif;color:var(--mut)}
+.side+.side{margin-top:44px}
+.mb{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+/* studion text */
+.om{background:var(--yta)}
+.og{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+.om p{color:var(--mut);font-size:18px;max-width:520px;margin-top:18px}
+.ig{font:700 clamp(26px,3.6vw,44px)/1.1 Ub,sans-serif;letter-spacing:-.03em;text-decoration:none;display:inline-block;padding:6px 0;word-break:break-word}
+.ig:hover{color:var(--acc)}
+/* frågor */
+.fq{max-width:820px;margin-top:36px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;font:500 18px/1.35 Ub,sans-serif;letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:11px;height:11px;flex:none;border-right:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(45deg);transition:transform .2s ease-out}
+details[open] summary:after{transform:rotate(225deg)}
+details p{padding:0 0 20px;color:var(--mut);max-width:640px}
+/* hitta */
+.hit{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+table{width:100%;border-collapse:collapse;margin-top:24px}
+td{padding:12px 0;border-bottom:1px solid var(--line)}td+td{text-align:right;color:var(--mut)}
+.big{font:700 clamp(26px,3.4vw,38px)/1.2 Ub,sans-serif;letter-spacing:-.03em;text-decoration:none;display:inline-block;padding:4px 0}
+.big:hover{color:var(--acc)}
+.hit p{color:var(--mut);margin-top:10px}
+.sm{font-size:14px;color:var(--mut);margin-top:12px}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mut);font-size:14px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{display:inline-block;padding:12px 0}
+@media(max-width:900px){
+.w{padding:0 20px}
+nav ul li.d{display:none}
+.hero{padding:92px 0 56px}
+.hg,.pl,.og,.hit{grid-template-columns:1fr;gap:40px}
+.st{aspect-ratio:1/1}
+.cap{text-align:left}
+.info{grid-template-columns:1fr}.info div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+.sec{padding:72px 0}
+.hb .btn{flex:1 1 100%}
+.row{flex-direction:column;gap:2px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style><meta name="robots" content="noindex,nofollow"><meta name="description" content="Frisör och barberare på Storgatan 48 i Halmstad. Klippning, behandlingar och bryn. 4,9 på Bokadirekt med 2 186 betyg."><script type="application/ld+json">{"@context": "https://schema.org", "@type": "HairSalon", "name": "ICON Hairstudio & Barber", "address": {"@type": "PostalAddress", "streetAddress": "Storgatan 48", "postalCode": "302 43", "addressLocality": "Halmstad", "addressCountry": "SE"}, "telephone": "+4635102171", "sameAs": ["https://www.instagram.com/iconhalmstad", "https://bokadirekt.se/places/icon-halmstad-39394"]}</script>
+<style>:root{--sbk-acc:#f0a88a;--sbk-ink:#141216;--sbk-accText:#17161a}
+body{--sbk-top:37px}@media(max-width:700px){body{--sbk-top:44px}}
+/* Kundsidans egna fasta/absoluta menyer ska ha top:var(--sbk-top) så att bannern inte täcks. */
+#sheet :is(h2,h3,p,ul,ol,li,label,b,span,a,strong),.sbk-demo *,.sbk-pbar *{text-transform:none;font-style:normal;letter-spacing:normal;text-shadow:none}
+#sheet span{color:inherit}#sheet a,#sheet button,.sbk-pbar button,.sbk-demo button{box-shadow:none;transform:none}
+/* SveBlush säljkit för personliga sidor (Signatur Personlig 3.0, 17 dec 2026). Allt prefixat sbk- så att kundsidans egen CSS inte krockar. */
+.sbk-demo{position:relative;z-index:9990;min-height:var(--sbk-top);display:flex;align-items:center;justify-content:center;gap:4px;background:#000;color:#fff;font:400 13px/1.4 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:8px 16px}
+.sbk-demo b{font-weight:700}.sbk-demo .sbk-dk{display:none}
+.sbk-demo button{background:none;border:0;color:#fff;font:600 13px Inter,system-ui,sans-serif;text-decoration:underline;cursor:pointer;padding:6px;min-height:44px}
+@media(max-width:700px){.sbk-demo{display:flex;align-items:center;justify-content:center;gap:4px;padding:0 10px;font-size:12.5px;white-space:nowrap}.sbk-demo .sbk-dl{display:none}.sbk-demo .sbk-dk{display:inline}.sbk-demo button{font-size:12.5px;padding:0 4px}}
+.sbk-pbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9980;display:flex;align-items:center;gap:12px;background:rgba(12,12,14,.9);color:#f6f3f1;padding:7px 7px 7px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 18px 40px -14px rgba(0,0,0,.55);max-width:calc(100% - 20px);opacity:0;pointer-events:none;translate:0 20px;transition:opacity .45s,translate .45s cubic-bezier(.2,.8,.2,1);font:400 14px/1.3 Inter,system-ui,sans-serif}
+.sbk-pbar.on{opacity:1;pointer-events:auto;translate:0 0}
+.sbk-pbar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbk-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--sbk-acc);color:var(--sbk-ink);border:1px solid var(--sbk-acc);font:700 15px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.sbk-btn.sbk-ghost{background:transparent;color:#f6f3f1;border-color:rgba(255,255,255,.32)}
+.sbk-btn:focus-visible,.sbk-demo button:focus-visible,.sbk-x:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#sheet{position:fixed;inset:0;z-index:9995;background:rgba(8,8,10,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;overflow-y:auto;padding:max(3vh,12px) 12px;overscroll-behavior:contain;font:400 16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#17161a}
+#sheet.open{display:block}
+#sheet *{box-sizing:border-box}
+.sbk-p{max-width:980px;margin:0 auto;background:#faf9f7;border-radius:26px;overflow:hidden;box-shadow:0 40px 100px -30px rgba(0,0,0,.6)}
+#sheet.open .sbk-p{animation:sbkpop .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sbkpop{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+.sbk-ph{position:relative;background:#111114;color:#f6f3f1;padding:clamp(26px,4.5vw,50px)}
+.sbk-ph h2{margin:0 0 10px;font:800 clamp(28px,4vw,44px)/1.05 Inter,system-ui,sans-serif;letter-spacing:-.03em;color:#fff}
+.sbk-ph p{margin:0;max-width:44em;color:#cfc8cb;font-size:17px}
+.sbk-x{position:absolute;right:14px;top:14px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.sbk-b{padding:clamp(22px,4vw,42px);display:grid;gap:32px}
+.sbk-b h3{margin:0 0 12px;font:800 20px/1.2 Inter,system-ui,sans-serif;letter-spacing:-.01em;color:#17161a}
+.sbk-calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:center;background:#efece7;border-radius:20px;padding:24px}
+.sbk-calc label{display:block;font-size:15px}
+.sbk-calc input[type=range]{width:100%;accent-color:var(--sbk-acc);height:44px}
+.sbk-res strong{font:800 clamp(38px,6vw,60px)/1 Inter,system-ui,sans-serif;display:block;color:var(--sbk-accText);font-variant-numeric:tabular-nums}
+.sbk-res span{color:#5f5b63;font-size:14px}.sbk-res p{margin:12px 0 0;font-size:15px}
+.sbk-src{color:#6a6670;font-size:13px;margin:8px 0 0}
+.sbk-vs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sbk-vs>div{border:1px solid #e2ded8;border-radius:18px;padding:20px;background:#fff}.sbk-vs>div.sbk-new{border:2px solid var(--sbk-accText)}
+.sbk-vs ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15px}
+.sbk-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;counter-reset:s}
+.sbk-steps li{counter-increment:s;background:#fff;border:1px solid #e2ded8;border-radius:18px;padding:18px;font-size:15px}
+.sbk-steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sbk-acc);color:var(--sbk-ink);font-weight:700;margin-bottom:10px}
+.sbk-offer{background:#111114;color:#f6f3f1;border-radius:20px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+.sbk-offer h3{color:#fff;margin:0}.sbk-offer p{margin:6px 0 0;opacity:.86;font-size:15px}
+.sbk-offer .sbk-cta{display:grid;gap:10px}
+.sbk-talk{margin:-12px 0 0;color:#5f5b63;font-size:15px}
+@media(max-width:760px){.sbk-calc,.sbk-vs,.sbk-offer{grid-template-columns:1fr}.sbk-steps{grid-template-columns:1fr}.sbk-pbar span{display:none}.sbk-pbar{padding:7px}}
+@media(prefers-reduced-motion:reduce){#sheet.open .sbk-p{animation:none}.sbk-pbar{transition:none}}
+</style>
+</head>
+<body>
+<div class="sbk-demo" data-sbk="1"><b>Förhandsvisning</b><span class="sbk-dl"> – ett förslag till <span id="sbkNamn"></span>, inte företagets officiella webbplats.</span><span class="sbk-dk"> · inte officiell webbplats</span> <button type="button" id="openP2">Se förslaget →</button></div>
+<nav><div class="w">
+<a class="lg" href="#top">ICON</a>
+<ul><li class="d"><a href="#priser">Priser</a></li><li class="d"><a href="#studion">Studion</a></li><li class="d"><a href="#hitta">Hitta hit</a></li>
+<li><a class="tl" href="tel:+4635102171">035-10 21 71</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="w hg">
+<div>
+<h1><span class="b">ICON</span><span class="s">Hairstudio &amp; Barber på Storgatan 48 i Halmstad</span></h1>
+<p class="ing">Frisörer och barberare i samma studio, mitt i centrala Halmstad.</p>
+<div class="hb"><a class="btn" href="https://bokadirekt.se/places/icon-halmstad-39394">Boka tid</a><a class="btn o" href="tel:+4635102171">Ring 035-10 21 71</a></div>
+<p class="rt"><b>4,9 av 5</b> på <a href="https://bokadirekt.se/places/icon-halmstad-39394">Bokadirekt</a>, 2 186 betyg</p>
+</div>
+<div>
+<div class="st" role="img" aria-label="Fotobakgrund i studioljus med betyget 4,9 av 5 på Bokadirekt">
+<div class="roll"></div><div class="pap"></div><div class="skugga"></div><div class="ljus"></div>
+<svg class="sb" viewBox="0 0 120 300" fill="none" stroke="#f2efea" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+<path d="M14 18 L96 40 L96 132 L14 110 Z" fill="#3a3a38"/><path d="M96 40 L104 44 L104 128 L96 132" />
+<path d="M18 24 L92 44 L92 127 L18 106 Z" fill="#f4efe9" stroke="none" opacity=".92"/>
+<path d="M55 120 L55 270 M55 270 L22 296 M55 270 L88 296 M55 270 L55 296"/>
+</svg>
+<div class="bt"><b>4,9</b><span>av 5 på <a href="https://bokadirekt.se/places/icon-halmstad-39394">Bokadirekt</a><br>2 186 betyg</span></div>
+</div>
+<p class="cap">Våra photoshoots och arbeten finns på <a href="https://www.instagram.com/iconhalmstad">Instagram</a>.</p>
+</div>
+</div></header>
+
+<div class="w"><div class="info">
+<div><small>Adress</small><b><a href="https://www.google.com/maps/search/?api=1&amp;query=Storgatan+48,+302+43+Halmstad">Storgatan 48, Halmstad</a></b></div>
+<div><small>Vardagar</small><b>09–18, onsdag från 08</b></div>
+<div><small>Lördag</small><b>09–13</b></div>
+</div></div>
+
+<section class="sec" id="priser"><div class="w">
+<h2>Klipp, behandling och bryn</h2>
+<p class="lead">Priserna är från vår Bokadirekt-sida, där du ser lediga tider direkt.</p>
+<div class="pl">
+<div>
+<h3>Hår</h3>
+<div class="row"><b>Klippning, dam och herr</b><em>810 kr</em></div>
+<div class="row"><b>Klippning extra tid eller stor förändring<small>90 min</small></b><em>1 350 kr</em></div>
+<div class="row"><b>Olaplex treatment</b><em>450 kr</em></div>
+<div class="row"><b>Oribe treatment</b><em>450 kr</em></div>
+<div class="row"><b>Scalp spa, hårbottensbehandling</b><em>450 kr</em></div>
+<div class="row"><b>KMX/Prepp, detox och inpackning</b><em>450 kr</em></div>
+<div class="row"><b>K18</b><em>250 kr</em></div>
+</div>
+<div>
+<div class="side">
+<h3>Bryn</h3>
+<div class="row"><b>Brynfärgning</b><em>220 kr</em></div>
+<div class="row"><b>Brynfärg och plockning av bryn</b><em>390 kr</em></div>
+</div>
+<div class="side">
+<h3>Mer hos oss</h3>
+<div class="row"><b>Barbering</b><em class="f">Se bokning</em></div>
+</div>
+</div>
+</div>
+<div class="mb"><a class="btn" href="https://bokadirekt.se/places/icon-halmstad-39394">Boka på Bokadirekt</a><a class="btn o" href="tel:+4635102171">Fråga oss om pris</a></div>
+</div></section>
+
+<section class="sec om" id="studion"><div class="w og">
+<div>
+<h2>Studion</h2>
+<p>En avskalad, modern och industriell miljö på Storgatan, där vi sätter färg och kreativitet på behandlingarna. Frisör och barberare under samma tak.</p>
+</div>
+<div>
+<p>Följ våra arbeten på Instagram</p>
+<a class="ig" href="https://www.instagram.com/iconhalmstad">@iconhalmstad</a>
+</div>
+</div></section>
+
+<section class="sec" id="fragor"><div class="w">
+<h2>Bra att veta</h2>
+<div class="fq">
+<details><summary>Var ligger ni?</summary><p>På Storgatan 48 mitt i centrala Halmstad.</p></details>
+<details><summary>Hur bokar jag?</summary><p>På Bokadirekt eller genom att ringa 035-10 21 71.</p></details>
+<details><summary>Vad händer om jag får förhinder?</summary><p>Återbud senare än 24 timmar före bokad tid debiteras med 75 % av behandlingen.</p></details>
+<details><summary>Blev något inte som du tänkt?</summary><p>Hör av dig inom 10 dagar efter behandlingen. Reklamationer som kommer senare kan vi inte rätta kostnadsfritt.</p></details>
+</div>
+</div></section>
+
+<section class="sec om" id="hitta"><div class="w hit">
+<div>
+<h2>Hitta hit</h2>
+<p>Mitt i centrala Halmstad.</p>
+<a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Storgatan+48,+302+43+Halmstad">Storgatan 48<br>302 43 Halmstad</a>
+<table><tr><td>Måndag, tisdag</td><td>09–18</td></tr><tr><td>Onsdag</td><td>08–18</td></tr><tr><td>Torsdag, fredag</td><td>09–18</td></tr><tr><td>Lördag</td><td>09–13</td></tr><tr><td>Söndag</td><td>Stängt</td></tr></table>
+<p class="sm">Öppettiderna kan variera. Lediga tider ser du på Bokadirekt.</p>
+</div>
+<div>
+<h2>Boka eller ring</h2>
+<p>Boka online när det passar dig, eller ring under öppettiderna.</p>
+<a class="big" href="tel:+4635102171">035-10 21 71</a>
+<div class="mb"><a class="btn" href="https://bokadirekt.se/places/icon-halmstad-39394">Boka tid</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&amp;query=Storgatan+48,+302+43+Halmstad">Visa på kartan</a></div>
+</div>
+</div></section>
+
+<footer><div class="w">
+<span>ICON Hairstudio &amp; Barber, Storgatan 48, 302 43 Halmstad</span>
+<a href="https://www.instagram.com/iconhalmstad">Instagram</a>
+</div></footer>
+<div class="sbk-pbar" role="region" aria-label="Förslaget"><span>Sidan är byggd för er. Vad kan den ge er?</span><button class="sbk-btn" type="button" id="openP">Se förslaget</button></div>
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sbkT">
+  <div class="sbk-p">
+    <div class="sbk-ph"><button class="sbk-x" type="button" id="closeP" aria-label="Stäng">×</button><h2 id="sbkT"></h2><p id="sbkIng"></p></div>
+    <div class="sbk-b">
+      <section>
+        <h3>Räkna själva</h3>
+        <div class="sbk-calc">
+          <div>
+            <label for="sbkExtra">Extra <span class="sbkEnhP"></span> per månad tack vare sidan: <b id="sbkEv">2</b></label>
+            <input type="range" id="sbkExtra" min="1" max="40" value="2">
+            <label for="sbkPris" style="margin-top:14px">Snittpris per <span id="sbkEnh"></span>: <b id="sbkPv"></b> kr</label>
+            <input type="range" id="sbkPris" min="100" step="10">
+          </div>
+          <div class="sbk-res"><strong id="sbkYear"></strong><span>mer i omsättning per år</span><p>Sidan betalar sig efter <b id="sbkPay"></b> <span class="sbkEnhP"></span>. Driften kostar <span id="sbkDrift"></span> i månaden.</p></div>
+        </div>
+        <p class="sbk-src">Räkneexempel, inte ett löfte. Ni väljer siffrorna själva.</p>
+      </section>
+      <section class="sbk-vs"><div><h3>Idag</h3><ul id="sbkIdag"></ul></div><div class="sbk-new"><h3>Med er egen sida</h3><ul id="sbkMed"></ul></div></section>
+      <section><h3>Så går det till</h3><ol class="sbk-steps"><li><b>Svara ja</b><br>Ett sms, ett samtal eller ett svar på mejlet räcker. Inga formulär.</li><li><b>Vi finputsar</b><br>Era bilder, era färger, er text. Ändra tills ni är nöjda.</li><li><b>Live på 7 dagar</b><br>På er egen adress. Ni betalar när ni har godkänt sidan.</li></ol></section>
+      <section class="sbk-offer">
+        <div><h3 id="sbkOfferH"></h3><p id="sbkOfferP"></p><p id="sbkSeller"></p></div>
+        <div class="sbk-cta"><a class="sbk-btn" id="yes" href="#">Jag vill ha sidan</a><a class="sbk-btn sbk-ghost" id="ring" href="#">Ring Elliot</a><a class="sbk-btn sbk-ghost" id="talk" href="#">Hellre prata först</a></div>
+      </section>
+      <p class="sbk-talk" id="sbkPrat"></p>
+    </div>
+  </div>
+</div>
+<script>{
+const D={"namn": "ICON Hairstudio & Barber", "text": {"navTjanster": "Priser", "tjanstRubrik": "Klipp, behandling och bryn", "prisNot": "Priserna är från vår Bokadirekt-sida. Boka online eller ring.", "tjanstCta": "Boka tid", "enhet": "behandling", "enhetPlural": "behandlingar", "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.", "varforKicker": "Därför väljer Halmstad oss", "varforRubrik": "4,9 av 5 med 2 186 betyg", "kontaktRubrik": "Dags att klippa?", "kontaktText": "Boka på Bokadirekt eller ring oss.", "rubrik": "Frisör och barberare på Storgatan", "ingress": "En avskalad, industriell studio mitt i Halmstad. 4,9 på Bokadirekt med 2 186 betyg.", "pitchRubrik": "ICON, 2 186 betyg – men menyvalet Butik leder till en sida som inte finns", "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar – ni behåller adressen och e-posten."}, "pitch": {"snittpris": 810, "doman": "iconhalmstad.se", "idag": ["'Butik' leder till en sida som inte finns", "Andra öppettider än på Bokadirekt", "Kodresten '? } ?>' bredvid menyn", "Numret går inte att trycka på"], "medSida": ["Varje menyval fungerar", "Samma tider överallt", "Ren kod", "Ett tryck och det ringer"]}},S={"namn": "Elliot Bergström", "foretag": "SveBlush", "tel": "079-341 57 37", "mejl": "sveblushab@gmail.com", "engang": 9990, "manad": 749, "villkor": "Domän, drift, säkerhet och små ändringar ingår. Exkl. moms. Ingen bindningstid på driften.", "webb": "sveblush.shop/pages/hemsidor", "posthog": "phc_wP9WM2RCqjbhnnLc5vghUwTms4P7swYvSCBHRWLp5Wxh", "lyftEngang": 9990, "lyftManad": 749, "telIntl": "+46793415737", "gammal": {"engang": 4900, "manad": 249, "lyftEngang": 6900, "lyftManad": 349, "not": "Gäller leads med prisVersion 2026-11 (fått erbjudande före 17 dec 2026). Elliots beslut 16 dec: de behåller sitt pris."}, "video": {"hd": 799, "k4": 899, "not": "Video 30–45 s exkl. moms, 1080p 799 kr, 4K 899 kr (Elliot 16 dec)"}, "prisFran": "2026-12-17"};
+const $=id=>document.getElementById(id),T=D.text||{},P=D.pitch||{};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const kr=n=>Math.round(n).toLocaleString('sv-SE')+' kr';
+$('sbkNamn').textContent=D.namn;$('sbkT').textContent=T.pitchRubrik||('En egen sida för '+D.namn);$('sbkIng').textContent=T.pitchIngress||'';
+$('sbkEnh').textContent=T.enhet||'jobb';document.querySelectorAll('.sbkEnhP').forEach(e=>e.textContent=T.enhetPlural||'jobb');
+$('sbkIdag').innerHTML=(P.idag||[]).map(x=>`<li>${esc(x)}</li>`).join('');$('sbkMed').innerHTML=(P.medSida||[]).map(x=>`<li>${esc(x)}</li>`).join('');
+$('sbkOfferH').textContent=`${kr(S.engang)} en gång · ${kr(S.manad)} i månaden`;$('sbkOfferP').textContent=S.villkor;$('sbkDrift').textContent=kr(S.manad);
+$('sbkSeller').textContent=`${S.namn}, ${S.foretag} · ${S.tel} · ${S.mejl}`;$('sbkPrat').textContent=T.pratText||'';
+const ev=(e,p)=>{try{window.sbEv&&window.sbEv(e,p)}catch(_){}};
+const MOB=matchMedia('(pointer:coarse)').matches,TI=S.telIntl||'';
+$('yes').href=MOB&&TI?`sms:${TI}?&body=${encodeURIComponent('Ja, vi vill ha sidan ('+D.namn+').')}`:`mailto:${S.mejl}?subject=${encodeURIComponent('Ja – vi vill ha sidan ('+D.namn+')')}`;
+$('yes').textContent=MOB&&TI?'Jag vill ha sidan – svara med sms':'Jag vill ha sidan';
+if(TI){$('ring').href=`tel:${TI}`;$('ring').textContent=`Ring ${S.namn.split(' ')[0]} · ${S.tel}`}else $('ring').remove();
+$('talk').href=`mailto:${S.mejl}?subject=${encodeURIComponent(D.namn+' – vi vill prata om hemsidan')}&body=${encodeURIComponent('Hej! Ring oss gärna. Passar: ')}`;
+$('yes').addEventListener('click',()=>ev('ja_klick',{kanal:MOB&&TI?'sms':'mejl'}));
+$('ring')&&$('ring').addEventListener('click',()=>ev('ja_klick',{kanal:'ring'}));
+$('talk').addEventListener('click',()=>ev('ja_klick',{kanal:'prata'}));
+const ex=$('sbkExtra'),pr=$('sbkPris'),sp=P.snittpris||1000;pr.max=Math.max(800,sp*3);pr.value=sp;ex.value=sp>=2000?2:8;
+const calc=()=>{const e=+ex.value,p=+pr.value;$('sbkEv').textContent=e;$('sbkPv').textContent=p;$('sbkYear').textContent=kr(e*p*12);$('sbkPay').textContent=Math.ceil(S.engang/p)};
+ex.addEventListener('input',calc);pr.addEventListener('input',calc);calc();
+const sh=$('sheet');let evOpen=false;
+const open=hur=>{sh.classList.add('open');document.body.style.overflow='hidden';if(!evOpen){evOpen=true;ev('panel_oppnad',{hur:typeof hur==='string'?hur:'knapp'})}};
+const close=()=>{sh.classList.remove('open');document.body.style.overflow='';if(location.hash==='#forslag')history.replaceState(null,'',location.pathname)};
+$('openP').addEventListener('click',()=>open('knapp'));$('openP2').addEventListener('click',()=>open('knapp'));$('closeP').addEventListener('click',close);
+sh.addEventListener('click',e=>{if(e.target===sh)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.querySelectorAll('a[href="#forslag"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open('lank')}));
+if(location.hash==='#forslag')open('lank');
+const pb=document.querySelector('.sbk-pbar');let shown=false;
+addEventListener('scroll',()=>{pb.classList.toggle('on',scrollY>innerHeight*.7);if(!shown&&scrollY>document.body.scrollHeight*0.55){shown=true;open('scroll')}},{passive:true});
+}</script>
+<script>try{if(location.hostname==='forslag.sveblush.shop'&&!/[?&](test|intern)=/.test(location.search)&&navigator.sendBeacon){var sbId='anon-'+Math.random().toString(36).slice(2);window.sbEv=function(e,p){var q={slug:'icon-halmstad',mobil:innerWidth<700,$current_url:location.href,$process_person_profile:false};for(var k in (p||{}))q[k]=p[k];navigator.sendBeacon('https://eu.i.posthog.com/i/v0/e/',JSON.stringify({api_key:'phc_wP9WM2RCqjbhnnLc5vghUwTms4P7swYvSCBHRWLp5Wxh',event:e,distinct_id:sbId,properties:q}))};window.sbEv('forslag_visning',{las_saljpanel:location.hash==='#forslag'})}}catch(e){}</script>
+</body></html>

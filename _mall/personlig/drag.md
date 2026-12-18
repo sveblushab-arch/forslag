@@ -8,7 +8,18 @@ Lägg till en rad överst när sidan är byggd: `datum · slug · drag i några 
 - **Ljus gräddvit grund:** alla 8 sidor 17 dec hade ljus grund (#f5eed3, #f2f6f4, #f3f1e8, #edf1f1, #f6f1e6, #f2f8fc, #f5ebe5, #f4f7fa). bygg.py stoppar nu en ljus grund när minst 4 av de 6 senaste är ljusa.
 - **Lånad ram från en annan värld:** anslagstavla, verktygstavla, anteckningsblock, blåritning, salongsspegel. Det är ett och samma slags drag fem gånger. Nästa sida tar sitt drag från något annat: företagets eget material, plats, tid på dygnet eller arbetsmoment, inte en metafor-ram.
 
+- **Hårslingor två gånger samma dag (18 dec):** Hårporten och Finess fick båda tjänster som hårslingor/färgprov – olika färger och typsnitt, men samma slags drag. Nästa salong tar sitt drag från något annat än håret självt (plats, tid, deras egen skylt eller ett arbetsmoment).
+
 ## Logg (nyast överst)
+- 2026-12-18 · marielles-hudvard-sundsvall · hudens tillstånd som kursivt register på deras guld · färg (guld #e0c17f)
+- 2026-12-18 · hair-cut-gotland-visby · ringmurens tinnar i gotländsk kalksten mot deras svarta · färg (kalksten #c3bdad)
+- 2026-12-18 · hs-stad-asarum · arbetsdagen 08 till 16 som dagsljuslinje · färg (himmelsblå #a8d5e4)
+- 2026-12-18 · eccellente-stad-och-flytt-staffanstorp · Staffanstorp mitt på kartan mellan Lund och Malmö · färg (mörkgrön #15291a)
+- 2026-12-18 · salong-skvallertorget-norrkoping · behandlingstiden som turkosa staplar i minuter · mörk (#1e2022)
+- 2026-12-18 · frisorerna-pa-garden-gavle · Gavleån som rörliga vattenlinjer, salviagrönt och guld · mörk (#22302a)
+- 2026-12-18 · salong-finess-skovde · tjänsterna som nyanserade hårslingor i deras rosa och beige · färg (rosa #f1b9ad)
+- 2026-12-18 · icon-halmstad · fotostudio där ljuset tänds över betyget · mörk (#242423)
+- 2026-12-18 · harporten-varberg · färgprover i hårslingor från kastanj till blond · mörk (#2e1813)
 - 2026-12-17 · the-swedish-fish · sändningsbild med solstrålar ur loggan, packvägg med krokar (egenSida, webbshop) · mörk
 - 2026-12-17 · animefigurer · mangaspread i tusch, serier som bokryggar på hylla (egenSida, webbshop) · ljus (mangapapper)
 - 2026-12-17 · arts-tcg-boras · deras egen logga/marinblått+guld, PSA-kapsel i guldram, hel butik med deras bilder (egenSida, webbshop, v2) · mörk

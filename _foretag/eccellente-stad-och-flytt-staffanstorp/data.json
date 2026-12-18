@@ -1,0 +1,287 @@
+{
+  "slug": "eccellente-stad-och-flytt-staffanstorp",
+  "namn": "Eccellente Städ och Flytt",
+  "bolag": "Eccellente Städ och Flytt AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Eccellente",
+    "Städ & Flytt"
+  ],
+  "tema": "stad",
+  "schemaTyp": "HouseCleaning",
+  "adress": "Fabriksvägen 3D",
+  "postnr": "245 34",
+  "stad": "Staffanstorp",
+  "telefon": "040-28 88 00",
+  "telefonIntl": "+4640288800",
+  "bokning": null,
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Reco",
+      "snitt": "4,7",
+      "antal": "18 omdömen"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      9,
+      17
+    ],
+    [
+      "Tisdag",
+      9,
+      17
+    ],
+    [
+      "Onsdag",
+      9,
+      17
+    ],
+    [
+      "Torsdag",
+      9,
+      17
+    ],
+    [
+      "Fredag",
+      9,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Städning": [
+      [
+        "Flyttstädning",
+        "Enligt besiktningskrav, med fönsterputs och besiktningsgaranti",
+        "Från 1 800 kr efter RUT"
+      ],
+      [
+        "Hemstädning",
+        "Återkommande eller en gång",
+        "Offert"
+      ],
+      [
+        "Storstädning",
+        "Hela hemmet",
+        "Offert"
+      ],
+      [
+        "Fönsterputs",
+        "",
+        "Offert"
+      ],
+      [
+        "Kontorsstädning",
+        "",
+        "Offert"
+      ],
+      [
+        "Trappstädning",
+        "",
+        "Offert"
+      ],
+      [
+        "Byggstädning",
+        "",
+        "Offert"
+      ]
+    ],
+    "Flytt och mer": [
+      [
+        "Flytt",
+        "",
+        "Offert"
+      ],
+      [
+        "Magasinering",
+        "",
+        "Offert"
+      ],
+      [
+        "Abonnemang",
+        "Städning med jämna mellanrum",
+        "Offert"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,7",
+      "titel": "på Reco",
+      "text": "Snittbetyg från 18 omdömen."
+    },
+    {
+      "big": "1 800 kr",
+      "titel": "flyttstädning efter RUT",
+      "text": "Från-pris, med besiktningsgaranti."
+    },
+    {
+      "big": "Samma",
+      "titel": "personal varje gång",
+      "text": "När ni har återkommande städning."
+    }
+  ],
+  "faq": [
+    [
+      "Var städar ni?",
+      "Vi utgår från Staffanstorp och hjälper kunder i Malmö, Lund och övriga Skåne."
+    ],
+    [
+      "Har flyttstädningen garanti?",
+      "Ja, besiktningsgaranti. Vi har också nöjd-kund-garanti."
+    ],
+    [
+      "Drar ni RUT?",
+      "Ja, RUT-avdraget görs direkt på fakturan."
+    ],
+    [
+      "Är ni försäkrade?",
+      "Ja, via Trygg-Hansa."
+    ]
+  ],
+  "seo": {
+    "title": "Eccellente Städ och Flytt – städning och flytt i Staffanstorp, Lund och Malmö",
+    "description": "Flyttstädning från 1 800 kr efter RUT med besiktningsgaranti. Hemstädning, fönsterputs, flytt och magasinering från Staffanstorp. 4,7 på Reco."
+  },
+  "text": {
+    "navTjanster": "Tjänster",
+    "tjanstRubrik": "Det vi gör",
+    "prisNot": "Flyttstädning från 1 800 kr efter RUT. Övrigt får ni ett pris på innan vi börjar.",
+    "tjanstCta": "Ring för offert",
+    "enhet": "städning",
+    "enhetPlural": "städningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför anlitar Skåne oss",
+    "varforRubrik": "4,7 på Reco",
+    "kontaktRubrik": "Ring för offert",
+    "kontaktText": "Ring vardagar 09–17 så får ni ett pris.",
+    "rubrik": "Städning och flytt från Staffanstorp",
+    "ingress": "Vi utgår från Fabriksvägen i Staffanstorp och åker till Malmö, Lund och resten av Skåne. 4,7 på Reco.",
+    "pitchRubrik": "Eccellente Städ och Flytt, 4,7 på Reco, men numret på hemsidan ringer fel",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar, och ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 1800,
+    "doman": "eccellente.se",
+    "idag": [
+      "Numret ringer ett utländskt nummer",
+      "Ring-knappen saknar nummer",
+      "E-postlänken leder ingenstans",
+      "Kartan pekar mot Turkiet"
+    ],
+    "medSida": [
+      "Rätt nummer i varje knapp",
+      "Ring direkt från mobilen",
+      "Inga trasiga länkar",
+      "Staffanstorp på kartan"
+    ]
+  },
+  "mejl": {
+    "till": "info@eccellente.se",
+    "hej": "Eccellente Städ och Flytt",
+    "ert": "företaget",
+    "iakttagelse": "Ni har 4,7 på Reco med 18 omdömen.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Numret i kontaktrutan ringer ett annat, utländskt nummer",
+        "forbattring": "Den nya ringer rätt nummer",
+        "kalla": "eccellente.se startsida 18 dec: kontaktrutans '040 288 800' har tel-länken 510 235 3487 (sajtkoll: tel_annat_nummer)",
+        "styrka": "stark"
+      },
+      {
+        "brist": "Knappen Ring på startsidan saknar riktigt nummer",
+        "forbattring": "Den nya ringer er direkt",
+        "kalla": "eccellente.se startsida 18 dec: knappen 'Ring' vid 'Hemstädning – huvudsida' har tel:+46 följt av platshållartecken i stället för ett nummer",
+        "styrka": "stark"
+      }
+    ],
+    "nyttVarde": "En sak till: kartpositionen i sidkoden pekar mot Turkiet i stället för Fabriksvägen i Staffanstorp.",
+    "adressKalla": "er egen hemsida",
+    "fordelar": [
+      [
+        "Rätt nummer",
+        "Varje knapp ringer er."
+      ],
+      [
+        "Staffanstorp i mitten",
+        "Lund och Malmö syns direkt."
+      ],
+      [
+        "Priset syns",
+        "Flyttstädning från 1 800 kr efter RUT."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Eccellente Städ och Flytt, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-2",
+    "psDatum": "1 januari"
+  },
+  "kallor": [
+    "https://eccellente.se/ – curl 18 dec: tel-länkar, platshållare, mailto:#, JSON-LD geo, 'Från 1 800 kr efter RUT'",
+    "https://eccellente.se/about/ och /kontakt/ – Om oss-text, kontaktinfo, adress",
+    "https://www.reco.se/eccellente-stad-och-flytt-ab – 4,7/5 (18 omdömen), tel 040-28 88 00, Fabriksvägen 3d, 24534 Staffanstorp, openingHours:null",
+    "https://www.hitta.se/verksamhet/eccellente-stad-och-flytt-ab-fkrrdhmn – öppettider mån–fre 09:00–17:00, lör–sön stängt; AB",
+    "JSON-LD geo på eccellente.se 18 dec: latitude 38.39, longitude 26.75 (Staffanstorp ca 55,6 N, 13,2 E)"
+  ],
+  "status": {
+    "byggd": "2026-12-18",
+    "kopsignal": 5,
+    "signaler": "+2 nystartat: AB registrerat 2025-03-14 (hitta); +2 fel info på nätet: två ring-länkar går fel; +1 digitalt aktiv (blogg, Google-omdömen på sajten, offertformulär) (Omsättning 275 tkr (under 1 Mkr) ger ingen poäng; vinst +40 tkr, ingen förlust.)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://eccellente.se/",
+    "poang": 3,
+    "kontrollerad": "2026-12-18",
+    "brister": [
+      "tel_annat_nummer ('040 288 800' → tel:510 235 3487)",
+      "platshallare (knappen Ring → tel:+46 följt av platshållartecken)",
+      "mejl_trasig (info@ i sidfoten länkar till mailto:#)",
+      "fel_karta (JSON-LD geo 38.39, 26.75)"
+    ],
+    "poangNot": "sajtkoll.py gav 3 (tel_annat_nummer); övriga brister manuellt belagda"
+  },
+  "stil": {
+    "acc": "#36733f",
+    "acc_d": "#98e1a3",
+    "kalla": "https://eccellente.se/ (Firecrawl branding, mätt 2026-12-18; säkerhet 0.66; grönt #36733F, lime #B3DB02)"
+  },
+  "underlag": {
+    "om": "Lokalt städföretag i Staffanstorp ('Vi utgår från Staffanstorp och hjälper kunder i Malmö, Lund och övriga delar av Skåne'). Besiktnings- och nöjd-kund-garanti, försäkrade via Trygg-Hansa, RUT direkt på fakturan, samma personal vid återkommande uppdrag.",
+    "orter": "Staffanstorp, Malmö, Lund, Skåne",
+    "personer": "Inga namn använda",
+    "varumarke": "Grönt #36733F, ljusgrönt #709C76, lime #B3DB02 (Firecrawl branding)"
+  },
+  "personlig": {
+    "koncept": "Eccellente utgår från Fabriksvägen i Staffanstorp och städar i Malmö, Lund och resten av Skåne: sidan är deras gröna mörkat till åkern en vinterkväll, med en karta där Staffanstorp lyser i lime mitt emellan städerna.",
+    "drag": "Staffanstorp mitt på kartan mellan Lund och Malmö",
+    "rubrikfont": "Familjen Grotesk",
+    "brodfont": "Literata",
+    "acc": "#b3db02",
+    "bg": "#15291a",
+    "hero": "slätten med Staffanstorp mellan Lund och Malmö",
+    "knapp": "#b3db02",
+    "jamfordMed": "alles-fonsterputs-varberg"
+  }
+}

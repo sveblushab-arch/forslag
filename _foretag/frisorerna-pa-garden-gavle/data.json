@@ -1,0 +1,290 @@
+{
+  "slug": "frisorerna-pa-garden-gavle",
+  "namn": "Frisörerna på Gården",
+  "bolag": "Modesty Hair AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Frisörerna",
+    "på Gården"
+  ],
+  "tema": "salong",
+  "schemaTyp": "HairSalon",
+  "adress": "Kyrkogatan 14",
+  "postnr": "803 20",
+  "stad": "Gävle",
+  "telefon": "026-13 33 92",
+  "telefonIntl": "+4626133392",
+  "bokning": "https://www.bokadirekt.se/places/frisorerna-pa-garden-46588",
+  "instagram": "https://www.instagram.com/frisorernapagarden",
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Bokadirekt",
+      "snitt": "4,8",
+      "antal": "3 996 betyg"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      18
+    ],
+    [
+      "Tisdag",
+      8,
+      20
+    ],
+    [
+      "Onsdag",
+      8,
+      18
+    ],
+    [
+      "Torsdag",
+      8,
+      18
+    ],
+    [
+      "Fredag",
+      8,
+      18
+    ],
+    [
+      "Lördag",
+      9,
+      14
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hår": [
+      [
+        "Klipp & färg (ovanför axel)",
+        "",
+        "fr. 2 170–2 800 kr"
+      ],
+      [
+        "Treat me",
+        "",
+        "895 kr"
+      ],
+      [
+        "Lowlight me",
+        "",
+        "från 2 970 kr"
+      ],
+      [
+        "Cinnamon Copper",
+        "",
+        "3 170 kr"
+      ],
+      [
+        "Pantone 2026 – Cloud dancer",
+        "",
+        "från 3 360 kr"
+      ],
+      [
+        "Kur small / medium / large",
+        "",
+        "119 / 199 / 279 kr"
+      ],
+      [
+        "Ultimate Repair boost",
+        "",
+        "249 kr"
+      ]
+    ],
+    "Bryn och övrigt": [
+      [
+        "Färg av bryn",
+        "",
+        "170 kr"
+      ],
+      [
+        "Noppning med tråd",
+        "",
+        "Se bokning"
+      ],
+      [
+        "Öronhåltagning",
+        "",
+        "Se bokning"
+      ],
+      [
+        "Extensions",
+        "",
+        "Se bokning"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "på Bokadirekt",
+      "text": "Snittbetyg från 3 996 betyg."
+    },
+    {
+      "big": "10",
+      "titel": "med gesällbrev",
+      "text": "En av oss har dessutom mästarbrev."
+    },
+    {
+      "big": "2",
+      "titel": "utbildningar om året",
+      "text": "Vi fortbildar oss hos Wella."
+    }
+  ],
+  "faq": [
+    [
+      "Var ligger ni?",
+      "På Berggrenska gården, Kyrkogatan 14, mitt i Gävle med utsikt över Gavleån och slottet."
+    ],
+    [
+      "Har ni kvällsöppet?",
+      "Ja, tisdagar har vi öppet till 20. Lördagar 09–14."
+    ],
+    [
+      "Hur bokar jag?",
+      "På Bokadirekt, där ser du alla tjänster och priser. Du kan också ringa oss."
+    ],
+    [
+      "Gör ni mer än hår?",
+      "Ja, brynfärg, noppning med tråd, öronhåltagning och extensions."
+    ]
+  ],
+  "seo": {
+    "title": "Frisörerna på Gården – frisör vid Gavleån i Gävle",
+    "description": "Tio frisörer med gesällbrev på Berggrenska gården, Kyrkogatan 14 i Gävle. Klipp, färg och behandlingar. 4,8 på Bokadirekt. Tisdagar öppet till 20."
+  },
+  "text": {
+    "navTjanster": "Priser",
+    "tjanstRubrik": "Klipp, färg och behandlingar",
+    "prisNot": "Priser enligt Bokadirekt. Exakt pris ser du när du bokar.",
+    "tjanstCta": "Boka tid",
+    "enhet": "klippning",
+    "enhetPlural": "klippningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför bokar Gävle oss",
+    "varforRubrik": "4,8 på Bokadirekt",
+    "kontaktRubrik": "Boka din tid",
+    "kontaktText": "Boka på Bokadirekt eller ring oss. Tisdagar till 20.",
+    "rubrik": "Tio frisörer vid Gavleån",
+    "ingress": "På Berggrenska gården mitt i Gävle. Alla med gesällbrev. 4,8 på Bokadirekt med 3 996 betyg.",
+    "pitchRubrik": "Frisörerna på Gården, 4,8 på Bokadirekt, men hemsidan och Bokadirekt visar olika tider",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar, och ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 895,
+    "doman": "frisorernapagarden.se",
+    "idag": [
+      "Andra öppettider än på Bokadirekt",
+      "Numret går inte att trycka på",
+      "Byggd med äldre teknik",
+      "Namnet utan å och ä i Google"
+    ],
+    "medSida": [
+      "Samma tider som Bokadirekt",
+      "Tryck och ring",
+      "Modern mobilsida",
+      "Rätt stavat namn"
+    ]
+  },
+  "mejl": {
+    "till": "frisorernapagarden@gmail.com",
+    "hej": "Frisörerna på Gården",
+    "ert": "salongen",
+    "iakttagelse": "Frisörerna på Gården har 4,8 på Bokadirekt med 3 996 betyg.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Hemsidan visar andra öppettider än Bokadirekt",
+        "forbattring": "Den nya visar samma tider",
+        "kalla": "er hemsida 18 dec: 'MÅNDAG - FREDAG 07:00 - 18:00 TORSDAGAR 07:00 - 20:00 LÖRDAGAR 09:00 - 14:00'; Bokadirekt 18 dec: mån–fre 08:00, sen kväll tisdag 08:00 - 20:00",
+        "styrka": "stark"
+      },
+      {
+        "brist": "Sidan är byggd med gammal teknik och numret går inte att trycka",
+        "forbattring": "Den nya har en ring-knapp",
+        "kalla": "er hemsida, källkod 18 dec: jquery-1.8.3.min.js och 4 <font>-taggar (Weebly); '026-133392' utan tel:-länk",
+        "styrka": "stark"
+      }
+    ],
+    "nyttVarde": null,
+    "adressKalla": "er egen hemsida och er Bokadirekt-profil",
+    "fordelar": [
+      [
+        "Samma tider",
+        "Som på Bokadirekt."
+      ],
+      [
+        "Tryck och ring",
+        "Numret är en knapp i mobilen."
+      ],
+      [
+        "Gården syns",
+        "Ån, slottet och Kyrkogatan 14."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Frisörerna på Gården, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-2",
+    "psDatum": "1 januari"
+  },
+  "kallor": [
+    "https://www.bokadirekt.se/places/frisorerna-pa-garden-46588 (18 dec)",
+    "https://www.frisorernapagarden.se/ , /karriaumlr.html (curl 18 dec)",
+    "allabolag.se Modesty Hair AB (Gävle, oms 6 862 tkr, res 98 tkr, 11 anst.) – kopplat via Bokadirekts tjänstedata"
+  ],
+  "status": {
+    "byggd": "2026-12-18",
+    "kopsignal": 7,
+    "signaler": "+2 3 996 betyg på Bokadirekt; +2 spretig info (tider sajt ≠ Bokadirekt); +1 oms 6,9 Mkr med vinst 98 tkr; +1 kunder bokar själva (Bokadirekt); +1 digitalt aktiv (Instagram, karriärsida med ansökningsformulär)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.frisorernapagarden.se/",
+    "poang": 5,
+    "kontrollerad": "2026-12-18",
+    "brister": [
+      "fel_info (tider 07–18, tors 07–20 mot Bokadirekt 08–18, tis 08–20)",
+      "gammal_teknik (<font>-taggar, jQuery 1.8)",
+      "tel_ej_klick (026-133392 utan tel:)",
+      "stavfel (sidnamn 'karriaumlr.html', titel 'Frisorerna pa Garden')"
+    ]
+  },
+  "stil": {
+    "acc": "#846e41",
+    "acc_d": "#e1c998",
+    "font": "PT Sans",
+    "kalla": "https://www.frisorernapagarden.se/ (Firecrawl branding, mätt 2026-12-18; salviagrön #758B7B primär, guld #B39964 accent mörkad; brödtext Lato, display Cookie)"
+  },
+  "underlag": {
+    "om": "Salong på anrika Berggrenska Gården mitt i Gävle med utsikt över Gavleån och slottet. Tio frisörer med gesällbrev (en med mästarbrev), två ägare. Utbildning två gånger om året, Wella. Modesty Hair AB: oms 6,9 Mkr, vinst 98 tkr, 11 anställda (allabolag).",
+    "orter": "Gävle",
+    "personer": "Tio frisörer med gesällbrev (en med mästarbrev), två ägare – namn inte använda på sidan",
+    "varumarke": "Salviagrön #758B7B och guld #B39964, Lato/PT Sans/Cookie (Weebly)"
+  },
+  "personlig": {
+    "koncept": "Frisörerna på Gården ligger på Berggrenska gården vid Gavleån: sidan är ån en vinterkväll i deras salviagröna, med guldglimtar som bär Boka-knappen och de tio gesällbreven.",
+    "drag": "Gavleån som rörliga vattenlinjer, salviagrönt och guld",
+    "rubrikfont": "Bricolage Grotesque",
+    "brodfont": "Source Sans 3",
+    "acc": "#c9ab6c",
+    "bg": "#22302a",
+    "hero": "Gavleån rinner under rubriken",
+    "knapp": "#c9ab6c",
+    "jamfordMed": "larssons-louge-gnesta"
+  }
+}

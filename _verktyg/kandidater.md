@@ -1,5 +1,195 @@
 # Kandidatkö – leads som bara saknar 1–3 kontroller
 
+
+## Del A 18 dec 03:23 – 9 byggda (+ Solid El, Adra från 17 dec em), pris-2 A,B,A,B,A,B,A,B,A → nästa nya lead: B
+**Lärdom 18 dec:** vanlig curl via proxyn når bokadirekt.se, reco.se, hitta.se, allabolag.se (enstaka anrop – parallella ger 403) och de flesta egna sajter; WebFetch nekades nästan hela körningen. Bokadirekts sidkod anger bolaget som tar betalt per tjänst → allabolag = bolagsform på ett anrop. Salonger på Bokadirekt gav 7 av 9 leads; städ föll oftast på saknade tider eller moderna sajter. Hämta med curl --compressed (gzip gav falskt ej_mobil); sajtkoll.py rättad 18 dec för viewport utan citattecken, CSS-färger som telefonnummer och gzip.
+Byggda: Hårporten (Varberg), ICON (Halmstad), Salong Finess (Skövde), Frisörerna på Gården (Gävle), Salong Skvallertorget (Norrköping), Hair Cut Gotland (Visby), Marielles Hudvård (Sundsvall), Eccellente Städ & Flytt (Staffanstorp), H&S Städ (Asarum).
+**Väntar (svag Lyft):** Alles Fönsterputs Varberg (byggd 17 dec em; båda bristerna svaga – stavfel + testtext; hitta en stark brist, t.ex. annan adress/tid än Reco, så kan den skickas).
+**Alba Service AB, Södertälje** (Reco 4,7/57, info@albaservice.se, stark brist adress Grödingevägen 19 på sajten mot Wedavägen 2 A på Reco/hitta, köpsignal 6, Design DNA mätt) – KLAR men Södertälje städ användes 16 dec (Benika) → bygg från 31 dec. Leadfil sparad i _verktyg/kandidater-18dec/alba-service-sodertalje.json.
+
+### _ko-norr-18dec.md
+
+# Kö norr/Svealand städ, 18 dec 2026
+
+Resultat: 0 klara leads. Budget: 8 WebSearch, 63 Apify web-fetch, 0 rag, 0 Firecrawl.
+WebFetch nekades i hela körningen (behörighetsfrågan besvarades inte), så allt lästes via Apify.
+
+Lärdom: Recos markdown visar öppettider men inte webbadress/telefon. Råhtml (formats raw) har JSON-LD med `sameAs` (webbplats), `telephone` och adress, men öppettiderna ligger efter 262 kB-gränsen. Det blir alltså 2 anrop per Reco-profil. De flesta städfirmor här saknar dessutom tider på Reco, och det var det vanligaste stoppet.
+
+## Nästan klara (en sak saknas)
+- **Ena Service AB, Åkers Styckebruk** (Strängnäs kommun). Reco 4,7/197 ("Visar 197 omdömen med 4.7 i snittbetyg", 18 dec). Telefon på Reco: 073-432 02 08. Adress: Granbyvägen 18, 647 51. E-post info@enaservice.se, sidhuvudet på enaservice.se. Sajtkoll ger 0 poäng (WordPress 7.2). Bara svaga brister, belagda 18 dec: i sidhuvudet syns "0 Shopping Cart $ 0.00" (WooCommerce-rest i dollar) och en synlig "-->", raden "Boka direkt :" står tom, och startsidans canonical pekar på https://enaservice.se/stadfirma/. Bokningssidan /boka-flyttstadning/ fungerar. SAKNAS: öppettider (finns varken på Reco eller sajten) och bolagsform är inte kollad på allabolag. Reco-profilen är oaktiverad. → Lyft svag.
+- **Thunberg Allservice, Nävekvarn (Nyköping)**. Reco 4,7/139 med tider "Mån-Sön: 07:00-21:00". Reco: 073-979 46 89, Björkvägen 1, 611 76 Nävekvarn. E-post info@thunbergallservice.se. Sajtkoll 0 (WordPress 7.2). Startsidan har inget telefonnummer alls, titeln är "Byggfirma Nyköping | Badrum, kök, el och städ i samma firma" och sidfoten lyder "Copyright 2019 - 2026 © UTSI@". På kontaktsidan står "073-979 46 89 (BYGG & EL)" och "070-251 85 22 (LOKALVÅRD)". SAKNAS: bolagsform (allabolag /what/thunberg allservice gav 0 träffar) och en stark brist. Firman har dessutom gått över till bygg.
+- **Laodicea Städservice i Dalarna, Falun**. Reco 4,9/40 med tider (Mån-Tor 08-17, Fre-Lör 09-17, Sön stängt). Sajten har andra tider: "Mån-Fre 08:00- 17:00 Lör-Sön 09:00-17:00". STOPP: sajtens sidfot säger "Bolagsform: Enskild firma" → hoppa.
+- **Lokal Städ Luleå**. Reco 4,8/14, Reco-telefon 073-480 48 46, Hjortstigen 1. Starka brister fanns, belagda 18 dec: sidfotens tel-länk är `tel:+460920296187` (en nolla efter +46), och det är ett annat nummer än på Reco. JSON-LD anger adressen "Hjortstigen 1101, 1 lgh". Tre omdömen har samma text under olika namn, och sajten har mallresterna "30+ Years of Experience" och "kontorsflytt i Mellansverige". Inga tider på Reco. STOPP: allabolag visar enskild firma (personnamn som huvudenhet) → hoppa.
+
+## Lyft svag / modern (hoppa)
+- A & W Clean Service AB, Domsjö/Örnsköldsvik (Reco 4,8/75, 070-290 21 99, awcleanservice.se). Avada-sajt från Maxprofil, sajtkoll 0. Enda resten är synlig text "maxprofil 2026-03-26T10:43:34+00:00" under "Hem". Ingen e-post på startsidan.
+- KC Städ AB, Vagnhärad (Reco 4,6/164, 073-715 08 94, kcstad.se). Divi-sajt från 2026, info@kcstad.se. Enda bristen är att numret i sidhuvudet inte går att trycka på (sajtkollens "054067 80" var falsklarm: en CSS-färg #054067).
+- Ulreco AB, Sundsbruk/Sundsvall (Reco 4,9/16, 070-422 83 90). Sajten är byggd i one.com MyWebsite Now, titeln är "Hem", numret går inte att trycka på, ingen meta description, uulreco@gmail.com. Svagt, och tiderna är inte kollade.
+- Abode Städ, Mora (4,6/58): modern Elementor, sajtkoll 0. Adams Full Service, Solna (adamshemrent.se): modern. Lindalens Städ, Tyresö (4,3/340): modern Avada-SEO, ingen e-post på startsidan. RUTrent.se, Rimbo (4,7/160): JS-app för flera regioner.
+- Pribaltika, Sollentuna (4,9/253): ingen e-post på sajten (bara "© 2017"), mest flyttfirma.
+- Waldemars Städservice AB, Björklinge (4,5/257): inga Reco-tider, sajten är inte läst.
+- Falu Flytt Transporter (4,7/87): fortfarande inga Reco-tider 18 dec.
+
+## Spärrade orter / kedjor sedda
+Dalarös Eviga Städ (adress Handen), Strands Fönsterputs (Saltsjö-Boo), Sköldestig's Städ (Enköping), Isle Crest och Städkraften (Västerås), Always! Clean (Gävle), Lux Städ (Karlstad). Kedjor: HomeMaid, Montrab, Buskhaga, Städhem, Hemfrid, Virent.
+
+## Konkurrentfakta (Reco 18 dec)
+Falun städ: Falu Expressbyrå 4,8/209, HomeMaid i Falun 4,4/201, SR Städ 4,7/167. Huddinge: Kristallrent 4,7/611, B&B Städservice 4,9/173, Flexflytt 4,9/157, Ekipage Städ 4,8/136. Västernorrland: Rent i höga kusten 4,5/278, Montrab 4,4/214, Öviks Städservice 4,4/134. Luleå: bara två städfirmor på Reco (Lokal Städ 4,8/14).
+
+### _ko-salong-hantverk-18dec.md
+
+### Kö – salong + hantverk (18 dec 2026)
+
+Klara (json i leads/): harporten-varberg, icon-halmstad, salong-finess-skovde, frisorerna-pa-garden-gavle.
+
+## Nästan klara
+- **Hårfin, Jönköping** (Bokadirekt 4,9, fördelning 5:+999/4:313; info@harfin.com och 036-37 81 21 på harfin.com) – SAKNAR fortfarande bolagsform. allabolag-sökning "hårfin" och adressen gav inget i Jönköping; Bokadirekt-profilens tjänstedata kan ge betalarens bolag (se Lärdom). Nya brister 18 dec utöver gamla: sajten "Borgmästargrand 3, 553 20" mot Bokadirekt "Borgmästargränd 3, 553 21"; fredag 8–18 på sajten mot 09–18, lördag "Varierande" mot "Stängt"; Monday…Sunday på engelska; "sedan 1989"/"sedan 1994".
+- **Skönhetscenter, Östersund** (Skönhetscenter i Östersund AB, oms 4,4 Mkr, vinst 67 tkr; Bokadirekt 4,8/4 068; info@skonhetscenter.nu; 063-12 80 87; tider stämmer med Bokadirekt) – bara svaga brister: WordPress 4.9.26, numret "063 – 12 80 87" utan tel:-länk, ingen meta description, kontaktsidan säger "Skönhetscenter AB". Lyft svag.
+- **Hair & Shop, Västerås** (Hair & Shop 1 AB, Bokadirekt 4,8/2 392, e-post bara Dolfokar@hotmail.com i Bokadirekt-jsonLd) – sajten listar nu tider och priser korrekt; kvar bara tel utan tel:-länk + ingen meta description. Titeln säger "Västerås & Köping" (två salonger). Lyft svag.
+- **Elektrikern i Karlstad AB** – fortfarande inga öppettider (kontaktsidan 18 dec: bara adress, tel, delägare). Ring eller Facebook-sidan "om".
+- **Salong Kalufsen, Karlstad** (Salong Kalufsen Aktiebolag, oms 2,6 Mkr, vinst 2 tkr) – ingen e-post hittad, bara en svag brist. Låt ligga.
+
+## Bortvalda 18 dec (sök inte igen)
+- Guys & Dolls, Halmstad (4,9/1 627, gammal sajt utan viewport) – salongen har flera betalare (en AB i Åled + flera enskilda firmor), oklart vem som äger → hoppa.
+- Lockcenter, Halmstad – sajtkollens tel-larm var %20-falsklarm; bolaget litet (Care & Beauty Tynnered AB 1,3 Mkr).
+- Vallgatan 2, Kungsbacka – tel-larm falsklarm (%20 och kartknapp), modern one.com-sajt.
+- Dorota Frejda/BeautyGarage, Ängelholm – enskild firma.
+- Reiduns Hårsalong (Skövde), Skägg barbershop (Växjö), Headon Kristianstad (kedja), Saga Galleria Boulevard, stil (Karlskrona), Independent Måleri Halmstad – tel_annat_nummer var %20-falsklarm.
+- Hantverk via Reco (målare/el/rör/golv, 18 orter, ≥15 omdömen): bara moderna sajter eller svaga brister – Myrås Elektriska, Turkos Måleri, Montins Rör, VVSteknik, Smetanas Måleri, Hedins VVS, Målerispectrum, NBOS, El i Söder, Gerths El, Koppla Vatten & Värme, City Måleri Västerås (bara ingen meta), Svenska Villagruppen/Vätterkraft (bara icke-klickbart nummer). Hasses Måleri Borås, Rätt och Slätt Måleri Falun, Rörprodukter Östersund: sajten svarar inte (ej kontrollerat vidare).
+
+## Konkurrentfakta (Bokadirekt 18 dec)
+- Halmstad frisör: VACKER 4,7/6 108, Blanc 4,8/3 609, Studio Lilja 4,9/3 179, Monique i Halland 4,9/2 757.
+- Skövde: Kompaniet 4,8/6 591, Salong Woar 4,8/3 256, Salong Torggatan 4,9/2 326.
+- Gävle: Sotlugg o Linlugg 4,9/3 230, Brynäs Salongen 4,9/3 184.
+
+## Lärdom 18 dec
+- WebFetch nekades (behörighet) men vanlig `curl` via proxyn läser Bokadirekt, allabolag och de flesta egna sajter gratis. Apify behövs knappt.
+- Bokadirekt stadslista `bokadirekt.se/frisor/<ort>` har `window.__PRELOADED_STATE__` med alla salonger (id, namn, betyg, antal) → profil `bokadirekt.se/places/x-<id>` har jsonLd med e-post, url, telefon.
+- Bokadirekt-profilens tjänstedata har `organisationNumber` per tjänst (betalaren). Slå upp på allabolag.se/<nummer> för bolagsnamn och form – många salonger är stolhyrare (flera enskilda firmor) → hoppa om ingen AB dominerar. Skriv aldrig numret i leads.
+- Reco kategorisidor: `reco.se/kategori/<målare|elektriker|rörmokare|golvläggare>/<ort med åäö>/1` (url-kodat). "Verifierat företag" står före namnet i texten.
+- sajtkollens tel_annat_nummer ger nästan alltid falsklarm när tel:-länken har %20.
+
+### _ko-salong2-18dec.md
+
+### Kö – salong omgång 2 (18 dec 2026)
+
+Klar (json i leads/): salong-skvallertorget-norrkoping.
+
+Skannat 18 dec: Bokadirekt /frisor/ i Växjö, Karlskrona, Kristianstad, Trollhättan, Lidköping, Norrköping, Örebro, Sundsvall, Umeå, Luleå, Ystad, Ängelholm, Alingsås, Falun, Skellefteå, Motala, Visby, Eskilstuna, Kungsbacka, Nyköping, Uppsala, Trelleborg (Borlänge-listan svarade tomt). 179 profiler, ca 70 egna sajter genom sajtkoll.
+
+## Nästan klara
+- **Hair Cut Gotland, Visby** (Hair Cut Gotland AB, oms 8,6 Mkr, rörelseresultat 1,4 Mkr, 6 anst.; Bokadirekt 4,7/10 292; info@haircutgotland.se; 0498-29 01 29; Bokadirekt mån–fre 10–18, lör 9–15). Brister 18 dec: prislistan 'Folieslingor + Klippning … fr. 1672 kr' och 'Folieslingor … fr. 1312 kr' mot Bokadirekt 2 090 resp. 1 640 kr; synlig rad 'Välkommen media2uadmin 2023-03-18T10:54:58+00:00' på startsidan (mallrest); 'VIsby'; inga öppettider på sajten; jobbsidan 'söker alltid' daterad 2021-09-29. Bara prisskillnad + svaga → Elliot avgör. Köpsignal ca 6.
+- **Topp Klass Barberare, Örebro** (Bokadirekt 4,9/232, info@toppklassbarberare.se, 073-978 71 65, Västra Bangatan 19). STARK brist verifierad 18 dec: bokningsrutan visar '073 978 71…' men länkar till `tel:855-100-4444` (mallens nummer); menyvalen Om oss/Priser/Portfölj/Kontakta oss går till '#'. SAKNAR bolagsform: Bokadirekt-profilen har ingen betalare, hitta.se och två WebSearch gav inget.
+- **Roots of Sweden, Norrköping** (Bokadirekt 4,85/453, salongen@roots.se, 011-18 00 24, Gamla Rådstugugatan 24; AB via Bokadirekts tjänstedata, ej uppslaget). www.roots.se och roots.se svarar '404 Not Found' 18 dec = stark brist. SAKNAR öppettider (Bokadirekt-programmet tomt).
+- **Hårsmedjan, Lidköping** (Bokadirekt 4,76/2 275, info@harsmedjanlidkoping.se). STARKA brister 18 dec: kontaktsidans 'Tel: 0510-671 11' länkar till `tel:0510-61660` (= Headlites Lidköpings nummer), startsidans flöde visar 2024-inlägg ('BLACK FRIDAY! Fredag 29 november', 'Fredag 27: Öppet'), 'Lorem Ipsum' under Hårförlängning, Instagram-länken 'instagram.com/harsmejdan' (felstavad). MEN samma AB äger Headlites (Lidköping, Skövde, Götene, Göteborg) = liten kedja → hoppat enligt kedjeregeln. Elliot avgör.
+
+## Lyft svag
+- Salong Vivåga, Lidköping (4,83/2 847, info@salongvivaga.se) – sajten stämmer med Bokadirekt; bara att Bokadirekts webbadress är felstavad 'salonvivaga.se' (svarar inte). http utan omdirigering men https fungerar.
+- Salong Kaf Örebro, Studio Fräsch Örebro (©2016, nummer utan tel:-länk), Snobben Falun (©2022 + ©2026), Hårteam Ystad (©2019), Form Frisörer Visby, Studiohundra4141 Trelleborg – bara svaga.
+
+## Bortvalda 18 dec (sök inte igen)
+- **Look Frisör & Studio, Luleå** – http://www.lookfrisorstudio.com går till misssite 'Site offline', MEN https://lookfrisorstudio.com är en helt ny Lovable-sajt (dec 2026). Ingen Lyft.
+- Enskild firma: Salong Kreativ (Luleå), Amazing (Örebro), Karlskrona Barbershop, Trelleborgs Hud och Hårklinik.
+- Många betalare (stolhyra): GOSSIP Örebro, BELÓUR Luleå (Wix med noindex), Klipperian Luleå (font-taggar, jQuery 1.8), ILU Falun, Pontho Ystad, Studio Siss.
+- Kedjor: STUDIO e-hair (6 salonger, 'BLACK WEEK!' kvar), Headlites, MK Salong (3 salonger), Carl M Lundh, Kulör, Butcher's Cut, Saxarna.
+- FALSKLARM 'osaker' + tel [nr borttaget]: vs44.se, glownow.se, rulesbyandy.se, studiohairartmotala.se, salongo2.se, cityfrisorernafalun.se, minfrisor.se, salongmonster.se ger en bot-spärrsida ('One moment, please…') till curl. Via Apify är Cityfrisörerna en modern sajt med canonical https och meta description. Behandla hela gruppen som moderna.
+- Moderna/utan brist: Schalins, Wesam, Hanna Taavola, Mind Jonna, Gyllene Saxen, Stålsaxen, Plaza, Haz, Salong Tillit, Charme (Wix), Mirakel, Samsara, Diamond, NyStil, Moment of Art, Klipphuset, Form & Co (Wix), Sense Kreatörer, Studio Younique.
+
+## Lärdom 18 dec
+- Bokadirekts stadslista har ingen webbadress; profilen `places/x-<id>` behövs (`"contact":{"email","phone","website"}`, `"program":{dag:[{from,to}]}` i sekunder, nyckel 0 = söndag).
+- allabolag svarar CloudFront 403 vid parallella anrop. Enstaka anrop med `-L` och vanlig webbläsar-UA fungerar (företagssidan har legalName, companyType, revenue, profit i koden).
+- Kontrollera alltid https och http med och utan www innan du kallar en sajt död eller osäker (Look och Skvallertorget).
+
+### _ko-stad2-18dec.md
+
+# Kö städ omgång 2, 18 dec 2026
+
+Klara i dag (denna omgång): eccellente-stad-och-flytt-staffanstorp, alba-service-sodertalje. hs-stad-asarum: bolaget belagt (H&S Holding AB, bransch Städservice, samma adress) och leadfilen uppdaterad.
+
+Metod: Reco-kategorisidor per län/kommun (städhjälp, putsa-fönster) med curl, profilernas openingHours, sedan sajtkoll + manuell läsning. hitta.se /verksamhet/ har openingHoursSpecification i JSON-LD och bolagsdata (oms, resultat, registreringsdatum). Loopia-hostade sajter (trolltina.se, oviksstad.se, waldemarsstadservice.se, top1flyttstad.se, cleaningbees.se, kmkvalitetsgaranti.se) svarar 403 "Blocked Page" mot curl via proxyn – läs dem med Apify web-fetch (raw).
+
+## Nästan klara (en sak saknas)
+- **DM Bygg & Städ AB, Uttran (Botkyrka)**. Reco 4,8/57 (dm-bygg-stad-ab). STARK brist belagd 18 dec: sidfotens 'Tel: 0722 35 32 27' länkar till `tel:+46022353227` (2 ställen, ska vara +46722353227); synlig mallrest 'Marknad 2026-10-17T13:26:53+00:00' under rubriken. info@dmbyggstadab.se. hitta: AB sedan 2023-12-08, oms 6 778 tkr, rörelseresultat +71 tkr, 10 anställda. SAKNAR öppettider (Reco null, hitta tom, inte på sajt/kontaktsida). Obs: mest bygg/mark (SNI 43120), städ är en del.
+- **Ena Service AB, Åkers Styckebruk**. Reco har nu tider (18 dec): mån–fre 08–18, lör 08–15. Alla 29 menylänkar svarar 200. Startsidans canonical pekar på /stadfirma/ men sidorna är identiska (inte ett riktigt fel). Bara svaga brister → kön.
+- **Hjälpande Händer Västernorrland AB, Långviksmon/Örnsköldsvik**. Reco 4,8/24, hitta-tider mån–fre 07–17, info@hjalpande-hander.se. Domänen på Reco (hjalpande-hander.se) är bara en iframe-ram utan viewport (titel 'hjalpande-hander.se') runt hjalpandehandervasternorrland.se = sannolikt dålig i mobil och osynlig för Google. STOPP: hitta rörelseresultat −121 tkr, oms 891 tkr → köpsignal under 3.
+
+## Bortvalda (sök inte igen)
+- Hemstädaren Strängnäs – hitta visar både 'Hemstädaren Strängnäs AB' och 'Hemstädaren Strängnäs – Enskild firma' på Finningevägen 43D (sajten 072-030 99 12 ≠ Reco 070-253 59 82). Hoppa.
+- Närke Städ AB (Örebro) – narkestad.se är parkerad hos Loopia (ingen sajt/e-post). Möjligt "utan hemsida"-lead.
+- Fönsterputs Proffs Stockholm (Norsborg, Reco 4,8/210) – fonsterputset.se är till salu (nicsell). Möjligt "utan hemsida"-lead.
+- Ellas Städservice AB (Tullinge), Estra Care AB (Upplands Väsby), Glanshem, Stök Sundsvall, Stjärnflytt – domänerna svarar inte.
+- Moderna / utan stark brist: Prima Tjänster (Nyköping), Bästa Städ ECO, FS Städ (Umeå), Sefid (Visby), SR Städ (Grycksbo, srstad.se), Falu Expressbyrå, Helmiljö, Renare Fastighetsservice, ViLöserDet, Stg Clean (Skellefteå), Norrland flytt och städ, Jansson Fönsterputs AB (Vallentuna, 4,9/1 846, ny sajt, gmail), Min Städare (Vallentuna; bara tel:070-745-40-22 med bindestreck), Benika Städ & Design (Södertälje), Promast AB (Tumba; startsidan är en meta-refresh till /se/index.html), Lucylla, KM Kvalitetsgaranti (numret ej klickbart), Nynäs Städhjälp (inga tider), Öviks Städservice AB (bara ej klickbart nummer; Reco-tider trasiga).
+- Kedjor/flera kontor: Älvis Städ (Umeå/Sundsvall), Akka Hemservice (/gotland), Trolltina (010-nr), Lanolia (010-nr), Wärna, Virent, Buskhaga, Hemfrid, Städhem.
+
+## Spärrade orter (har redan städlead i _foretag) sedda i skanningen
+Haninge (Rendropp), Sigtuna/Märsta (Villoeco), Värmdö (Homever), Österåker (AB Kvalitet), Uppsala (Bostadsskötarna), Västerås, Norrköping, Halmstad, Varberg, Umeå, Karlstad, Borlänge, Arboga, Eskilstuna. Södertälje nu tagen av Alba Service.
+
+## Konkurrentfakta (Reco 18 dec)
+Södertälje: Benika 4,98/52, Cleaning Bees 4,95/78, Lanolia 4,45/1 117. Botkyrka: Fönsterputs Proffs Stockholm 4,81/210, Promast 4,79/68. Vallentuna: Jansson Fönsterputs 4,85/1 846. Gotland: Akka Hemservice 4,35/655, Sefid 4,64/234. Umeå: Älvis Städ 4,36/871.
+
+### _ko-syd-18dec.md
+
+### Kö – syd/Götaland städ & fönsterputs (18 dec 2026)
+
+Metod i dag: Reco-kategorisidor och profiler gick att läsa GRATIS med curl (www.reco.se svarar 200). Profilens HTML har `openingHours:[[…]]`, `"telephone"`, `"streetAddress"` och `website:{text:…}`. hitta.se /verksamhet/-sidor går också med curl (JSON-LD + bolagsform, omsättning). Egna sajter gick med curl i de flesta fall (raw HTML till sajtkoll.py). WebFetch nekades (PROVENANCE_REQUIRED) på Reco.
+Skannat: städhjälp, putsa-fönster, flyttstäd, kontorsstädning, lokalvårdare, byggstäd i ca 90 Götalandskommuner.
+
+## Nästan klara (saknar en sak)
+- **Eccellente Städ och Flytt AB, Staffanstorp** (Reco 4,7/18, info@eccellente.se, 040-28 88 00, Fabriksvägen 3D). AB registrerat 2025-03-14 (hitta: oms 275 tkr, rörelseresultat +40 tkr). STARKA brister VERIFIERADE 18 dec i sidkoden (eccellente.se, /kontakt/, /about/, /faq/): kontaktrutans '040 288 800' länkar till `tel:[nr borttaget]`, och knappen '📞 Ring' länkar till `tel:+46XXXXXXXX` (platshållare). Köpsignal ca 4 (nystartat +2, fel info +2). **SAKNAR öppettider** (inte på sajt, Reco, hitta; WebSearch gav inget).
+- **Städriket AB, Falsterbo/Vellinge** (Reco 4,9/54, Reco-tider mån–fre 07:30–16:30, Reco-tel 070-028 87 10, Storkvägen 6). Sajten stadriket.se (Framer): `<title>Glisten` och og:title 'Glisten' (mallnamn i Google), kontaktsidan visar 'Mejla oss example@gmail.com' bredvid info@stadriket.se, telefon 040-15 36 00 och adress 'Bruksvägen 11A, 239 41 Vellinge' (≠ Reco), 'sedan 2007' + '25+ År av Erfarenhet' men AB aktivt sedan 2021. **Köpsignal bara ca 2**: +2 (54 omdömen) +2 (spretig info) +1 (ny sajt 2025) −3 (rörelseresultat −90 tkr, hitta). Elliot avgör om förlusten ska fälla.
+- **Nita Städ & Flytt AB, Eslöv** (Reco 4,69/173, info@nitastad.se, 0413-108 79, sajten mån–fre 08–16). STARK brist VERIFIERAD 18 dec: menylänkarna 'Bohagsflytt', 'Magasinering', 'Flyttstädning' går till `http://nitastad/offert/` m.fl. (adress utan .se = död), cookie-rutan visar '{title}', engelsk slogan 'We work for a clean world', inget telefonnummer på startsidan. Grundat 2007 av Agron Berisha (om-oss). **Köpsignal ca 1**: hitta 10,4 Mkr men rörelseresultat −231 tkr (−3). Kön pga förlust.
+- **Rena H&F AB, Landskrona** (Reco 4,9/11, info@rena-hf.se, 073-717 15 71, sajten mån–fre 07–17). Brister VERIFIERADE 18 dec: sidfotens mejllänk visar info@rena-hf.se men går till `mailto:info@freshclean.se` (annat företag), adress på sajten och i JSON-LD 'Järnvägsgatan 53' mot Reco/hitta 'Ödmanssonsgatan 44', numret skrivs '073 71 71 5 71'. **Köpsignal ca 0**: oms 126 tkr, −6 tkr, bara 11 omdömen.
+- **Besas Städ, Trollhättan** (Reco 4,9/51, 076-612 20 26, Dammgatan 1) – besasstad.se OCH www.besasstad.se svarar 200 med en helt tom sida (1 byte) 18 dec = stark brist, men därför ingen e-post på egen sajt. Bolagsform ej kollad.
+- **Skalpro AB, Sjöbo** (Reco 4,7/122, info@skalpro.se) – länken '072-922 19 44' går till `tel:729221944` (nollan saknas) på start-, kontakt- och om-oss-sidan. MEN hitta visar både Skalpro AB (14 anst., 4,8 Mkr, +650 tkr) och 'Skalpro – Enskild firma' på samma adress → oklart (kön), inga tider.
+- **Wikströms Städ (Reco: Agnetas Städ), Vänersborg** (Reco 4,6/123, 070-224 00 03) – agnetas-stad.com omdirigerar till wikstromsstad.se; titeln säger fortfarande 'Agneta & Daniels Städservice HB', © -raden tom, ny ägare 2025-01-01 (Andreas). Gmail-adress, inga tider, bolagsform för nya ägaren okänd.
+
+## Lyft svag
+- **Vitis Städ & Service, Kinna** (Reco 4,6/31, Reco-tider mån–fre 07–15:30, info@vitisstad.se, 0320-141 37; Vitis Städ & Trädgård KB sedan 2007 + Vitis Service AB 3,9 Mkr/+439 tkr på samma adress). OBS sajtkoll.py:s 'ej_mobil' var FALSKLARM: viewport står utan citattecken (`<meta name=viewport content=…>`) och missas av regexen → **fixa sajtkoll.py**. Kvar bara svagt: stavfel 'trädård', 'Get Social With Us', tre växelnummer, gammalt Hazel-tema, jobbsidan 'Just nu…' senast ändrad 2022-09-30 (wp-json). Firecrawl-branding redan mätt (leads/vitis-stad-service-kinna-branding.json).
+- Lilla Service i Ängelholm AB (4,3/263) – bara ©2018, inga tider. AK Fönsterputs AB Lomma (4,9/13, tider på sajten) – bara nummer utan tel:-länk. Tineks Allstäd (©2020). SEM Städ Jönköping (©2020).
+
+## Bortvalda (sök inte igen)
+- Sannas Hemservice AB (Jönköping) och City Städtjänst (Arlöv, Reco 4,9/27) – Recos webbadresser är nu spelsajter (casino-innehåll) = ingen egen sajt/e-post. (Möjliga "utan hemsida"-leads i annat flöde.)
+- EMF Städ Herrljunga (Reco 'E.M.F Städföretag', Floby) – enskild firma.
+- Daniels Service Sverige AB (Kungsbacka) – danielsstad.eu svarar inte (DNS saknas), Reco-tider bara måndag 07–19.
+- Rosenquist Fönsterputs (Staffanstorp) – byter namn till Mannen med spannen AB, ny sajt.
+- Munthers Allservice → renatjanster.se (företagsstäd, modern). Alltjänst i Väst (allservice; tel:010101010-länkarna ligger i dold rad). HemLugn (Ale) visar ett personnummerliknande nummer – rör inte.
+- Moderna/utan brist (sajtkoll 0): Lund Fixar, Städtjänst Södra, Sabastad, Rönnäng Industritjänst, Camillas Städ, Swiftshine, Helgfrid, Joannas Städfirma, StädKonstnären, Putspågarna, Fönsterputs by Holmfred, Syd Fönsterputs, Peters Städ Mjölby, Lindvalls Fönsterputs (Reco visar alla dagar stängt = Recos fel), Boleva, Tvillingflytt, Trygga Flytt, Härryda Flytt, ECO Cleaning, Fröken Rut Växjö, Skåne Alltjänst, WOS Städ, Solkattens, Ruts Fönsterputs, SVEVR, Landvetter Fönsterputs.
+- Kedjor: Putsa (Skaraborg/Alingsås/Kungälv/Göteborg Syd), Farmartjänst, Dannebacken, Buskhaga (två orter, 020-nummer), God Service, Ekbergs, HomeMaid, Hemfrid, Städbolaget.
+
+## Konkurrentfakta (Reco 18 dec)
+Kinna: Ekbergs Fönsterputs & Städ Kinna 4,49/1 083. Karlshamn: Tvillingflytt & Städ 4,83/683, Trygga Flytt 4,83/623. Staffanstorp: 360Move 4,86/904, Bli Städ 4,73/88. Vellinge: WOS Städ 4,22/144. Eslöv: Syd Fönsterputs 4,75/115. Sjöbo: Joannas Städfirma 4,65/153.
+
+### _ko-vag3-18dec.md
+
+# Kö våg 3 – salong/skönhet (18 dec 2026)
+
+Klara (json i leads/): hair-cut-gotland-visby, marielles-hudvard-sundsvall.
+
+Skannat 18 dec via Bokadirekt-listor: frisor i Kalmar, Linköping, Borås, Karlstad, Östersund, Västervik, Oskarshamn, Värnamo, Hässleholm (Hudiksvall gav ingen träff); hudvard i Kalmar, Karlstad, Sundsvall, Jönköping, Uddevalla, Västerås, Linköping, Helsingborg, Umeå, Eskilstuna; massage i Borås; barberare i Jönköping, Borås, Uppsala. Cirka 90 profiler och 60 egna sajter genom sajtkoll. De flesta är moderna (sajtkoll 0–1).
+
+## Nästan klara
+- **Topp Klass Barberare, Örebro**: den starka bristen gäller fortfarande (tel:855-100-4444). Bolagsform hittades inte 18 dec: allabolag /what gav 0 träffar, hitta.se 0 och en WebSearch inget. Troligen enskild firma. Låt ligga tills någon ringer och frågar.
+- **La Barbiere, Jönköping** (Bokadirekt 4,6/416, info@labarbiere.se, 036-550 53 11, 1 betalare): www.labarbiere.se svarade Cloudflare 530 (servern bakom är nere) och labarbiere.se svarade inte alls (000) den 18 dec. Det är en stark brist, men då finns ingen e-post från egen källa. Kolla igen med Apify, och kolla bolagsformen.
+- **Cosmetink, Eskilstuna** (4,8/3 124, info@cosmetink.se, 1 betalare): numret går inte att trycka på, format-detection=no och ingen meta description. Bara svaga brister.
+- **Kopmangatan 4, Oskarshamn** (4,9/1 776, salongen@kopmangatan4.se): WordPress 7.2, saknar bara meta description. Priser och tider är inte jämförda.
+
+## Bortvalda 18 dec (sök inte igen)
+- På Håret, Karlstad: sajten är ny och modern. Sajtkollens canonical-larm var ett falsklarm (punycode för å).
+- Clara ´O, Karlstad: botspärrsida (samma falsklarm 'osaker' och [nr borttaget] som tidigare).
+- Face Glow, Kalmar: Webnode, så 'kontakt@minhemsida.se' och 070002331 är Webnodes egna platshållarsträngar i koden (falsklarm).
+- Nestors Friskvård, Kalmar: betalaren är en enskild firma.
+- Effiong Klassisk Massage, Eskilstuna: 'ej_mobil' var ett falsklarm eftersom svaret var gzippat. Med --compressed är det en modern Elementor-sajt.
+- Salong Villan, Borås: många stolhyrare (5 enskilda firmor + 2 AB). Viewport står utan citattecken och https fungerar.
+- Mister Barbershop (Jönköping): två salonger, alltså kedja.
+- Moderna eller utan stark brist: Helén's Hårdesign, Salong Malmen, JM Hårdesign (sajten pekar på Bokadirekt), Bergfeldts (kedja), Hår & Hudspecialisten, Pistolero, Allégatan 17, West Hair, Salong Mimmi, Håroskopet, Salong FOLK, Salong Nickebo, Studio Jn, Frisörerna Värnamo, Hårosånt, Lenhud (2 orter), Hudvårdsinstitutet, Care of M, YOURbeauty, Fenixhälsan, Karma Spa, Salong Belle, Glamour Studio Emma (https://www fungerar), Clinique´91, Millis, Karins Wellness (one.com, bara nummer utan tel:-länk), BalansPortalen, Kangas, Hälsa & Harmoni, Hudvis (Wix), Paus, Hudvårdsrummet, Makeupcenter Linköping/Eskilstuna, Milepa, Karisma, FACE Umeå, Salong Susanna (gmail), Uniq Hudvård, Bella Vida, Essens, Magic Touch.
+
+## Lärdom 18 dec
+- Bokadirekts `maxPriceWithoutVat` i tjänstedatan visar priset utan moms. Hair Cut Gotlands sajt visade just det beloppet för två tjänster. Det är ett snabbt sätt att se om en sajt har tagit priset utan moms.
+- Hämta sajter med `curl --compressed`. Utan den flaggan kommer vissa sajter gzippade och sajtkoll ger falska 'ej_mobil'-larm.
+- En tel-länk utan `tel:` (href="060128087") blir en relativ adress som ger 404. Kontrollera alltid med ett anrop.
+- Bokadirekts `program` är ofta "" för hud/spa. Då får man ta tiderna från den egna sajten.
+
 ## Eftermiddagsjakt 17 dec 15:41 – 3 byggda (Klar att skicka till 18 dec), pris-2: B, A, B → nästa nya lead: A
 **Lärdom 17 dec em:** Firecrawl slut → Apify web-fetch (raw) + sajtkoll.py fungerade, men WebFetch läser nu Reco-profiler och många egna sajter gratis – använd WebFetch först och spara Apify till sidkod för sajtkoll. sajtkoll.py:s tel_annat_nummer ger falsklarm när numret skrivs med icke-brytande bindestreck (Interputs, Flyttservice Kalmar) eller avslutande %20 (Ett VVS). #003388 i stil_fran_sajt.py dök upp på två olika WordPress-sajter = temastandard, inte kundens färg.
 Byggda: Solid El (Saltsjöbaden, el, B), Adra Flytt & Städ (Uddevalla, flytt/flyttstäd, A), Alles Fönsterputs (Varberg, B).

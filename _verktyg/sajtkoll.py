@@ -38,7 +38,8 @@ def koll(url, html, idag=None):
     gen = re.search(r'<meta[^>]+name=["\']generator["\'][^>]+content=["\']([^"\']+)', head)
     generator = gen.group(1) if gen else ""
     modern = any(x in h for x in ("wix.com", "static.parastorage", "squarespace", "webflow", "cdn.shopify", "framer.com"))
-    viewport = re.search(r'<meta[^>]+name=["\']viewport["\']', head) is not None
+    # Lärdom 18 dec (Vitis Städ): viewport utan citattecken (<meta name=viewport ...>) gav falskt ej_mobil.
+    viewport = re.search(r'<meta[^>]+name=["\']?viewport\b', head) is not None
 
     if not viewport:
         add("ej_mobil", 3,
@@ -73,7 +74,9 @@ def koll(url, html, idag=None):
             f"I sidfoten står © {max(ar)}, så det ser ut som att sidan inte har uppdaterats på några år.",
             f"©-år {max(ar)}")
 
-    tel_text = re.search(r"\b0\d{1,3}[- ]?\d{2,3}[ ]?\d{2}[ ]?\d{2}\b", re.sub(r"<[^>]+>", " ", h))
+    # Lärdom 18 dec (KC Städ, Laodicea): CSS-färger (#054067) och rgb-tal i <style>/<script> lästes som telefonnummer.
+    synlig = re.sub(r"<(style|script)\b.*?</\1>", " ", h, flags=re.S)
+    tel_text = re.search(r"(?<![#\w.,])0\d{1,3}[- ]?\d{2,3}[ ]?\d{2}[ ]?\d{2}\b", re.sub(r"<[^>]+>", " ", synlig))
     if tel_text and 'href="tel:' not in h and "href='tel:" not in h:
         add("tel_ej_klick", 1,
             "Telefonnumret går inte att trycka på i mobilen, så den som vill ringa får skriva av det.",
@@ -156,7 +159,12 @@ def main():
         i = a.index("--idag"); idag = int(a[i + 1]); del a[i:i + 2]
     if len(a) != 2:
         print(__doc__); sys.exit(2)
-    html = open(a[1], encoding="utf-8", errors="replace").read()
+    raw = open(a[1], "rb").read()
+    # Lärdom 18 dec: curl utan --compressed sparar gzip – avkoda i stället för att ge falska larm.
+    if raw[:2] == b"\x1f\x8b":
+        import gzip
+        raw = gzip.decompress(raw)
+    html = raw.decode("utf-8", errors="replace")
     print(json.dumps(koll(a[0], html, idag), ensure_ascii=False, indent=1))
 
 

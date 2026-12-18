@@ -1,0 +1,291 @@
+{
+  "slug": "salong-finess-skovde",
+  "namn": "Salong Finess",
+  "bolag": "Finess i Skövde AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Salong",
+    "Finess"
+  ],
+  "tema": "salong",
+  "schemaTyp": "HairSalon",
+  "adress": "Skövdevägen 27",
+  "postnr": "541 57",
+  "stad": "Skövde",
+  "telefon": "0761-26 59 04",
+  "telefonIntl": "+46761265904",
+  "bokning": "https://www.bokadirekt.se/places/salong-finess-salongmirelle-35684",
+  "instagram": "https://www.instagram.com/salong.finess",
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Bokadirekt",
+      "snitt": "4,9",
+      "antal": "1 161 betyg"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      9,
+      18
+    ],
+    [
+      "Tisdag",
+      9,
+      18
+    ],
+    [
+      "Onsdag",
+      9,
+      19
+    ],
+    [
+      "Torsdag",
+      9,
+      18
+    ],
+    [
+      "Fredag",
+      9,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Hår": [
+      [
+        "Klipp 30 min + nyansering",
+        "",
+        "960 kr"
+      ],
+      [
+        "Klipp 45 min + nyansering",
+        "",
+        "1 100 kr"
+      ],
+      [
+        "Klippning + Faceframe (slingor fram)",
+        "",
+        "1 360 kr"
+      ],
+      [
+        "Klipp + färg utväxt/kort hår",
+        "",
+        "1 520 kr"
+      ],
+      [
+        "Klipp + färg axellångt hår",
+        "",
+        "1 910 kr"
+      ],
+      [
+        "Nyansering",
+        "",
+        "450 kr"
+      ],
+      [
+        "Reparerande boost, Hair Rescue",
+        "",
+        "200 kr"
+      ],
+      [
+        "LYX klippning, extra massage + inpackning",
+        "",
+        "200 kr"
+      ]
+    ],
+    "Frans och bryn": [
+      [
+        "Fransfärgning",
+        "",
+        "270 kr"
+      ],
+      [
+        "Brynfärg",
+        "",
+        "170 kr"
+      ],
+      [
+        "Brynplock",
+        "",
+        "170 kr"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "på Bokadirekt",
+      "text": "Snittbetyg från 1 161 betyg."
+    },
+    {
+      "big": "2015",
+      "titel": "gesällbrev",
+      "text": "Mirelle har klippt sedan 2013."
+    },
+    {
+      "big": "3",
+      "titel": "frisörer",
+      "text": "Mirelle, Hanna och Tuvali."
+    }
+  ],
+  "faq": [
+    [
+      "Hur bokar jag?",
+      "Enklast på Bokadirekt, där ser du också behandlingar och priser. Du kan också ringa oss."
+    ],
+    [
+      "Är priserna fasta?",
+      "Priserna på Bokadirekt är från-priser. Exakt pris ser du när du bokar."
+    ],
+    [
+      "Har ni öppet på helger?",
+      "Nej, vi har öppet måndag till fredag. Onsdagar till 19."
+    ],
+    [
+      "Hette ni något annat förut?",
+      "Ja, salongen hette Salong Mirelle innan den blev Salong Finess."
+    ]
+  ],
+  "seo": {
+    "title": "Salong Finess – frisör i Skövde, klipp, färg och nyansering",
+    "description": "Frisör på Skövdevägen 27 i Skövde. Klipp, färg, nyansering, frans och bryn. Boka på Bokadirekt, 4,9 i snittbetyg. Tidigare Salong Mirelle."
+  },
+  "text": {
+    "navTjanster": "Priser",
+    "tjanstRubrik": "Klipp, färg och nyansering",
+    "prisNot": "Från-priser enligt Bokadirekt. Exakt pris ser du när du bokar.",
+    "tjanstCta": "Boka tid",
+    "enhet": "klippning",
+    "enhetPlural": "klippningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför bokar Skövde oss",
+    "varforRubrik": "4,9 på Bokadirekt",
+    "kontaktRubrik": "Boka din tid",
+    "kontaktText": "Boka på Bokadirekt eller ring oss vardagar.",
+    "rubrik": "Klipp, färg och nyansering i Skövde",
+    "ingress": "Tre frisörer på Skövdevägen 27. 4,9 på Bokadirekt med 1 161 betyg.",
+    "pitchRubrik": "Salong Finess, 4,9 på Bokadirekt, men ring-knappen ringer utomlands",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar, och ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 960,
+    "doman": "salongfiness.se",
+    "idag": [
+      "Ring-knappen ringer ett utländskt nummer",
+      "En tom länk ringer ett annat nummer",
+      "Inga öppettider på sidan",
+      "Ingen beskrivning i Google"
+    ],
+    "medSida": [
+      "Ring-knappen når salongen",
+      "Ett nummer, rätt",
+      "Tiderna från Bokadirekt synliga",
+      "Egen text i Google"
+    ]
+  },
+  "mejl": {
+    "till": "salongfiness@outlook.com",
+    "hej": "Salong Finess",
+    "ert": "salongen",
+    "iakttagelse": "Salong Finess har 4,9 på Bokadirekt med 1 161 betyg.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Ring-knappen på er sida ringer ett utländskt nummer",
+        "forbattring": "Den nya ringer salongen direkt",
+        "kalla": "er hemsida 18 dec: texten 'Telefon: 0761-26 59 04' länkar till tel:+761265904 (landskod +7 i stället för +46 76), dessutom en tom länk till tel:0733-45 67 09",
+        "styrka": "stark"
+      },
+      {
+        "brist": "Hemsidan visar inga öppettider, fast Bokadirekt har dem",
+        "forbattring": "Den nya visar tiderna direkt",
+        "kalla": "er hemsida 18 dec: bara 'Om mig', 'Kontakta oss' och adress, inga tider; Bokadirekt 18 dec: mån–tor 09–18 (ons 09–19), fre 09–17",
+        "styrka": "svag"
+      }
+    ],
+    "nyttVarde": null,
+    "adressKalla": "er egen hemsida och er Bokadirekt-profil",
+    "fordelar": [
+      [
+        "Rätt nummer",
+        "Ring-knappen når er, inte utlandet."
+      ],
+      [
+        "Tiderna syns",
+        "Måndag till fredag, som på Bokadirekt."
+      ],
+      [
+        "Betyget först",
+        "Era 1 161 betyg syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Salong Finess, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-2",
+    "psDatum": "1 januari"
+  },
+  "kallor": [
+    "https://www.bokadirekt.se/places/salong-finess-salongmirelle-35684 (18 dec)",
+    "https://salongfiness.se/ (curl raw 18 dec)",
+    "allabolag.se Finess i Skövde AB (Skövde, reg 2024-12-16, oms 1 277 tkr) – kopplat via Bokadirekts tjänstedata",
+    "https://salongfiness.se/ (curl 18 dec, bygg-agent): 'Tillsammans med mina fantastiska kollegor Hanna och Tuvali', 'frisör sedan 2013', 'gesällbrev sedan 2015', tel:+761265904 och tel:0733-45 67 09"
+  ],
+  "status": {
+    "byggd": "2026-12-18",
+    "kopsignal": 7,
+    "signaler": "+2 1 161 betyg på Bokadirekt; +2 nystartat AB (reg. dec 2024, salongen bytte namn från Salong Mirelle); +1 kunder bokar själva (Bokadirekt); +1 digitalt aktiv (Instagram salong.finess, nya foton aug 2025); +1 oms 1,3 Mkr med (liten) vinst 4 tkr",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://salongfiness.se/",
+    "poang": 4,
+    "kontrollerad": "2026-12-18",
+    "brister": [
+      "tel_utland (0761-26 59 04 → tel:+761265904)",
+      "tel_annat_nummer (tom länk tel:0733-45 67 09)",
+      "inga_tider (Bokadirekt har tider)",
+      "ingen_beskrivning (ingen meta description)"
+    ]
+  },
+  "stil": {
+    "acc": "#8b6f38",
+    "acc_d": "#e1c998",
+    "font": "Oooh Baby",
+    "kalla": "https://salongfiness.se/ (Firecrawl branding, mätt 2026-12-18; beige #E5D8BE mörkad för kontrast, rosa accent #FFB6AC; 'Oooh Baby' är skrivstil – bara rubrik/logo)"
+  },
+  "underlag": {
+    "om": "Salong sedan 2020, hette först Salong Mirelle. Ägare Mirelle Filipsson, frisör sedan 2013, gesällbrev 2015, vidareutbildningar. Kollegor Hanna och Tuvali (sajten), tre frisörer enligt Bokadirekt. Finess i Skövde AB registrerat dec 2024.",
+    "orter": "Skövde",
+    "personer": "Mirelle Filipsson (ägare), Hanna, Tuvali",
+    "varumarke": "Rosa #FFB6AC och beige #E5D8BE, skrivstil Oooh Baby (one.com)"
+  },
+  "personlig": {
+    "koncept": "Salong Finess säljer mest klipp med nyansering eller färg: sidan ligger i deras egen rosa och beige, och tjänsterna hänger som hårslingor i nyanser från ljus beige till djup rosé.",
+    "drag": "tjänsterna som nyanserade hårslingor i deras rosa och beige",
+    "rubrikfont": "Gloock",
+    "brodfont": "Outfit",
+    "acc": "#7d2f3b",
+    "bg": "#f1b9ad",
+    "hero": "sju slingor från ljus beige till djup rosé",
+    "knapp": "#7d2f3b",
+    "jamfordMed": "larssons-louge-gnesta"
+  }
+}

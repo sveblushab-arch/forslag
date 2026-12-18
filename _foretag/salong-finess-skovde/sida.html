@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Salong Finess – frisör i Skövde, klipp, färg och nyansering</title>
+<style>
+@font-face{font-family:Gl;font-weight:400;font-display:swap;src:url(f/gloock-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Ou;font-weight:400;font-display:swap;src:url(f/outfit-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Ou;font-weight:600;font-display:swap;src:url(f/outfit-latin-600-normal.woff2) format("woff2")}
+:root{--bg:#f1b9ad;--yta:#efe4cf;--ink:#3b2a27;--mut:#6b4640;--acc:#7d2f3b;--line:rgba(59,42,39,.18);
+ --n1:#f3e6cf;--n2:#e5d8be;--n3:#d9b998;--n4:#f6cabd;--n5:#e0978a;--n6:#b4645f;--n7:#7d2f3b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Ou,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 28px}
+.top{position:absolute;top:var(--sbk-top);left:0;right:0;z-index:5}
+.top .w{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:26px}
+.lg{font:400 26px/1 Gl,Georgia,serif;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.meny{display:flex;align-items:center;gap:22px;list-style:none;font-size:16px}
+.meny a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.meny a:not(.knapp):hover{text-decoration:underline;text-underline-offset:4px}
+.knapp{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 26px;border-radius:999px;background:var(--acc);color:#fff;font:600 16px/1.2 Ou,sans-serif;text-decoration:none;transition:transform .15s ease-out,background-color .15s}
+.knapp:hover{background:#65222d}
+.knapp:active,.sek:active{transform:translateY(1px)}
+.sek{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font:600 16px/1.2 Ou,sans-serif;text-decoration:none;transition:transform .15s ease-out,background-color .15s}
+.sek:hover{background:rgba(255,255,255,.28)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.knapp svg,.sek svg{width:18px;height:18px;flex:none}
+.mini{min-height:44px;padding:10px 18px;font-size:15px}
+/* Hero */
+.hero{padding:calc(var(--sbk-top) + 120px) 0 40px;position:relative}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.forut{font-size:16px;color:var(--mut)}
+h1{font:400 clamp(40px,6.4vw,84px)/1.0 Gl,Georgia,serif;letter-spacing:-.025em;margin:14px 0 22px;max-width:11ch}
+.ingress{font-size:clamp(17px,1.5vw,19px);max-width:30em}
+.betyg{display:flex;align-items:baseline;gap:12px;margin:26px 0 30px;flex-wrap:wrap}
+.betyg b{font:400 46px/1 Gl,Georgia,serif;letter-spacing:-.02em}
+.betyg span{font-size:16px;color:var(--mut)}
+.knappar{display:flex;gap:12px;flex-wrap:wrap}
+/* Slingorna */
+.slingor{position:relative;width:100%;max-width:520px;justify-self:end}
+.slingor svg{display:block;width:100%;height:auto;overflow:visible}
+.sl{transform-box:fill-box;transform-origin:50% 0}
+@media (prefers-reduced-motion:no-preference){
+ .sl{animation:sving 1.1s cubic-bezier(.2,.7,.3,1) both}
+ .sl:nth-of-type(2){animation-delay:.06s}.sl:nth-of-type(3){animation-delay:.12s}.sl:nth-of-type(4){animation-delay:.18s}
+ .sl:nth-of-type(5){animation-delay:.24s}.sl:nth-of-type(6){animation-delay:.30s}.sl:nth-of-type(7){animation-delay:.36s}
+}
+@keyframes sving{0%{transform:rotate(9deg);opacity:0}35%{opacity:1}65%{transform:rotate(-2.5deg)}100%{transform:rotate(0)}}
+/* Sektioner */
+.sec{padding:96px 0}
+h2{font:400 clamp(30px,4.4vw,52px)/1.05 Gl,Georgia,serif;letter-spacing:-.02em;margin-bottom:18px}
+.yta{background:var(--yta)}
+.lead{max-width:36em;color:var(--mut)}
+.pris{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:56px;margin-top:44px}
+.pris h3{font:600 15px/1.4 Ou,sans-serif;color:var(--mut);padding-bottom:10px;border-bottom:1.5px solid var(--ink)}
+.rad{display:flex;align-items:center;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.rad i{flex:none;width:12px;height:34px;border-radius:999px 999px 60% 60%;background:linear-gradient(180deg,var(--c) 0%,var(--c) 70%,transparent 100%);box-shadow:inset -3px 0 0 rgba(59,42,39,.12)}
+.rad span{flex:1;min-width:0}
+.rad b{font-weight:600;white-space:nowrap}
+.not{margin-top:18px;font-size:15px;color:var(--mut)}
+.pris .knapp{margin-top:28px}
+/* Om */
+.om{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.om p+p{margin-top:14px}
+.fakta{list-style:none;border-top:1.5px solid var(--ink)}
+.fakta li{display:flex;align-items:baseline;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.fakta b{font:400 40px/1 Gl,Georgia,serif;min-width:3.2ch}
+/* Frågor */
+.fr{max-width:760px;margin-top:30px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:14px 0;font-weight:600;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:12px;height:12px;border-right:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s ease-out}
+details[open] summary:after{transform:rotate(-135deg)}
+details p{padding:0 0 20px;color:var(--mut);max-width:40em}
+/* Hitta hit */
+.hitta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+table{width:100%;border-collapse:collapse;font-size:17px}
+td{padding:11px 0;border-bottom:1px solid var(--line)}
+td+td{text-align:right}
+tr.idag td{font-weight:600}
+tr.idag td:first-child:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-right:10px;transform:translateY(-2px)}
+.liten{font-size:15px;color:var(--mut);margin-top:12px}
+.adr{font:400 clamp(26px,3vw,34px)/1.15 Gl,Georgia,serif;margin:6px 0 18px}
+.adr a{text-decoration:none}
+.nr{font:600 22px/1.3 Ou,sans-serif;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.hitta .knappar{margin-top:22px}
+footer{padding:36px 0 110px;font-size:15px;color:var(--mut);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:900px){
+ .hero .w,.pris,.om,.hitta{grid-template-columns:minmax(0,1fr)}
+ .slingor{justify-self:center;max-width:440px}
+ .pris,.om,.hitta{gap:40px}
+}
+@media (max-width:700px){
+ .w{padding:0 20px}
+ .top .w{padding-top:16px}
+ .lg{font-size:23px}
+ .meny li:not(:last-child){display:none}
+ .hero{padding-top:calc(var(--sbk-top) + 74px)}
+ h1{font-size:clamp(38px,11vw,52px)}
+ .betyg b{font-size:40px}
+ .knappar{flex-direction:column}
+ .knappar a{width:100%}
+ .sec{padding:68px 0}
+ .slingor{margin-top:6px}
+ .rad{gap:12px;font-size:16px}
+ .fakta b{font-size:34px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+ <a class="lg" href="#start">Salong Finess</a>
+ <ul class="meny">
+  <li><a href="#priser">Priser</a></li>
+  <li><a href="#om">Om oss</a></li>
+  <li><a href="#hitta">Hitta hit</a></li>
+  <li><a class="knapp mini" href="https://www.bokadirekt.se/places/salong-finess-salongmirelle-35684">Boka tid</a></li>
+ </ul>
+</div></header>
+
+<main id="start">
+<section class="hero"><div class="w">
+ <div>
+  <p class="forut">Frisör i Skövde, tidigare Salong Mirelle</p>
+  <h1>Klipp, färg och nyansering i Skövde</h1>
+  <p class="ingress">Tre frisörer på Skövdevägen 27. Boka direkt, eller ring oss.</p>
+  <div class="betyg"><b>4,9</b><span>på Bokadirekt, 1 161 betyg</span></div>
+  <div class="knappar">
+   <a class="knapp" href="https://www.bokadirekt.se/places/salong-finess-salongmirelle-35684">Boka tid</a>
+   <a class="sek" href="tel:+46761265904"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Ring 0761-26 59 04</a>
+  </div>
+ </div>
+ <div class="slingor" aria-hidden="true">
+  <svg viewBox="0 0 520 470">
+   <defs>
+    <pattern id="har" width="5" height="60" patternUnits="userSpaceOnUse"><path d="M1.5 0 C3 15 0 30 1.5 45 S3 60 1.5 60" fill="none" stroke="#3b2a27" stroke-opacity=".16" stroke-width=".8"/><path d="M3.8 0 C5 20 2.6 38 3.8 60" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width=".6"/></pattern>
+    <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#3b2a27" stop-opacity=".18"/></linearGradient>
+   </defs>
+   <rect x="14" y="22" width="492" height="7" rx="3.5" fill="#3b2a27"/>
+   <g class="sl"><rect x="40" y="16" width="44" height="22" rx="6" fill="#3b2a27"/><path d="M44 38 C42 140 50 230 44 310 C40 360 52 400 62 432 C72 400 82 360 78 310 C72 230 82 140 80 38Z" fill="var(--n1)"/><path d="M44 38 C42 140 50 230 44 310 C40 360 52 400 62 432 C72 400 82 360 78 310 C72 230 82 140 80 38Z" fill="url(#gl)"/><path d="M44 38 C42 140 50 230 44 310 C40 360 52 400 62 432 C72 400 82 360 78 310 C72 230 82 140 80 38Z" fill="url(#har)"/></g>
+   <g class="sl"><rect x="108" y="16" width="44" height="22" rx="6" fill="#3b2a27"/><path d="M112 38 C110 130 118 220 112 300 C108 350 118 380 130 404 C142 380 150 350 146 300 C140 220 150 130 148 38Z" fill="var(--n2)"/><path d="M112 38 C110 130 118 220 112 300 C108 350 118 380 130 404 C142 380 150 350 146 300 C140 220 150 130 148 38Z" fill="url(#gl)"/><path d="M112 38 C110 130 118 220 112 300 C108 350 118 380 130 404 C142 380 150 350 146 300 C140 220 150 130 148 38Z" fill="url(#har)"/></g>
+   <g class="sl"><rect x="176" y="16" width="44" height="22" rx="6" fill="#3b2a27"/><path d="M180 38 C178 150 186 240 180 322 C176 370 188 420 198 452 C208 420 218 370 214 322 C208 240 218 150 216 38Z" fill="var(--n3)"/><path d="M180 38 C178 150 186 240 180 322 C176 370 188 420 198 452 C208 420 218 370 214 322 C208 240 218 150 216 38Z" fill="url(#gl)"/><path d="M180 38 C178 150 186 240 180 322 C176 370 188 420 198 452 C208 420 218 370 214 322 C208 240 218 150 216 38Z" fill="url(#har)"/></g>
+   <g class="sl"><rect x="244" y="16" width="44" height="22" rx="6" fill="#3b2a27"/><path d="M248 38 C246 120 254 210 248 290 C244 340 256 372 266 396 C276 372 286 340 282 290 C276 210 286 120 284 38Z" fill="var(--n4)"/><path d="M248 38 C246 120 254 210 248 290 C244 340 256 372 266 396 C276 372 286 340 282 290 C276 210 286 120 284 38Z" fill="url(#gl)"/><path d="M248 38 C246 120 254 210 248 290 C244 340 256 372 266 396 C276 372 286 340 282 290 C276 210 286 120 284 38Z" fill="url(#har)"/></g>
+   <g class="sl"><rect x="312" y="16" width="44" height="22" rx="6" fill="#3b2a27"/><path d="M316 38 C314 140 322 236 316 316 C312 366 324 410 334 440 C344 410 354 366 350 316 C344 236 354 140 352 38Z" fill="var(--n5)"/><path d="M316 38 C314 140 322 236 316 316 C312 366 324 410 334 440 C344 410 354 366 350 316 C344 236 354 140 352 38Z" fill="url(#gl)"/><path d="M316 38 C314 140 322 236 316 316 C312 366 324 410 334 440 C344 410 354 366 350 316 C344 236 354 140 352 38Z" fill="url(#har)"/></g>
+   <g class="sl"><rect x="380" y="16" width="44" height="22" rx="6" fill="#3b2a27"/><path d="M384 38 C382 126 390 214 384 296 C380 346 392 380 402 410 C412 380 422 346 418 296 C412 214 422 126 420 38Z" fill="var(--n6)"/><path d="M384 38 C382 126 390 214 384 296 C380 346 392 380 402 410 C412 380 422 346 418 296 C412 214 422 126 420 38Z" fill="url(#gl)"/><path d="M384 38 C382 126 390 214 384 296 C380 346 392 380 402 410 C412 380 422 346 418 296 C412 214 422 126 420 38Z" fill="url(#har)"/></g>
+   <g class="sl"><rect x="448" y="16" width="44" height="22" rx="6" fill="#3b2a27"/><path d="M452 38 C450 146 458 238 452 320 C448 370 460 416 470 446 C480 416 490 370 486 320 C480 238 490 146 488 38Z" fill="var(--n7)"/><path d="M452 38 C450 146 458 238 452 320 C448 370 460 416 470 446 C480 416 490 370 486 320 C480 238 490 146 488 38Z" fill="url(#gl)"/><path d="M452 38 C450 146 458 238 452 320 C448 370 460 416 470 446 C480 416 490 370 486 320 C480 238 490 146 488 38Z" fill="url(#har)"/></g>
+  </svg>
+ </div>
+</div></section>
+
+<section class="sec yta" id="priser"><div class="w">
+ <h2>Klipp, färg och nyansering</h2>
+ <p class="lead">Det mesta vi gör är klipp med nyansering eller färg. Här är tjänsterna från vår bokning.</p>
+ <div class="pris">
+  <div>
+   <h3>Hår</h3>
+   <div class="rad"><i style="--c:var(--n2)"></i><span>Klipp 30 min + nyansering</span><b>960 kr</b></div>
+   <div class="rad"><i style="--c:var(--n3)"></i><span>Klipp 45 min + nyansering</span><b>1 100 kr</b></div>
+   <div class="rad"><i style="--c:var(--n4)"></i><span>Klippning + Faceframe, slingor fram</span><b>1 360 kr</b></div>
+   <div class="rad"><i style="--c:var(--n5)"></i><span>Klipp + färg, utväxt eller kort hår</span><b>1 520 kr</b></div>
+   <div class="rad"><i style="--c:var(--n6)"></i><span>Klipp + färg, axellångt hår</span><b>1 910 kr</b></div>
+   <div class="rad"><i style="--c:var(--n7)"></i><span>Nyansering</span><b>450 kr</b></div>
+   <div class="rad"><i style="--c:var(--n1)"></i><span>Reparerande boost, Hair Rescue</span><b>200 kr</b></div>
+   <div class="rad"><i style="--c:var(--n4)"></i><span>LYX klippning, extra massage + inpackning</span><b>200 kr</b></div>
+  </div>
+  <div>
+   <h3>Frans och bryn</h3>
+   <div class="rad"><i style="--c:var(--n6)"></i><span>Fransfärgning</span><b>270 kr</b></div>
+   <div class="rad"><i style="--c:var(--n5)"></i><span>Brynfärg</span><b>170 kr</b></div>
+   <div class="rad"><i style="--c:var(--n3)"></i><span>Brynplock</span><b>170 kr</b></div>
+   <p class="not">Alla priser är från-priser. Exakt pris ser du när du bokar.</p>
+   <a class="knapp" href="https://www.bokadirekt.se/places/salong-finess-salongmirelle-35684">Boka tid</a>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec" id="om"><div class="w om">
+ <div>
+  <h2>Tre frisörer, ett nytt namn</h2>
+  <p>Salongen startade som Salong Mirelle och heter nu Salong Finess. Mirelle Filipsson har jobbat som frisör sedan 2013 och har gesällbrev sedan 2015.</p>
+  <p>Hos oss klipper Mirelle tillsammans med Hanna och Tuvali. Boka hos den du vill.</p>
+ </div>
+ <ul class="fakta">
+  <li><b>4,9</b><span>i snittbetyg på Bokadirekt, från 1 161 betyg</span></li>
+  <li><b>2015</b><span>gesällbrev, frisör sedan 2013</span></li>
+  <li><b>3</b><span>frisörer: Mirelle, Hanna och Tuvali</span></li>
+ </ul>
+</div></section>
+
+<section class="sec yta" id="fragor"><div class="w">
+ <h2>Vanliga frågor</h2>
+ <div class="fr">
+  <details><summary>Hur bokar jag?</summary><p>Enklast på Bokadirekt, där ser du också behandlingar och priser. Du kan också ringa oss på 0761-26 59 04.</p></details>
+  <details><summary>Är priserna fasta?</summary><p>Priserna på Bokadirekt är från-priser. Exakt pris ser du när du bokar.</p></details>
+  <details><summary>Har ni öppet på helger?</summary><p>Nej, vi har öppet måndag till fredag. Onsdagar till 19.</p></details>
+  <details><summary>Hette ni något annat förut?</summary><p>Ja, salongen hette Salong Mirelle innan den blev Salong Finess.</p></details>
+ </div>
+</div></section>
+
+<section class="sec" id="hitta"><div class="w hitta">
+ <div>
+  <h2>Öppettider</h2>
+  <table id="tider">
+   <tr><td>Måndag</td><td>09–18</td></tr>
+   <tr><td>Tisdag</td><td>09–18</td></tr>
+   <tr><td>Onsdag</td><td>09–19</td></tr>
+   <tr><td>Torsdag</td><td>09–18</td></tr>
+   <tr><td>Fredag</td><td>09–17</td></tr>
+   <tr><td>Lördag</td><td>Stängt</td></tr>
+   <tr><td>Söndag</td><td>Stängt</td></tr>
+  </table>
+  <p class="liten">Tiderna kan variera. Lediga tider ser du på Bokadirekt.</p>
+ </div>
+ <div>
+  <h2>Hitta hit</h2>
+  <p class="adr"><a href="https://www.google.com/maps/search/?api=1&amp;query=Salong+Finess+Sk%C3%B6vdev%C3%A4gen+27+Sk%C3%B6vde">Skövdevägen 27<br>541 57 Skövde</a></p>
+  <a class="nr" href="tel:+46761265904">0761-26 59 04</a>
+  <div class="knappar">
+   <a class="knapp" href="https://www.bokadirekt.se/places/salong-finess-salongmirelle-35684">Boka tid</a>
+   <a class="sek" href="https://www.google.com/maps/search/?api=1&amp;query=Salong+Finess+Sk%C3%B6vdev%C3%A4gen+27+Sk%C3%B6vde">Visa på kartan</a>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="w">
+ <span>Salong Finess, Finess i Skövde AB, Skövdevägen 27, Skövde</span>
+ <a href="https://www.instagram.com/salong.finess">Instagram</a>
+</div></footer>
+<script>
+(function(){var d=(new Date().getDay()+6)%7,r=document.querySelectorAll('#tider tr');if(r[d])r[d].className='idag';})();
+</script>
+</body></html>

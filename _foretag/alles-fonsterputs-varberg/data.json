@@ -189,12 +189,14 @@
       {
         "brist": "Kontaktknappen säger 'KONTAKTA 0SS', med en nolla",
         "forbattring": "Den nya är rätt stavad",
-        "kalla": "er hemsida 17 dec (knappen 'KONTAKTA 0SS' på startsidan och på /kontakta-oss)"
+        "kalla": "er hemsida 17 dec (knappen 'KONTAKTA 0SS' på startsidan och på /kontakta-oss)",
+        "styrka": "svag"
       },
       {
         "brist": "I formuläret står testtexten 'some-randome-random'",
         "forbattring": "Den nya har inga testtexter",
-        "kalla": "er hemsida 17 dec (/kontakta-oss: 'some-randome-random' ovanför 'Ja, jag vill få nyheter om kampanjer.')"
+        "kalla": "er hemsida 17 dec (/kontakta-oss: 'some-randome-random' ovanför 'Ja, jag vill få nyheter om kampanjer.')",
+        "styrka": "svag"
       }
     ],
     "nyttVarde": "En sak till: båda länkarna 'Om oss' leder tillbaka till startsidan, och adressen från Reco står ingenstans på sidan.",

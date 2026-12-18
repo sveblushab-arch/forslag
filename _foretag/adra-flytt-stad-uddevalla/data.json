@@ -219,12 +219,14 @@
       {
         "brist": "Hemsidan säger lördag 10–16, Reco säger lördag 11–14",
         "forbattring": "Den nya visar en tid överallt",
-        "kalla": "er hemsida 17 dec ('Lördag: 10:00 - 16:00') och Reco 17 dec ('Lör: 11:00-14:00')"
+        "kalla": "er hemsida 17 dec ('Lördag: 10:00 - 16:00') och Reco 17 dec ('Lör: 11:00-14:00')",
+        "styrka": "stark"
       },
       {
         "brist": "Startsidan säger 15+ års erfarenhet, sidfoten 'Etablerat 2019'",
         "forbattring": "Den nya säger samma sak överallt",
-        "kalla": "er hemsida 17 dec ('15+ År av erfarenhet', 'Trygg flytt sedan 2019', 'Etablerat 2019')"
+        "kalla": "er hemsida 17 dec ('15+ År av erfarenhet', 'Trygg flytt sedan 2019', 'Etablerat 2019')",
+        "styrka": "svag"
       }
     ],
     "nyttVarde": "En sak till: Reco visar adressen Aftonbrisvägen 8 B, men hemsidan Gräskärrsvägen 19A.",
