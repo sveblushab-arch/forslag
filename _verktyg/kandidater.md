@@ -491,6 +491,12 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 18 dec (Dagens lista, places_search – betyget BELAGT, v.51 städ/fönsterputs, ingen verkstad/däck)
+- Dala Proffs AB, Borlänge, städ (hem, flytt, kontor, trapp) – Google 4,9/14 – 070-443 55 54 – Google: alla dagar 07–21 (kolla mot egen sida). Konkurrent: Feja Dalarna (kedja) 4,9/56.
+- Linnea städ AB, Luleå, städ/flytt – Google 4,6/114 – 0920-301 22 – mån–fre 07.30–16. Några omdömen klagar på storstädning (känsligt, använd inte som svaghet). Konkurrent: Lokal Städ Luleå 4,9/36 (enskild firma, ej lead).
+- MangaStäd AB, Luleå, städ (kontor/lokaler) – Google 4,7/48 – 0920-150 15 – Google: alla dagar 07–18, måndag 07.18 (trolig felinmatning, möjlig brist). Två omdömen varnar för bolaget (känsligt, granska före bygge).
+Borlänge: HomeMaid och Feja (kedjor) bortvalda, ASL Service redan byggd, Städflex 9 omdömen. Luleå fönsterputs: Luleå Fönsterputs & Städtjänst utan betyg. Trollhättan måleri: alla under 10 omdömen. Hudiksvall el: Ragnar, Stenarö och Tjallez redan i kön, Bravida kedja.
+
 ## Google Maps-kandidater 17 dec (Dagens lista, places_search – betyget BELAGT, v.51 städ/fönsterputs, ingen verkstad/däck)
 - Viva Puts & Städ, Kalmar, städ/fönsterputs – Google 4,9/36 – 072-004 97 02 – mån–fre 07.30–17. Bolagsform okänd: kontrollera AB/HB/KB. Konkurrent: HomeMaid Kalmar (kedja) 4,6/14, Hemfrid i Kalmar AB (kedja) 4,2/38.
 - Alma Städ Kalmar, Kalmar, städ/flytt – Google 5,0/25 – 070-493 97 33 – mån–fre 08–16. Bolagsform okänd. Google-namnet är sökordsfyllt ("Städfirma Kalmar - Flyttstäd Kalmar …"), kolla egen sajt.
