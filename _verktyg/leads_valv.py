@@ -104,6 +104,11 @@ def main():
         n += 1
     hubbar(status)
     json.dump(status, open(STATUS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    try:
+        import dashboard
+        dashboard.main(status)
+    except Exception as fel:  # dashboarden får aldrig stoppa databasen
+        print("dashboard misslyckades:", fel)
     print(f"{n} leadfiler i _valv/Leads ({datetime.date.today()})")
 
 

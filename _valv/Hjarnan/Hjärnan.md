@@ -3,7 +3,11 @@ tags: [hjarnan]
 ---
 # Hjärnan
 
-SveBlush hela kunskap i ett nät. Öppna **grafvyn** (ikonen med prickar i vänstermenyn, eller Ctrl+G) för att se hjärnan. Färgerna: leads gröna, agenter blå, skills lila, regler gula, minne rosa, bransch- och lägesnoder orange.
+SveBlush hela kunskap i ett nät. Öppna **grafvyn** (ikonen med prickar i vänstermenyn, eller Ctrl+G) för att se hjärnan. Färgerna: leads gröna, agenter blå, skills lila, regler gula, minne rosa, bransch- och lägesnoder orange, Day After Court rött.
+
+## Översikt
+- [[Dashboard]]: all statistik på ett ställe
+- [[Day After Court]]: YouTube-kanalen, kopplad hit bara för överblicken
 
 ## Agenterna (vem gör vad)
 - [[Daglig körning (Del A)]] (vardagar 03:23)
