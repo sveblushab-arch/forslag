@@ -1,6 +1,7 @@
 filters:
   and:
     - 'file.inFolder("Leads")'
+    - 'file.hasTag("lead")'
 
 formulas:
   dagar_kvar: 'if(sidan_ned, (date(sidan_ned) - today()).days, "")'

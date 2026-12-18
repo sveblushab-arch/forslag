@@ -17,6 +17,13 @@ DIR = os.path.join(ROOT, "_valv/Leads")
 ELLIOT = ["ringd", "utfall", "nasta_steg", "ring_igen"]
 AGENT = ["stage", "skickat", "p1", "p2", "svar", "sidan_ned", "notering"]
 ANTECKNING = "## Mina anteckningar"
+BRANSCH = {"stad": "Städ och flytt", "verkstad": "Verkstad och däck", "hantverk": "Hantverk och el",
+           "salong": "Frisör och skönhet", "butik": "Butik", "kort": "Kortbutik", "mat": "Mat och café", None: "Övrigt"}
+# vilken agent som äger varje läge (länkas från lägesnoterna, så att hjärnan i Obsidian hänger ihop)
+LAGE_AGENT = {"Byggd": "Daglig körning (Del A)", "Klar att skicka": "Daglig körning (Del A)",
+              "Mejl skickat": "Utskick (Del B)", "Svar": "Inkorg", "Kund": "Inkorg", "Nej tack": "Inkorg",
+              "Avförd": "Inkorg", "Väntar": "Daglig körning (Del A)", "Besök": "Dagens lista och ringpass",
+              "Referens": "Veckoanalys"}
 
 
 def yq(v):
@@ -84,8 +91,9 @@ def main():
         }
         lines = ["---"] + [f"{k}: {yq(v)}" for k, v in props.items()]
         lines += [f"{k}: {yq(el.get(k))}" for k in ELLIOT]
-        lines += ["tags: [lead]", "---", "",
+        lines += [f"bransch_namn: {yq(BRANSCH.get(d.get('tema'), 'Övrigt'))}", "tags: [lead]", "---", "",
                   f"# {d.get('namn')}", "",
+                  f"Bransch: [[Bransch – {BRANSCH.get(d.get('tema'), 'Övrigt')}]] · Läge: [[Läge – {rec.get('stage')}]]", "",
                   "*Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*", ""]
         if brister:
             lines += ["## Svagheter i mejlet"] + [f"- {b}" for b in brister] + [""]
@@ -94,8 +102,36 @@ def main():
         lines += [ANTECKNING, el.get("anteckningar", ""), ""]
         open(path, "w", encoding="utf-8").write("\n".join(lines))
         n += 1
+    hubbar(status)
     json.dump(status, open(STATUS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{n} leadfiler i _valv/Leads ({datetime.date.today()})")
+
+
+def hubbar(status):
+    """Navnoter i Leads/ (taggade hubb, inte lead): en per bransch och en per läge. Skrivs om varje gång."""
+    for gammal in glob.glob(os.path.join(DIR, "Bransch – *.md")) + glob.glob(os.path.join(DIR, "Läge – *.md")):
+        os.remove(gammal)
+    branscher, lagen = {}, {}
+    for f in glob.glob(os.path.join(ROOT, "_foretag/*/data.json")):
+        slug = f.split(os.sep)[-2]
+        d = json.load(open(f, encoding="utf-8"))
+        branscher.setdefault(BRANSCH.get(d.get("tema"), "Övrigt"), []).append(slug)
+        lagen.setdefault(status.get(slug, {}).get("stage", "Byggd"), []).append(slug)
+    for namn, slugs in branscher.items():
+        t = ["---", "tags: [hubb, bransch]", "---", f"# Bransch: {namn}", "",
+             f"{len(slugs)} leads. Del av [[Hjärnan]].", "", "```base",
+             "filters:", "  and:", "    - 'file.hasTag(\"lead\")'", f"    - 'bransch_namn == \"{namn}\"'",
+             "views:", "  - type: table", "    name: Leads", "    order: [file.name, stage, ort, telefon, kopsignal, skickat, utfall]",
+             "```", ""]
+        open(os.path.join(DIR, f"Bransch – {namn}.md"), "w", encoding="utf-8").write("\n".join(t))
+    for namn, slugs in lagen.items():
+        agent = LAGE_AGENT.get(namn, "Veckoanalys")
+        t = ["---", "tags: [hubb, lage]", "---", f"# Läge: {namn}", "",
+             f"{len(slugs)} leads. Agenten som flyttar leads hit: [[{agent}]]. Del av [[Hjärnan]].", "", "```base",
+             "filters:", "  and:", "    - 'file.hasTag(\"lead\")'", f"    - 'stage == \"{namn}\"'",
+             "views:", "  - type: table", "    name: Leads", "    order: [file.name, ort, telefon, kopsignal, skickat, sidan_ned, utfall]",
+             "```", ""]
+        open(os.path.join(DIR, f"Läge – {namn}.md"), "w", encoding="utf-8").write("\n".join(t))
 
 
 if __name__ == "__main__":

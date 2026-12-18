@@ -22,10 +22,13 @@ ringd:
 utfall: 
 nasta_steg: 
 ring_igen: 
+bransch_namn: "Verkstad och däck"
 tags: [lead]
 ---
 
 # Tristart Bilverkstad
+
+Bransch: [[Bransch – Verkstad och däck]] · Läge: [[Läge – Svar]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

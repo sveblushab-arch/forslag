@@ -22,10 +22,13 @@ ringd:
 utfall: 
 nasta_steg: 
 ring_igen: 
+bransch_namn: "Hantverk och el"
 tags: [lead]
 ---
 
 # Marklunds Måleri och Golvslip
+
+Bransch: [[Bransch – Hantverk och el]] · Läge: [[Läge – Mejl skickat]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

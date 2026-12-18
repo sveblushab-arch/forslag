@@ -22,10 +22,13 @@ ringd:
 utfall: 
 nasta_steg: 
 ring_igen: 
+bransch_namn: "Städ och flytt"
 tags: [lead]
 ---
 
 # Alles Fönsterputs
+
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Väntar]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

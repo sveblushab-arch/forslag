@@ -22,10 +22,13 @@ ringd:
 utfall: 
 nasta_steg: 
 ring_igen: 
+bransch_namn: "Städ och flytt"
 tags: [lead]
 ---
 
 # Adelöf Städ & Service
+
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Mejl skickat]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

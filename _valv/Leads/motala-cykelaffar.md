@@ -22,10 +22,13 @@ ringd:
 utfall: 
 nasta_steg: 
 ring_igen: 
+bransch_namn: "Butik"
 tags: [lead]
 ---
 
 # Motala Cykelaffär
+
+Bransch: [[Bransch – Butik]] · Läge: [[Läge – Svar]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

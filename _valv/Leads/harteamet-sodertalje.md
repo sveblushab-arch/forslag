@@ -22,10 +22,13 @@ ringd:
 utfall: 
 nasta_steg: 
 ring_igen: 
+bransch_namn: "Frisör och skönhet"
 tags: [lead]
 ---
 
 # Hårteamet
+
+Bransch: [[Bransch – Frisör och skönhet]] · Läge: [[Läge – Avförd]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

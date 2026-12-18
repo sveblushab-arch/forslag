@@ -22,10 +22,13 @@ ringd:
 utfall: 
 nasta_steg: 
 ring_igen: 
+bransch_namn: "Kortbutik"
 tags: [lead]
 ---
 
 # HobbyShopen
+
+Bransch: [[Bransch – Kortbutik]] · Läge: [[Läge – Besök]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 
