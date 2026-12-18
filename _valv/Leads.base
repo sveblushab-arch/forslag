@@ -1,0 +1,93 @@
+filters:
+  and:
+    - 'file.inFolder("Leads")'
+
+formulas:
+  dagar_kvar: 'if(sidan_ned, (date(sidan_ned) - today()).days, "")'
+
+properties:
+  note.namn:
+    displayName: Företag
+  note.stage:
+    displayName: Läge
+  note.ort:
+    displayName: Ort
+  note.telefon:
+    displayName: Telefon
+  note.kopsignal:
+    displayName: Köpsignal
+  note.skickat:
+    displayName: Mejlat
+  note.sidan_ned:
+    displayName: Sidan ned
+  formula.dagar_kvar:
+    displayName: "Dagar kvar"
+  note.ringd:
+    displayName: Ringd
+  note.utfall:
+    displayName: Utfall
+  note.nasta_steg:
+    displayName: "Nästa steg"
+  note.ring_igen:
+    displayName: "Ring igen"
+  note.notering:
+    displayName: Notering
+
+views:
+  - type: table
+    name: "Ring i dag"
+    filters:
+      and:
+        - 'stage != "Nej tack"'
+        - 'stage != "Kund"'
+        - 'stage != "Väntar"'
+        - or:
+            - 'stage == "Svar"'
+            - 'notering != ""'
+            - 'ring_igen != "" && date(ring_igen) <= today()'
+    sort:
+      - property: kopsignal
+        direction: DESC
+    order:
+      - file.name
+      - stage
+      - ort
+      - telefon
+      - notering
+      - ringd
+      - utfall
+      - nasta_steg
+      - ring_igen
+  - type: table
+    name: "Alla leads"
+    sort:
+      - property: skickat
+        direction: DESC
+      - property: kopsignal
+        direction: DESC
+    order:
+      - file.name
+      - stage
+      - ort
+      - telefon
+      - kopsignal
+      - skickat
+      - sidan_ned
+      - formula.dagar_kvar
+      - ringd
+      - utfall
+  - type: kanban
+    name: "Tratt"
+    groupBy:
+      property: note.stage
+      direction: ASC
+    groupOrder:
+      - Byggd
+      - Mejl skickat
+      - Svar
+      - Kund
+      - Nej tack
+    order:
+      - file.name
+      - ort
+      - telefon

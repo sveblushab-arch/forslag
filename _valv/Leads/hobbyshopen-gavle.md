@@ -1,0 +1,36 @@
+---
+namn: "HobbyShopen"
+stage: "Besök"
+ort: "Gävle"
+telefon: "026-18 62 99"
+epost: 
+bransch: "kort"
+typ: "lyft"
+kopsignal: 6
+variant: 
+pris: "gamla (4 900/6 900)"
+byggd: "2026-12-04"
+skickat: 
+p1: 
+p2: 
+svar: 
+sidan_ned: 
+forslag: "https://forslag.sveblush.shop/hobbyshopen-gavle/?intern=1"
+nuvarande_sajt: "https://www.hobbyshopen.com/"
+notering: "Enskild firma, besöksläge. Betalningslänk finns."
+ringd: 
+utfall: 
+nasta_steg: 
+ring_igen: 
+tags: [lead]
+---
+
+# HobbyShopen
+
+*Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
+
+## Köpsignal
+Elliots eget fynd; 155 omdömen +2, död info på sajten (allhelgona, pausad webbutik) +2, digitalt aktiv (Facebook/Instagram) +1, butik i Elliots hemort
+
+## Mina anteckningar
+

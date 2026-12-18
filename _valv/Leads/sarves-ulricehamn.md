@@ -1,0 +1,39 @@
+---
+namn: "Sarves Industrigolv & Måleri"
+stage: "Mejl skickat"
+ort: "Ulricehamn"
+telefon: "079-357 17 32"
+epost: "info@sarves.se"
+bransch: "hantverk"
+typ: "lyft"
+kopsignal: 4
+variant: "B"
+pris: "gamla (4 900/6 900)"
+byggd: "2026-12-11"
+skickat: "2026-12-11"
+p1: 
+p2: 
+svar: 
+sidan_ned: "2026-12-25"
+forslag: "https://forslag.sveblush.shop/sarves-ulricehamn/?intern=1"
+nuvarande_sajt: "https://sarves.se/"
+notering: 
+ringd: 
+utfall: 
+nasta_steg: 
+ring_igen: 
+tags: [lead]
+---
+
+# Sarves Industrigolv & Måleri
+
+*Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
+
+## Svagheter i mejlet
+- Reco visar ett annat telefonnummer än er egen sida
+
+## Köpsignal
+Lyft: olika nummer Reco/sajt +2, oms. 2,3 Mkr +1, hantverk +1
+
+## Mina anteckningar
+

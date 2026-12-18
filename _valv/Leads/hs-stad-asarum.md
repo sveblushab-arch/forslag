@@ -1,0 +1,40 @@
+---
+namn: "H&S Städ"
+stage: "Mejl skickat"
+ort: "Asarum"
+telefon: "070-382 27 90"
+epost: "rent@helensandrastad.se"
+bransch: "stad"
+typ: "lyft"
+kopsignal: 4
+variant: "A"
+pris: "nya (6 990/9 990)"
+byggd: "2026-12-18"
+skickat: "2026-12-18"
+p1: 
+p2: 
+svar: 
+sidan_ned: "2027-01-01"
+forslag: "https://forslag.sveblush.shop/hs-stad-asarum/?intern=1"
+nuvarande_sajt: "https://helensandrastad.se/"
+notering: 
+ringd: 
+utfall: 
+nasta_steg: 
+ring_igen: 
+tags: [lead]
+---
+
+# H&S Städ
+
+*Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
+
+## Svagheter i mejlet
+- Två olika telefonnummer på sidan, och det ena skiljer sig från Reco
+- Numren går inte att trycka på i mobilen
+
+## Köpsignal
++2 nystartat (H&S Holding AB aktivt sedan 2024, hitta.se); +2 spretig info (två olika nummer på sajten, Reco har bara det ena)
+
+## Mina anteckningar
+

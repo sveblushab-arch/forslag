@@ -1,0 +1,40 @@
+---
+namn: "Rendropp"
+stage: "Mejl skickat"
+ort: "Handen"
+telefon: "070-444 20 26"
+epost: "info@rendropp.se"
+bransch: "stad"
+typ: "lyft"
+kopsignal: 5
+variant: "A"
+pris: "gamla (4 900/6 900)"
+byggd: "2026-12-15"
+skickat: "2026-12-15"
+p1: 
+p2: 
+svar: 
+sidan_ned: "2026-12-29"
+forslag: "https://forslag.sveblush.shop/rendropp-handen/?intern=1"
+nuvarande_sajt: "https://www.rendropp.se/"
+notering: 
+ringd: 
+utfall: 
+nasta_steg: 
+ring_igen: 
+tags: [lead]
+---
+
+# Rendropp
+
+*Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
+
+## Svagheter i mejlet
+- Längst ned på startsidan står Lägg till din rubriktext här
+- Menyn visar hemstadning-haninge i stället för ett namn
+
+## Köpsignal
+Lyft: mallrest 'Lägg till din rubriktext här' + menynamn 'hemstadning-haninge' +2, 128 omdömen +2, städ +1 (oms. 6,1 Mkr, resultat ej kontrollerat)
+
+## Mina anteckningar
+

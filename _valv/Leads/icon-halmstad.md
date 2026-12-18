@@ -1,0 +1,40 @@
+---
+namn: "ICON Hairstudio & Barber"
+stage: "Mejl skickat"
+ort: "Halmstad"
+telefon: "035-10 21 71"
+epost: "info@iconhalmstad.se"
+bransch: "salong"
+typ: "lyft"
+kopsignal: 7
+variant: "B"
+pris: "nya (6 990/9 990)"
+byggd: "2026-12-18"
+skickat: "2026-12-18"
+p1: 
+p2: 
+svar: 
+sidan_ned: "2027-01-01"
+forslag: "https://forslag.sveblush.shop/icon-halmstad/?intern=1"
+nuvarande_sajt: "https://www.iconhalmstad.se/"
+notering: 
+ringd: 
+utfall: 
+nasta_steg: 
+ring_igen: 
+tags: [lead]
+---
+
+# ICON Hairstudio & Barber
+
+*Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
+
+## Svagheter i mejlet
+- Menyvalet 'Butik' leder till en sida som inte finns
+- Hemsidan visar andra öppettider än Bokadirekt
+
+## Köpsignal
++2 2 186 betyg på Bokadirekt; +2 spretig info (tider sajt ≠ Bokadirekt); +1 digitalt aktiv (Instagram, egen fotosida); +1 oms 3,8 Mkr med vinst 408 tkr; +1 kunder bokar själva (Bokadirekt)
+
+## Mina anteckningar
+
