@@ -12,3 +12,4 @@ segersjo@mekopartner.se  # Segersjö Bilservice (MekoPartner Tumba) – svarade 
 info@vmemaleri.se  # VME Måleri (Stora Höga) svarade "nej tack" 2026-12-11
 andreas@martenssonsvvs.se  # Mårtenssons VVS (Sölvesborg) svarade "Nej tack" 2026-12-15
 info@benika.se  # Benika Städ & Design (Södertälje) – svarade "Nej, tack. Vi är inte intresserat." 2026-12-16
+info@harteamet.nu  # Hårteamet (Södertälje) – studs 550 5.1.10 "recipient not found" på förstamejlet 2026-12-18 (adressen finns inte)
