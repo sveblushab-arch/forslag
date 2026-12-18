@@ -9,6 +9,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_valv/Leads/Dashboard.md")
 NU = datetime.datetime.utcnow() + datetime.timedelta(hours=1)  # Stockholm vintertid
 IDAG = NU.date()
+CORE = ('<div class="sb-core" aria-hidden="true"><div class="sb-core-3d">'
+        '<i class="r1"></i><i class="r2"></i><i class="r3"></i><b></b>'
+        '<em class="o1"></em><em class="o2"></em><em class="o3"></em></div></div>')
 MAN = ["jan", "feb", "mars", "apr", "maj", "juni", "juli", "aug", "sep", "okt", "nov", "dec"]
 
 AGENTER = [
@@ -89,15 +92,16 @@ def bygg(status, data):
             "salong": "Frisör och skönhet", "butik": "Butik", "kort": "Kortbutik"}.get(d.get("tema"), "Övrigt")] += 1
     total_br = sum(br.values()) or 1
 
-    t = ["---", "tags: [dashboard, hubb]", "cssclasses: [sb-dashboard]", "---", "",
+    H = ["---", "tags: [dashboard, hubb]", "cssclasses: [sb-dashboard]", "---", "",
          '<div class="sb-dash">',
          '<div class="sb-orb sb-orb-a"></div><div class="sb-orb sb-orb-b"></div><div class="sb-orb sb-orb-c"></div>',
+         '<div class="sb-floor"></div>',
          '<header class="sb-head">',
-         '<div><div class="sb-eyebrow"><span class="sb-live"></span>SveBlush · hjärnan</div>',
+         '<div class="sb-head-text"><div class="sb-eyebrow"><span class="sb-live"></span>SveBlush · hjärnan</div>',
          '<h1 class="sb-title">Dashboard</h1>',
-         f'<div class="sb-sub">Uppdaterad {NU.day} {MAN[NU.month-1]} {NU:%H:%M} · leads ur repot, synkas hit varje morgon 07:43 · {lank("Hjärnan", "öppna hjärnan")}</div></div>',
-         "</header>",
-         '<section class="sb-grid sb-kpis">',
+         f'<div class="sb-sub">Uppdaterad {NU.day} {MAN[NU.month-1]} {NU:%H:%M} · leads ur repot, synkas hit varje morgon 07:43 · {lank("Hjärnan", "öppna hjärnan")}</div>',
+         '</div>' + CORE + '</header>']
+    K = ['<section class="sb-grid sb-kpis">',
          kpi(0, "Leads", len(status) - st["Referens"], "i databasen"),
          kpi(1, "Mejlade", len(skickade), "av leadsen i databasen"),
          kpi(2, "Positiva svar", positiva, f"{svarsfrekvens} % av de mejlade sa ja", "sb-good"),
@@ -106,67 +110,80 @@ def bygg(status, data):
          kpi(5, "Sidor ned 7 d", len(ned), "ring innan de försvinner", "sb-warn" if ned else ""),
          "</section>"]
 
+    T, M, I, S = [], [], [], []
     # Tratt
     steg = [("Byggd", len(status) - st["Referens"]), ("Mejl skickat", len(skickade)),
             ("Svar", positiva), ("Kund", st["Kund"])]
     top = max(steg[0][1], 1)
-    t += ['<section class="sb-grid sb-two">', '<div class="sb-card sb-wide" style="--i:6"><div class="sb-card-title">Tratten</div>']
+    T += ['<section class="sb-grid sb-two">', '<div class="sb-card sb-wide" style="--i:6"><div class="sb-card-title">Tratten</div>']
     for j, (namn, n) in enumerate(steg):
         pct = max(2, round(100 * n / top))
-        t.append(f'<div class="sb-row"><div class="sb-row-l">{lank("Läge – " + namn, namn) if namn != "Byggd" else e(namn)}</div>'
+        T.append(f'<div class="sb-row"><div class="sb-row-l">{lank("Läge – " + namn, namn) if namn != "Byggd" else e(namn)}</div>'
                  f'<div class="sb-track"><div class="sb-bar" style="--w:{pct}%;--d:{j}"></div></div><div class="sb-row-r">{n}</div></div>')
-    t.append("</div>")
+    def pr(a, b):
+        return (str(round(100 * a / b, 1)).replace(".", ",") + " %") if b else "–"
+    T.append('<div class="sb-conv">'
+             f'<div><b>{pr(len(skickade), steg[0][1])}</b><span>byggda som mejlats</span></div>'
+             f'<div><b>{pr(ja_mejl, len(skickade))}</b><span>mejlade som sagt ja</span></div>'
+             f'<div><b>{pr(st["Kund"], max(positiva, 1))}</b><span>ja som blivit kund</span></div></div>')
+    T.append("</div>")
     # Branscher (donut + lista)
     acc, stops = 0, []
     farger = ["#7c9cff", "#b18cff", "#53e0c7", "#ffb86b", "#ff7ab6", "#9aa4b2", "#ffd36b"]
     for j, (namn, n) in enumerate(br.most_common()):
         a = acc * 100 / total_br; acc += n; b = acc * 100 / total_br
         stops.append(f"{farger[j % len(farger)]} {a:.2f}% {b:.2f}%")
-    t += ['<div class="sb-card" style="--i:7"><div class="sb-card-title">Branscher</div><div class="sb-donut-wrap">',
-          f'<div class="sb-donut" style="background:conic-gradient({", ".join(stops)})"><div class="sb-donut-hole"><span>{total_br}</span><small>leads</small></div></div>',
+    T += ['<div class="sb-card" style="--i:7"><div class="sb-card-title">Branscher</div><div class="sb-donut-wrap">',
+          f'<div class="sb-donut-stage"><div class="sb-donut-tilt"><div class="sb-donut" style="background:conic-gradient({", ".join(stops)})"></div></div><div class="sb-donut-label"><span>{total_br}</span><small>leads</small></div></div>',
           '<ul class="sb-legend">']
     for j, (namn, n) in enumerate(br.most_common()):
-        t.append(f'<li><i style="background:{farger[j % len(farger)]}"></i>{lank("Bransch – " + namn, namn)}<b>{n}</b></li>')
-    t += ["</ul></div></div>", "</section>"]
+        T.append(f'<li><i style="background:{farger[j % len(farger)]}"></i>{lank("Bransch – " + namn, namn)}<b>{n}</b></li>')
+    T += ["</ul></div></div>", "</section>"]
 
     # Mejl per dag
-    t += ['<section class="sb-grid"><div class="sb-card sb-wide" style="--i:8"><div class="sb-card-title">Förstamejl per utskicksdag <span class="sb-muted">tak 15</span></div><div class="sb-cols">']
+    M += ['<section class="sb-grid"><div class="sb-card sb-wide" style="--i:8"><div class="sb-card-title">Förstamejl per utskicksdag <span class="sb-muted">tak 15</span></div><div class="sb-cols">']
     for j, d in enumerate(dagar):
         n = per_dag[d]
         h = max(4, round(100 * n / maxd))
         dd = datetime.date.fromisoformat(d)
-        t.append(f'<div class="sb-col"><div class="sb-col-n">{n}</div><div class="sb-col-bar" style="--h:{h}%;--d:{j}"></div><div class="sb-col-l">{dd.day}/{dd.month}</div></div>')
-    t += ["</div></div></section>"]
+        M.append(f'<div class="sb-col"><div class="sb-col-n">{n}</div><div class="sb-col-bar" style="--h:{h}%;--d:{j}"></div><div class="sb-col-l">{dd.day}/{dd.month}</div></div>')
+    M += ["</div></div></section>"]
 
     # Ring i dag + nedtagning
-    t += ['<section class="sb-grid sb-two">', '<div class="sb-card" style="--i:9"><div class="sb-card-title">Ring i dag</div><ul class="sb-list">']
+    I += ['<section class="sb-grid sb-two">', '<div class="sb-card" style="--i:9"><div class="sb-card-title">Ring i dag</div><ul class="sb-list">']
     if not ring:
-        t.append('<li class="sb-muted">Inget i kön just nu.</li>')
+        I.append('<li class="sb-muted">Inget i kön just nu.</li>')
     for _, _, s, d, v in ring[:8]:
         tel = d.get("telefon") or ""
         tag = {"Svar": "svarat"}.get(v.get("stage"), "öppnat / ring igen")
-        t.append(f'<li><div>{lank(s, d.get("namn") or s)}<span class="sb-pill">{e(tag)}</span><div class="sb-muted">{e(d.get("stad"))} · {e(v.get("notering") or "")[:90]}</div></div>'
+        I.append(f'<li><div>{lank(s, d.get("namn") or s)}<span class="sb-pill">{e(tag)}</span><div class="sb-muted">{e(d.get("stad"))} · {e(v.get("notering") or "")[:90]}</div></div>'
                  f'<a class="sb-tel" href="tel:{e(tel.replace(" ", ""))}">{e(tel)}</a></li>')
-    t += ["</ul></div>", '<div class="sb-card" style="--i:10"><div class="sb-card-title">Sidan tas ned snart</div><ul class="sb-list">']
+    I += ["</ul></div>", '<div class="sb-card" style="--i:10"><div class="sb-card-title">Sidan tas ned snart</div><ul class="sb-list">']
     if not ned:
-        t.append('<li class="sb-muted">Inga nedtagningar närmaste 7 dagarna.</li>')
+        I.append('<li class="sb-muted">Inga nedtagningar närmaste 7 dagarna.</li>')
     for dag, s in ned[:8]:
         d = data.get(s, {})
-        t.append(f'<li><div>{lank(s, d.get("namn") or s)}<div class="sb-muted">{e(d.get("stad"))} · {e(d.get("telefon"))}</div></div><span class="sb-date">{dag.day}/{dag.month}</span></li>')
-    t += ["</ul></div>", "</section>"]
+        I.append(f'<li><div>{lank(s, d.get("namn") or s)}<div class="sb-muted">{e(d.get("stad"))} · {e(d.get("telefon"))}</div></div><span class="sb-date">{dag.day}/{dag.month}</span></li>')
+    I += ["</ul></div>", "</section>"]
 
     # Agenter + DAC
-    t += ['<section class="sb-grid sb-two">', '<div class="sb-card" style="--i:11"><div class="sb-card-title">Agenterna</div><ul class="sb-list sb-agents">']
+    S += ['<section class="sb-grid sb-two">', '<div class="sb-card" style="--i:11"><div class="sb-card-title">Agenterna</div><ul class="sb-list sb-agents">']
     for namn, nar in AGENTER:
-        t.append(f'<li><div><span class="sb-dot"></span>{lank(namn)}</div><span class="sb-muted">{e(nar)}</span></li>')
-    t += ["</ul></div>", '<div class="sb-card" style="--i:12"><div class="sb-card-title">Snabbvägar</div><ul class="sb-list">',
+        S.append(f'<li><div><span class="sb-dot"></span>{lank(namn)}</div><span class="sb-muted">{e(nar)}</span></li>')
+    S += ["</ul></div>", '<div class="sb-card" style="--i:12"><div class="sb-card-title">Snabbvägar</div><ul class="sb-list">',
           f'<li><div>{lank("Leads.base", "Leaddatabasen")}</div><span class="sb-muted">Ring i dag · Alla · Tratt</span></li>',
           f'<li><div>{lank("Agentutveckling")}</div><span class="sb-muted">söndagar</span></li>',
           f'<li><div>{lank("Start här")}</div><span class="sb-muted">regler och priser</span></li>',
           f'<li><div>{lank("Day After Court")}</div><span class="sb-muted">YouTube-kanalen</span></li>',
           "</ul></div>", "</section>"]
-    t += ['<footer class="sb-foot-note">Belopp visas aldrig här (repot är publikt). Siffror räknas ur leads.json.</footer>', "</div>", "",
+    S += ['<footer class="sb-foot-note">Belopp visas aldrig här (repot är publikt). Siffror räknas ur leads.json.</footer>', "</div>", "",
           "![[Day After Court#Läget]]", ""]
+
+    def sek(nr, namn, rad):
+        return [f'<div class="sb-section" style="--i:{nr}"><span class="sb-sec-nr">{nr:02d}</span><span class="sb-sec-namn">{namn}</span><span class="sb-sec-rad">{rad}</span></div>']
+    t = H + sek(1, "Översikt", "läget just nu") + K + sek(2, "I dag", "det som ger pengar närmast") + I \
+        + sek(3, "Tratt och marknad", "var leadsen finns och hur långt de kommit") + T \
+        + sek(4, "Utskick", "förstamejl per dag, tak 15") + M + sek(5, "Systemet", "agenterna och genvägar") + S
     open(OUT, "w", encoding="utf-8").write("\n".join(t))
 
 
