@@ -81,7 +81,7 @@ body.theme-dark::before {
 
 /* ===================== Dashboarden ===================== */
 .sb-dashboard .markdown-preview-sizer, .sb-dashboard .cm-sizer { max-width: 1200px !important; }
-.sb-dashboard .inline-title, .sb-dashboard .frontmatter-container, .sb-dashboard .metadata-container { display: none; }
+.sb-dashboard .inline-title, .sb-dashboard .frontmatter-container, .sb-dashboard .metadata-container, .sb-dashboard .mod-header .metadata-container { display: none !important; }
 
 .sb-dash { position: relative; color: var(--sb-ink); font-family: var(--font-interface-theme); padding: 8px 2px 24px; isolation: isolate; }
 .sb-dash a.internal-link { color: var(--sb-ink); text-decoration: none; border-bottom: 1px solid rgba(157,179,255,.35); transition: border-color .25s, color .25s; }
@@ -98,7 +98,7 @@ body.theme-dark::before {
 .sb-live { width: 8px; height: 8px; border-radius: 50%; background: var(--sb-mint); box-shadow: 0 0 0 0 rgba(83,224,199,.7); animation: sb-pulse 2.2s infinite; }
 @keyframes sb-pulse { 0% { box-shadow: 0 0 0 0 rgba(83,224,199,.65); } 70% { box-shadow: 0 0 0 12px rgba(83,224,199,0); } 100% { box-shadow: 0 0 0 0 rgba(83,224,199,0); } }
 .sb-title {
-  font-size: clamp(40px, 5vw, 64px); font-weight: 800; letter-spacing: -.035em; line-height: 1; margin: 8px 0 10px !important; border: 0 !important;
+  font-size: clamp(40px, 5vw, 64px) !important; font-weight: 800 !important; letter-spacing: -.035em; line-height: 1; margin: 8px 0 10px !important; border: 0 !important;
   background: linear-gradient(100deg, #fff 0%, #dfe6ff 35%, #b9c7ff 50%, #fff 65%, #fff 100%); background-size: 220% 100%;
   -webkit-background-clip: text; background-clip: text; color: transparent; animation: sb-sheen 7s ease-in-out infinite;
 }
