@@ -1,11 +1,42 @@
 # Kandidatkö – leads som bara saknar 1–3 kontroller
 
 
-## Del A 18 dec 03:23 – 9 byggda (+ Solid El, Adra från 17 dec em), pris-2 A,B,A,B,A,B,A,B,A → nästa nya lead: B
+## Del A 18 dec 03:23 – 12 byggda (+ Solid El, Adra från 17 dec em), pris-2 A,B,A,B,A,B,A,B,A,B,B,A → nästa nya lead: B
 **Lärdom 18 dec:** vanlig curl via proxyn når bokadirekt.se, reco.se, hitta.se, allabolag.se (enstaka anrop – parallella ger 403) och de flesta egna sajter; WebFetch nekades nästan hela körningen. Bokadirekts sidkod anger bolaget som tar betalt per tjänst → allabolag = bolagsform på ett anrop. Salonger på Bokadirekt gav 7 av 9 leads; städ föll oftast på saknade tider eller moderna sajter. Hämta med curl --compressed (gzip gav falskt ej_mobil); sajtkoll.py rättad 18 dec för viewport utan citattecken, CSS-färger som telefonnummer och gzip.
-Byggda: Hårporten (Varberg), ICON (Halmstad), Salong Finess (Skövde), Frisörerna på Gården (Gävle), Salong Skvallertorget (Norrköping), Hair Cut Gotland (Visby), Marielles Hudvård (Sundsvall), Eccellente Städ & Flytt (Staffanstorp), H&S Städ (Asarum).
+Byggda: Hårporten (Varberg), ICON (Halmstad), Salong Finess (Skövde), Frisörerna på Gården (Gävle), Salong Skvallertorget (Norrköping), Hair Cut Gotland (Visby), Marielles Hudvård (Sundsvall), Hårteamet (Södertälje), Salt Studio (Karlshamn), Hair Creative (Örnsköldsvik), Eccellente Städ & Flytt (Staffanstorp), H&S Städ (Asarum).
 **Väntar (svag Lyft):** Alles Fönsterputs Varberg (byggd 17 dec em; båda bristerna svaga – stavfel + testtext; hitta en stark brist, t.ex. annan adress/tid än Reco, så kan den skickas).
 **Alba Service AB, Södertälje** (Reco 4,7/57, info@albaservice.se, stark brist adress Grödingevägen 19 på sajten mot Wedavägen 2 A på Reco/hitta, köpsignal 6, Design DNA mätt) – KLAR men Södertälje städ användes 16 dec (Benika) → bygg från 31 dec. Leadfil sparad i _verktyg/kandidater-18dec/alba-service-sodertalje.json.
+
+### _ko-vag4-18dec.md
+
+# Kö våg 4 – salong (18 dec 2026)
+
+Klara (json i leads/): harteamet-sodertalje, hair-creative-ornskoldsvik, salt-studio-karlshamn.
+
+Skannat 18 dec: Bokadirekt /frisor/ i Uddevalla, Landskrona, Västerås, Piteå, Norrtälje, Södertälje, Helsingborg, Karlshamn, Nässjö, Katrineholm, Mariestad, Örnsköldsvik, Enköping (170 salonger, 108 profiler med ≥ 250 betyg, 29 egna sajter genom sajtkoll + tidsjämförelse mot Bokadirekt).
+
+## Nästan klara / Elliot avgör
+- **Salong Royal by Ann Pettersson, Örnsköldsvik** (SR by AnnP AB, Bokadirekt 4,8/881, info@salongroyalap.se i Bokadirekt-jsonLd). Brist 18 dec: sajten 'Tis-Tors: 08:00 – 19:00' mot Bokadirekt torsdag 08–17; numret 'TEL: 0660-711 77' utan tel:-länk; '2023 ©'. MEN förlust −110 tkr (oms 1 665 tkr) → köpsignal ca 2. Hoppat.
+- **Salong Lis, Västerås** (Salong Lis i Västerås AB, oms 769 tkr, Bokadirekt 4,8/949, salonglis@hotmail.com). Bokadirekt länkar till www.salonglis.se, men domänen finns inte (NXDOMAIN via dns.google 18 dec). Ingen egen sajt = inte Lyft; ev. "utan hemsida"-lead.
+- **Hantverkargatan 2, Västerås** (Bokadirekt 4,9/790, två AB-betalare, e-post icloud). hantverkargatan2.nu svarar inte (000) på http/https med och utan www 18 dec. DNS ej kollad, bolag ej kollat.
+- **Eleganza, Katrineholm** (4,7/1 109, AB): sajten 'Vardagar 9-18' mot Bokadirekt onsdag 10–19. Ingen e-post i Bokadirekt-contact; ej kollat på sajten. Svagt.
+- **Pompadour, Västerås** (4,8/421, AB, info@pompadour.se): sajten 'Mån – Fre 9-18' mot Bokadirekt fredag 9–16. Modern WP 7.2. Svagt.
+- **Hair by Em, Västerås** (4,9/2 203, AB, info@hairbyem.se): http utan omdirigering (https fungerar), WordPress-standardwidgets 'Senaste kommentarer Arkiv Kategorier Inga kategorier Meta Logga in' på startsidan. Bara svagt.
+- **No 27, Helsingborg** (4,9/2 987, AB): gammalt ©-år + nummer utan tel:-länk. Svagt.
+
+## Bortvalda 18 dec (sök inte igen)
+- Salon Basic, Landskrona: salonbasic.se visar nu 'Keep the GLOW | Frisör i Malmö & Landskrona' med canonical keeptheglow.se = ombildad, två orter (kedja), ny sajt.
+- Holy Hair (Helsingborg), Diva Beauty (Uddevalla), Salongen för Dig (Övik): 'osaker' var bara http utan omdirigering, https fungerar.
+- Moderna/utan brist: Salong Hey, Cau+Co, Hårpunkten, Hos Sasha, Salong M, Klippstugan, Studio Paus, Eddys, Idas Hårdesign (2 salonger), Style By Rodde, The Barber Company, Elegant Hair Studio, Studio Glans (https fungerar).
+- Enskild firma / många betalare / bara Instagram-Facebook: Lina Selling, Hud och Hårkompaniet, Salong Huvudkontoret, Hår & Hudkällan, Lillalyx, Lyxx, IKON Västerås, Klippverket (HB), Gabriel's, Valle Barbershop, Diya m.fl.
+- Ej profilerade (kedjor): Carl M Lundh, Saxarna, Larsson & Lange, Hon & Han, Frisyrmakarna.
+
+## Lärdom 18 dec
+- Bokadirekt `/frisor/<ort>` omdirigerar (301) till `/sok?location=<ort>&q=frisor` – använd `curl -L`. Ca 14 salonger per sida.
+- Billigt sätt att hitta "andra tider": jämför sajtens öppettidstext mot profilens `program` offline (inga nya anrop). Gav 3 av 4 träffar här.
+- Tel-länk utan tel: kan också ge 301 till startsidan (Hair Creative), inte bara 404.
+- Webbyråbyggda WP-sajter kan ha kvar länkar till byråns testadress (Hårteamet: *.bb.kringelstan.se) och noindex.
+- En `000` från curl: kolla DNS via `https://dns.google/resolve?name=<domän>` (Status 3 = domänen finns inte).
 
 ### _ko-norr-18dec.md
 

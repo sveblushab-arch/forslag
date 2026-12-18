@@ -1,0 +1,309 @@
+{
+  "slug": "salt-studio-karlshamn",
+  "namn": "Salt Studio",
+  "bolag": "SALT STUDIO Karlshamn AB",
+  "bolagsform": "AB",
+  "logo": [
+    "SALT",
+    "STUDIO"
+  ],
+  "tema": "salong",
+  "schemaTyp": "HairSalon",
+  "adress": "Pirgatan 6",
+  "postnr": "374 35",
+  "stad": "Karlshamn",
+  "telefon": "072-227 35 75",
+  "telefonIntl": "+46722273575",
+  "bokning": "https://www.bokadirekt.se/places/salt-studio-karlshamn-ab-55948",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Bokadirekt",
+      "snitt": "4,9",
+      "antal": "1 388 betyg"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      18
+    ],
+    [
+      "Tisdag",
+      8,
+      20
+    ],
+    [
+      "Onsdag",
+      8,
+      18
+    ],
+    [
+      "Torsdag",
+      8,
+      18
+    ],
+    [
+      "Fredag",
+      8,
+      18
+    ],
+    [
+      "Lördag",
+      8.5,
+      15
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Klippning": [
+      [
+        "Klippning 30min",
+        "30 min",
+        "550 kr"
+      ],
+      [
+        "Klippning 45min",
+        "45 min",
+        "740 kr"
+      ],
+      [
+        "Klippning 60 min",
+        "60 min",
+        "920 kr"
+      ],
+      [
+        "GLOSS.Klippning",
+        "75 min",
+        "1 295 kr"
+      ],
+      [
+        "Spa-detox klippning SPA-klippning",
+        "75 min",
+        "1 010 kr"
+      ],
+      [
+        "Barnklippning tom. 12 år",
+        "30 min",
+        "450 kr"
+      ],
+      [
+        "Puts/lugg",
+        "15 min",
+        "280 kr"
+      ]
+    ],
+    "Färg och slingor": [
+      [
+        "Bottenfärg",
+        "120 min",
+        "1 290 kr"
+      ],
+      [
+        "Helfärg/toning",
+        "120 min",
+        "1 850 kr"
+      ],
+      [
+        "Kreativ färg/balayage",
+        "180 min",
+        "2 595 kr"
+      ],
+      [
+        "Slingor av hela längder",
+        "180 min",
+        "2 495 kr"
+      ],
+      [
+        "Moneypiece + nyansering",
+        "105 min",
+        "1 595 kr"
+      ]
+    ],
+    "Konsultation": [
+      [
+        "Konsultation Klipp/sling/färg 15 min.",
+        "15 min",
+        "250 kr"
+      ],
+      [
+        "Konsultation Extensions 15 min",
+        "15 min",
+        "250 kr"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "på Bokadirekt",
+      "text": "Snittbetyg från 1 388 betyg."
+    },
+    {
+      "big": "20",
+      "titel": "på tisdagar",
+      "text": "Tisdagar har vi öppet till 20."
+    },
+    {
+      "big": "6",
+      "titel": "dagar i veckan",
+      "text": "Vardagar från 08, lördagar 08:30–15."
+    }
+  ],
+  "faq": [
+    [
+      "Var ligger ni?",
+      "På Pirgatan 6 i Karlshamn."
+    ],
+    [
+      "Vilka tider har ni?",
+      "Måndag, onsdag, torsdag och fredag 08–18, tisdag 08–20 och lördag 08:30–15, enligt Bokadirekt."
+    ],
+    [
+      "Hur bokar jag?",
+      "På Bokadirekt, där ser du lediga tider och priser. Du kan också ringa oss."
+    ],
+    [
+      "Gör ni bröllopsfrisyrer?",
+      "Ja, med provuppsättning och makeup. Ring oss så pratar vi om dagen och priset."
+    ]
+  ],
+  "seo": {
+    "title": "Salt Studio – frisör på Pirgatan i Karlshamn",
+    "description": "Frisör på Pirgatan 6 i Karlshamn. Klippning, färg, balayage, slingor och bröllopsstyling. 4,9 på Bokadirekt med 1 388 betyg. Tisdagar öppet till 20."
+  },
+  "text": {
+    "navTjanster": "Priser",
+    "tjanstRubrik": "Klipp, färg och slingor",
+    "prisNot": "Priser och tider enligt Bokadirekt. Lediga tider ser du när du bokar.",
+    "tjanstCta": "Boka tid",
+    "enhet": "klippning",
+    "enhetPlural": "klippningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför bokar Karlshamn oss",
+    "varforRubrik": "4,9 på Bokadirekt med 1 388 betyg",
+    "kontaktRubrik": "Boka din tid",
+    "kontaktText": "Boka på Bokadirekt eller ring oss. Tisdagar har vi öppet till 20.",
+    "rubrik": "Klipp, färg och bröllopshår på Pirgatan",
+    "ingress": "Frisör på Pirgatan 6 i Karlshamn. 4,9 på Bokadirekt med 1 388 betyg.",
+    "pitchRubrik": "Salt Studio, 1 388 betyg, men tre olika lördagstider",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar, och ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 550,
+    "doman": "salt-studio.se",
+    "idag": [
+      "Tre olika lördagstider",
+      "Tisdagskvällen syns inte på sajten",
+      "Stavfel på startsidan",
+      "2024 i sidfoten"
+    ],
+    "medSida": [
+      "En lördagstid, samma som bokningen",
+      "Öppet till 20 på tisdagar syns",
+      "Ren text",
+      "4,9 och 1 388 betyg överst"
+    ]
+  },
+  "mejl": {
+    "till": "info@salt-studio.se",
+    "hej": "Salt Studio",
+    "ert": "salongen",
+    "iakttagelse": "Salt Studio har 4,9 på Bokadirekt med 1 388 betyg.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Tre olika lördagstider på startsidan, kontaktsidan och i bokningen",
+        "forbattring": "Den nya har en lördagstid",
+        "kalla": "salt-studio.se startsida 18 dec 'Lördag: 8-14'; salt-studio.se/kontakt/ 18 dec 'Lör: 08:30 – 14:00'; Bokadirekt program 18 dec lör from 30600 to 54000 (08:30–15)",
+        "styrka": "stark"
+      },
+      {
+        "brist": "Hemsidan säger att ni stänger 18 på tisdagar, bokningen säger 20",
+        "forbattring": "Den nya visar tisdagskvällen",
+        "kalla": "salt-studio.se/kontakt/ 18 dec 'Tis: 08:00 – 18:00', startsidan 'Mån-fre: 8-18'; Bokadirekt program 18 dec tis to 72000 (08–20)",
+        "styrka": "stark"
+      }
+    ],
+    "nyttVarde": "En sak till: på startsidan står 'skapa en unik upplevelserna varje besök', där det nog ska vara upplevelse.",
+    "adressKalla": "er egen hemsida och er Bokadirekt-profil",
+    "fordelar": [
+      [
+        "Rätt tider",
+        "Samma som på Bokadirekt."
+      ],
+      [
+        "Tisdagskvällen syns",
+        "Öppet till 20, tydligt."
+      ],
+      [
+        "Betyget först",
+        "Era 1 388 betyg syns direkt."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Salt Studio, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-2",
+    "psDatum": "1 januari"
+  },
+  "kallor": [
+    "https://www.bokadirekt.se/places/x-55948 (curl 18 dec: jsonLd, contact, program, tjänster, en betalande AB)",
+    "https://salt-studio.se/ och https://salt-studio.se/kontakt/ (curl 18 dec)",
+    "allabolag.se SALT STUDIO Karlshamn AB (Aktiebolag, Pirgatan 6 Karlshamn, reg. 2022, oms 3 225 tkr, resultat 4 tkr, 4 anst.)",
+    "Firecrawl branding 18 dec"
+  ],
+  "status": {
+    "byggd": "2026-12-18",
+    "kopsignal": 7,
+    "signaler": "+2 1 388 betyg på Bokadirekt; +2 spretig info (lördags- och tisdagstider skiljer mellan sajt, kontaktsida och bokning); +1 oms 3,2 Mkr med vinst 4 tkr; +1 digitalt aktiv (Instagramflöde på startsidan med tävling); +1 kunder bokar själva (Bokadirekt)",
+    "variant": "B"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://salt-studio.se/",
+    "poang": 4,
+    "kontrollerad": "2026-12-18",
+    "brister": [
+      "fel_info (lördag: startsidan 8–14, kontaktsidan 08:30–14, Bokadirekt 08:30–15) – 2 p, manuellt",
+      "fel_info (tisdag: sajten 8–18, Bokadirekt 08–20) – 1 p, manuellt",
+      "gammalt_ar (© 2024 i sidfoten) – 1 p",
+      "stavfel ('skapa en unik upplevelserna varje besök') – 0 p",
+      "OBS: sajtkoll.py gav 0 (bara kodsynliga brister); poängen är satt manuellt efter jämförelse med Bokadirekt"
+    ]
+  },
+  "underlag": {
+    "om": "Frisör- och skönhetssalong på Pirgatan 6 i Karlshamn, 'Med inspiration från havets harmoni'; bröllopsstyling med provuppsättning och makeup (sajten). Medlem i Frisörföretagarna (Bokadirekt). SALT STUDIO Karlshamn AB, reg. 2022, oms 3 225 tkr, 4 anställda (allabolag).",
+    "orter": "Karlshamn (Pirgatan 6)",
+    "personer": "Inga namn används på sidan",
+    "varumarke": "Beige #F6F3F0, brun #875B39, grågrön #6D7D70, text #233437; Marcellus + DM Sans (Firecrawl branding, säkerhet 0,83)"
+  },
+  "stil": {
+    "acc": "#875b39",
+    "acc_d": "#e1b898",
+    "kalla": "https://salt-studio.se/ (Firecrawl branding, mätt 2026-12-18)",
+    "font": "DM Sans"
+  },
+  "personlig": {
+    "koncept": "Salt Studio heter SALT och ligger på Pirgatan i Karlshamn, så sidan ligger i deras egen mörka havsblå med ett kluster saltkorn ritade som kuber och Bokadirekts öppettider tidigt med källa.",
+    "drag": "saltkorn som kuber mot deras mörka havsblå",
+    "rubrikfont": "Young Serif",
+    "brodfont": "Manrope",
+    "acc": "#e1b898",
+    "bg": "#233437",
+    "hero": "kluster av saltkristaller som kuber",
+    "knapp": "#e1b898",
+    "jamfordMed": "marielles-hudvard-sundsvall"
+  }
+}

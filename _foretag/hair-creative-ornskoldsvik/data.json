@@ -1,0 +1,309 @@
+{
+  "slug": "hair-creative-ornskoldsvik",
+  "namn": "Hair Creative",
+  "bolag": "Hair Creative High Coast AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Hair",
+    "Creative"
+  ],
+  "tema": "salong",
+  "schemaTyp": "HairSalon",
+  "adress": "Torggatan 3H",
+  "postnr": "891 33",
+  "stad": "Örnsköldsvik",
+  "telefon": "0660-21 15 19",
+  "telefonIntl": "+46660211519",
+  "bokning": "https://www.bokadirekt.se/places/hair-creative-high-coast-43563",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Bokadirekt",
+      "snitt": "4,8",
+      "antal": "4 756 betyg"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      8,
+      17
+    ],
+    [
+      "Tisdag",
+      8,
+      20
+    ],
+    [
+      "Onsdag",
+      8,
+      20
+    ],
+    [
+      "Torsdag",
+      8,
+      17
+    ],
+    [
+      "Fredag",
+      8,
+      17
+    ],
+    [
+      "Lördag",
+      null,
+      null
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Klippning": [
+      [
+        "Klipp + Styling",
+        "45 min",
+        "710 kr"
+      ],
+      [
+        "Klipp + Styling med extra tid",
+        "60 min",
+        "870 kr"
+      ],
+      [
+        "Klipp Barn 0-5 År",
+        "30 min",
+        "440 kr"
+      ],
+      [
+        "Klipp Barn 6-10 År",
+        "45 min",
+        "560 kr"
+      ],
+      [
+        "Lugg / Puts Klipp (15 min)",
+        "15 min",
+        "240 kr"
+      ],
+      [
+        "Maskinklipp",
+        "30 min",
+        "440 kr"
+      ]
+    ],
+    "Färg": [
+      [
+        "Färg Kort BASIC",
+        "75 min",
+        "1 170 kr"
+      ],
+      [
+        "Färg Mellan BASIC",
+        "90 min",
+        "1 410 kr"
+      ],
+      [
+        "Färg Långt BASIC",
+        "90 min",
+        "1 630 kr"
+      ],
+      [
+        "Färg Långt LIGHTEN UP",
+        "135 min",
+        "2 670 kr"
+      ]
+    ],
+    "Skägg": [
+      [
+        "Skäggbehandling inkl rakning",
+        "45 min",
+        "540 kr"
+      ],
+      [
+        "Skägg Puts",
+        "15 min",
+        "240 kr"
+      ]
+    ],
+    "Elevbehandlingar": [
+      [
+        "Klippning av elev",
+        "75 min",
+        "355 kr"
+      ],
+      [
+        "Färg Kort BASIC -frisörelev",
+        "105 min",
+        "585 kr"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "på Bokadirekt",
+      "text": "Snittbetyg från 4 756 betyg."
+    },
+    {
+      "big": "20",
+      "titel": "tisdag och onsdag",
+      "text": "Då har vi öppet till 20."
+    },
+    {
+      "big": "355 kr",
+      "titel": "klippning av elev",
+      "text": "Vi tar emot frisörelever."
+    }
+  ],
+  "faq": [
+    [
+      "Var ligger ni?",
+      "På Torggatan 3H i Örnsköldsvik."
+    ],
+    [
+      "När har ni öppet?",
+      "Måndag, torsdag och fredag 8–17. Tisdag och onsdag 8–20. Lördag och söndag stängt."
+    ],
+    [
+      "Hur bokar jag?",
+      "På Bokadirekt, där ser du lediga tider och priser. Du kan också ringa oss."
+    ],
+    [
+      "Kan jag bli klippt av en elev?",
+      "Ja, vi tar emot frisörelever. Klippning av elev kostar 355 kr och tar 75 minuter."
+    ]
+  ],
+  "seo": {
+    "title": "Hair Creative – frisör på Torggatan i Örnsköldsvik",
+    "description": "Frisör i Örnsköldsvik: klippning, färg, skägg och elevbehandlingar. 4,8 på Bokadirekt med 4 756 betyg. Tisdag och onsdag öppet till 20."
+  },
+  "text": {
+    "navTjanster": "Priser",
+    "tjanstRubrik": "Priser, samma som i bokningen",
+    "prisNot": "Ett urval av våra behandlingar. Priser och tider enligt Bokadirekt 18 december.",
+    "tjanstCta": "Boka tid",
+    "enhet": "klippning",
+    "enhetPlural": "klippningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför bokar Örnsköldsvik oss",
+    "varforRubrik": "4,8 på Bokadirekt",
+    "kontaktRubrik": "Boka din tid",
+    "kontaktText": "Boka på Bokadirekt eller ring oss. Tisdag och onsdag till 20.",
+    "rubrik": "Klipp, färg och skägg i Örnsköldsvik",
+    "ingress": "Frisör på Torggatan 3H i Örnsköldsvik. 4,8 på Bokadirekt med 4 756 betyg.",
+    "pitchRubrik": "Hair Creative, 4,8 på Bokadirekt, men numret på hemsidan ringer inte",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar, och ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 710,
+    "doman": "haircreative.se",
+    "idag": [
+      "Numret laddar om sidan",
+      "© 2023 i sidfoten",
+      "Torggatan 3 på sajten, 3H i bokningen",
+      "Ingen e-post på startsidan"
+    ],
+    "medSida": [
+      "Tryck och ring",
+      "Aktuell sida",
+      "Samma adress som bokningen",
+      "Boka från första skärmen"
+    ]
+  },
+  "mejl": {
+    "till": "info@haircreative.se",
+    "hej": "Hair Creative",
+    "ert": "salongen",
+    "iakttagelse": "Hair Creative har 4,8 på Bokadirekt med 4 756 betyg.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Trycker man på numret laddas sidan om i stället för att ringa",
+        "forbattring": "Den nya ringer direkt",
+        "kalla": "haircreative.se startsida 18 dec: <a href=\"0660-211519\">0660 - 21 15 19</a> utan tel:; adressen haircreative.se/0660-211519 svarar 301 till startsidan (curl 18 dec), alltså laddas startsidan om",
+        "styrka": "stark"
+      },
+      {
+        "brist": "I sidfoten står fortfarande © 2023",
+        "forbattring": "Den nya är aktuell",
+        "kalla": "haircreative.se startsida 18 dec, sidfot: '© Hair Creative High Coast AB 2023. All rights reserved.'",
+        "styrka": "svag"
+      }
+    ],
+    "nyttVarde": null,
+    "adressKalla": "er Bokadirekt-profil",
+    "fordelar": [
+      [
+        "Tryck och ring",
+        "Numret är en knapp i mobilen."
+      ],
+      [
+        "Priserna syns",
+        "Samma som i bokningen."
+      ],
+      [
+        "Kvällstiderna syns",
+        "Tisdag och onsdag till 20."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Hair Creative, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-2",
+    "psDatum": "1 januari"
+  },
+  "kallor": [
+    "https://www.bokadirekt.se/places/x-43563 (curl 18 dec: jsonLd, contact, program, tjänster, en betalande AB)",
+    "https://www.haircreative.se/ (curl 18 dec, sparad som hair-creative-ornskoldsvik.html) och https://www.haircreative.se/0660-211519 (301 → startsidan, 18 dec)",
+    "allabolag.se Hair Creative High Coast AB (Aktiebolag, Torggatan 3 Örnsköldsvik, reg. 2014, oms 6 614 tkr, resultat 470 tkr, 7 anst.)",
+    "Firecrawl branding 18 dec"
+  ],
+  "status": {
+    "byggd": "2026-12-18",
+    "kopsignal": 4,
+    "signaler": "+2 4 756 betyg på Bokadirekt; +1 oms 6,6 Mkr med vinst 470 tkr; +1 kunder bokar själva (Bokadirekt)",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.haircreative.se/",
+    "poang": 3,
+    "kontrollerad": "2026-12-18",
+    "brister": [
+      "tel_trasig (href=\"0660-211519\" utan tel:, 301 till startsidan, 2 p)",
+      "gammalt_ar ('© Hair Creative High Coast AB 2023' i sidfoten, 1 p; sajtkoll.py gav 2 p eftersom regexen inte läser året när bolagsnamnet står mellan © och året – bedömt för hand enligt samma regel)",
+      "adressen 'Torggatan 3' på sajten mot 'Torggatan 3H' på Bokadirekt (ingen poäng)"
+    ]
+  },
+  "stil": {
+    "acc": "#307c7b",
+    "acc_d": "#98e1e0",
+    "kalla": "https://www.haircreative.se/ (Firecrawl branding, mätt 2026-12-18)",
+    "font": "Overpass"
+  },
+  "underlag": {
+    "om": "Hårsalong på Torggatan i Örnsköldsvik, 'En hårsalong för alla' med ledorden 'Glädje. Engagemang. Kreativitet.'; medlem i Sveriges Frisörföretagare och 'Alla våra frisörer innehar en frisörlicens' (sajten 18 dec). Klipp, färg, permanent, skägg och hårförlängning; tar emot frisörelever (Bokadirekt 18 dec). Hair Creative High Coast AB: reg. 2014, oms 6 614 tkr, resultat 470 tkr, 7 anställda (allabolag 18 dec).",
+    "orter": "Örnsköldsvik, Höga kusten",
+    "personer": "Inga namn används på sidan",
+    "varumarke": "Turkos #55BDBC, mörk teal #0C554E, blå #239DDB, Overpass/Barlow, runda knappar (Firecrawl branding 18 dec, säkerhet 0,99)"
+  },
+  "personlig": {
+    "koncept": "Hair Creative High Coast är en salong på Torggatan i Örnsköldsvik vid Höga kusten: sidan står på deras egen mörka teal med deras turkos på knapparna, och under namnet ligger tre strandvallar av rundad klappersten som lyfts upp ett steg var.",
+    "drag": "klappersten i strandvallar från Höga kusten under namnet",
+    "rubrikfont": "Fraunces",
+    "brodfont": "Public Sans",
+    "acc": "#55bdbc",
+    "bg": "#0d3b37",
+    "hero": "tre strandvallar av klappersten stiger under namnet",
+    "knapp": "#55bdbc",
+    "jamfordMed": "hair-cut-gotland-visby"
+  }
+}

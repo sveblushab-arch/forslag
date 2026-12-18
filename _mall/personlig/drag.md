@@ -11,6 +11,9 @@ Lägg till en rad överst när sidan är byggd: `datum · slug · drag i några 
 - **Hårslingor två gånger samma dag (18 dec):** Hårporten och Finess fick båda tjänster som hårslingor/färgprov – olika färger och typsnitt, men samma slags drag. Nästa salong tar sitt drag från något annat än håret självt (plats, tid, deras egen skylt eller ett arbetsmoment).
 
 ## Logg (nyast överst)
+- 2026-12-18 · hair-creative-ornskoldsvik · klappersten i strandvallar från Höga kusten under namnet · mörk (#0d3b37)
+- 2026-12-18 · salt-studio-karlshamn · saltkorn som kuber mot deras mörka havsblå · mörk (#233437)
+- 2026-12-18 · harteamet-sodertalje · 4 430 betyg som ett fält av turkosa prickar · ljus (oliv #dce4c5)
 - 2026-12-18 · marielles-hudvard-sundsvall · hudens tillstånd som kursivt register på deras guld · färg (guld #e0c17f)
 - 2026-12-18 · hair-cut-gotland-visby · ringmurens tinnar i gotländsk kalksten mot deras svarta · färg (kalksten #c3bdad)
 - 2026-12-18 · hs-stad-asarum · arbetsdagen 08 till 16 som dagsljuslinje · färg (himmelsblå #a8d5e4)
