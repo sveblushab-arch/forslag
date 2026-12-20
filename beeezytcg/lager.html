@@ -3,267 +3,331 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lagret · BeeezyTCG (förslag)</title>
-<meta name="description" content="Alla löskort och PSA-slabs hos BeeezyTCG. Sök, filtrera och se varje kort.">
+<title>Lagret · BeeezyTCG</title>
+<meta name="description" content="Alla löskort och PSA-slabs hos BeeezyTCG.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#04070d">
+<meta name="theme-color" content="#060b17">
 <link rel="icon" href="img/logo-s.webp">
-<link rel="preload" href="f/inter-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="f/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="f/geist-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(f/inter-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(f/inter-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(f/inter-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:Inter;font-weight:800;font-display:swap;src:url(f/inter-latin-800-normal.woff2) format('woff2')}
-:root{--bg:#04070d;--bg2:#08101c;--ink:#eef5ff;--mut:#9aaac0;--line:rgba(255,255,255,.1);--card:rgba(255,255,255,.045);--acc:#4cb3ff;--acc-ink:#03121f;--r:20px;--top:0px}
+@font-face{font-family:Brico;font-weight:600;font-display:swap;src:url(f/bricolage-grotesque-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Brico;font-weight:700;font-display:swap;src:url(f/bricolage-grotesque-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Brico;font-weight:800;font-display:swap;src:url(f/bricolage-grotesque-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Geist;font-weight:400;font-display:swap;src:url(f/geist-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Geist;font-weight:500;font-display:swap;src:url(f/geist-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Geist;font-weight:600;font-display:swap;src:url(f/geist-sans-latin-600-normal.woff2) format('woff2')}
+
+:root{--bg:#f2f4f8;--sf:#fff;--ink:#0a1120;--mut:#5a6578;--line:rgba(10,17,32,.08);--acc:#2b6cf0;--acc2:#1c55d2;--night:#060b17;--night2:#0c1630;--ease:cubic-bezier(.23,1,.32,1);--io:cubic-bezier(.77,0,.175,1);--fd:Brico,ui-sans-serif,system-ui,sans-serif;--fb:Geist,ui-sans-serif,system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#0a1b33 0%,rgba(4,7,13,0) 560px),radial-gradient(60% 40% at 50% 0%,rgba(76,179,255,.10),transparent 70%)}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--fb);overflow-x:clip;padding-bottom:calc(74px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
-.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.w{max-width:1240px;margin:0 auto;padding:0 18px}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:8px}
-.pf{display:block;text-align:center;font-size:13px;padding:8px 18px;background:rgba(76,179,255,.1);border-bottom:1px solid var(--line);color:#cfe6ff;text-decoration:none}
-.pf b{color:#fff}
-header.h{position:sticky;top:0;z-index:40;background:rgba(4,7,13,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.h .w{display:flex;align-items:center;gap:10px;height:62px}
-.h .logo img{height:38px;width:auto}
-.h nav{display:none;margin-left:22px;gap:4px}
-.h nav a{text-decoration:none;font-weight:600;font-size:15px;padding:9px 14px;border-radius:999px;color:#d7e3f3}
-.h nav a:hover,.h nav a[aria-current]{background:var(--card);color:#fff}
-.h .sp{flex:1}
-.ib{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);text-decoration:none}
-.ib:hover{border-color:rgba(76,179,255,.5)}
-.cnt{position:absolute;top:-3px;right:-3px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:var(--acc);color:var(--acc-ink);font-size:11.5px;font-weight:800;display:grid;place-items:center}
-.cnt[hidden]{display:none}
-.soc-h{display:none;gap:6px}
-.tab{position:fixed;left:0;right:0;bottom:0;z-index:45;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(6,10,18,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
-.tab a,.tab button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px;font-weight:600;color:#b8c6d8;text-decoration:none;padding:7px 0;border-radius:14px;position:relative}
-.tab [aria-current]{color:#fff;background:var(--card)}
-.tab .cnt{top:2px;right:calc(50% - 22px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;transition:transform .15s ease-out,background .2s}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.w{max-width:1200px;margin:0 auto;padding-inline:20px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:10px}
+h1,h2,h3{font-family:var(--fd);font-weight:700;letter-spacing:-.035em;line-height:1;margin:0}
+h2{font-size:clamp(30px,7vw,52px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;border:1px solid transparent;transition:transform 160ms var(--ease),background-color 200ms var(--ease),border-color 200ms var(--ease);white-space:nowrap}
 .btn:active{transform:scale(.97)}
-.btn.p{background:var(--acc);color:var(--acc-ink)}
-.btn.p:hover{background:#71c4ff}
-.btn.s{border-color:var(--line);background:var(--card);color:#fff}
-.btn.s:hover{border-color:rgba(255,255,255,.3)}
-.btn[disabled]{opacity:.45;pointer-events:none}
-h1,h2,h3{letter-spacing:-.035em;line-height:1.04;margin:0;font-weight:800}
-h2{font-size:clamp(28px,6.4vw,46px)}
-.lead{color:var(--mut);margin:10px 0 0;max-width:56ch;font-size:16.5px}
-.sec{padding-top:64px}
-.sh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 16px;margin-bottom:22px}
-.more{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:15px;text-decoration:none;color:#cfe6ff;white-space:nowrap}
-.more:hover{color:#fff}
-.pill{display:inline-flex;align-items:center;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(4,7,13,.78);border:1px solid rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(6px)}
-.pill.g{color:#ffd76a;border-color:rgba(255,215,106,.35)}
+.btn.p{background:var(--acc);color:#fff}
+.btn.p:hover{background:var(--acc2)}
+.btn.l{background:#fff;color:var(--ink)}
+.btn.g{border-color:rgba(255,255,255,.22);color:#fff}
+.btn.g:hover{border-color:rgba(255,255,255,.5)}
+.btn.o{border-color:var(--line);background:var(--sf)}
+.btn.o:hover{border-color:rgba(10,17,32,.25)}
+.btn[disabled]{opacity:.4;pointer-events:none}
+.pf{display:block;text-align:center;font-size:12.5px;padding:7px 16px;background:var(--acc);color:#fff;font-weight:500}
+/* header */
+header.h{position:sticky;top:0;z-index:40;background:rgba(6,11,23,.82);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px);color:#fff}
+.h .w{display:flex;align-items:center;gap:6px;height:64px}
+.h .lg img{height:36px;width:auto}
+.h nav{display:none;margin-left:26px;gap:2px}
+.h nav a{font-size:14.5px;font-weight:500;padding:8px 14px;border-radius:999px;color:rgba(255,255,255,.78);transition:color 200ms var(--ease),background-color 200ms var(--ease)}
+.h nav a:hover,.h nav a[aria-current]{color:#fff;background:rgba(255,255,255,.08)}
+.h .sp{flex:1}
+.ib{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:999px;transition:background-color 200ms var(--ease),transform 160ms var(--ease)}
+.ib:hover{background:rgba(255,255,255,.08)}
+.ib:active{transform:scale(.94)}
+.cnt{position:absolute;top:3px;right:2px;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--acc);color:#fff;font-size:11px;font-weight:600;display:grid;place-items:center}
+.cnt[hidden]{display:none}
+.hs{display:none}
+.tab{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:45;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(6,11,23,.86);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px);border-radius:22px;padding:6px;color:rgba(255,255,255,.7);box-shadow:0 12px 30px -12px rgba(6,11,23,.5)}
+.tab a,.tab button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:500;padding:7px 0;border-radius:16px;position:relative;transition:color 200ms var(--ease)}
+.tab [aria-current]{color:#fff;background:rgba(255,255,255,.1)}
+.tab .cnt{top:2px;right:calc(50% - 20px)}
+/* kort och slab */
+.card{position:relative;aspect-ratio:63/88;border-radius:5.5%/4%;overflow:hidden;background:linear-gradient(135deg,#e9edf4,#c9d2e2);padding:3.2%;box-shadow:0 1px 0 rgba(255,255,255,.6) inset}
+.card img{width:100%;height:100%;object-fit:cover;border-radius:3.5%/2.5%}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 47%,rgba(150,200,255,.18) 52%,transparent 64%);background-size:250% 250%;background-position:var(--gx,80%) var(--gy,20%);mix-blend-mode:screen;pointer-events:none;transition:background-position 400ms var(--ease)}
+.slab{aspect-ratio:1/1.62;border-radius:7%/4.4%;padding:5%;background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(225,233,245,.8));box-shadow:inset 0 0 0 1px rgba(10,17,32,.08),inset 0 0 0 4px rgba(255,255,255,.7);display:flex;flex-direction:column;gap:4%}
+.lab{display:grid;grid-template-columns:1fr auto;gap:0 6px;align-items:center;background:#fff;border:2px solid var(--acc);border-radius:4px;padding:5% 6%;font-family:var(--fb);color:var(--ink);line-height:1.1}
+.lab b{font-size:clamp(6px,.62em,11px);font-weight:600;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lab span{grid-column:1;font-size:clamp(5px,.5em,9px);color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lab i{grid-row:1/3;grid-column:2;font-style:normal;text-align:right;font-size:clamp(5px,.48em,9px);font-weight:600;color:var(--mut)}
+.lab em{font-style:normal;font-size:2.1em;color:var(--ink);font-weight:700;font-family:var(--fd)}
+.win{flex:1;display:grid;place-items:center;border-radius:3px;background:rgba(255,255,255,.4)}
+.win .card{width:88%;box-shadow:0 6px 16px -8px rgba(10,17,32,.4)}
 /* produktkort */
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.pt{display:flex;flex-direction:column;text-align:left;border-radius:var(--r);background:var(--card);border:1px solid var(--line);overflow:hidden;transition:transform .2s ease-out,border-color .2s}
-.pt:hover{transform:translateY(-2px);border-color:rgba(76,179,255,.45)}
-.pt .im{position:relative;aspect-ratio:4/5;background:#0b1422;overflow:hidden}
-.pt .im img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;transition:transform .4s ease-out}
-.pt:hover .im img{transform:scale(1.04)}
-.pt .im .pill{position:absolute;left:8px;top:8px}
-.pt .im .q{left:auto;right:8px}
-.pt .tx{padding:11px 12px 13px;display:flex;flex-direction:column;gap:2px;flex:1}
-.pt .n{font-weight:700;font-size:15px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.pt .s{font-size:12.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pt .pr{margin-top:auto;padding-top:8px;font-weight:800;font-size:17px;letter-spacing:-.02em}
-.pt .pr.f{font-size:14px;font-weight:700;color:#cfe6ff}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:46%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 18px 10px;margin:0 -18px;scrollbar-width:none}
+.pt{display:flex;flex-direction:column;border-radius:22px;background:var(--sf);overflow:hidden;transition:transform 300ms var(--ease),box-shadow 300ms var(--ease)}
+.pt .st{position:relative;aspect-ratio:1/1.08;display:grid;place-items:center;background:linear-gradient(180deg,#eef1f6,#e4e8f0);perspective:700px}
+.pt .ob{width:58%;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(0);transition:transform 500ms var(--ease);filter:drop-shadow(0 16px 18px rgba(10,17,32,.22))}
+.pt.isl .ob{width:50%;font-size:14px}
+.pt .q{position:absolute;top:10px;right:10px;font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:#fff;color:var(--ink)}
+.pt .me{padding:12px 14px 15px;display:flex;flex-direction:column;gap:1px;flex:1}
+.pt .me b{font-weight:600;font-size:15px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pt .me span{font-size:12.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pt .pr{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:10px}
+.pt .pr strong{font-family:var(--fd);font-size:18px;font-weight:700;letter-spacing:-.02em}
+.pt .pr strong.f{font-family:var(--fb);font-size:13.5px;font-weight:500;color:var(--mut);letter-spacing:0}
+.pt .pr em{font-style:normal;font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:#eef3ff;color:var(--acc2)}
+@media (hover:hover){.pt:hover{transform:translateY(-3px);box-shadow:0 24px 40px -24px rgba(10,17,32,.28)}}
+.pt:active{transform:scale(.985)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:64%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 18px;margin:0 -20px;scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
 .rail>*{scroll-snap-align:start}
+.sec{padding-top:72px}
+.sh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 20px;margin-bottom:22px}
+.sh p{margin:8px 0 0;color:var(--mut)}
+.more{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:15px;color:var(--acc2)}
+.more .i{transition:transform 200ms var(--ease)}
+.more:hover .i{transform:translateX(3px)}
+/* 3D-slab */
+.s3{position:relative;width:var(--sw,240px);aspect-ratio:1/1.62;transform-style:preserve-3d;--t:16px}
+.s3 .fc{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform-style:flat}
+.s3 .fc *,.s3 .fc *::after{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.s3 .fr,.s3 .bk{padding:5%;display:flex;flex-direction:column;gap:4%;background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(214,226,244,.9));box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),inset 0 0 0 5px rgba(255,255,255,.35);font-size:calc(var(--sw,240px) / 14)}
+.s3 .fr{transform:translateZ(calc(var(--t) / 2))}
+.s3 .bk{transform:rotateY(180deg) translateZ(calc(var(--t) / 2))}
+.s3 .lab b{font-size:.62em}.s3 .lab span{font-size:.48em}.s3 .lab i{font-size:.44em}
+.s3 .cb{background:radial-gradient(120% 90% at 50% 30%,#1a3a86,#08112a);display:grid;place-items:center;padding:12%}
+.s3 .cb img{object-fit:contain;border-radius:0}
+.s3 .el,.s3 .er{width:var(--t);left:calc(50% - var(--t) / 2);border-radius:6px;background:linear-gradient(180deg,#e8eef8,#b9c7dc 50%,#e8eef8)}
+.s3 .el{transform:rotateY(-90deg) translateZ(calc(var(--sw,240px) / 2))}
+.s3 .er{transform:rotateY(90deg) translateZ(calc(var(--sw,240px) / 2))}
+.s3 .et,.s3 .eb{height:var(--t);top:calc(50% - var(--t) / 2);border-radius:6px;background:linear-gradient(90deg,#e8eef8,#c4d0e2 50%,#e8eef8)}
+.s3 .et{transform:rotateX(90deg) translateZ(calc(var(--sw,240px) * .81))}
+.s3 .eb{transform:rotateX(-90deg) translateZ(calc(var(--sw,240px) * .81))}
+.s3 .gl{position:absolute;inset:0;border-radius:16px;background:radial-gradient(60% 40% at var(--gx,30%) var(--gy,20%),rgba(255,255,255,.55),transparent 70%);mix-blend-mode:soft-light;pointer-events:none}
+.s3 .win .card{width:90%;box-shadow:0 10px 24px -12px rgba(10,17,32,.55)}
 /* modal */
 dialog.pv{padding:0;border:0;background:transparent;color:inherit;max-width:none;max-height:none;width:100%;height:100%;margin:0}
-dialog.pv::backdrop{background:rgba(2,4,8,.72);backdrop-filter:blur(6px)}
-.pv .box{position:absolute;left:0;right:0;bottom:0;max-height:94dvh;overflow:auto;background:#0a111d;border:1px solid var(--line);border-radius:26px 26px 0 0;padding:16px 18px calc(22px + env(safe-area-inset-bottom));animation:up .32s cubic-bezier(.2,.8,.2,1)}
-@keyframes up{from{transform:translateY(40px);opacity:0}}
-.pv .cl{position:absolute;top:12px;right:12px;z-index:2;background:rgba(10,17,29,.8)}
-.pv .stg{perspective:900px;display:grid;place-items:center;padding:16px 0 6px}
-.c3{position:relative;width:min(62vw,300px);border-radius:16px;overflow:hidden;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .12s ease-out;box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08);animation:wob 6s ease-in-out infinite}
-.c3.on{animation:none}
-@keyframes wob{0%,100%{transform:rotateY(-9deg) rotateX(4deg)}50%{transform:rotateY(9deg) rotateX(-3deg)}}
-.c3 img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%}
-.c3.sl img{aspect-ratio:.64}
-.c3::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.32) 46%,rgba(140,210,255,.22) 52%,transparent 66%);background-size:260% 260%;background-position:var(--sx,50%) var(--sy,50%);mix-blend-mode:screen;pointer-events:none}
-.pv .inf{display:flex;flex-direction:column;gap:10px;padding-top:10px}
-.pv h3{font-size:clamp(26px,7vw,40px)}
-.pv .meta{color:var(--mut);font-size:14.5px}
-.pv .big{font-size:30px;font-weight:800;letter-spacing:-.03em}
-.pv .acts{display:grid;gap:10px;margin-top:6px}
-.pv dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:8px 0 0;padding:14px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:14px}
-.pv dt{color:var(--mut)}
-.pv dd{margin:0;font-weight:600}
-.pv .note{font-size:13px;color:var(--mut);margin:0}
+dialog.pv::backdrop{background:rgba(6,11,23,.55);backdrop-filter:blur(8px)}
+dialog.pv[open] .box{animation:up 420ms var(--ease)}
+@keyframes up{from{transform:translateY(24px);opacity:0}}
+.pv .box{position:absolute;left:0;right:0;bottom:0;max-height:94dvh;overflow:auto;background:var(--sf);border-radius:28px 28px 0 0;padding:14px 20px calc(24px + env(safe-area-inset-bottom))}
+.pv .cl{position:absolute;top:12px;right:12px;z-index:3;background:var(--bg)}
+.pv .vw{position:relative;display:grid;place-items:center;height:min(92vw,420px);margin:0 -20px;background:linear-gradient(180deg,#eef1f6,#e1e6ef);perspective:1000px;touch-action:pan-y;cursor:grab;overflow:hidden}
+.pv .vw .rot>.card{width:min(52vw,230px);box-shadow:0 30px 50px -24px rgba(10,17,32,.55)}
+.pv .vw .rot{transform-style:preserve-3d}
+.pv .hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:500;color:var(--mut);background:rgba(255,255,255,.8);padding:5px 12px;border-radius:999px}
+.pv .hint .i{width:15px;height:15px}
+.pv .inf{display:flex;flex-direction:column;gap:6px;padding-top:18px}
+.pv .tg{display:flex;gap:6px;flex-wrap:wrap}
+.pv .tg span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#eef3ff;color:var(--acc2)}
+.pv .tg span.ex{background:#f2f4f8;color:var(--mut)}
+.pv h3{font-size:clamp(28px,7vw,40px);margin-top:4px}
+.pv .meta{color:var(--mut);font-size:15px}
+.pv .big{font-family:var(--fd);font-size:32px;font-weight:700;letter-spacing:-.03em;margin-top:6px}
+.pv .acts{display:grid;gap:10px;margin-top:10px}
 /* varukorg */
-.cart{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(420px,100%);background:#0a111d;border-left:1px solid var(--line);transform:translateX(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.cart{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(420px,100%);background:var(--sf);transform:translateX(102%);transition:transform 420ms var(--ease);display:flex;flex-direction:column;box-shadow:-30px 0 60px -30px rgba(6,11,23,.35)}
 .cart.o{transform:none}
-.cart .hd{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
-.cart .hd b{font-size:20px;letter-spacing:-.02em}
-.cart ul{list-style:none;margin:0;padding:8px 18px;overflow:auto;flex:1}
-.cart li{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
-.cart li img{width:56px;height:70px;object-fit:cover;object-position:50% 12%;border-radius:10px}
+.cart .hd{display:flex;align-items:center;justify-content:space-between;padding:16px 20px}
+.cart .hd b{font-family:var(--fd);font-size:24px;letter-spacing:-.03em}
+.cart .hd .ib:hover{background:var(--bg)}
+.cart ul{list-style:none;margin:0;padding:0 20px;overflow:auto;flex:1}
+.cart li{display:grid;grid-template-columns:54px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.cart li .card{width:54px;padding:2px}
 .cart li small{display:block;color:var(--mut);font-size:12.5px}
-.cart .ft{padding:16px 18px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:grid;gap:10px}
-.cart .sum{display:flex;justify-content:space-between;font-weight:800;font-size:18px}
-.cart .tom{color:var(--mut);padding:28px 0}
-.rm{font-size:13px;color:var(--mut);text-decoration:underline;min-height:44px}
-.scrim{position:fixed;inset:0;z-index:55;background:rgba(2,4,8,.6);opacity:0;pointer-events:none;transition:opacity .25s}
+.cart li b{font-weight:600}
+.cart .ft{padding:16px 20px calc(16px + env(safe-area-inset-bottom));display:grid;gap:10px;border-top:1px solid var(--line)}
+.cart .sum{display:flex;justify-content:space-between;font-family:var(--fd);font-weight:700;font-size:20px;letter-spacing:-.02em}
+.cart .tom{color:var(--mut);padding:30px 0}
+.cart .note{margin:0;font-size:13px;color:var(--mut)}
+.rm{font-size:13px;color:var(--mut);text-decoration:underline;text-underline-offset:3px;min-height:36px}
+.scrim{position:fixed;inset:0;z-index:55;background:rgba(6,11,23,.4);opacity:0;pointer-events:none;transition:opacity 300ms var(--ease)}
 .scrim.o{opacity:1;pointer-events:auto}
-.toast{position:fixed;left:50%;top:76px;z-index:70;transform:translate(-50%,-14px);opacity:0;background:#eaf5ff;color:#04101d;font-weight:700;font-size:14.5px;padding:12px 18px;border-radius:999px;transition:.25s ease-out;pointer-events:none;white-space:nowrap}
+.toast{position:fixed;left:50%;top:78px;z-index:70;transform:translate(-50%,-10px);opacity:0;background:var(--ink);color:#fff;font-weight:500;font-size:14px;padding:11px 18px;border-radius:999px;transition:opacity 300ms var(--ease),transform 300ms var(--ease);pointer-events:none;white-space:nowrap}
 .toast.o{opacity:1;transform:translate(-50%,0)}
-/* sidfot och förslag */
-.fs{margin-top:72px}
-.fs .box{border-radius:26px;border:1px solid rgba(76,179,255,.35);background:linear-gradient(160deg,rgba(76,179,255,.12),rgba(76,179,255,.02));padding:26px 20px}
-.fs .box p{color:#c8d6e8;margin:10px 0 0;max-width:62ch}
-.fs ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
-.fs li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
-.fs li::before{content:"";flex:none;width:7px;height:7px;margin-top:8px;border-radius:50%;background:var(--acc)}
-.fs .bt{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.fs .ref{margin-top:18px;font-size:14px;color:var(--mut)}
-.fs .ref a{color:#cfe6ff}
-footer{margin-top:56px;border-top:1px solid var(--line);padding:34px 0 30px;color:var(--mut);font-size:13.5px}
-footer .row{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
-footer img{height:46px;width:auto}
-footer .sm{display:flex;gap:8px}
-footer p{margin:14px 0 0;max-width:70ch}
-@media (min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}.rail{grid-auto-columns:30%}}
+/* förslag + sidfot */
+.fs{margin-top:88px}
+.fs .box{border-radius:28px;background:var(--sf);padding:28px 22px;display:grid;gap:22px}
+.fs .tg{display:inline-flex;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#eef3ff;color:var(--acc2)}
+.fs h2{font-size:clamp(28px,6vw,42px);margin-top:12px}
+.fs p{color:var(--mut);margin:10px 0 0;max-width:48ch}
+.fs ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.fs li{display:flex;gap:10px;align-items:center;font-weight:500}
+.fs li .i{color:var(--acc);width:18px;height:18px;stroke-width:2.2}
+.fs .bt{display:flex;flex-wrap:wrap;gap:10px}
+.fs .ref{font-size:14px;color:var(--mut)}
+.fs .ref a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+footer{margin-top:72px;padding:36px 0 34px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+footer .sm{display:flex;gap:4px}
+footer .ib:hover{background:var(--sf)}
+footer .lgf{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:var(--night)}
+footer .lgf img{width:42px}
+footer p{margin:16px 0 0;max-width:64ch}
+.rv{opacity:0;transform:translateY(14px);transition:opacity 600ms var(--ease),transform 600ms var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}.rail{grid-auto-columns:36%}}
 @media (min-width:900px){
- body{padding-bottom:0}.tab{display:none}.h nav{display:flex}.soc-h{display:flex}.w{padding:0 32px}
- .grid{grid-template-columns:repeat(4,1fr);gap:16px}.rail{grid-auto-columns:220px;padding:2px 32px 10px;margin:0 -32px}
- .sec{padding-top:96px}
- .pv .box{left:50%;top:50%;bottom:auto;width:min(980px,94vw);max-height:90vh;transform:translate(-50%,-50%);border-radius:28px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;animation:none}
- .c3{width:min(100%,360px)}
- .fs .box{padding:40px}
+ body{padding-bottom:0}.tab{display:none}.h nav{display:flex}.hs{display:flex}.w{padding-inline:32px}
+ .grid{grid-template-columns:repeat(4,1fr);gap:16px}.rail{grid-auto-columns:calc(25% - 12px);gap:16px;padding:4px 32px 20px;margin:0 -32px}
+ .sec{padding-top:112px}
+ .pv .box{left:50%;top:50%;bottom:auto;width:min(1000px,94vw);max-height:90vh;transform:translate(-50%,-50%);border-radius:30px;padding:0;display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden}
+ dialog.pv[open] .box{animation:none}
+ .pv .vw{height:auto;min-height:560px;margin:0}
+ .pv .vw .rot>.card{width:250px}
+ .pv .inf{padding:44px 40px;justify-content:center}
+ .toast{top:84px}
+ .fs .box{grid-template-columns:1.2fr 1fr;padding:48px;align-items:center}
 }
-@media (min-width:1200px){.grid.lg{grid-template-columns:repeat(5,1fr)}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:0ms!important}.rv{opacity:1;transform:none}}
 
-.lh{padding-top:28px;padding-bottom:6px}
-.lh h1{font-size:clamp(36px,9vw,64px)}
-.ctl{position:sticky;top:62px;z-index:30;background:rgba(4,7,13,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px 0;margin-bottom:14px;border-bottom:1px solid var(--line)}
-.srch{display:flex;align-items:center;gap:10px;height:50px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
-.srch input{flex:1;height:100%;background:none;border:0;color:#fff;font:inherit;font-size:16px;outline:none}
-.srch input::placeholder{color:#8396ad}
-.seg{display:flex;gap:6px;overflow-x:auto;margin-top:10px;scrollbar-width:none;padding-bottom:2px}
+.lh{background:var(--night);color:#fff;padding-block:40px 30px;position:relative;isolation:isolate}
+.lh::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 80% at 80% 0%,rgba(43,108,240,.3),transparent 70%)}
+.lh h1{font-size:clamp(48px,13vw,96px);font-weight:800;letter-spacing:-.05em}
+.lh p{margin:10px 0 0;color:rgba(255,255,255,.65)}
+.ctl{position:sticky;top:64px;z-index:30;background:rgba(242,244,248,.9);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);padding:12px 0}
+.srch{display:flex;align-items:center;gap:10px;height:50px;padding:0 18px;border-radius:999px;background:var(--sf);color:var(--mut)}
+.srch input{flex:1;height:100%;background:none;border:0;color:var(--ink);font:inherit;font-size:16px;outline:none}
+.seg{display:flex;gap:6px;overflow-x:auto;margin-top:10px;scrollbar-width:none}
 .seg::-webkit-scrollbar{display:none}
-.seg button{flex:none;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:14px;color:#d6e3f3;white-space:nowrap}
-.seg button[aria-pressed=true]{background:#fff;color:#04101d;border-color:#fff}
+.seg button{flex:none;min-height:40px;padding:0 16px;border-radius:999px;background:var(--sf);font-weight:500;font-size:14px;transition:background-color 200ms var(--ease),color 200ms var(--ease),transform 160ms var(--ease)}
+.seg button:active{transform:scale(.96)}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
 .row2{display:flex;gap:8px;margin-top:10px}
-.row2 select{flex:1;min-height:42px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:#fff;font:inherit;font-size:14px;padding:0 34px 0 14px;appearance:none;text-overflow:ellipsis;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,#9aaac0 50%),linear-gradient(135deg,#9aaac0 50%,transparent 50%);background-position:calc(100% - 18px) 18px,calc(100% - 13px) 18px;background-size:5px 5px;background-repeat:no-repeat}
-.row2 select option{background:#0a111d}
-.res{font-size:14px;color:var(--mut);margin:0 0 12px}
-.empty{padding:40px 20px;border-radius:22px;border:1px dashed rgba(255,255,255,.18);text-align:center;color:var(--mut)}
-.empty b{display:block;color:#fff;font-size:20px;margin-bottom:6px}
-@media (min-width:900px){.ctl .w2{display:grid;grid-template-columns:1.2fr auto;gap:12px;align-items:center}.seg,.row2{margin-top:0}.row2{margin-top:10px;max-width:520px}}
+.row2 select{flex:1;min-height:40px;border-radius:999px;border:0;background:var(--sf);color:var(--ink);font:inherit;font-size:14px;padding:0 32px 0 14px;appearance:none;-webkit-appearance:none;text-overflow:ellipsis;background-image:linear-gradient(45deg,transparent 50%,#5a6578 50%),linear-gradient(135deg,#5a6578 50%,transparent 50%);background-position:calc(100% - 17px) 17px,calc(100% - 12px) 17px;background-size:5px 5px;background-repeat:no-repeat}
+.res{font-size:14px;color:var(--mut);margin:6px 0 14px}
+.empty{padding:20px;border-radius:24px;background:var(--sf);text-align:center}
+.empty b{display:block;font-family:var(--fd);font-size:24px;letter-spacing:-.02em}
+.empty p{color:var(--mut);margin:6px 0 0}
+.empty .acc2{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+.empty .acc2 img{border-radius:16px;aspect-ratio:1;object-fit:cover}
+@media (min-width:900px){.ctl .w2{display:flex;gap:12px;align-items:center}.srch{flex:1}.seg{margin-top:0}.row2{max-width:560px}.empty .acc2{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:1150px){.grid.lg{grid-template-columns:repeat(5,1fr)}}
 </style>
 </head>
 <body>
-<a class="pf" href="index.html#forslag">Förslag till <b>BeeezyTCG</b> från SveBlush. Se vad som ingår</a>
+<a class="pf" href="index.html#forslag">Förslag från SveBlush · exempelbilder</a>
 <header class="h"><div class="w">
-<a class="logo" href="index.html" aria-label="BeeezyTCG startsida"><img src="img/logo-s.webp" alt="BeeezyTCG" width="160" height="112"></a>
-<nav aria-label="Huvudmeny"><a href="lager.html" aria-current="page">Lagret</a><a href="lager.html?typ=slab">Slabs</a><a href="index.html#tillbehor">Tillbehör</a><a href="index.html#folj">Följ oss</a></nav>
+<a class="lg" href="index.html" aria-label="BeeezyTCG, startsida"><img src="img/logo-s.webp" alt="BeeezyTCG" width="160" height="112"></a>
+<nav aria-label="Meny"><a href="lager.html?typ=los">Löskort</a><a href="lager.html?typ=slab">Slabs</a><a href="lager.html?typ=tb">Tillbehör</a><a href="index.html#folj">Live</a></nav>
 <span class="sp"></span>
-<div class="soc-h"><a class="ib" href="https://www.twitch.tv/beeezytcg" target="_blank" rel="noopener" aria-label="Twitch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h15v10l-5 5h-4l-3 3H6v-3H3V6z"/><path d="M11 8v4M15 8v4"/></svg></a><a class="ib" href="https://www.tiktok.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="TikTok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.6 2.6 2.4 4 5 4.2"/></svg></a><a class="ib" href="https://www.youtube.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a><a class="ib" href="https://www.instagram.com/beeezytcg/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8"/></svg></a></div>
-<a class="ib" href="lager.html#sok" aria-label="Sök i lagret"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm9 16-4.2-4.2"/></svg></a>
-<button class="ib" data-cart aria-label="Varukorg"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h2l2 10h10l2-7H7.2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg><span class="cnt" hidden>0</span></button>
+<div class="hs"><a class="ib" href="https://www.twitch.tv/beeezytcg" target="_blank" rel="noopener" aria-label="Twitch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h15v10l-5 5h-4l-3 3H6v-3H3V6z"/><path d="M11 8v4M15 8v4"/></svg></a><a class="ib" href="https://www.tiktok.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="TikTok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.6 2.6 2.4 4 5 4.2"/></svg></a><a class="ib" href="https://www.youtube.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a><a class="ib" href="https://www.instagram.com/beeezytcg/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8"/></svg></a></div>
+<a class="ib" href="lager.html#sok" aria-label="Sök"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></a>
+<button class="ib" data-cart aria-label="Varukorg"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg><span class="cnt" hidden>0</span></button>
 </div></header>
 <main>
-<section class="w lh"><h1>Lagret</h1><p class="lead">41 löskort och 13 slabs. Varje kort är fotat, med skick och pris.</p></section>
+<section class="lh"><div class="w"><h1>Lagret</h1><p>41 löskort · 13 slabs</p></div></section>
 <div class="ctl"><div class="w"><div class="w2">
-<label class="srch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm9 16-4.2-4.2"/></svg><input id="q" type="search" placeholder="Sök kort, set eller nummer" aria-label="Sök i lagret" autocomplete="off"></label>
+<label class="srch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input id="q" type="search" placeholder="Sök kort eller set" aria-label="Sök" autocomplete="off"></label>
 <div class="seg" role="group" aria-label="Typ"><button data-t="alla">Allt</button><button data-t="los">Löskort</button><button data-t="slab">Slabs</button><button data-t="tb">Tillbehör</button></div>
 </div>
 <div class="row2"><select id="sort" aria-label="Sortera"><option value="pop">Utvalt</option><option value="lag">Billigast</option><option value="hog">Dyrast</option><option value="namn">Namn A–Ö</option></select><select id="set" aria-label="Set"></select><select id="pris" aria-label="Pris"><option value="">Alla priser</option><option value="a">Under 500 kr</option><option value="b">500–1 500 kr</option><option value="c">Över 1 500 kr</option></select></div>
 </div></div>
 <section class="w"><p class="res" id="res" aria-live="polite"></p><div class="grid lg" id="g"></div><div class="empty" id="tom" hidden></div></section>
-<section class="fs w" id="forslag"><div class="box">
-<span class="pill" style="background:rgba(76,179,255,.18);border-color:rgba(76,179,255,.4)">Förslag från SveBlush</span>
-<h2 style="margin-top:14px">Hej Beeezy, så här kan sidan se ut.</h2>
-<p>Jag byggde det här utifrån det du skrev: lagret ska synas tydligt, löskort och slabs först, plats för tillbehör längre fram, sociala kanaler lätta att hitta och en köpupplevelse som känns trygg. Alla bilder är dina egna, från fotot och videon du skickade. Priserna på löskorten är de som står på dina etiketter. Slabs har inget pris än.</p>
-<ul>
-<li>Lagret som du ser det här: sök, filter på typ, set och pris, och ett eget kort för varje vara.</li>
-<li>Slab-ringen i 3D med dina egna PSA 10, och bordet där man trycker direkt på kortet i bilden.</li>
-<li>Tillbehör (sleeves, toploaders, pärmar, akryl) läggs till som egna kategorier när du är redo.</li>
-<li>Twitch, TikTok, YouTube och Instagram syns i menyn, på startsidan och i sidfoten.</li>
-<li>Byggs mobil först. Du lägger själv upp nya kort med foto, skick och pris.</li>
-</ul>
-<div class="bt">
-<a class="btn p" href="tel:+46793415737" data-ja="ring"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Ring Elliot 079-341 57 37</a>
-<a class="btn s" href="mailto:sveblushab@gmail.com?subject=BeeezyTCG%20hemsida" data-ja="mejl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Mejla</a>
-</div>
-<p class="ref">Vi har byggt <a href="https://mdcards.se" target="_blank" rel="noopener">mdcards.se</a> (<a href="https://sveblush.shop/pages/case-mdcards" target="_blank" rel="noopener">så gjorde vi</a>) och reklamfilm åt <a href="https://sveblush.shop/pages/case-tcgswap" target="_blank" rel="noopener">TCGSwap</a>.</p>
+<section class="w fs rv" id="forslag"><div class="box">
+<div><span class="tg">Förslag från SveBlush</span><h2>Din butik, klar att fyllas.</h2>
+<p>Bilderna är exempel. När du säger ja lägger vi in dina egna foton, ditt lager och dina priser.</p></div>
+<div><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Lager med sök och filter</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>3D-slabs man kan vända på</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Tillbehör redo för 2027</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Byggd för mobilen först</li></ul>
+<div class="bt" style="margin-top:20px"><a class="btn p" href="tel:+46793415737" data-ja="ring"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Ring Elliot</a><a class="btn o" href="mailto:sveblushab@gmail.com?subject=BeeezyTCG" data-ja="mejl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Mejla</a></div>
+<p class="ref" style="margin-top:14px">Vi byggde <a href="https://sveblush.shop/pages/case-mdcards" target="_blank" rel="noopener">mdcards.se</a> och film åt <a href="https://sveblush.shop/pages/case-tcgswap" target="_blank" rel="noopener">TCGSwap</a>.</p></div>
 </div></section>
 </main>
-<footer><div class="w"><div class="row"><img src="img/logo-s.webp" alt="BeeezyTCG" width="66" height="46"><div class="sm"><a class="ib" href="https://www.twitch.tv/beeezytcg" target="_blank" rel="noopener" aria-label="Twitch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h15v10l-5 5h-4l-3 3H6v-3H3V6z"/><path d="M11 8v4M15 8v4"/></svg></a><a class="ib" href="https://www.tiktok.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="TikTok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.6 2.6 2.4 4 5 4.2"/></svg></a><a class="ib" href="https://www.youtube.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a><a class="ib" href="https://www.instagram.com/beeezytcg/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8"/></svg></a></div></div>
-<p>Förslag gjort av SveBlush (Elliot Bergström) åt BeeezyTCG. Inte BeeezyTCG:s riktiga butik än, inget går att köpa här. Bilder, kort och priser från BeeezyTCG:s eget foto och egen video, 20 december 2026.</p></div></footer>
-<nav class="tab" aria-label="Snabbmeny"><a href="index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>Hem</a><a href="lager.html" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>Lagret</a><a href="lager.html?typ=slab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M8.5 6h7M8.5 9h7v9h-7z"/></svg>Slabs</a><button data-cart><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h2l2 10h10l2-7H7.2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg>Varukorg<span class="cnt" hidden>0</span></button></nav>
-<dialog class="pv" id="pv" aria-label="Kort"><div class="box" id="pvb"></div></dialog>
+<footer><div class="w"><div class="row"><a class="lgf" href="index.html" aria-label="BeeezyTCG"><img src="img/logo-s.webp" alt="" width="42" height="29"></a><div class="sm"><a class="ib" href="https://www.twitch.tv/beeezytcg" target="_blank" rel="noopener" aria-label="Twitch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h15v10l-5 5h-4l-3 3H6v-3H3V6z"/><path d="M11 8v4M15 8v4"/></svg></a><a class="ib" href="https://www.tiktok.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="TikTok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.6 2.6 2.4 4 5 4.2"/></svg></a><a class="ib" href="https://www.youtube.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a><a class="ib" href="https://www.instagram.com/beeezytcg/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8"/></svg></a></div></div>
+<p>Förslag av SveBlush till BeeezyTCG. Inget går att köpa här än. Kortbilderna är påhittade exempel, lagret och priserna är BeeezyTCG:s egna.</p></div></footer>
+<nav class="tab" aria-label="Snabbmeny"><a href="index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>Hem</a><a href="lager.html" aria-current=page><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>Lagret</a><a href="lager.html?typ=slab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M8.5 6h7M8.5 9h7v9h-7z"/></svg>Slabs</a><button data-cart><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>Korg<span class="cnt" hidden>0</span></button></nav>
+<dialog class="pv" id="pv" aria-label="Produkt"><div class="box" id="pvb"></div></dialog>
 <div class="scrim" id="scrim"></div>
 <aside class="cart" id="cart" aria-label="Varukorg" aria-hidden="true">
-<div class="hd"><b>Varukorg</b><button class="ib" id="ccl" aria-label="Stäng varukorgen"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="hd"><b>Varukorg</b><button class="ib" id="ccl" aria-label="Stäng"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
 <ul id="cl"></ul>
 <div class="ft"><div class="sum"><span>Totalt</span><span id="ctot">0 kr</span></div>
 <button class="btn p" id="kassa">Till kassan</button>
-<p class="note" id="knote" hidden style="margin:0;font-size:13px;color:var(--mut)">Det här är ett förslag. Kassan kopplas till er butik när sidan byggs på riktigt, med de betalsätt ni väljer.</p></div>
+<p class="note" id="knote" hidden>Förslag: kassan kopplas till er butik när sidan byggs.</p></div>
 </aside>
 <div class="toast" id="toast" role="status"></div>
 <script>{
-const D=[{"id":"k01","typ":"los","namn":"Charizard V","set":"Brilliant Stars","nr":"154","skick":"EX","pris":2350,"img":"img/k/01.webp","antal":1,"hot":[[3.38,9.92,7.65,22.88]]},{"id":"k02","typ":"los","namn":"Charmander","set":"151","nr":"168","skick":"NM","pris":1000,"img":"img/k/02.webp","antal":2,"hot":[[11.02,9.92,6.72,22.88],[40.88,38.9,5.43,25.17]]},{"id":"k03","typ":"los","namn":"Mega Gengar ex","set":"Ascended Heroes","nr":"284","skick":"NM","pris":7990,"img":"img/k/03.webp","antal":1,"hot":[[17.74,9.92,7.49,22.88]]},{"id":"k04","typ":"los","namn":"Misty's Psyduck","set":"Destined Rivals","nr":"193","skick":"NM","pris":620,"img":"img/k/04.webp","antal":1,"hot":[[25.23,9.92,6.87,22.88]]},{"id":"k05","typ":"los","namn":"Hisuian Zoroark VSTAR","set":"Crown Zenith Galarian Gallery","nr":"GG56","skick":"NM","pris":555,"img":"img/k/05.webp","antal":1,"hot":[[32.1,9.92,5.67,22.88]]},{"id":"k06","typ":"los","namn":"Magikarp","set":"Paldea Evolved","nr":"203","skick":"NM","pris":3110,"img":"img/k/06.webp","antal":1,"hot":[[37.77,9.92,6.75,22.88]]},{"id":"k07","typ":"los","namn":"Dragonair","set":"151","nr":"181","skick":"NM","pris":555,"img":"img/k/07.webp","antal":1,"hot":[[44.53,9.92,6.44,22.88]]},{"id":"k08","typ":"los","namn":"Psyduck","set":"151","nr":"175","skick":"NM","pris":625,"img":"img/k/08.webp","antal":1,"hot":[[50.97,9.92,6.21,22.88]]},{"id":"k09","typ":"los","namn":"Charizard VMAX","set":"Champion's Path","nr":"74","skick":"NM","pris":1945,"img":"img/k/09.webp","antal":1,"hot":[[57.18,9.92,6.21,22.88]]},{"id":"k10","typ":"los","namn":"Mimikyu V","set":"Brilliant Stars Trainer Gallery","nr":"TG16","skick":"NM","pris":780,"img":"img/k/10.webp","antal":1,"hot":[[63.39,9.92,5.2,22.88]]},{"id":"k11","typ":"los","namn":"Galarian Articuno V","set":"Chilling Reign","nr":"170","skick":"NM","pris":780,"img":"img/k/11.webp","antal":2,"hot":[[68.59,9.92,7.76,22.88],[76.36,9.92,6.72,22.88]]},{"id":"k13","typ":"los","namn":"Sylveon VMAX","set":"Brilliant Stars Trainer Gallery","nr":"TG15","skick":"NM","pris":670,"img":"img/k/13.webp","antal":1,"hot":[[83.07,9.92,9.59,22.88]]},{"id":"k14","typ":"los","namn":"Gengar & Mimikyu GX","set":"Team Up","nr":"164","skick":"EX","pris":2775,"img":"img/k/14.webp","antal":1,"hot":[[1.55,38.9,6.87,25.17]]},{"id":"k15","typ":"los","namn":"Zekrom ex","set":"Black Bolt","nr":"166","skick":"NM","pris":2330,"img":"img/k/15.webp","antal":1,"hot":[[8.42,38.9,7.1,25.17]]},{"id":"k16","typ":"los","namn":"Moltres & Zapdos & Articuno GX","set":"Hidden Fates","nr":"44","skick":"NM","pris":580,"img":"img/k/16.webp","antal":1,"hot":[[15.53,38.9,7.26,25.17]]},{"id":"k17","typ":"los","namn":"Charizard & Braixen GX","set":"SM Black Star Promos","nr":"SM230","skick":"NM","pris":1150,"img":"img/k/17.webp","antal":1,"hot":[[22.79,38.9,6.09,25.17]]},{"id":"k18","typ":"los","namn":"Persian","set":"Shrouded Fable","nr":"78","skick":"NM","pris":550,"img":"img/k/18.webp","antal":1,"hot":[[28.88,38.9,5.71,25.17]]},{"id":"k19","typ":"los","namn":"Reshiram & Charizard GX","set":"Unbroken Bonds","nr":"194","skick":"NM","pris":1790,"img":"img/k/19.webp","antal":1,"hot":[[34.59,38.9,6.29,25.17]]},{"id":"k21","typ":"los","namn":"Zapdos ex","set":"151","nr":"202","skick":"NM","pris":1080,"img":"img/k/21.webp","antal":1,"hot":[[46.31,38.9,5.98,25.17]]},{"id":"k22","typ":"los","namn":"Articuno","set":"Journey Together","nr":"161","skick":"NM","pris":240,"img":"img/k/22.webp","antal":1,"hot":[[52.29,38.9,5.94,25.17]]},{"id":"k23","typ":"los","namn":"Togepi & Cleffa & Igglybuff GX","set":"Cosmic Eclipse","nr":"143","skick":"NM","pris":550,"img":"img/k/23.webp","antal":1,"hot":[[58.23,38.9,4.93,25.17]]},{"id":"k24","typ":"los","namn":"Cynthia","set":"Hidden Fates Shiny Vault","nr":"SV82","skick":"NM","pris":2000,"img":"img/k/24.webp","antal":1,"hot":[[63.16,38.9,7.49,25.17]]},{"id":"k25","typ":"los","namn":"Snorlax","set":"Scarlet & Violet Black Star Promos","nr":"51","skick":"NM","pris":350,"img":"img/k/25.webp","antal":1,"hot":[[70.65,38.9,5.71,25.17]]},{"id":"k26","typ":"los","namn":"Ninetales","set":"Obsidian Flames","nr":"199","skick":"NM","pris":340,"img":"img/k/26.webp","antal":1,"hot":[[76.36,38.9,7.76,25.17]]},{"id":"k27","typ":"los","namn":"Pikachu-EX","set":"XY Black Star Promos","nr":"XY124","skick":"NM","pris":3885,"img":"img/k/27.webp","antal":1,"hot":[[84.12,38.9,8.77,25.17]]},{"id":"k28","typ":"los","namn":"Charmander","set":"Scarlet & Violet Black Star Promos","nr":"44","skick":"NM","pris":595,"img":"img/k/28.webp","antal":1,"hot":[[1.55,67.89,6.72,26.7]]},{"id":"k29","typ":"los","namn":"Leafeon ex","set":"Prismatic Evolutions","nr":"144","skick":"NM","pris":2530,"img":"img/k/29.webp","antal":1,"hot":[[8.27,67.89,7.26,26.7]]},{"id":"k30","typ":"los","namn":"Venusaur & Snivy GX","set":"SM Black Star Promos","nr":"SM229","skick":"NM","pris":1280,"img":"img/k/30.webp","antal":1,"hot":[[15.53,67.89,5.71,26.7]]},{"id":"k31","typ":"los","namn":"Charizard","set":"Lost Origin Trainer Gallery","nr":"TG03","skick":"NM","pris":325,"img":"img/k/31.webp","antal":1,"hot":[[21.23,67.89,8.0,26.7]]},{"id":"k32","typ":"los","namn":"Morpeko ex","set":"Pitch Black","nr":"117","skick":"NM","pris":675,"img":"img/k/32.webp","antal":1,"hot":[[29.23,67.89,5.98,26.7]]},{"id":"k33","typ":"los","namn":"Meowth","set":"Phantasmal Flames","nr":"106","skick":"NM","pris":195,"img":"img/k/33.webp","antal":1,"hot":[[35.21,67.89,7.22,26.7]]},{"id":"k34","typ":"los","namn":"Hydrapple ex","set":"Stellar Crown","nr":"167","skick":"NM","pris":295,"img":"img/k/34.webp","antal":1,"hot":[[42.43,67.89,5.98,26.7]]},{"id":"k35","typ":"los","namn":"Sylveon ex","set":"30th Celebration","nr":"153","skick":"NM","pris":305,"img":"img/k/35.webp","antal":1,"hot":[[48.41,67.89,6.44,26.7]]},{"id":"k36","typ":"los","namn":"Ash's Pikachu","set":"SM Black Star Promos","nr":"SM109","skick":"NM","pris":890,"img":"img/k/36.webp","antal":1,"hot":[[54.85,67.89,6.99,26.7]]},{"id":"k37","typ":"los","namn":"Celebi V","set":"Fusion Strike","nr":"245","skick":"NM","pris":945,"img":"img/k/37.webp","antal":1,"hot":[[61.84,67.89,7.26,26.7]]},{"id":"k38","typ":"los","namn":"Rosa's Encouragement","set":"Perfect Order","nr":"123","skick":"NM","pris":480,"img":"img/k/38.webp","antal":1,"hot":[[69.1,67.89,6.21,26.7]]},{"id":"k39","typ":"los","namn":"Tinkaton ex","set":"Paldea Evolved","nr":"262","skick":"NM","pris":335,"img":"img/k/39.webp","antal":1,"hot":[[75.31,67.89,6.21,26.7]]},{"id":"k40","typ":"los","namn":"Lillie's Determination","set":"Mega Evolution","nr":"184","skick":"NM","pris":555,"img":"img/k/40.webp","antal":1,"hot":[[81.52,67.89,8.54,26.7]]},{"id":"k41","typ":"los","namn":"Galarian Rapidash V","set":"Chilling Reign","nr":"188","skick":"NM","pris":725,"img":"img/k/41.webp","antal":1,"hot":[[90.06,67.89,8.54,26.7]]},{"id":"s01","typ":"slab","namn":"Charizard VMAX","set":"SWSH Black Star Promos · Ultra-Premium Collection","nr":"SWSH261","skick":"PSA 10","pris":null,"img":"img/s/01.webp","antal":1,"hot":[]},{"id":"s02","typ":"slab","namn":"Glaceon VMAX","set":"Evolving Skies","nr":"209","skick":"PSA 10","pris":null,"img":"img/s/02.webp","antal":1,"hot":[]},{"id":"s03","typ":"slab","namn":"Mewtwo","set":"151 Ultra-Premium Collection","nr":"052","skick":"PSA 10","pris":null,"img":"img/s/03.webp","antal":1,"hot":[]},{"id":"s04","typ":"slab","namn":"Charizard ex","set":"Obsidian Flames · Special Illustration Rare","nr":"223","skick":"PSA 10","pris":null,"img":"img/s/04.webp","antal":1,"hot":[]},{"id":"s05","typ":"slab","namn":"Cynthia's Garchomp ex","set":"Destined Rivals · Special Illustration Rare","nr":"232","skick":"PSA 10","pris":null,"img":"img/s/05.webp","antal":1,"hot":[]},{"id":"s06","typ":"slab","namn":"Origin Forme Dialga VSTAR","set":"Crown Zenith Galarian Gallery","nr":"GG68","skick":"PSA 10","pris":null,"img":"img/s/06.webp","antal":1,"hot":[]},{"id":"s07","typ":"slab","namn":"Gardevoir ex","set":"Paldean Fates · Special Illustration Rare","nr":"233","skick":"PSA 10","pris":null,"img":"img/s/07.webp","antal":1,"hot":[]},{"id":"s08","typ":"slab","namn":"Moltres & Zapdos & Articuno GX","set":"SM Black Star Promos · Hidden Fates ETB","nr":"SM210","skick":"PSA 10","pris":null,"img":"img/s/08.webp","antal":1,"hot":[]},{"id":"s09","typ":"slab","namn":"Pikachu V","set":"Lost Origin Trainer Gallery","nr":"TG16","skick":"PSA 10","pris":null,"img":"img/s/09.webp","antal":1,"hot":[]},{"id":"s10","typ":"slab","namn":"Origin Forme Dialga V","set":"Astral Radiance","nr":"177","skick":"PSA 10","pris":null,"img":"img/s/10.webp","antal":1,"hot":[]},{"id":"s11","typ":"slab","namn":"Eevee GX","set":"Tag Team GX All Stars (japansk)","nr":"188","skick":"PSA 10","pris":null,"img":"img/s/11.webp","antal":1,"hot":[]},{"id":"s12","typ":"slab","namn":"Mimikyu V","set":"Brilliant Stars Trainer Gallery","nr":"TG16","skick":"PSA 10","pris":null,"img":"img/s/12.webp","antal":1,"hot":[]},{"id":"s13","typ":"slab","namn":"Charizard ex","set":"151 · Special Illustration Rare","nr":"199","skick":"PSA 10","pris":null,"img":"img/s/13.webp","antal":1,"hot":[]}];const M={};D.forEach(x=>M[x.id]=x);
+const D=[{"id":"k01","typ":"los","namn":"Charizard V","set":"Brilliant Stars","nr":"154","skick":"EX","pris":2350,"art":"06","antal":1},{"id":"k02","typ":"los","namn":"Charmander","set":"151","nr":"168","skick":"NM","pris":1000,"art":"14","antal":2},{"id":"k03","typ":"los","namn":"Mega Gengar ex","set":"Ascended Heroes","nr":"284","skick":"NM","pris":7990,"art":"01","antal":1},{"id":"k04","typ":"los","namn":"Misty's Psyduck","set":"Destined Rivals","nr":"193","skick":"NM","pris":620,"art":"09","antal":1},{"id":"k05","typ":"los","namn":"Hisuian Zoroark VSTAR","set":"Crown Zenith Galarian Gallery","nr":"GG56","skick":"NM","pris":555,"art":"12","antal":1},{"id":"k06","typ":"los","namn":"Magikarp","set":"Paldea Evolved","nr":"203","skick":"NM","pris":3110,"art":"03","antal":1},{"id":"k07","typ":"los","namn":"Dragonair","set":"151","nr":"181","skick":"NM","pris":555,"art":"13","antal":1},{"id":"k08","typ":"los","namn":"Psyduck","set":"151","nr":"175","skick":"NM","pris":625,"art":"08","antal":1},{"id":"k09","typ":"los","namn":"Charizard VMAX","set":"Champion's Path","nr":"74","skick":"NM","pris":1945,"art":"09","antal":1},{"id":"k10","typ":"los","namn":"Mimikyu V","set":"Brilliant Stars Trainer Gallery","nr":"TG16","skick":"NM","pris":780,"art":"03","antal":1},{"id":"k11","typ":"los","namn":"Galarian Articuno V","set":"Chilling Reign","nr":"170","skick":"NM","pris":780,"art":"04","antal":2},{"id":"k13","typ":"los","namn":"Sylveon VMAX","set":"Brilliant Stars Trainer Gallery","nr":"TG15","skick":"NM","pris":670,"art":"07","antal":1},{"id":"k14","typ":"los","namn":"Gengar & Mimikyu GX","set":"Team Up","nr":"164","skick":"EX","pris":2775,"art":"04","antal":1},{"id":"k15","typ":"los","namn":"Zekrom ex","set":"Black Bolt","nr":"166","skick":"NM","pris":2330,"art":"07","antal":1},{"id":"k16","typ":"los","namn":"Moltres & Zapdos & Articuno GX","set":"Hidden Fates","nr":"44","skick":"NM","pris":580,"art":"11","antal":1},{"id":"k17","typ":"los","namn":"Charizard & Braixen GX","set":"SM Black Star Promos","nr":"SM230","skick":"NM","pris":1150,"art":"12","antal":1},{"id":"k18","typ":"los","namn":"Persian","set":"Shrouded Fable","nr":"78","skick":"NM","pris":550,"art":"01","antal":1},{"id":"k19","typ":"los","namn":"Reshiram & Charizard GX","set":"Unbroken Bonds","nr":"194","skick":"NM","pris":1790,"art":"10","antal":1},{"id":"k21","typ":"los","namn":"Zapdos ex","set":"151","nr":"202","skick":"NM","pris":1080,"art":"13","antal":1},{"id":"k22","typ":"los","namn":"Articuno","set":"Journey Together","nr":"161","skick":"NM","pris":240,"art":"10","antal":1},{"id":"k23","typ":"los","namn":"Togepi & Cleffa & Igglybuff GX","set":"Cosmic Eclipse","nr":"143","skick":"NM","pris":550,"art":"02","antal":1},{"id":"k24","typ":"los","namn":"Cynthia","set":"Hidden Fates Shiny Vault","nr":"SV82","skick":"NM","pris":2000,"art":"08","antal":1},{"id":"k25","typ":"los","namn":"Snorlax","set":"Scarlet & Violet Black Star Promos","nr":"51","skick":"NM","pris":350,"art":"04","antal":1},{"id":"k26","typ":"los","namn":"Ninetales","set":"Obsidian Flames","nr":"199","skick":"NM","pris":340,"art":"05","antal":1},{"id":"k27","typ":"los","namn":"Pikachu-EX","set":"XY Black Star Promos","nr":"XY124","skick":"NM","pris":3885,"art":"02","antal":1},{"id":"k28","typ":"los","namn":"Charmander","set":"Scarlet & Violet Black Star Promos","nr":"44","skick":"NM","pris":595,"art":"10","antal":1},{"id":"k29","typ":"los","namn":"Leafeon ex","set":"Prismatic Evolutions","nr":"144","skick":"NM","pris":2530,"art":"05","antal":1},{"id":"k30","typ":"los","namn":"Venusaur & Snivy GX","set":"SM Black Star Promos","nr":"SM229","skick":"NM","pris":1280,"art":"11","antal":1},{"id":"k31","typ":"los","namn":"Charizard","set":"Lost Origin Trainer Gallery","nr":"TG03","skick":"NM","pris":325,"art":"07","antal":1},{"id":"k32","typ":"los","namn":"Morpeko ex","set":"Pitch Black","nr":"117","skick":"NM","pris":675,"art":"06","antal":1},{"id":"k33","typ":"los","namn":"Meowth","set":"Phantasmal Flames","nr":"106","skick":"NM","pris":195,"art":"11","antal":1},{"id":"k34","typ":"los","namn":"Hydrapple ex","set":"Stellar Crown","nr":"167","skick":"NM","pris":295,"art":"09","antal":1},{"id":"k35","typ":"los","namn":"Sylveon ex","set":"30th Celebration","nr":"153","skick":"NM","pris":305,"art":"08","antal":1},{"id":"k36","typ":"los","namn":"Ash's Pikachu","set":"SM Black Star Promos","nr":"SM109","skick":"NM","pris":890,"art":"02","antal":1},{"id":"k37","typ":"los","namn":"Celebi V","set":"Fusion Strike","nr":"245","skick":"NM","pris":945,"art":"01","antal":1},{"id":"k38","typ":"los","namn":"Rosa's Encouragement","set":"Perfect Order","nr":"123","skick":"NM","pris":480,"art":"03","antal":1},{"id":"k39","typ":"los","namn":"Tinkaton ex","set":"Paldea Evolved","nr":"262","skick":"NM","pris":335,"art":"06","antal":1},{"id":"k40","typ":"los","namn":"Lillie's Determination","set":"Mega Evolution","nr":"184","skick":"NM","pris":555,"art":"14","antal":1},{"id":"k41","typ":"los","namn":"Galarian Rapidash V","set":"Chilling Reign","nr":"188","skick":"NM","pris":725,"art":"05","antal":1},{"id":"s01","typ":"slab","namn":"Charizard VMAX","set":"SWSH Black Star Promos","nr":"SWSH261","skick":"PSA 10","pris":null,"art":"04","antal":1},{"id":"s02","typ":"slab","namn":"Glaceon VMAX","set":"Evolving Skies","nr":"209","skick":"PSA 10","pris":null,"art":"09","antal":1},{"id":"s03","typ":"slab","namn":"Mewtwo","set":"151 Ultra-Premium Collection","nr":"052","skick":"PSA 10","pris":null,"art":"14","antal":1},{"id":"s04","typ":"slab","namn":"Charizard ex","set":"Obsidian Flames","nr":"223","skick":"PSA 10","pris":null,"art":"05","antal":1},{"id":"s05","typ":"slab","namn":"Cynthia's Garchomp ex","set":"Destined Rivals","nr":"232","skick":"PSA 10","pris":null,"art":"10","antal":1},{"id":"s06","typ":"slab","namn":"Origin Forme Dialga VSTAR","set":"Crown Zenith Galarian Gallery","nr":"GG68","skick":"PSA 10","pris":null,"art":"01","antal":1},{"id":"s07","typ":"slab","namn":"Gardevoir ex","set":"Paldean Fates","nr":"233","skick":"PSA 10","pris":null,"art":"06","antal":1},{"id":"s08","typ":"slab","namn":"Moltres & Zapdos & Articuno GX","set":"SM Black Star Promos","nr":"SM210","skick":"PSA 10","pris":null,"art":"11","antal":1},{"id":"s09","typ":"slab","namn":"Pikachu V","set":"Lost Origin Trainer Gallery","nr":"TG16","skick":"PSA 10","pris":null,"art":"02","antal":1},{"id":"s10","typ":"slab","namn":"Origin Forme Dialga V","set":"Astral Radiance","nr":"177","skick":"PSA 10","pris":null,"art":"07","antal":1},{"id":"s11","typ":"slab","namn":"Eevee GX","set":"Tag Team GX All Stars (japansk)","nr":"188","skick":"PSA 10","pris":null,"art":"12","antal":1},{"id":"s12","typ":"slab","namn":"Mimikyu V","set":"Brilliant Stars Trainer Gallery","nr":"TG16","skick":"PSA 10","pris":null,"art":"03","antal":1},{"id":"s13","typ":"slab","namn":"Charizard ex","set":"151","nr":"199","skick":"PSA 10","pris":null,"art":"08","antal":1}],M={};D.forEach(x=>M[x.id]=x);
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const kr=p=>p.toLocaleString('sv-SE').replace(/\u00a0/g,' ')+' kr';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function tile(x){const q=x.antal>1?`<span class="pill q">${x.antal} st</span>`:'';
-return `<button class="pt" data-id="${x.id}" aria-label="${esc(x.namn)}, ${x.pris?kr(x.pris):'pris på förfrågan'}"><div class="im"><img src="${x.img}" alt="${esc(x.namn)} ${esc(x.set)} ${esc(x.nr)}" loading="lazy" decoding="async"><span class="pill${x.typ=='slab'?' g':''}">${esc(x.skick)}</span>${q}</div><div class="tx"><span class="n">${esc(x.namn)}</span><span class="s">${esc(x.set)} · ${esc(x.nr)}</span><span class="pr${x.pris?'':' f'}">${x.pris?kr(x.pris):'Pris på förfrågan'}</span></div></button>`}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,HOV=matchMedia('(hover: hover)').matches;
+const lerp=(a,b,t)=>a+(b-a)*t;
+function cardH(x,big){return `<div class="card"><img src="img/art/${x.art}${big?'':'s'}.webp" alt="" loading="lazy" decoding="async"></div>`}
+function slabH(x,big){return `<div class="slab"><div class="lab"><b>${esc(x.namn.toUpperCase())}</b><span>${esc(x.set)} · #${esc(x.nr)}</span><i>GEM MT<br><em>10</em></i></div><div class="win">${cardH(x,big)}</div></div>`}
+function s3H(x){return `<div class="s3" data-id="${x.id}"><div class="fc fr"><div class="lab"><b>${esc(x.namn.toUpperCase())}</b><span>${esc(x.set)} · #${esc(x.nr)}</span><i>GEM MT<br><em>10</em></i></div><div class="win"><div class="card"><img src="img/art/${x.art}.webp" alt="${esc(x.namn)}, exempelbild"></div></div><span class="gl"></span></div><div class="fc bk"><div class="lab"><b>BEEEZYTCG</b><span>Graderat kort</span><i>PSA<br><em>10</em></i></div><div class="win"><div class="card cb"><img src="img/logo-s.webp" alt=""></div></div></div><div class="fc el"></div><div class="fc er"></div><div class="fc et"></div><div class="fc eb"></div></div>`}
+function tile(x){const pr=x.pris?kr(x.pris):'Pris på förfrågan';
+return `<a class="pt${x.typ=='slab'?' isl':''}" href="lager.html#${x.id}" data-id="${x.id}"><div class="st"><div class="ob">${x.typ=='slab'?slabH(x):cardH(x)}</div>${x.antal>1?`<span class="q">${x.antal} st</span>`:''}</div><div class="me"><b>${esc(x.namn)}</b><span>${esc(x.set)} · ${esc(x.nr)}</span><div class="pr"><strong${x.pris?'':' class="f"'}>${pr}</strong><em>${esc(x.skick)}</em></div></div></a>`}
+/* mjuk 3D: fjäder mot mål */
+function spin(stage,obj,o={}){if(!stage||!obj)return null;
+const S={rx:o.rx||0,ry:o.ry||0,tx:o.rx||0,ty:o.ry||0,vy:0,drag:null,moved:0,t:0,idle:o.idle!==false&&!RM,vis:true};
+const io=new IntersectionObserver(e=>{S.vis=e[0].isIntersecting});io.observe(stage);
+stage.addEventListener('pointerdown',e=>{S.drag={x:e.clientX,y:e.clientY,ry:S.ty,rx:S.tx,lx:e.clientX,lt:performance.now()};S.moved=0;stage.classList.add('dr')});
+addEventListener('pointermove',e=>{if(S.drag){const dx=e.clientX-S.drag.x,dy=e.clientY-S.drag.y;S.moved=Math.max(S.moved,Math.abs(dx)+Math.abs(dy));S.ty=S.drag.ry+dx*.45;S.tx=Math.max(-25,Math.min(25,S.drag.rx-dy*.2));const n=performance.now();S.vy=(e.clientX-S.drag.lx)*.45/Math.max(16,n-S.drag.lt)*16;S.drag.lx=e.clientX;S.drag.lt=n}
+else if(HOV&&o.hover!==false){const r=stage.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom)return;const px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;S.hx=px;S.hy=py}});
+addEventListener('pointerup',e=>{if(!S.drag)return;stage.classList.remove('dr');S.drag=null;if(S.moved<6&&o.click)o.click(e)});
+stage.addEventListener('pointerleave',()=>{S.hx=0;S.hy=0});
+const gl=obj.querySelector('.gl');
+(function f(){if(S.vis){S.t+=1/60;
+if(!S.drag){if(Math.abs(S.vy)>.05){S.ty+=S.vy;S.vy*=.94}else{S.vy=0;const snap=Math.round(S.ty/360)*360;if(o.snap)S.ty=lerp(S.ty,snap+(S.hx||0)*30,.04);S.tx=lerp(S.tx,-(S.hy||0)*18+(o.rx||0),.06)}}
+const idle=S.idle&&!S.drag?Math.sin(S.t*.9)*7:0,fy=S.idle&&!S.drag?Math.sin(S.t*1.3)*6:0;
+S.rx=lerp(S.rx,S.tx,.12);S.ry=lerp(S.ry,S.ty+idle+(S.drag?0:(S.hx||0)*28),.12);
+obj.style.transform=`translateY(${fy}px) rotateX(${S.rx}deg) rotateY(${S.ry}deg)`;
+if(gl){gl.style.setProperty('--gx',50-((S.ry%360+360)%360>180?((S.ry%360+360)%360-360):(S.ry%360+360)%360)*1.6+'%');gl.style.setProperty('--gy',30+S.rx*1.5+'%')}}
+requestAnimationFrame(f)})();return S}
+/* hover-tilt på produktkort */
+function tilts(root){if(!HOV||RM)return;root.querySelectorAll('.pt').forEach(p=>{const ob=p.querySelector('.ob'),c=ob.querySelector('.card');
+p.addEventListener('pointermove',e=>{const r=p.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;ob.style.setProperty('--ry',px*22+'deg');ob.style.setProperty('--rx',-py*16+'deg');c.style.setProperty('--gx',(1-px)*100+'%');c.style.setProperty('--gy',(1-py)*100+'%')});
+p.addEventListener('pointerleave',()=>{ob.style.setProperty('--ry','0deg');ob.style.setProperty('--rx','0deg');c.style.setProperty('--gx','80%');c.style.setProperty('--gy','20%')})})}
 /* varukorg */
 let C=[];
 function cupd(){const n=C.length;$$('.cnt').forEach(e=>{e.textContent=n;e.hidden=!n});
-const ul=$('#cl');ul.innerHTML=n?C.map((id,i)=>{const x=M[id];return `<li><img src="${x.img}" alt=""><div><b>${esc(x.namn)}</b><small>${esc(x.set)} · ${esc(x.skick)}</small><button class="rm" data-rm="${i}">Ta bort</button></div><b>${kr(x.pris)}</b></li>`}).join(''):'<li class="tom" style="display:block;border:0">Varukorgen är tom.</li>';
+$('#cl').innerHTML=n?C.map((id,i)=>{const x=M[id];return `<li>${cardH(x)}<div><b>${esc(x.namn)}</b><small>${esc(x.set)} · ${esc(x.skick)}</small><button class="rm" data-rm="${i}">Ta bort</button></div><b>${kr(x.pris)}</b></li>`}).join(''):'<li class="tom" style="display:block;border:0">Varukorgen är tom.</li>';
 $('#ctot').textContent=kr(C.reduce((a,id)=>a+M[id].pris,0));$('#kassa').disabled=!n}
-function copen(o){$('#cart').classList.toggle('o',o);$('#scrim').classList.toggle('o',o);$('#cart').setAttribute('aria-hidden',!o);if(o)$('#ccl').focus()}
-function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('o');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('o'),2200)}
-function add(id){const x=M[id];if(C.filter(c=>c==id).length>=x.antal){toast('Alla ex. ligger redan i korgen');return}C.push(id);cupd();toast(x.namn+' i varukorgen')}
+function copen(o){$('#cart').classList.toggle('o',o);$('#scrim').classList.toggle('o',o);$('#cart').setAttribute('aria-hidden',!o)}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('o');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('o'),2000)}
+function add(id){const x=M[id];if(C.filter(c=>c==id).length>=x.antal){toast('Alla ex. ligger i korgen');return}C.push(id);cupd();toast('Tillagd i varukorgen')}
 /* produktvy */
-function openP(id,push=true){const x=M[id];if(!x)return;const sl=x.typ=='slab';
-const ex={NM:'Near Mint. Nästan som nytt, inga synliga skador.',EX:'Excellent. Lätt slitage som syns vid nära titt.','PSA 10':'Graderad av PSA, betyg 10 GEM MINT.'}[x.skick];
-$('#pvb').innerHTML=`<button class="ib cl" id="pvx" aria-label="Stäng"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="stg"><div class="c3${sl?' sl':''}" id="c3"><img src="${x.img}" alt="${esc(x.namn)}"></div></div><div class="inf"><div><span class="pill${sl?' g':''}">${esc(x.skick)}</span>${x.antal>1?` <span class="pill">${x.antal} st i lager</span>`:''}</div><h3>${esc(x.namn)}</h3><div class="meta">${esc(x.set)} · ${esc(x.nr)}</div><div class="big">${x.pris?kr(x.pris):'Pris på förfrågan'}</div><div class="acts">${sl?`<a class="btn p" href="https://ig.me/m/beeezytcg" target="_blank" rel="noopener">Fråga om pris</a>`:`<button class="btn p" data-add="${x.id}">Lägg i varukorgen</button>`}<a class="btn s" href="https://ig.me/m/beeezytcg" target="_blank" rel="noopener">Fråga om kortet i DM</a>${!sl&&x.hot.length?`<a class="btn s" href="index.html?hit=${x.id}#bordet" data-hit="${x.id}">Visa kortet på bordet</a>`:''}</div><dl><dt>Skick</dt><dd>${esc(ex)}</dd><dt>Foto</dt><dd>${sl?'Ur BeeezyTCG:s egen video':'Ur BeeezyTCG:s eget foto'}, 20 dec</dd></dl><p class="note">Bilden visar exemplaret som säljs.</p></div>`;
+let PS=null;
+function openP(id){const x=M[id];if(!x)return;const sl=x.typ=='slab';
+$('#pvb').innerHTML=`<button class="ib cl" id="pvx" aria-label="Stäng"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="vw" id="vw"><div class="rot" id="rot">${sl?s3H(x):cardH(x,1)}</div><span class="hint"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/></svg>${sl?'Dra för att vända':'Dra för att luta'}</span></div><div class="inf"><div class="tg"><span>${esc(x.skick)}</span>${x.antal>1?`<span>${x.antal} st</span>`:''}<span class="ex">Exempelbild</span></div><h3>${esc(x.namn)}</h3><div class="meta">${esc(x.set)} · ${esc(x.nr)}</div><div class="big">${x.pris?kr(x.pris):'Pris på förfrågan'}</div><div class="acts">${sl?`<a class="btn p" href="https://ig.me/m/beeezytcg" target="_blank" rel="noopener">Fråga om pris</a>`:`<button class="btn p" data-add="${x.id}">Lägg i varukorgen</button>`}<a class="btn o" href="https://ig.me/m/beeezytcg" target="_blank" rel="noopener">Fråga i DM</a></div></div>`;
 const d=$('#pv');if(!d.open)d.showModal();$('#pvx').onclick=()=>d.close();
-if(push)history.replaceState(null,'','#'+id);tilt($('#c3'))}
-function tilt(c){if(RM||!c)return;const st=c.parentElement;let t;
-const mv=(cx,cy)=>{const r=st.getBoundingClientRect();const px=(cx-r.left)/r.width,py=(cy-r.top)/r.height;c.classList.add('on');c.style.setProperty('--ry',(px-.5)*26+'deg');c.style.setProperty('--rx',(.5-py)*20+'deg');c.style.setProperty('--sx',px*100+'%');c.style.setProperty('--sy',py*100+'%');clearTimeout(t);t=setTimeout(()=>c.classList.remove('on'),1800)};
-st.addEventListener('pointermove',e=>mv(e.clientX,e.clientY));st.addEventListener('touchmove',e=>{const p=e.touches[0];mv(p.clientX,p.clientY)},{passive:true})}
-document.addEventListener('click',e=>{const p=e.target.closest('[data-id]');if(p&&!p.closest('.stage')){openP(p.dataset.id);return}
+const vw=$('#vw'),rot=$('#rot');if(sl)rot.querySelector('.s3').style.setProperty('--sw',innerWidth<900?'min(40vw,180px)':'230px');
+PS=spin(vw,rot,{idle:true,snap:!sl,hover:true});history.replaceState(null,'','#'+id)}
+document.addEventListener('click',e=>{const p=e.target.closest('a.pt[data-id]');if(p){e.preventDefault();openP(p.dataset.id);return}
 const a=e.target.closest('[data-add]');if(a){add(a.dataset.add);$('#pv').close();return}
 const r=e.target.closest('[data-rm]');if(r){C.splice(+r.dataset.rm,1);cupd();return}
-if(e.target.closest('[data-cart]')){copen(true);return}
-const h=e.target.closest('[data-hit]');if(h&&window.hitCard){e.preventDefault();$('#pv').close();hitCard(h.dataset.hit)}});
+if(e.target.closest('[data-cart]')){copen(true)}});
 $('#pv').addEventListener('click',e=>{if(e.target.id=='pv')e.target.close()});
 $('#pv').addEventListener('close',()=>{if(/^#[ks]\d\d$/.test(location.hash))history.replaceState(null,'',location.pathname+location.search)});
 $('#ccl').onclick=()=>copen(false);$('#scrim').onclick=()=>copen(false);
 addEventListener('keydown',e=>{if(e.key=='Escape')copen(false)});
 $('#kassa').onclick=()=>{$('#knote').hidden=false};
-cupd();
-if(/^#[ks]\d\d$/.test(location.hash))openP(location.hash.slice(1),false);
-addEventListener('hashchange',()=>{if(/^#[ks]\d\d$/.test(location.hash))openP(location.hash.slice(1),false)});
+cupd();tilts(document);
+const hashOpen=()=>{if(/^#[ks]\d\d$/.test(location.hash))openP(location.hash.slice(1))};hashOpen();addEventListener('hashchange',hashOpen);
+/* in-animation */
+if(!RM){const ob=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');ob.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});$$('.rv').forEach(el=>ob.observe(el))}else $$('.rv').forEach(el=>el.classList.add('in'));
 
-const S={q:'',typ:'alla',set:'',pris:'',sort:'pop'};
-const P=new URLSearchParams(location.search);if(P.get('typ'))S.typ=P.get('typ');
-const sets=[...new Set(D.map(x=>x.set.split(' · ')[0]))].sort((a,b)=>a.localeCompare(b,'sv'));
+const S={q:'',typ:'alla',set:'',pris:'',sort:'pop'};const P=new URLSearchParams(location.search);if(P.get('typ'))S.typ=P.get('typ');
+const sets=[...new Set(D.map(x=>x.set))].sort((a,b)=>a.localeCompare(b,'sv'));
 $('#set').innerHTML='<option value="">Alla set</option>'+sets.map(s=>`<option>${esc(s)}</option>`).join('');
-function run(){let r=D.filter(x=>(S.typ=='alla'||x.typ==S.typ)&&(!S.set||x.set.startsWith(S.set))&&(!S.q||(x.namn+' '+x.set+' '+x.nr).toLowerCase().includes(S.q))&&(!S.pris||(x.pris&&(S.pris=='a'?x.pris<500:S.pris=='b'?x.pris>=500&&x.pris<=1500:x.pris>1500))));
-const k={pop:(a,b)=>(b.pris||9e9)-(a.pris||9e9),lag:(a,b)=>(a.pris||9e9)-(b.pris||9e9),hog:(a,b)=>(b.pris||0)-(a.pris||0),namn:(a,b)=>a.namn.localeCompare(b.namn,'sv')}[S.sort];
-if(S.sort!='pop')r.sort(k);else r.sort((a,b)=>(a.typ==b.typ?0:a.typ=='slab'?-1:1)||(b.pris||0)-(a.pris||0));
+function run(){
 $$('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==S.typ));
-const g=$('#g');
-if(S.typ=='tb'){g.innerHTML='';$('#res').textContent='';$('#tom').hidden=false;$('#tom').innerHTML='<b>Tillbehör kommer 2027</b>Sleeves, toploaders, pärmar och akryl. Följ <a href="https://www.instagram.com/beeezytcg/" target="_blank" rel="noopener">@beeezytcg</a> så ser du först när de släpps.';return}
-$('#tom').hidden=!!r.length;if(!r.length)$('#tom').innerHTML='<b>Inget kort matchar</b>Prova ett annat namn eller ta bort ett filter.';
-const st=r.reduce((a,x)=>a+x.antal,0);$('#res').textContent=st+(st==1?' kort':' kort')+(S.q?` för "${S.q}"`:'');
-g.innerHTML=r.map(tile).join('');
-const u=new URL(location);S.typ=='alla'?u.searchParams.delete('typ'):u.searchParams.set('typ',S.typ);history.replaceState(null,'',u.pathname+u.search+location.hash)}
+if(S.typ=='tb'){$('#g').innerHTML='';$('#res').textContent='';$('#tom').hidden=false;$('#tom').innerHTML=`<b>Tillbehör kommer 2027</b><p>Sleeves, toploaders, pärmar och akryl.</p><div class="acc2"><img src="img/tb/1.webp" alt="Sleeves, exempelbild" loading="lazy"><img src="img/tb/2.webp" alt="Toploaders, exempelbild" loading="lazy"><img src="img/tb/3.webp" alt="Pärmar, exempelbild" loading="lazy"><img src="img/tb/4.webp" alt="Akryl, exempelbild" loading="lazy"></div>`;syncUrl();return}
+let r=D.filter(x=>(S.typ=='alla'||x.typ==S.typ)&&(!S.set||x.set==S.set)&&(!S.q||(x.namn+' '+x.set+' '+x.nr).toLowerCase().includes(S.q))&&(!S.pris||(x.pris&&(S.pris=='a'?x.pris<500:S.pris=='b'?x.pris>=500&&x.pris<=1500:x.pris>1500))));
+const k={lag:(a,b)=>(a.pris||9e9)-(b.pris||9e9),hog:(a,b)=>(b.pris||0)-(a.pris||0),namn:(a,b)=>a.namn.localeCompare(b.namn,'sv'),pop:(a,b)=>(a.typ==b.typ?0:a.typ=='los'?-1:1)||(b.pris||0)-(a.pris||0)};r.sort(k[S.sort]);
+$('#tom').hidden=!!r.length;if(!r.length)$('#tom').innerHTML='<b>Inget hittades</b><p>Prova ett annat namn eller ta bort ett filter.</p>';
+const n=r.reduce((a,x)=>a+x.antal,0);$('#res').textContent=n+' kort';
+$('#g').innerHTML=r.map(tile).join('');tilts($('#g'));syncUrl()}
+function syncUrl(){const u=new URL(location);S.typ=='alla'?u.searchParams.delete('typ'):u.searchParams.set('typ',S.typ);history.replaceState(null,'',u.pathname+u.search+location.hash)}
 $('#q').addEventListener('input',e=>{S.q=e.target.value.trim().toLowerCase();run()});
 $$('.seg button').forEach(b=>b.onclick=()=>{S.typ=b.dataset.t;run()});
 $('#set').onchange=e=>{S.set=e.target.value;run()};$('#sort').onchange=e=>{S.sort=e.target.value;run()};$('#pris').onchange=e=>{S.pris=e.target.value;run()};

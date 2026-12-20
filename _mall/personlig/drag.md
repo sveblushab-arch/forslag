@@ -11,6 +11,7 @@ Lägg till en rad överst när sidan är byggd: `datum · slug · drag i några 
 - **Hårslingor två gånger samma dag (18 dec):** Hårporten och Finess fick båda tjänster som hårslingor/färgprov – olika färger och typsnitt, men samma slags drag. Nästa salong tar sitt drag från något annat än håret självt (plats, tid, deras egen skylt eller ett arbetsmoment).
 
 ## Logg (nyast överst)
+- 2026-12-20 · beeezytcg v2 · mörk hero med riktig 3D-slab (tjocklek, baksida, dra för att vända) + ljus galleri-butik som Arena Club/Alt, egna påhittade kortmotiv, nästan ingen text · mörk hero (#060b17) + ljus kall grå (#f2f4f8)
 - 2026-12-20 · beeezytcg · deras egna 13 PSA 10-slabs ur deras video som 3D-ring runt deras maskot, plus deras bordsfoto där varje kort är klickbart · mörk (#04070d, från loggans svarta grund)
 - 2026-12-18 · hair-creative-ornskoldsvik · klappersten i strandvallar från Höga kusten under namnet · mörk (#0d3b37)
 - 2026-12-18 · salt-studio-karlshamn · saltkorn som kuber mot deras mörka havsblå · mörk (#233437)
