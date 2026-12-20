@@ -81,7 +81,7 @@ header.h{position:sticky;top:0;z-index:40;background:rgba(6,5,15,.72);backdrop-f
 .sh{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}
 .rnd{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--sf);border:1px solid var(--line2);flex:none;transition:transform 160ms var(--ease)}
 .rnd:active{transform:scale(.94)}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:62%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 16px;margin:0 -20px;scrollbar-width:none}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:62%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 16px;margin:0 -20px;scrollbar-width:none;scroll-padding-inline:20px}
 .rail::-webkit-scrollbar{display:none}.rail>*{scroll-snap-align:start}
 /* kategorier */
 .kat{grid-auto-columns:40%}
@@ -118,7 +118,8 @@ header.h{position:sticky;top:0;z-index:40;background:rgba(6,5,15,.72);backdrop-f
 .ff .bar i{display:block;height:100%;width:var(--p,0%);border-radius:inherit;background:linear-gradient(90deg,var(--acc),var(--pu),var(--pk));transition:width 1200ms var(--ease)}
 .ff .ok{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:13.5px;font-weight:700;color:#4ade80}
 .ff .ok .i{width:17px;height:17px;stroke-width:2.4}
-.bx .pay{margin-top:16px}
+.bx .pay{margin-top:16px;gap:4px}
+.bx .pay img{width:30px;height:19px}
 .soc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .sc{display:flex;flex-direction:column;gap:14px;padding:18px;border-radius:20px;background:#0c0a1f;border:1px solid var(--line);transition:border-color 300ms var(--ease),transform 200ms var(--ease)}
 .sc:active{transform:scale(.97)}
@@ -193,7 +194,7 @@ footer p{margin:18px 0 0;max-width:66ch}
 @media (min-width:640px){.rail{grid-auto-columns:34%}.kat{grid-auto-columns:22%}}
 @media (min-width:900px){
  body{padding-bottom:0}.tab{display:none}.h nav{display:flex}.w{padding-inline:32px}
- .rail{grid-auto-columns:calc(25% - 9px);padding:4px 32px 20px;margin:0 -32px}.kat{grid-auto-columns:calc(20% - 10px)}
+ .rail{grid-auto-columns:calc(25% - 9px);padding:4px 32px 20px;margin:0 -32px;scroll-padding-inline:32px}.kat{grid-auto-columns:calc(20% - 10px)}
  .sec{padding-top:140px}.hero{padding:40px 0 60px}.stg{height:480px}.cube{--s:270px}
  .bento{grid-template-columns:repeat(3,1fr)}
  .spot{grid-template-columns:1.2fr 1fr}.spot .tx{text-align:left}.spot .vw{height:560px}.spot .vw img{width:300px}
