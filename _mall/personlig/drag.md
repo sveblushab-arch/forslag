@@ -10,6 +10,8 @@ Lägg till en rad överst när sidan är byggd: `datum · slug · drag i några 
 
 - **Hårslingor två gånger samma dag (18 dec):** Hårporten och Finess fick båda tjänster som hårslingor/färgprov – olika färger och typsnitt, men samma slags drag. Nästa salong tar sitt drag från något annat än håret självt (plats, tid, deras egen skylt eller ett arbetsmoment).
 
+- **Veckoanalys v.51 (20 dec), kontaktark 390 och 1366 px av alla 22 personliga sidor:** (1) 17 dec: Umeå Cleaning Crew, Välstädarna och TMS Allservice är samma sida i mobilen (grön/grädde, fet sans-rubrik, rund grön knapp, kort till höger). Bostadsskötarna och Maximalt Rent likaså (vit/ljusblå, betygschip över rubriken, blå runda knappar). (2) 18 dec: fem mörkgröna/petrol salonger och städsidor (Eccellente, Frisörerna på Gården, Hair Creative, Salt Studio, Skvallertorget) har samma uppbyggnad: ort-rad, stor rubrik vänster, "4,x på Bokadirekt", två knappar under varandra. Färgen skiljer, formen inte. (3) Fyra drag är samma slag "tjänstelistan som objekt" med olika ord: säkringar (Solid El), hårslingor (Finess), staplar i minuter (Skvallertorget), kursivt register (Marielles). Två är "betyget som bild" (Hårteamet, ICON). bygg.py stoppar nu samma dragfamilj bland de 8 senaste och samma grundton/ljushet i samma bransch (bara för sidor som inte är publicerade).
+
 ## Logg (nyast överst)
 - 2026-12-18 · hair-creative-ornskoldsvik · klappersten i strandvallar från Höga kusten under namnet · mörk (#0d3b37)
 - 2026-12-18 · salt-studio-karlshamn · saltkorn som kuber mot deras mörka havsblå · mörk (#233437)

@@ -196,6 +196,15 @@ def stil_tema(t, st):
 PERS_KRAV = ["koncept", "rubrikfont", "brodfont", "acc", "bg", "hero"]
 
 
+# Slags drag som redan blivit mönster (drag.md, veckoanalys v.51). Samma familj som en av de 8 senaste = stopp.
+DRAG_FAMILJER = {
+    "hårslingor/färgprov": ["hårslinga", "hårslingor", "slingor", "färgprov", "provkarta"],
+    "lånad ram": ["anslag", "tavla", "anteckningsblock", "blåritning", "ritning", "spegel", "elskåp", "säkring"],
+    "betyget som bild": ["betyg som", "betyget", "betygen", "omdömen som"],
+    "tjänstelistan som objekt": ["tjänsterna som", "behandlingstiden som", "register", "staplar"],
+}
+
+
 def personlig_kontroll(d):
     pe = d.get("personlig")
     if not isinstance(pe, dict):
@@ -252,6 +261,32 @@ def personlig_kontroll(d):
             return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.8
         if ljus(pe["bg"]) and sum(ljus(str(op.get("bg", ""))) for _, _, _, op in senaste) >= 4:
             fel(f"ljus grund ({pe['bg']}) igen: minst 4 av de 6 senaste personliga sidorna har ljus/gräddvit grund. Ta grunden från ämnet (deras kväll, vägg, material, skylt) – se hemsidebyra-designsmak")
+        # Veckoanalys v.51 (20 dec): spärrarna ovan släppte igenom förväxlingsbara sidor (samma slags drag med andra ord,
+        # och samma grundton i samma bransch). Gäller bara sidor som inte är publicerade än, så ombyggnad av skickade
+        # förslag (säljkitet) bygger byte för byte som förut.
+        if not (ROT / d["slug"] / "index.html").exists():
+            for familj, ord_ in DRAG_FAMILJER.items():
+                if any(o in norm(drag) for o in ord_):
+                    for _, slug2, _, op in andra[:8]:
+                        if any(o in norm(op.get("drag", "")) for o in ord_):
+                            fel(f"personlig.drag är samma slags drag som {slug2} ({familj}) – ta draget från något annat (plats, material, tid, arbetsmoment), se _mall/personlig/drag.md")
+            def hsl(h):
+                import colorsys
+                try:
+                    r, g, b = (int(h[i:i + 2], 16) / 255 for i in (1, 3, 5))
+                except Exception:
+                    return None
+                hh, ll, ss = colorsys.rgb_to_hls(r, g, b)
+                return hh * 360, ll, ss
+            egen = hsl(pe["bg"])
+            for _, slug2, tema2, op in andra[:8]:
+                ann = hsl(str(op.get("bg", "")))
+                if not egen or not ann or tema2 != d["tema"]:
+                    continue
+                dh = min(abs(egen[0] - ann[0]), 360 - abs(egen[0] - ann[0]))
+                gra = egen[2] < 0.12 and ann[2] < 0.12
+                if abs(egen[1] - ann[1]) < 0.12 and (gra or dh < 25):
+                    fel(f"grunden {pe['bg']} är för lik {slug2} ({op.get('bg')}) i samma bransch – sidorna blir förväxlingsbara i mobilen. Välj en annan ton eller ljushet")
 
 
 def bygg_personlig(d, s):
