@@ -203,15 +203,16 @@ footer p{margin:18px 0 0;max-width:66ch}
 .hx .pill{margin-bottom:18px}
 .stack{display:grid;place-items:center;width:100%}
 .stack>*{grid-area:1/1}
-.stack h1{font-size:clamp(70px,20vw,220px);font-weight:800;letter-spacing:-.06em;line-height:.82;display:flex;flex-direction:column;align-items:center;gap:clamp(170px,50vw,300px);pointer-events:none}
+.stack{--sw:min(36vw,250px)}
+.stack h1{font-size:clamp(70px,20vw,220px);font-weight:800;letter-spacing:-.06em;line-height:.82;display:flex;flex-direction:column;align-items:center;gap:calc(var(--sw) * 1.62 + 64px);pointer-events:none}
 .stack h1 span:last-child{background:linear-gradient(180deg,#fff 10%,var(--acc2) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .stg{position:relative;z-index:2;width:100%;height:min(86vw,520px);display:grid;place-items:center;perspective:1300px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
 .stg.dr{cursor:grabbing}
 .grp{position:relative;transform-style:preserve-3d;display:grid;place-items:center}
-.grp .s3{--sw:min(34vw,250px)}
+.grp .s3{--sw:inherit}
 .halo{position:absolute;width:min(70vw,440px);aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(61,139,255,.35),transparent);filter:blur(20px);z-index:-1}
 .hx p{margin:6px 0 0;color:var(--mut);font-size:17px;max-width:32ch}
-.hx .bt{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap;justify-content:center}
+.hx .bt{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap;justify-content:center}
 .proof{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:13.5px;color:var(--mut)}
 .proof .av{display:flex}
 .proof .av a{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#101932;border:2px solid var(--bg);margin-left:-9px;color:#fff;transition:transform 200ms var(--ease)}
@@ -219,6 +220,26 @@ footer p{margin:18px 0 0;max-width:66ch}
 .proof .av a:hover{transform:translateY(-3px)}
 .proof .av .i{width:16px;height:16px}
 .proof b{color:#fff;font-weight:600}
+.rnd{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--sf);border:1px solid var(--line2);color:#fff;transition:transform 160ms var(--ease),background-color 200ms var(--ease)}
+.rnd:hover{background:rgba(255,255,255,.09)}.rnd:active{transform:scale(.94)}
+.lx{grid-auto-columns:64%;gap:14px}
+.lxc{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px}
+.lxc .ped{width:100%;aspect-ratio:4/5;display:grid;place-items:center;border-radius:28px;background:radial-gradient(60% 50% at 50% 42%,rgba(143,188,255,.16),transparent 72%),linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0));margin-bottom:12px;transition:transform 400ms var(--ease)}
+.lxc .card{width:66%;transform:translateY(-6%);-webkit-box-reflect:below 10px linear-gradient(transparent 78%,rgba(255,255,255,.16));box-shadow:0 26px 40px -18px rgba(0,0,0,.8);transition:transform 400ms var(--ease)}
+@media (hover:hover){.lxc:hover .card{transform:translateY(-10%) rotate(-2deg)}}
+.lxc:active .ped{transform:scale(.98)}
+.lxc b{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.lxc span{font-family:var(--fd);font-weight:700;font-size:18px;color:var(--acc2);letter-spacing:-.02em}
+.btn.blk{display:flex;width:100%;margin-top:12px}
+.rcp{border-radius:18px;background:#0a1122;border:1px solid var(--line);padding:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.rcp .rh{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px dashed var(--line2)}
+.rcp .rh .card{width:42px;flex:none}
+.rcp .rh b{display:block;font-weight:600;font-size:14.5px}
+.rcp .rh small{color:var(--mut);font-size:12.5px}
+.rcp .rr{display:flex;align-items:center;justify-content:space-between;padding:11px 2px 0;font-size:14px}
+.rcp .rr span{color:var(--mut)}
+.rcp .rr em{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-weight:600}
+.rcp .rr .i{width:16px;height:16px;color:#5fd39a;stroke-width:2.2}
 .mq{margin-top:46px;border-block:1px solid var(--line);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .mq .tr{display:flex;width:max-content;animation:mq 34s linear infinite}
 .mq:hover .tr{animation-play-state:paused}
@@ -250,8 +271,10 @@ footer p{margin:18px 0 0;max-width:66ch}
 .bx .sl1{width:56%;margin:10px auto 0;font-size:13px;transform:rotate(-7deg) translateY(30px);filter:drop-shadow(0 24px 30px rgba(0,0,0,.6));transition:transform 500ms var(--ease)}
 .bx:hover .sl1{transform:rotate(-3deg) translateY(18px)}
 .player{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:radial-gradient(80% 90% at 30% 20%,#2a1b55,#0a0d1c);border:1px solid rgba(169,112,255,.3);display:grid;place-items:center}
-.player .card{position:absolute;width:24%;transform:rotate(-8deg);left:14%;top:14%;box-shadow:0 20px 30px -10px rgba(0,0,0,.7)}
-.player .card+.card{left:auto;right:16%;top:22%;transform:rotate(9deg)}
+.player{aspect-ratio:4/3}
+.player .cs{position:absolute;inset:44px 0 62px;display:flex;justify-content:center;align-items:center;gap:10%}
+.player .card{height:100%;width:auto;transform:rotate(-7deg);box-shadow:0 20px 30px -10px rgba(0,0,0,.7)}
+.player .card+.card{transform:rotate(7deg)}
 .player .lv{position:absolute;top:12px;left:12px;font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 8px;border-radius:6px;background:var(--tw);color:#fff}
 .player .bar{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:10px;padding:12px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:13px;font-weight:600}
 .player .bar img{width:26px;height:26px;border-radius:50%;background:#000;object-fit:contain}
@@ -296,11 +319,13 @@ footer p{margin:18px 0 0;max-width:66ch}
 @media (min-width:900px){
  .hero{padding:44px 0 40px}
  .hero::before{top:50%}
- .stack h1{gap:330px}
+ .stack{--sw:250px}
  .stg{height:600px}
- .grp .s3{--sw:290px}
  .bento{grid-template-columns:repeat(3,1fr)}
  .bx.wd{grid-column:span 2}
+ .bx.lv3{grid-column:span 3}
+ .bx.lv3 .player{aspect-ratio:16/6}
+ .lx{grid-auto-columns:calc(25% - 11px)}
  .cf{margin:0;height:600px}
  .cf .it{width:250px;font-size:18px}
  .soc{grid-template-columns:1.5fr 1fr;align-items:start}
@@ -324,7 +349,6 @@ footer p{margin:18px 0 0;max-width:66ch}
 <h1><span>Löskort</span><span>&amp; slabs</span></h1>
 <div class="stg" id="hstg" aria-label="PSA 10-slab i 3D. Dra för att vända."><div class="halo"></div><div class="grp" id="hgrp"><div class="s3" data-id="s13"><div class="fc fr"><div class="lab"><b>CHARIZARD EX</b><span>151 · #199</span><i>GEM MT<br><em>10</em></i></div><div class="win"><div class="card"><img src="https://images.pokemontcg.io/sv3pt5/199_hires.png" alt="Charizard ex 199" decoding="async"></div></div><span class="gl"></span></div><div class="fc bk"><div class="lab"><b>BEEEZYTCG</b><span>Graderat kort</span><i>PSA<br><em>10</em></i></div><div class="win"><div class="card cb"><img src="img/logo-s.webp" alt=""></div></div></div><div class="fc el"></div><div class="fc er"></div><div class="fc et"></div><div class="fc eb"></div></div></div></div>
 </div>
-<p>Pokémonkort med skick och pris. Tillbehör 2027.</p>
 <div class="bt"><a class="btn p" href="lager.html?typ=los">Handla kort <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a><a class="btn s" href="lager.html?typ=slab">Se slabs</a></div>
 <div class="proof"><div class="av"><a href="https://www.twitch.tv/beeezytcg" target="_blank" rel="noopener" aria-label="Twitch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h15v10l-5 5h-4l-3 3H6v-3H3V6z"/><path d="M11 8v4M15 8v4"/></svg></a><a href="https://www.tiktok.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="TikTok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.6 2.6 2.4 4 5 4.2"/></svg></a><a href="https://www.youtube.com/@bigmanbeeezy" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a><a href="https://www.instagram.com/beeezytcg/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8"/></svg></a></div><span><b>1 492</b> följer på Instagram</span></div>
 </div>
@@ -332,17 +356,16 @@ footer p{margin:18px 0 0;max-width:66ch}
 </section>
 
 <section class="w sec">
-<div class="sh rv"><div><h2 class="gt">Toppkorten</h2><p>41 löskort, alla med skick och pris.</p></div><a class="more" href="lager.html?typ=los">Se alla <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></div>
-<div class="rail"><a class="pt" href="lager.html#k03" data-id="k03"><div class="st"><div class="ob"><div class="card"><img src="https://images.scrydex.com/pokemon/me2pt5-284/small" alt="Mega Gengar ex 284" loading=lazy decoding="async"></div></div></div><div class="me"><b>Mega Gengar ex</b><span>Ascended Heroes · 284</span><div class="pr"><strong>7 990 kr</strong><em>NM</em></div></div></a><a class="pt" href="lager.html#k27" data-id="k27"><div class="st"><div class="ob"><div class="card"><img src="https://images.pokemontcg.io/xyp/XY124.png" alt="Pikachu-EX XY124" loading=lazy decoding="async"></div></div></div><div class="me"><b>Pikachu-EX</b><span>XY Black Star Promos · XY124</span><div class="pr"><strong>3 885 kr</strong><em>NM</em></div></div></a><a class="pt" href="lager.html#k06" data-id="k06"><div class="st"><div class="ob"><div class="card"><img src="https://images.pokemontcg.io/sv2/203.png" alt="Magikarp 203" loading=lazy decoding="async"></div></div></div><div class="me"><b>Magikarp</b><span>Paldea Evolved · 203</span><div class="pr"><strong>3 110 kr</strong><em>NM</em></div></div></a><a class="pt" href="lager.html#k14" data-id="k14"><div class="st"><div class="ob"><div class="card"><img src="https://images.pokemontcg.io/sm9/164.png" alt="Gengar &amp; Mimikyu GX 164" loading=lazy decoding="async"></div></div></div><div class="me"><b>Gengar &amp; Mimikyu GX</b><span>Team Up · 164</span><div class="pr"><strong>2 775 kr</strong><em>EX</em></div></div></a><a class="pt" href="lager.html#k29" data-id="k29"><div class="st"><div class="ob"><div class="card"><img src="https://images.pokemontcg.io/sv8pt5/144.png" alt="Leafeon ex 144" loading=lazy decoding="async"></div></div></div><div class="me"><b>Leafeon ex</b><span>Prismatic Evolutions · 144</span><div class="pr"><strong>2 530 kr</strong><em>NM</em></div></div></a><a class="pt" href="lager.html#k01" data-id="k01"><div class="st"><div class="ob"><div class="card"><img src="https://images.pokemontcg.io/swsh9/154.png" alt="Charizard V 154" loading=lazy decoding="async"></div></div></div><div class="me"><b>Charizard V</b><span>Brilliant Stars · 154</span><div class="pr"><strong>2 350 kr</strong><em>EX</em></div></div></a><a class="pt" href="lager.html#k15" data-id="k15"><div class="st"><div class="ob"><div class="card"><img src="https://images.pokemontcg.io/zsv10pt5/166.png" alt="Zekrom ex 166" loading=lazy decoding="async"></div></div></div><div class="me"><b>Zekrom ex</b><span>Black Bolt · 166</span><div class="pr"><strong>2 330 kr</strong><em>NM</em></div></div></a><a class="pt" href="lager.html#k24" data-id="k24"><div class="st"><div class="ob"><div class="card"><img src="https://images.pokemontcg.io/sma/SV82.png" alt="Cynthia SV82" loading=lazy decoding="async"></div></div></div><div class="me"><b>Cynthia</b><span>Hidden Fates Shiny Vault · SV82</span><div class="pr"><strong>2 000 kr</strong><em>NM</em></div></div></a></div>
+<div class="sh rv" style="align-items:center"><h2 class="gt">Toppkorten</h2><a class="rnd" href="lager.html?typ=los" aria-label="Alla kort"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></div>
+<div class="rail lx"><a class="lxc" href="lager.html#k03" data-open="k03"><div class="ped"><div class="card"><img src="https://images.scrydex.com/pokemon/me2pt5-284/small" alt="Mega Gengar ex 284" loading=lazy decoding="async"></div></div><b>Mega Gengar ex</b><span>7 990 kr</span></a><a class="lxc" href="lager.html#k27" data-open="k27"><div class="ped"><div class="card"><img src="https://images.pokemontcg.io/xyp/XY124.png" alt="Pikachu-EX XY124" loading=lazy decoding="async"></div></div><b>Pikachu-EX</b><span>3 885 kr</span></a><a class="lxc" href="lager.html#k06" data-open="k06"><div class="ped"><div class="card"><img src="https://images.pokemontcg.io/sv2/203.png" alt="Magikarp 203" loading=lazy decoding="async"></div></div><b>Magikarp</b><span>3 110 kr</span></a><a class="lxc" href="lager.html#k14" data-open="k14"><div class="ped"><div class="card"><img src="https://images.pokemontcg.io/sm9/164.png" alt="Gengar &amp; Mimikyu GX 164" loading=lazy decoding="async"></div></div><b>Gengar &amp; Mimikyu GX</b><span>2 775 kr</span></a><a class="lxc" href="lager.html#k29" data-open="k29"><div class="ped"><div class="card"><img src="https://images.pokemontcg.io/sv8pt5/144.png" alt="Leafeon ex 144" loading=lazy decoding="async"></div></div><b>Leafeon ex</b><span>2 530 kr</span></a><a class="lxc" href="lager.html#k01" data-open="k01"><div class="ped"><div class="card"><img src="https://images.pokemontcg.io/swsh9/154.png" alt="Charizard V 154" loading=lazy decoding="async"></div></div><b>Charizard V</b><span>2 350 kr</span></a><a class="lxc" href="lager.html#k15" data-open="k15"><div class="ped"><div class="card"><img src="https://images.pokemontcg.io/zsv10pt5/166.png" alt="Zekrom ex 166" loading=lazy decoding="async"></div></div><b>Zekrom ex</b><span>2 330 kr</span></a><a class="lxc" href="lager.html#k24" data-open="k24"><div class="ped"><div class="card"><img src="https://images.pokemontcg.io/sma/SV82.png" alt="Cynthia SV82" loading=lazy decoding="async"></div></div><b>Cynthia</b><span>2 000 kr</span></a></div>
 </section>
 
 <section class="w sec">
 <div class="sh rv ctr" style="justify-content:center"><div><h2 class="gt">Byggd för samlare</h2></div></div>
 <div class="bento">
-<div class="bx wd rv"><h3>Hela lagret, sökbart</h3><p>Hitta kortet på sekunder.</p><div class="ui"><div class="mini"><div class="sr"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><b>Charizard</b></div><a class="rw" href="lager.html#k01" data-open="k01"><div class="card"><img src="https://images.pokemontcg.io/swsh9/154.png" alt="Charizard V 154" loading=lazy decoding="async"></div><span>Charizard V<small>Brilliant Stars</small></span><strong>2 350 kr</strong></a><a class="rw" href="lager.html#k09" data-open="k09"><div class="card"><img src="https://images.pokemontcg.io/swsh35/74.png" alt="Charizard VMAX 74" loading=lazy decoding="async"></div><span>Charizard VMAX<small>Champion&#x27;s Path</small></span><strong>1 945 kr</strong></a><a class="rw" href="lager.html#k31" data-open="k31"><div class="card"><img src="https://images.pokemontcg.io/swsh11tg/TG03.png" alt="Charizard TG03" loading=lazy decoding="async"></div><span>Charizard<small>Lost Origin Trainer Gallery</small></span><strong>325 kr</strong></a></div></div></div>
-<a class="bx rv" href="lager.html?typ=slab"><h3>PSA 10-slabs</h3><p>13 graderade kort.</p><div class="sl1"><div class="slab"><div class="lab"><b>CYNTHIA&#x27;S GARCHOMP EX</b><span>Destined Rivals · #232</span><i>GEM MT<br><em>10</em></i></div><div class="win"><div class="card"><img src="https://images.pokemontcg.io/sv10/232.png" alt="Cynthia&#x27;s Garchomp ex 232" loading=lazy decoding="async"></div></div></div></div></a>
-<div class="bx rv"><h3>Skick på varje kort</h3><p>Du vet vad du får.</p><div class="ui chips"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Near Mint</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Excellent</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>PSA 10</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>Spårbar frakt</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg>Trygg kassa</span></div></div>
-<a class="bx wd rv" href="https://www.twitch.tv/beeezytcg" target="_blank" rel="noopener"><h3>Pack-öppningar live</h3><p>Nya kort syns först på streamen.</p><div class="ui"><div class="player"><span class="lv">TWITCH</span><div class="card"><img src="https://images.pokemontcg.io/xyp/XY124.png" alt="Pikachu-EX XY124" loading=lazy decoding="async"></div><div class="card"><img src="https://images.scrydex.com/pokemon/me2pt5-284/small" alt="Mega Gengar ex 284" loading=lazy decoding="async"></div><div class="bar"><img src="img/logo-s.webp" alt=""><span>beeezytcg<br><small>Twitch</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h15v10l-5 5h-4l-3 3H6v-3H3V6z"/><path d="M11 8v4M15 8v4"/></svg></div></div></div></a>
+<div class="bx wd rv"><h3>Hela lagret, sökbart</h3><div class="ui"><div class="mini"><div class="sr"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><b>Charizard</b></div><a class="rw" href="lager.html#k01" data-open="k01"><div class="card"><img src="https://images.pokemontcg.io/swsh9/154.png" alt="Charizard V 154" loading=lazy decoding="async"></div><span>Charizard V<small>Brilliant Stars</small></span><strong>2 350 kr</strong></a><a class="rw" href="lager.html#k09" data-open="k09"><div class="card"><img src="https://images.pokemontcg.io/swsh35/74.png" alt="Charizard VMAX 74" loading=lazy decoding="async"></div><span>Charizard VMAX<small>Champion&#x27;s Path</small></span><strong>1 945 kr</strong></a><a class="rw" href="lager.html#k31" data-open="k31"><div class="card"><img src="https://images.pokemontcg.io/swsh11tg/TG03.png" alt="Charizard TG03" loading=lazy decoding="async"></div><span>Charizard<small>Lost Origin Trainer Gallery</small></span><strong>325 kr</strong></a></div><a class="btn p blk" href="lager.html">Till lagret <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></div></div>
+<div class="bx rv"><h3>Tryggt att handla</h3><div class="ui"><div class="rcp"><div class="rh"><div class="card"><img src="https://images.pokemontcg.io/swsh35/74.png" alt="Charizard VMAX 74" loading=lazy decoding="async"></div><span><b>Charizard VMAX</b><small>Champion&#x27;s Path</small></span></div><div class="rr"><span>Skick</span><em><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Near Mint</em></div><div class="rr"><span>Frakt</span><em><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>Spårbar</em></div><div class="rr"><span>Betalning</span><em><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg>Trygg kassa</em></div></div></div></div>
+<a class="bx lv3 rv" href="https://www.twitch.tv/beeezytcg" target="_blank" rel="noopener"><h3>Pack-öppningar live</h3><p>Nya kort syns först på streamen.</p><div class="ui"><div class="player"><span class="lv">TWITCH</span><div class="cs"><div class="card"><img src="https://images.pokemontcg.io/xyp/XY124.png" alt="Pikachu-EX XY124" loading=lazy decoding="async"></div><div class="card"><img src="https://images.scrydex.com/pokemon/me2pt5-284/small" alt="Mega Gengar ex 284" loading=lazy decoding="async"></div></div><div class="bar"><img src="img/logo-s.webp" alt=""><span>beeezytcg<br><small>Twitch</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h15v10l-5 5h-4l-3 3H6v-3H3V6z"/><path d="M11 8v4M15 8v4"/></svg></div></div></div></a>
 </div>
 </section>
 
@@ -411,8 +434,8 @@ const gl=obj.querySelector('.gl');
 if(o.scroll&&!RM){const r=stage.getBoundingClientRect();S.sc=cl(-r.top/(r.height),0,1)}
 if(!S.drag){if(Math.abs(S.vy)>.05){S.ty+=S.vy;S.vy*=.94}else{S.vy=0;if(o.snap)S.ty=lerp(S.ty,Math.round(S.ty/360)*360,.04);S.tx=lerp(S.tx,-S.hy*18+(o.rx||0),.06)}}
 const idle=!RM&&!S.drag?Math.sin(S.t*.9)*7:0,fy=!RM&&!S.drag?Math.sin(S.t*1.3)*6:0;
-S.rx=lerp(S.rx,S.tx+S.sc*18,.12);S.ry=lerp(S.ry,S.ty+idle+(S.drag?0:S.hx*28)+S.sc*160,.12);
-obj.style.transform=`translateY(${fy+S.sc*90}px) scale(${1-S.sc*.12}) rotateX(${S.rx}deg) rotateY(${S.ry}deg)`;
+S.rx=lerp(S.rx,S.tx+S.sc*10,.12);S.ry=lerp(S.ry,S.ty+idle+(S.drag?0:S.hx*28)+S.sc*160,.12);
+obj.style.transform=`translateY(${fy}px) rotateX(${S.rx}deg) rotateY(${S.ry}deg)`;
 if(gl){const a=((S.ry%360)+540)%360-180;gl.style.setProperty('--gx',50-a*1.4+'%');gl.style.setProperty('--gy',30+S.rx*1.5+'%')}}
 requestAnimationFrame(f)})();return S}
 function tilts(root){if(!HOV||RM)return;root.querySelectorAll('.pt').forEach(p=>{const ob=p.querySelector('.ob'),c=ob.querySelector('.card');
