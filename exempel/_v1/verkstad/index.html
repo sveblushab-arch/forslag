@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verkstad Nordbro · Exempel från SveBlush</title><meta name="robots" content="noindex,nofollow"><style>:root{--bg:#e6f0fa;--card:#f7fbff;--main:#174a7c;--ink:#0f2f50;--mut:#5a7088;--line:rgba(23,74,124,.12);--acc:#2fd3a0;--onacc:#06281e;--fd:Sora,sans-serif;--fb:Manrope,sans-serif}.bk .card+.card{margin-top:10px}.bk label{display:block;font-size:12px;font-weight:700;color:#5a7088;margin-bottom:6px}.bk .sel{display:flex;justify-content:space-between;align-items:center;font-weight:700}.slots{display:flex;gap:8px;margin-top:4px}.slots span{flex:1;text-align:center;padding:10px 0;border-radius:12px;background:#e6f0fa;font-weight:700;font-size:14px}.slots .on{background:#2fd3a0;color:#06281e}.bk .tot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;color:#fff;font-weight:700}.bk .tot b{font-family:var(--fd);font-size:22px}
+@font-face{font-family:Brico;font-weight:700;src:url(../../f/bricolage-grotesque-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Brico;font-weight:800;src:url(../../f/bricolage-grotesque-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Sora;font-weight:700;src:url(../../f/sora-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Sora;font-weight:800;src:url(../../f/sora-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:500;src:url(../../f/manrope-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:600;src:url(../../f/manrope-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:700;src:url(../../f/manrope-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Geist;font-weight:500;src:url(../../f/geist-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Geist;font-weight:600;src:url(../../f/geist-sans-latin-600-normal.woff2) format('woff2')}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--fb);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.w{max-width:1120px;margin:0 auto;padding-inline:20px}
+h1,h2,h3{font-family:var(--fd);font-weight:800;letter-spacing:-.05em;line-height:.95;margin:0}
+.ex{display:block;text-align:center;font-size:12.5px;font-weight:700;padding:7px 12px;background:var(--main);color:var(--bg)}
+header{display:flex;align-items:center;gap:10px;height:64px}
+.logo{font-family:var(--fd);font-weight:800;font-size:21px;letter-spacing:-.04em;display:flex;align-items:center;gap:8px}
+.logo .i{width:24px;height:24px;color:var(--main)}
+.sp{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15.5px;white-space:nowrap;transition:transform 160ms cubic-bezier(.23,1,.32,1)}
+.btn:active{transform:scale(.97)}
+.btn.a{background:var(--acc);color:var(--onacc);box-shadow:0 10px 24px -12px var(--acc)}
+.btn.m{background:var(--main);color:var(--bg);min-height:40px;padding:0 16px;font-size:14px}
+.lk{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:var(--main)}
+.lk .i{width:18px;height:18px}
+.pill{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;padding:6px 13px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--main)}
+.pill .i{width:15px;height:15px}
+.hero{padding:22px 0 8px}
+.hero h1{font-size:clamp(50px,14.5vw,110px);margin-top:16px}
+.hero .lead{margin:14px 0 0;color:var(--mut);font-size:17px;font-weight:600;max-width:30ch}
+.bt{display:flex;gap:22px;align-items:center;margin-top:22px}
+.stage{margin-top:26px;border-radius:30px;background:var(--main);color:var(--bg);padding:22px;position:relative;overflow:hidden}
+.card{border-radius:20px;background:var(--card);color:var(--ink);padding:16px;box-shadow:0 20px 40px -24px rgba(0,0,0,.35)}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.trust div{display:flex;align-items:center;gap:9px;padding:12px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:13px;font-weight:700;line-height:1.25}
+.trust .i{color:var(--main);width:19px;height:19px}
+.sec{padding-top:76px}
+.sec h2{font-size:clamp(34px,9vw,56px)}
+.list{display:grid;gap:10px;margin-top:20px}
+.row{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:20px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.row b{display:block;font-weight:700}.row small{color:var(--mut);font-weight:600;font-size:13.5px}
+.row .pr{margin-left:auto;font-family:var(--fd);font-weight:800;font-size:18px;white-space:nowrap}
+.cta{margin-top:76px;border-radius:30px;background:var(--main);color:var(--bg);padding:30px 22px 34px}
+.cta h2{font-size:clamp(34px,9vw,54px)}
+.cta p{opacity:.72;font-weight:600;margin:10px 0 22px}
+.cta .row2{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:36px 0 40px;font-size:13px;color:var(--mut);font-weight:600}
+@media (min-width:900px){.w{padding-inline:32px}.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding-top:56px}.hero .stage{margin-top:0}.trust{grid-template-columns:repeat(4,1fr);grid-column:1/-1}.list{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<a class="ex" href="https://sveblush.shop/pages/hemsidor">Exempel från SveBlush · påhittat företag och exempelpriser</a>
+<div class="w">
+<header><span class="logo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15l1.5-5A2 2 0 0 1 7.4 8.5h9.2a2 2 0 0 1 1.9 1.5L20 15v3a1 1 0 0 1-1 1h-1.5a1 1 0 0 1-1-1v-1h-9v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><circle cx="7.5" cy="15" r="1"/><circle cx="16.5" cy="15" r="1"/></svg>Nordbro</span><span class="sp"></span><a class="btn m" href="#kontakt"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Ring verkstaden</a></header>
+<section class="hero"><div><span class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Fast pris innan vi börjar</span><h1>Fast pris på service.</h1><p class="lead">Boka service, däckbyte eller felsökning. Du får priset innan vi skruvar.</p>
+<div class="bt"><a class="btn a" href="#kontakt">Boka tid</a><a class="lk" href="#lista">Priser <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></div></div>
+<div class="stage"><div class="bk"><div class="card"><label>Tjänst</label><div class="sel">Liten service <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></div></div><div class="card"><label>Välj tid i morgon</label><div class="slots"><span>08:00</span><span class="on">10:30</span><span>13:00</span></div></div><div class="tot"><span>Fast pris</span><b>1 895 kr</b></div></div></div>
+<div class="trust"><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Fast pris innan jobbet</div><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Boka online</div><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15l1.5-5A2 2 0 0 1 7.4 8.5h9.2a2 2 0 0 1 1.9 1.5L20 15v3a1 1 0 0 1-1 1h-1.5a1 1 0 0 1-1-1v-1h-9v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><circle cx="7.5" cy="15" r="1"/><circle cx="16.5" cy="15" r="1"/></svg>Alla bilmärken</div><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Garanti på arbetet</div></div></section>
+<section class="sec" id="lista"><h2>Priser</h2><div class="list"><div class="row"><div><b>Liten service</b><small>Olja, filter, kontroll</small></div><span class="pr">1 895 kr</span></div><div class="row"><div><b>Däckbyte</b><small>Inkl. balansering</small></div><span class="pr">495 kr</span></div><div class="row"><div><b>Felsökning</b><small>Datorfelsökning</small></div><span class="pr">695 kr</span></div><div class="row"><div><b>Bromsar fram</b><small>Skivor och belägg</small></div><span class="pr">från 2 990 kr</span></div></div></section>
+<section class="cta" id="kontakt"><h2>Boka på en minut.</h2><p>Välj tjänst och tid, så bekräftar vi med sms.</p><div class="row2"><a class="btn a" href="#"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Ring verkstaden</a><a class="btn m" style="min-height:50px;background:var(--bg);color:var(--main)" href="#"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Hitta hit</a></div></section>
+<footer>Exempelsida av SveBlush. Företaget, priserna och texterna är påhittade för att visa hur en sida kan se ut.</footer>
+</div></body></html>
