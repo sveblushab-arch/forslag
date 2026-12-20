@@ -11,7 +11,7 @@ Lägg till en rad överst när sidan är byggd: `datum · slug · drag i några 
 - **Hårslingor två gånger samma dag (18 dec):** Hårporten och Finess fick båda tjänster som hårslingor/färgprov – olika färger och typsnitt, men samma slags drag. Nästa salong tar sitt drag från något annat än håret självt (plats, tid, deras egen skylt eller ett arbetsmoment).
 
 ## Logg (nyast överst)
-- 2026-12-20 · holuxa · deras glaskub-logga som 3D-glaskub man snurrar, Express Gävle–Sandviken som rutt-widget, fri frakt-mätare i korgen, deras egna produkter och typsnitt (Sora/Manrope) · mörk (#06050f) med lila/blå neon från loggan
+- 2026-12-20 · holuxa v3 · 60-30-10: kräm (#f6f2ea) 60, Holuxas marin (#0e193b) 30, violett (#6c47ff) 10 bara på köpknappar; deras ETB inne i glaskuben på marin scen med svävande pris + Köp, förtroenderad, frilagda produkter på krämvita scener, +-knapp på varje produkt · ljus
 - 2026-12-20 · beeezytcg v3 · filmisk planet-hero: jätterubrik med 3D-slab som bryter igenom texten, riktiga kortbilder (pokemontcg.io), slab-karusell, Twitch-spelare och sociala kanaler i varje del · mörk (#04060c) med blå horisont
 - 2026-12-20 · beeezytcg v2 · mörk hero med riktig 3D-slab (tjocklek, baksida, dra för att vända) + ljus galleri-butik som Arena Club/Alt, egna påhittade kortmotiv, nästan ingen text · mörk hero (#060b17) + ljus kall grå (#f2f4f8)
 - 2026-12-20 · beeezytcg · deras egna 13 PSA 10-slabs ur deras video som 3D-ring runt deras maskot, plus deras bordsfoto där varje kort är klickbart · mörk (#04070d, från loggans svarta grund)
