@@ -1,631 +1,637 @@
 {
- "24-flytt-stad-arboga": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-08",
-  "sidan_ned": "2026-12-22",
-  "elliot": {}
- },
- "4-vaggar-stockholm": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-11",
-  "sidan_ned": "2026-12-25",
-  "elliot": {}
- },
- "ab-kvalitet-akersberga": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-11",
-  "sidan_ned": "2026-12-25",
-  "elliot": {}
- },
- "adelof-stad-tranas": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-11",
-  "sidan_ned": "2026-12-25",
-  "elliot": {}
- },
- "adra-flytt-stad-uddevalla": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2026-12-31",
-  "elliot": {}
- },
- "all-stad-malmo": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-14",
-  "sidan_ned": "2026-12-28",
-  "elliot": {}
- },
- "alles-fonsterputs-varberg": {
-  "stage": "Väntar",
-  "notering": "Svag Lyft, ska inte skickas.",
-  "elliot": {}
- },
- "amg-bilservice-tygelsjo": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-07",
-  "sidan_ned": "2026-12-21",
-  "elliot": {}
- },
- "animefigurer": {
-  "stage": "Nej tack",
-  "notering": "Nej på hemsida 17 dec (ägaren har egen webbyrå). Högst ett videoerbjudande.",
-  "elliot": {}
- },
- "arts-tcg-boras": {
-  "stage": "Byggd",
-  "notering": "Förslag v2 live 17 dec. Elliot skickar DM själv. Pris ej satt.",
-  "elliot": {}
- },
- "asl-service-borlange": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-15",
-  "sidan_ned": "2026-12-29",
-  "elliot": {}
- },
- "atta-abrahim-kalltorp": {
-  "stage": "Svar",
-  "notering": "Sa ja 30 nov. Väntar på material (logga, bilder, namn).",
-  "sidan_ned": null,
-  "elliot": {}
- },
- "bb-stadservice-kungens-kurva": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-15",
-  "sidan_ned": "2026-12-29",
-  "elliot": {}
- },
- "bilverkstan-i-varnamo": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-09",
-  "sidan_ned": "2026-12-23",
-  "elliot": {}
- },
- "bjorns-autoservice-markaryd": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-08",
-  "sidan_ned": "2026-12-22",
-  "elliot": {}
- },
- "bostadsskotarna-uppsala": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-17",
-  "sidan_ned": "2026-12-31",
-  "notering": "Öppnade sidan 17 dec 09:48 från Uppsala. Ring 018-12 12 27.",
-  "elliot": {}
- },
- "bruzaholms-bil": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-11-30",
-  "sidan_ned": "2026-12-21",
-  "notering": "Öppnade sidan 30 nov. Ring.",
-  "elliot": {}
- },
- "clean-and-sweep-karlstad": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-08",
-  "sidan_ned": "2026-12-22",
-  "elliot": {}
- },
- "clean-choice-taby": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-14",
-  "sidan_ned": "2026-12-28",
-  "elliot": {}
- },
- "dackhuset-uppsala": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-10",
-  "sidan_ned": "2026-12-24",
-  "elliot": {}
- },
- "dackplus-kalix": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-09",
-  "sidan_ned": "2026-12-23",
-  "elliot": {}
- },
- "dalab-stad-halmstad": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-08",
-  "sidan_ned": "2026-12-22",
-  "elliot": {}
- },
- "di-mas-nacka": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-15",
-  "sidan_ned": "2026-12-29",
-  "elliot": {}
- },
- "dufab-hus-malmo": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-16",
-  "sidan_ned": "2026-12-30",
-  "elliot": {}
- },
- "eccellente-stad-och-flytt-staffanstorp": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "el-fast-goteborg": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-16",
-  "sidan_ned": "2026-12-30",
-  "elliot": {}
- },
- "el-strandh-vasterhaninge": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-16",
-  "sidan_ned": "2026-12-30",
-  "elliot": {}
- },
- "femettans-bilservice-hjo": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-09",
-  "sidan_ned": "2026-12-23",
-  "elliot": {}
- },
- "five-star-stad-lund": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-07",
-  "sidan_ned": "2026-12-21",
-  "elliot": {}
- },
- "flyinge-bil": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-08",
-  "sidan_ned": "2026-12-22",
-  "elliot": {}
- },
- "fonsterputskompaniet-molndal": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-14",
-  "sidan_ned": "2026-12-28",
-  "elliot": {}
- },
- "fordonscenter-surahammar": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-11-30",
-  "sidan_ned": "2026-12-21",
-  "notering": "Öppnade sidan 30 nov. Ring.",
-  "elliot": {}
- },
- "frisorerna-pa-garden-gavle": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "gefleborgs-flyttservice-gavle": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-16",
-  "sidan_ned": "2026-12-30",
-  "elliot": {}
- },
- "gottfridssons-borgholm": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-14",
-  "sidan_ned": "2026-12-28",
-  "elliot": {}
- },
- "gredox-tomelilla": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-16",
-  "sidan_ned": "2026-12-30",
-  "elliot": {}
- },
- "greenstadbyran-partille": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-16",
-  "sidan_ned": "2026-12-30",
-  "elliot": {}
- },
- "hair-creative-ornskoldsvik": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "hair-cut-gotland-visby": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "harporten-varberg": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "harteamet-sodertalje": {
-  "stage": "Avförd",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "notering": "Mejlet studsade 18 dec (adressen finns inte). Får ringas: 08-550 615 00.",
-  "elliot": {}
- },
- "hellstrom-bil-skorped": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-11-30",
-  "sidan_ned": "2026-12-21",
-  "notering": "Öppnade sidan 4 gånger. Ring först.",
-  "elliot": {}
- },
- "hobbyshopen-gavle": {
-  "stage": "Besök",
-  "notering": "Enskild firma, besöksläge. Betalningslänk finns.",
-  "elliot": {}
- },
- "homever-varmdo": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-16",
-  "sidan_ned": "2026-12-30",
-  "elliot": {}
- },
- "house-of-beauty-nykoping": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-09",
-  "sidan_ned": "2026-12-23",
-  "elliot": {}
- },
- "hs-stad-asarum": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "icon-halmstad": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "ita-elteknik-ekero": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-16",
-  "sidan_ned": "2026-12-30",
-  "elliot": {}
- },
- "jk-bilexperten-tranas": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-10",
-  "sidan_ned": "2026-12-24",
-  "elliot": {}
- },
- "johnnys-dackservice-hammaro": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-02",
-  "sidan_ned": "2026-12-23",
-  "notering": "Öppnade sidan 2 dec. Ring.",
-  "elliot": {}
- },
- "klart-rent-malmo": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-14",
-  "sidan_ned": "2026-12-28",
-  "notering": "Öppnade sidan 18 dec 12:06 från Malmö. Ring.",
-  "elliot": {}
- },
- "kronholms-bil-gummi-bergshamra": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-02",
-  "sidan_ned": "2026-12-23",
-  "notering": "Öppnade sidan 2 dec. Ring.",
-  "elliot": {}
- },
- "larssons-louge-gnesta": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-17",
-  "sidan_ned": "2026-12-31",
-  "elliot": {}
- },
- "ludvika-gummiverkstad": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-10",
-  "sidan_ned": "2026-12-24",
-  "elliot": {}
- },
- "lundby-stadhjalp-goteborg": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-14",
-  "sidan_ned": "2026-12-28",
-  "elliot": {}
- },
- "malmlings-bil-sater": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-10",
-  "sidan_ned": "2026-12-24",
-  "elliot": {}
- },
- "marielles-hudvard-sundsvall": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "marklunds-maleri-skelleftea": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-11",
-  "sidan_ned": "2026-12-25",
-  "elliot": {}
- },
- "maximalt-rent-helsingborg": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-17",
-  "sidan_ned": "2026-12-31",
-  "elliot": {}
- },
- "mdcards-gavle": {
-  "stage": "Kund",
-  "notering": "Betalade 8 dec (Stripe). Kvar: referens-ja, live-datum.",
-  "elliot": {}
- },
- "me-bilverkstad": {
-  "stage": "Referens",
-  "elliot": {}
- },
- "motala-cykelaffar": {
-  "stage": "Svar",
-  "skickat": "2026-12-07",
-  "sidan_ned": null,
-  "notering": "Sa ja 8 dec. Ring Mats 0141-21 18 89: tider, cykelmärken, egna bilder.",
-  "elliot": {}
- },
- "norrkoping-allstad": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-08",
-  "sidan_ned": "2026-12-22",
-  "elliot": {}
- },
- "norrkopings-cykel-motorcentrum": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-07",
-  "sidan_ned": "2026-12-21",
-  "elliot": {}
- },
- "operamini-gotene": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-11",
-  "sidan_ned": "2026-12-25",
-  "elliot": {}
- },
- "pedanten-boras": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-17",
-  "sidan_ned": "2026-12-31",
-  "elliot": {}
- },
- "polar-comfort-alvsbyn": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-15",
-  "sidan_ned": "2026-12-29",
-  "elliot": {}
- },
- "projektgruppen-sormland-strangnas": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-15",
-  "sidan_ned": "2026-12-29",
-  "elliot": {}
- },
- "putsade-fonster-lund": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-07",
-  "sidan_ned": "2026-12-21",
-  "elliot": {}
- },
- "rafals-bygg-sundsvall": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-07",
-  "sidan_ned": "2026-12-21",
-  "elliot": {}
- },
- "rammakaren-borensberg": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-08",
-  "sidan_ned": "2026-12-22",
-  "elliot": {}
- },
- "rendropp-handen": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-15",
-  "sidan_ned": "2026-12-29",
-  "elliot": {}
- },
- "rent-i-hoga-kusten-ullanger": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-11",
-  "sidan_ned": "2026-12-25",
-  "elliot": {}
- },
- "sala-motorcenter": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-10",
-  "sidan_ned": "2026-12-24",
-  "elliot": {}
- },
- "salong-finess-skovde": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "salong-skvallertorget-norrkoping": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "salt-studio-karlshamn": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2027-01-01",
-  "elliot": {}
- },
- "sarves-ulricehamn": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-11",
-  "sidan_ned": "2026-12-25",
-  "elliot": {}
- },
- "sbs-flytt-stad-kristianstad": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-15",
-  "sidan_ned": "2026-12-29",
-  "elliot": {}
- },
- "scent-of-clean-tenhult": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-11",
-  "sidan_ned": "2026-12-25",
-  "elliot": {}
- },
- "sedin-bygg-frolunda": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-11",
-  "sidan_ned": "2026-12-25",
-  "elliot": {}
- },
- "seniorproffsen-vasteras": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-16",
-  "sidan_ned": "2026-12-30",
-  "elliot": {}
- },
- "smidig-flytt-365-eskilstuna": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-15",
-  "sidan_ned": "2026-12-29",
-  "elliot": {}
- },
- "soders-bil-kristianstad": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-10",
-  "sidan_ned": "2026-12-24",
-  "elliot": {}
- },
- "solid-el-saltsjobaden": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-18",
-  "sidan_ned": "2026-12-31",
-  "elliot": {}
- },
- "stadservice-falkenberg": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-15",
-  "sidan_ned": "2026-12-29",
-  "elliot": {}
- },
- "stark-service-fonsterputs-hoganas": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-17",
-  "sidan_ned": "2026-12-31",
-  "elliot": {}
- },
- "svegs-bil-plat": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-11-25",
-  "notering": "Tråden har meddelanden som connectorn inte visar. Kolla i Gmail.",
-  "elliot": {}
- },
- "the-swedish-fish": {
-  "stage": "Byggd",
-  "notering": "Förslag live 17 dec (v4). Elliot skickar DM själv.",
-  "elliot": {}
- },
- "tms-allservice-virserum": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-17",
-  "sidan_ned": "2026-12-31",
-  "elliot": {}
- },
- "tristart-bilverkstad": {
-  "stage": "Svar",
-  "notering": "Intresserade efter samtal 7 dec.",
-  "sidan_ned": null,
-  "elliot": {}
- },
- "umea-cleaning-crew-umea": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-17",
-  "sidan_ned": "2026-12-31",
-  "elliot": {}
- },
- "valstadarna-enkoping": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-17",
-  "sidan_ned": "2026-12-31",
-  "elliot": {}
- },
- "varmlands-bilteknik-karlstad": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-10",
-  "sidan_ned": "2026-12-24",
-  "elliot": {}
- },
- "vasterdala-dack-dala-jarna": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-10",
-  "sidan_ned": "2026-12-24",
-  "elliot": {}
- },
- "victoria-golv-solna": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-14",
-  "sidan_ned": "2026-12-28",
-  "elliot": {}
- },
- "villoeco-marsta": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-14",
-  "sidan_ned": "2026-12-28",
-  "elliot": {}
- },
- "wahras-salong": {
-  "stage": "Referens",
-  "elliot": {}
- },
- "wallons-motor-kungsor": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-07",
-  "sidan_ned": "2026-12-21",
-  "elliot": {}
- },
- "wrandings-rormokeri-balsta": {
-  "stage": "Mejl skickat",
-  "skickat": "2026-12-14",
-  "sidan_ned": "2026-12-28",
-  "elliot": {}
- },
- "you-haircare-vaxjo": {
-  "stage": "Klar att skicka",
-  "byggd": "2026-12-21",
-  "lank": "https://forslag.sveblush.shop/you-haircare-vaxjo/#forslag",
-  "epost": "info@youhaircare.se",
-  "variant": "B",
-  "test": "pris-2",
-  "notering": "Lyft, Växjö. Köpsignal 6. Design DNA: deras färger. Drag: gången in i Blända passagen.",
-  "elliot": {}
- },
- "frisorerna-anne-co-borlange": {
-  "stage": "Klar att skicka",
-  "byggd": "2026-12-21",
-  "lank": "https://forslag.sveblush.shop/frisorerna-anne-co-borlange/#forslag",
-  "epost": "info@anneco.se",
-  "variant": "A",
-  "test": "pris-2",
-  "notering": "Lyft, Borlänge. Köpsignal 6. Design DNA: eget uttryck (ingen säker märkesfärg). Två salonger i samma AB (Sveagatan + Lilla Anne & Co), ingen franchise. Drag: vintermorgonen klockan sju.",
-  "elliot": {}
- },
- "ivans-salong-koping": {
-  "stage": "Klar att skicka",
-  "byggd": "2026-12-21",
-  "lank": "https://forslag.sveblush.shop/ivans-salong-koping/#forslag",
-  "epost": "ivans.salong@hotmail.com",
-  "variant": "B",
-  "test": "pris-2",
-  "notering": "Utan sida, Köping. Köpsignal 3 (svagast i dag, hotmail). Drag: gatuskylten Östra Långgatan 5.",
-  "elliot": {}
- }
+  "24-flytt-stad-arboga": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-08",
+    "sidan_ned": "2026-12-22",
+    "elliot": {}
+  },
+  "4-vaggar-stockholm": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-11",
+    "sidan_ned": "2026-12-25",
+    "elliot": {}
+  },
+  "ab-kvalitet-akersberga": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-11",
+    "sidan_ned": "2026-12-25",
+    "elliot": {}
+  },
+  "adelof-stad-tranas": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-11",
+    "sidan_ned": "2026-12-25",
+    "elliot": {}
+  },
+  "adra-flytt-stad-uddevalla": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2026-12-31",
+    "elliot": {}
+  },
+  "all-stad-malmo": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-14",
+    "sidan_ned": "2026-12-28",
+    "elliot": {}
+  },
+  "alles-fonsterputs-varberg": {
+    "stage": "Väntar",
+    "notering": "Svag Lyft, ska inte skickas.",
+    "elliot": {}
+  },
+  "amg-bilservice-tygelsjo": {
+    "stage": "Nej tack",
+    "skickat": "2026-12-07",
+    "sidan_ned": "2026-12-21",
+    "elliot": {},
+    "notering": "inget svar (sidan ned 21 dec)"
+  },
+  "animefigurer": {
+    "stage": "Nej tack",
+    "notering": "Nej på hemsida 17 dec (ägaren har egen webbyrå). Högst ett videoerbjudande.",
+    "elliot": {}
+  },
+  "arts-tcg-boras": {
+    "stage": "Byggd",
+    "notering": "Förslag v2 live 17 dec. Elliot skickar DM själv. Pris ej satt.",
+    "elliot": {}
+  },
+  "asl-service-borlange": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-15",
+    "sidan_ned": "2026-12-29",
+    "elliot": {}
+  },
+  "atta-abrahim-kalltorp": {
+    "stage": "Svar",
+    "notering": "Sa ja 30 nov. Väntar på material (logga, bilder, namn).",
+    "sidan_ned": null,
+    "elliot": {}
+  },
+  "bb-stadservice-kungens-kurva": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-15",
+    "sidan_ned": "2026-12-29",
+    "elliot": {}
+  },
+  "bilverkstan-i-varnamo": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-09",
+    "sidan_ned": "2026-12-23",
+    "elliot": {}
+  },
+  "bjorns-autoservice-markaryd": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-08",
+    "sidan_ned": "2026-12-22",
+    "elliot": {}
+  },
+  "bostadsskotarna-uppsala": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-17",
+    "sidan_ned": "2026-12-31",
+    "notering": "Öppnade sidan 17 dec 09:48 från Uppsala. Ring 018-12 12 27.",
+    "elliot": {}
+  },
+  "bruzaholms-bil": {
+    "stage": "Nej tack",
+    "skickat": "2026-11-30",
+    "sidan_ned": "2026-12-21",
+    "notering": "inget svar (sidan ned 21 dec); tidigare: Öppnade sidan 30 nov. Ring.",
+    "elliot": {}
+  },
+  "clean-and-sweep-karlstad": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-08",
+    "sidan_ned": "2026-12-22",
+    "elliot": {}
+  },
+  "clean-choice-taby": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-14",
+    "sidan_ned": "2026-12-28",
+    "elliot": {}
+  },
+  "dackhuset-uppsala": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-10",
+    "sidan_ned": "2026-12-24",
+    "elliot": {}
+  },
+  "dackplus-kalix": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-09",
+    "sidan_ned": "2026-12-23",
+    "elliot": {}
+  },
+  "dalab-stad-halmstad": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-08",
+    "sidan_ned": "2026-12-22",
+    "elliot": {}
+  },
+  "di-mas-nacka": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-15",
+    "sidan_ned": "2026-12-29",
+    "elliot": {}
+  },
+  "dufab-hus-malmo": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-16",
+    "sidan_ned": "2026-12-30",
+    "elliot": {}
+  },
+  "eccellente-stad-och-flytt-staffanstorp": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "el-fast-goteborg": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-16",
+    "sidan_ned": "2026-12-30",
+    "elliot": {}
+  },
+  "el-strandh-vasterhaninge": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-16",
+    "sidan_ned": "2026-12-30",
+    "elliot": {}
+  },
+  "femettans-bilservice-hjo": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-09",
+    "sidan_ned": "2026-12-23",
+    "elliot": {}
+  },
+  "five-star-stad-lund": {
+    "stage": "Nej tack",
+    "skickat": "2026-12-07",
+    "sidan_ned": "2026-12-21",
+    "elliot": {},
+    "notering": "inget svar (sidan ned 21 dec)"
+  },
+  "flyinge-bil": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-08",
+    "sidan_ned": "2026-12-22",
+    "elliot": {}
+  },
+  "fonsterputskompaniet-molndal": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-14",
+    "sidan_ned": "2026-12-28",
+    "elliot": {}
+  },
+  "fordonscenter-surahammar": {
+    "stage": "Nej tack",
+    "skickat": "2026-11-30",
+    "sidan_ned": "2026-12-21",
+    "notering": "inget svar (sidan ned 21 dec); tidigare: Öppnade sidan 30 nov. Ring.",
+    "elliot": {}
+  },
+  "frisorerna-pa-garden-gavle": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "gefleborgs-flyttservice-gavle": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-16",
+    "sidan_ned": "2026-12-30",
+    "elliot": {}
+  },
+  "gottfridssons-borgholm": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-14",
+    "sidan_ned": "2026-12-28",
+    "elliot": {}
+  },
+  "gredox-tomelilla": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-16",
+    "sidan_ned": "2026-12-30",
+    "elliot": {}
+  },
+  "greenstadbyran-partille": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-16",
+    "sidan_ned": "2026-12-30",
+    "elliot": {}
+  },
+  "hair-creative-ornskoldsvik": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "hair-cut-gotland-visby": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "harporten-varberg": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "harteamet-sodertalje": {
+    "stage": "Avförd",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "notering": "Mejlet studsade 18 dec (adressen finns inte). Får ringas: 08-550 615 00.",
+    "elliot": {}
+  },
+  "hellstrom-bil-skorped": {
+    "stage": "Nej tack",
+    "skickat": "2026-11-30",
+    "sidan_ned": "2026-12-21",
+    "notering": "inget svar (sidan ned 21 dec); tidigare: Öppnade sidan 4 gånger. Ring först.",
+    "elliot": {}
+  },
+  "hobbyshopen-gavle": {
+    "stage": "Besök",
+    "notering": "Enskild firma, besöksläge. Betalningslänk finns.",
+    "elliot": {}
+  },
+  "homever-varmdo": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-16",
+    "sidan_ned": "2026-12-30",
+    "elliot": {}
+  },
+  "house-of-beauty-nykoping": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-09",
+    "sidan_ned": "2026-12-23",
+    "elliot": {}
+  },
+  "hs-stad-asarum": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "icon-halmstad": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "ita-elteknik-ekero": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-16",
+    "sidan_ned": "2026-12-30",
+    "elliot": {}
+  },
+  "jk-bilexperten-tranas": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-10",
+    "sidan_ned": "2026-12-24",
+    "elliot": {}
+  },
+  "johnnys-dackservice-hammaro": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-02",
+    "sidan_ned": "2026-12-23",
+    "notering": "Öppnade sidan 2 dec. Ring.",
+    "elliot": {}
+  },
+  "klart-rent-malmo": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-14",
+    "sidan_ned": "2026-12-28",
+    "notering": "Öppnade sidan 18 dec 12:06 från Malmö. Ring.",
+    "elliot": {}
+  },
+  "kronholms-bil-gummi-bergshamra": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-02",
+    "sidan_ned": "2026-12-23",
+    "notering": "Öppnade sidan 2 dec. Ring.",
+    "elliot": {}
+  },
+  "larssons-louge-gnesta": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-17",
+    "sidan_ned": "2026-12-31",
+    "elliot": {}
+  },
+  "ludvika-gummiverkstad": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-10",
+    "sidan_ned": "2026-12-24",
+    "elliot": {}
+  },
+  "lundby-stadhjalp-goteborg": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-14",
+    "sidan_ned": "2026-12-28",
+    "elliot": {}
+  },
+  "malmlings-bil-sater": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-10",
+    "sidan_ned": "2026-12-24",
+    "elliot": {}
+  },
+  "marielles-hudvard-sundsvall": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "marklunds-maleri-skelleftea": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-11",
+    "sidan_ned": "2026-12-25",
+    "elliot": {}
+  },
+  "maximalt-rent-helsingborg": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-17",
+    "sidan_ned": "2026-12-31",
+    "elliot": {}
+  },
+  "mdcards-gavle": {
+    "stage": "Kund",
+    "notering": "Betalade 8 dec (Stripe). Kvar: referens-ja, live-datum.",
+    "elliot": {}
+  },
+  "me-bilverkstad": {
+    "stage": "Referens",
+    "elliot": {}
+  },
+  "motala-cykelaffar": {
+    "stage": "Svar",
+    "skickat": "2026-12-07",
+    "sidan_ned": null,
+    "notering": "Sa ja 8 dec. Ring Mats 0141-21 18 89: tider, cykelmärken, egna bilder.",
+    "elliot": {}
+  },
+  "norrkoping-allstad": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-08",
+    "sidan_ned": "2026-12-22",
+    "elliot": {}
+  },
+  "norrkopings-cykel-motorcentrum": {
+    "stage": "Nej tack",
+    "skickat": "2026-12-07",
+    "sidan_ned": "2026-12-21",
+    "elliot": {},
+    "notering": "inget svar (sidan ned 21 dec)"
+  },
+  "operamini-gotene": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-11",
+    "sidan_ned": "2026-12-25",
+    "elliot": {}
+  },
+  "pedanten-boras": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-17",
+    "sidan_ned": "2026-12-31",
+    "elliot": {}
+  },
+  "polar-comfort-alvsbyn": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-15",
+    "sidan_ned": "2026-12-29",
+    "elliot": {}
+  },
+  "projektgruppen-sormland-strangnas": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-15",
+    "sidan_ned": "2026-12-29",
+    "elliot": {}
+  },
+  "putsade-fonster-lund": {
+    "stage": "Nej tack",
+    "skickat": "2026-12-07",
+    "sidan_ned": "2026-12-21",
+    "elliot": {},
+    "notering": "inget svar (sidan ned 21 dec)"
+  },
+  "rafals-bygg-sundsvall": {
+    "stage": "Nej tack",
+    "skickat": "2026-12-07",
+    "sidan_ned": "2026-12-21",
+    "elliot": {},
+    "notering": "inget svar (sidan ned 21 dec)"
+  },
+  "rammakaren-borensberg": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-08",
+    "sidan_ned": "2026-12-22",
+    "elliot": {}
+  },
+  "rendropp-handen": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-15",
+    "sidan_ned": "2026-12-29",
+    "elliot": {}
+  },
+  "rent-i-hoga-kusten-ullanger": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-11",
+    "sidan_ned": "2026-12-25",
+    "elliot": {}
+  },
+  "sala-motorcenter": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-10",
+    "sidan_ned": "2026-12-24",
+    "elliot": {}
+  },
+  "salong-finess-skovde": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "salong-skvallertorget-norrkoping": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "salt-studio-karlshamn": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2027-01-01",
+    "elliot": {}
+  },
+  "sarves-ulricehamn": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-11",
+    "sidan_ned": "2026-12-25",
+    "elliot": {}
+  },
+  "sbs-flytt-stad-kristianstad": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-15",
+    "sidan_ned": "2026-12-29",
+    "elliot": {}
+  },
+  "scent-of-clean-tenhult": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-11",
+    "sidan_ned": "2026-12-25",
+    "elliot": {}
+  },
+  "sedin-bygg-frolunda": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-11",
+    "sidan_ned": "2026-12-25",
+    "elliot": {}
+  },
+  "seniorproffsen-vasteras": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-16",
+    "sidan_ned": "2026-12-30",
+    "elliot": {}
+  },
+  "smidig-flytt-365-eskilstuna": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-15",
+    "sidan_ned": "2026-12-29",
+    "elliot": {}
+  },
+  "soders-bil-kristianstad": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-10",
+    "sidan_ned": "2026-12-24",
+    "elliot": {}
+  },
+  "solid-el-saltsjobaden": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-18",
+    "sidan_ned": "2026-12-31",
+    "elliot": {}
+  },
+  "stadservice-falkenberg": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-15",
+    "sidan_ned": "2026-12-29",
+    "elliot": {}
+  },
+  "stark-service-fonsterputs-hoganas": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-17",
+    "sidan_ned": "2026-12-31",
+    "elliot": {}
+  },
+  "svegs-bil-plat": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-11-25",
+    "notering": "Tråden har meddelanden som connectorn inte visar. Kolla i Gmail.",
+    "elliot": {}
+  },
+  "the-swedish-fish": {
+    "stage": "Byggd",
+    "notering": "Förslag live 17 dec (v4). Elliot skickar DM själv.",
+    "elliot": {}
+  },
+  "tms-allservice-virserum": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-17",
+    "sidan_ned": "2026-12-31",
+    "elliot": {}
+  },
+  "tristart-bilverkstad": {
+    "stage": "Svar",
+    "notering": "Intresserade efter samtal 7 dec.",
+    "sidan_ned": null,
+    "elliot": {}
+  },
+  "umea-cleaning-crew-umea": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-17",
+    "sidan_ned": "2026-12-31",
+    "elliot": {}
+  },
+  "valstadarna-enkoping": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-17",
+    "sidan_ned": "2026-12-31",
+    "elliot": {}
+  },
+  "varmlands-bilteknik-karlstad": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-10",
+    "sidan_ned": "2026-12-24",
+    "elliot": {}
+  },
+  "vasterdala-dack-dala-jarna": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-10",
+    "sidan_ned": "2026-12-24",
+    "elliot": {}
+  },
+  "victoria-golv-solna": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-14",
+    "sidan_ned": "2026-12-28",
+    "elliot": {}
+  },
+  "villoeco-marsta": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-14",
+    "sidan_ned": "2026-12-28",
+    "elliot": {}
+  },
+  "wahras-salong": {
+    "stage": "Referens",
+    "elliot": {}
+  },
+  "wallons-motor-kungsor": {
+    "stage": "Nej tack",
+    "skickat": "2026-12-07",
+    "sidan_ned": "2026-12-21",
+    "elliot": {},
+    "notering": "inget svar (sidan ned 21 dec)"
+  },
+  "wrandings-rormokeri-balsta": {
+    "stage": "Mejl skickat",
+    "skickat": "2026-12-14",
+    "sidan_ned": "2026-12-28",
+    "elliot": {}
+  },
+  "you-haircare-vaxjo": {
+    "stage": "Klar att skicka",
+    "byggd": "2026-12-21",
+    "lank": "https://forslag.sveblush.shop/you-haircare-vaxjo/#forslag",
+    "epost": "info@youhaircare.se",
+    "variant": "B",
+    "test": "pris-2",
+    "notering": "Lyft, Växjö. Köpsignal 6. Design DNA: deras färger. Drag: gången in i Blända passagen. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat.",
+    "elliot": {}
+  },
+  "frisorerna-anne-co-borlange": {
+    "stage": "Klar att skicka",
+    "byggd": "2026-12-21",
+    "lank": "https://forslag.sveblush.shop/frisorerna-anne-co-borlange/#forslag",
+    "epost": "info@anneco.se",
+    "variant": "A",
+    "test": "pris-2",
+    "notering": "Lyft, Borlänge. Köpsignal 6. Design DNA: eget uttryck (ingen säker märkesfärg). Två salonger i samma AB (Sveagatan + Lilla Anne & Co), ingen franchise. Drag: vintermorgonen klockan sju. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat.",
+    "elliot": {}
+  },
+  "ivans-salong-koping": {
+    "stage": "Klar att skicka",
+    "byggd": "2026-12-21",
+    "lank": "https://forslag.sveblush.shop/ivans-salong-koping/#forslag",
+    "epost": "ivans.salong@hotmail.com",
+    "variant": "B",
+    "test": "pris-2",
+    "notering": "Utan sida, Köping. Köpsignal 3 (svagast i dag, hotmail). Drag: gatuskylten Östra Långgatan 5. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat.",
+    "elliot": {}
+  }
 }
