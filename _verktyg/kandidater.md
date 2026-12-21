@@ -1,6 +1,27 @@
 # Kandidatkö – leads som bara saknar 1–3 kontroller
 
 
+## Del A 21 dec 03:23 – 3 byggda (salong, v.52), pris-2 B,A,B → nästa nya lead: A
+Byggda: You Haircare (Växjö, Lyft), Frisörerna Anne & Co (Borlänge, Lyft, två salonger i samma AB), Ivans salong (Köping, utan sida, köpsignal 3).
+**Lärdom 21 dec:** frisör i större orter är nu i stort sett genomskannat (18 + 21 dec). Salonger med egen sajt har oftast modern sajt (sajtkoll 0–1); de utan domän är oftast enskild firma. allabolag /what/"<bransch> <ort>" ger AB/HB med omsättning i ett anrop – använd det FÖRE Bokadirekt. Grepa kandidater.md innan en profil hämtas.
+Skannat 21 dec: Bokadirekt /skonhet/hassleholm, /naglar/ostersund, /barber/lulea, frisör Växjö/Kalmar/Linköping/Oskarshamn/Ljungby, Borlänge/Köping/Sala/Arvika.
+
+### Nästan klara 21 dec (en sak saknas)
+- **Glow i Blekinge AB, Ronneby** (Bokadirekt 4,8/1 331, glowiblekinge@gmail.com, 0457-100 36, oms 1 305 tkr). one.com-sajt glowblekinge.se: kontaktikonerna länkar till mallplatshållare `tel:#phoneNumber`, `#addressUrl`, `mailto:#contactEmail`; inga tider på sajten. Sajtkoll 1 men tel-länken är en stark brist (räkna för hand). → troligen bygg nästa gång.
+- **Köpmangatan 4, Oskarshamn** (4,9/1 780, salongen@kopmangatan4.se, 0491-149 46): stark brist onsdag 09–18 på sajten mot 08–18 på Bokadirekt. SAKNAS: bolagsform.
+- **Salong Färg & Form, Arvika** (4,9/2 034, salongfargform@hotmail.com, AB, oms 622 tkr, 0 anställda): oklart vilket bolag som tar betalt. Utan sida.
+- **Frisörverkstan Af Sjövik, Karlskrona** (4,7/1 027, frisorverkstan@gmail.com, ingen sajt): bolagsform okänd, två olika adresser på profilen.
+- **Lindström Barbershop, Kalmar**: fortfarande bara svaga brister (©2019, motstridiga produktmärken). Lyft svag.
+- Salong Söder Eslöv AB (4,9/1 119, Wix, sajtkoll 0) och Hudvårdscenter Ystad AB (4,8/3 401, modern sajt): Lyft svag.
+- Ej kollade: Köping (Köpings första barbershop, Gentlemen Barbershop), Sala City Barber, Arvika Salong Gossip, Borlänge (Ecostudion, Amandas salong, Frisörkojan, Hår2o, F R I D A), Växjö naglar (ML Beauty Academy, The House Of Beauty, Center Nail & Spa, Majestic Spa AB), Linköping (Hårfixarna, Salong Madona, StudioL2, Iconic, Beauty Sky AB), Umeå Pia Stylist, Trelleborg Demi Hudvårdssalong, Luleå MG hudvård/Care Clinic, Karlskrona Pernillas Massage & Spa.
+
+### Bortvalda 21 dec (sök inte igen)
+- EF eller EF+AB med samma namn: Vaxjo Elite Brows and Beauty, Glowing Health by Sandra (Östersund), Lilla Skönhetssalongen (Östersund), Salong Diamontre och BeautyExpert (Hässleholm), Gröna Ebba (Trelleborg), Laodicea (Falun).
+- Kedja/flera orter: Skin Clinic Östersund, Beauty bar Östersund, Behandlingscentret Luleå, Sotlugg o Linlugg (Borlänge), Elena's Clinic (Hässleholm + Halmstad).
+- Modern sajt (sajtkoll 0–1): Skin&Care och Hud i Balans (Ystad), Azalea och Skönhetscenter (Östersund), Qarma, Solrosen, Lavendelns Minispa (Karlskrona), Style Hair & Face (Eslöv), Studio Cat Eye, Hudologen (Ängelholm), Aqua Spa (Skellefteå), Hud i Harmoni (Umeå), Lindas Beautycenter (Sala).
+- Övrigt: Skarp Hårhantverk Arvika (inga tider, adress i Åre), Linlugg Sala (tar inte nya kunder), Salong 23 Köping (ingen e-post), Andrum Östersund (sajt nere, tider "varierande"), Studio 4nio Ronneby (403, ingen e-post).
+
+
 ## Del A 18 dec 03:23 – 12 byggda (+ Solid El, Adra från 17 dec em), pris-2 A,B,A,B,A,B,A,B,A,B,B,A → nästa nya lead: B
 **Lärdom 18 dec:** vanlig curl via proxyn når bokadirekt.se, reco.se, hitta.se, allabolag.se (enstaka anrop – parallella ger 403) och de flesta egna sajter; WebFetch nekades nästan hela körningen. Bokadirekts sidkod anger bolaget som tar betalt per tjänst → allabolag = bolagsform på ett anrop. Salonger på Bokadirekt gav 7 av 9 leads; städ föll oftast på saknade tider eller moderna sajter. Hämta med curl --compressed (gzip gav falskt ej_mobil); sajtkoll.py rättad 18 dec för viewport utan citattecken, CSS-färger som telefonnummer och gzip.
 Byggda: Hårporten (Varberg), ICON (Halmstad), Salong Finess (Skövde), Frisörerna på Gården (Gävle), Salong Skvallertorget (Norrköping), Hair Cut Gotland (Visby), Marielles Hudvård (Sundsvall), Hårteamet (Södertälje), Salt Studio (Karlshamn), Hair Creative (Örnsköldsvik), Eccellente Städ & Flytt (Staffanstorp), H&S Städ (Asarum).

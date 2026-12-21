@@ -1,0 +1,281 @@
+{
+  "slug": "frisorerna-anne-co-borlange",
+  "namn": "Frisörerna Anne & Co",
+  "bolag": "Frisörerna Anne & Co Aktiebolag",
+  "bolagsform": "AB",
+  "logo": [
+    "Anne",
+    "& Co"
+  ],
+  "tema": "salong",
+  "schemaTyp": "HairSalon",
+  "adress": "Sveagatan 6",
+  "postnr": "784 33",
+  "stad": "Borlänge",
+  "telefon": "0243-802 77",
+  "telefonIntl": "+4624380277",
+  "bokning": "https://www.bokadirekt.se/places/frisorerna-anne-co-42372",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Bokadirekt",
+      "snitt": "4,9",
+      "antal": "5 121 betyg"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      7.5,
+      20
+    ],
+    [
+      "Tisdag",
+      7.5,
+      20
+    ],
+    [
+      "Onsdag",
+      7,
+      20
+    ],
+    [
+      "Torsdag",
+      7.5,
+      20
+    ],
+    [
+      "Fredag",
+      7,
+      17
+    ],
+    [
+      "Lördag",
+      9,
+      14
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Klippning": [
+      [
+        "Klippning",
+        "30 min",
+        "625 kr"
+      ],
+      [
+        "Klippning",
+        "45 min",
+        "725 kr"
+      ],
+      [
+        "Klippning",
+        "60 min",
+        "825 kr"
+      ],
+      [
+        "Klippning och brynfärgning",
+        "60 min",
+        "1 015 kr"
+      ],
+      [
+        "Maskinklippning",
+        "15 min",
+        "335 kr"
+      ],
+      [
+        "Texturerat hår",
+        "45 min",
+        "från 725 kr"
+      ],
+      [
+        "Texturerat hår",
+        "75 min",
+        "från 895 kr"
+      ]
+    ],
+    "Barn": [
+      [
+        "Barnklippning 0–6 år",
+        "30 min",
+        "425 kr"
+      ],
+      [
+        "Barnklippning 7–12 år",
+        "30 min",
+        "525 kr"
+      ],
+      [
+        "Barnklippning 7–12 år, extra tid",
+        "45 min",
+        "525 kr"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,9",
+      "titel": "på Bokadirekt",
+      "text": "Snittbetyg från 5 121 betyg."
+    },
+    {
+      "big": "07",
+      "titel": "onsdag och fredag",
+      "text": "Vi öppnar klockan sju två dagar i veckan, 07:30 de andra vardagarna."
+    },
+    {
+      "big": "3",
+      "titel": "mästarbrev",
+      "text": "Tre av våra frisörer har mästarbrev."
+    }
+  ],
+  "faq": [
+    [
+      "Hur tidigt öppnar ni?",
+      "07 på onsdagar och fredagar, 07:30 måndag, tisdag och torsdag. Lördagar 09–14."
+    ],
+    [
+      "Kostar det mer på kvällen?",
+      "Efter 18 på vardagar och hela lördagen tillkommer 20 kr per kvart."
+    ],
+    [
+      "Hur avbokar jag?",
+      "Hör av dig senast 24 timmar innan. Senare avbokning debiteras med halva priset."
+    ],
+    [
+      "Hur bokar jag?",
+      "På Bokadirekt, där ser du lediga tider och priser. Du kan också ringa oss."
+    ]
+  ],
+  "seo": {
+    "title": "Frisörerna Anne & Co – frisör på Sveagatan i Borlänge",
+    "description": "Frisör på Sveagatan 6 i Borlänge. Klippning, färg, peruker, hårförlängning och Head Spa. Öppet från 07 onsdag och fredag. 4,9 på Bokadirekt med 5 121 betyg."
+  },
+  "text": {
+    "navTjanster": "Priser",
+    "tjanstRubrik": "Klippning",
+    "prisNot": "Priser och tider enligt Bokadirekt. Lediga tider ser du när du bokar.",
+    "tjanstCta": "Boka tid",
+    "enhet": "klippning",
+    "enhetPlural": "klippningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför bokar Borlänge oss",
+    "varforRubrik": "4,9 på Bokadirekt med 5 121 betyg",
+    "kontaktRubrik": "Boka din tid",
+    "kontaktText": "Boka på Bokadirekt eller ring oss. Onsdag och fredag öppnar vi 07.",
+    "rubrik": "Frisörerna på Sveagatan, öppet före jobbet",
+    "ingress": "Klippning, färg, peruker och Head Spa på Sveagatan 6 i Borlänge. 4,9 på Bokadirekt med 5 121 betyg.",
+    "pitchRubrik": "Anne & Co, 5 121 betyg, men två tider stämmer inte",
+    "pitchIngress": "Ni har redan det svåraste: nöjda kunder. Den här versionen är redan byggd och kan ersätta den nuvarande inom 7 dagar, och ni behåller adressen och e-posten."
+  },
+  "pitch": {
+    "snittpris": 625,
+    "doman": "anneco.se",
+    "idag": [
+      "Onsdag 08 på hemsidan, 07 i bokningen",
+      "Fredag 07:30 på hemsidan, 07 i bokningen",
+      "Semesterstängt v29–30 överst bland nyheterna",
+      "Telefonnumret går inte att trycka på"
+    ],
+    "medSida": [
+      "Samma tider som bokningen",
+      "Morgontiderna syns direkt",
+      "Bara det som gäller nu",
+      "Ring med ett tryck"
+    ]
+  },
+  "mejl": {
+    "till": "info@anneco.se",
+    "hej": "Frisörerna Anne & Co",
+    "ert": "salongen",
+    "iakttagelse": "Ni har 4,9 på Bokadirekt med 5 121 betyg.",
+    "problem": "Men på er hemsida finns två saker som kan kosta er kunder.",
+    "svagheter": [
+      {
+        "brist": "Hemsidan säger 08 på onsdagar, bokningen 07",
+        "forbattring": "Den nya visar rätt tider",
+        "kalla": "anneco.se startsida 21 dec 'Onsdag: 08:00-20:00' och 'Fredag: 07:30-17:00'; Bokadirekt 21 dec onsdag 07:00–20:00 och fredag 07:00–17:00",
+        "styrka": "stark"
+      },
+      {
+        "brist": "Översta nyheten är semesterstängt vecka 29–30",
+        "forbattring": "Den nya visar det som gäller nu",
+        "kalla": "anneco.se startsida 21 dec, första nyheten under NYHETER: 'SEMESTERSTÄNGT V29-V30' och 'Vi håller semesterstängt under vecka 29–30.'",
+        "styrka": "stark"
+      }
+    ],
+    "nyttVarde": "En sak till: telefonnumret 0243-802 77 på er hemsida går inte att trycka på i mobilen. På den nya ringer kunden er med ett tryck.",
+    "adressKalla": "er egen hemsida och er Bokadirekt-profil",
+    "fordelar": [
+      [
+        "Rätt tider",
+        "Samma som på Bokadirekt."
+      ],
+      [
+        "Morgnarna syns",
+        "Öppet från 07 onsdag och fredag."
+      ],
+      [
+        "Ring med ett tryck",
+        "Numret går att trycka på i mobilen."
+      ],
+      [
+        "Ni behåller adressen",
+        "Samma adress och e-post som i dag."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Frisörerna Anne & Co, jag har byggt en hemsida åt er",
+    "variant": "A",
+    "test": "pris-2",
+    "psDatum": "4 januari"
+  },
+  "kallor": [
+    "https://www.bokadirekt.se/places/frisorerna-anne-co-42372 (Apify web-fetch 21 dec: jsonLd med e-post info@anneco.se och telefon 0243-802 77, öppettider, tjänster och priser, 4,9 med 5 121 betyg, pristillägg efter 18 och avbokningsregel)",
+    "https://www.anneco.se/ (Apify web-fetch 21 dec: öppettider, nyheter, text om salongen, Lilla Anne & Co på Tunagatan 25; telefon 0243-802 77 som text utan tel-länk)",
+    "allabolag.se Frisörerna Anne & Co Aktiebolag (Aktiebolag, Sveagatan 6 Borlänge, oms 2025 8 138 tkr, 7 anställda; inget EF med samma namn)",
+    "Firecrawl branding 21 dec (salvia #778773/#a1b09c, Cormorant + Open Sans)"
+  ],
+  "status": {
+    "byggd": "2026-12-21",
+    "kopsignal": 6,
+    "signaler": "+2 5 121 betyg på Bokadirekt; +2 spretig info (onsdag och fredag öppnar 07 enligt Bokadirekt men 08 och 07:30 enligt sajten, semesterstängt v29–30 kvar som första nyhet i december); +1 digitalt aktiv (Head Spa nyöppnat och nyhet på sajten); +1 kunder bokar själva (Bokadirekt)",
+    "variant": "A"
+  },
+  "typ": "lyft",
+  "befintligSajt": {
+    "url": "https://www.anneco.se/",
+    "poang": 4,
+    "kontrollerad": "2026-12-21",
+    "brister": [
+      "fel_info (onsdag 08:00 och fredag 07:30 på sajten, Bokadirekt 07:00 båda dagarna) – 2 p, manuellt",
+      "gammal_info (SEMESTERSTÄNGT V29-V30 är första nyheten på startsidan i december) – 1 p, manuellt",
+      "tel_ej_lank (0243-802 77 är bara text och meta format-detection telephone=no stänger av tryck-för-att-ringa) – 1 p, manuellt",
+      "zoom_last (viewport maximum-scale=1, user-scalable=0) – 0 p",
+      "OBS: sajtkoll.py gav 0 (bara kodsynliga brister); poängen är satt manuellt efter jämförelse med Bokadirekt, som för salt-studio-karlshamn"
+    ]
+  },
+  "underlag": {
+    "om": "Frisörsalong på Sveagatan 6 i Borlänge: klippning, färg, permanent, peruker med rådgivning i eget rum, Head Spa (nyöppnat), hårförlängning Great Lengths och Hair Talk/BHBD. Över 30 års erfarenhet, tre frisörer med mästarbrev (sajten). Andra salong Lilla Anne & Co på Tunagatan 25, samma bolag. Frisörerna Anne & Co Aktiebolag, oms 2025 8 138 tkr, 7 anställda (allabolag).",
+    "orter": "Borlänge (Sveagatan 6; Lilla Anne & Co på Tunagatan 25)",
+    "personer": "Inga namn används på sidan",
+    "varumarke": "Salvia #778773 och #a1b09c, Cormorant + Open Sans (Firecrawl branding 21 dec; stil_fran_sajt.py: ingen säker märkesfärg, säkerhet 0,69, inget stil-block)"
+  },
+  "personlig": {
+    "koncept": "Anne & Co öppnar klockan sju på onsdagar och fredagar och halv åtta tre dagar till, så sidan är en vintermorgon i Borlänge: mörkblå gryning, ett stort 07:00 och en låg sol över deras salviagröna åsar, med Bokadirekts tider direkt efter.",
+    "drag": "vintermorgonen klockan sju på Sveagatan",
+    "rubrikfont": "DM Serif Display",
+    "brodfont": "Work Sans",
+    "acc": "#a1b09c",
+    "bg": "#161c2e",
+    "hero": "B-gryning: stort 07:00 med låg sol och salviagröna åsar",
+    "knapp": "#a1b09c",
+    "jamfordMed": "salt-studio-karlshamn"
+  }
+}
