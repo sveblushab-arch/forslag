@@ -18,10 +18,11 @@
   "elliot": {}
  },
  "adelof-stad-tranas": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-11",
   "sidan_ned": "2026-12-25",
-  "elliot": {}
+  "elliot": {},
+  "notering": "Svarade nej tack 21 dec (på påminnelse 2). Spärrad, sidan ned."
  },
  "adra-flytt-stad-uddevalla": {
   "stage": "Mejl skickat",
@@ -611,7 +612,7 @@
   "epost": "info@youhaircare.se",
   "variant": "B",
   "test": "pris-2",
-  "notering": "Lyft, Växjö. Köpsignal 6. Design DNA: deras färger. Drag: gången in i Blända passagen. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat.",
+  "notering": "Lyft, Växjö. Köpsignal 6. Design DNA: deras färger. Drag: gången in i Blända passagen. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen.",
   "elliot": {}
  },
  "frisorerna-anne-co-borlange": {
@@ -621,7 +622,7 @@
   "epost": "info@anneco.se",
   "variant": "A",
   "test": "pris-2",
-  "notering": "Lyft, Borlänge. Köpsignal 6. Design DNA: eget uttryck (ingen säker märkesfärg). Två salonger i samma AB (Sveagatan + Lilla Anne & Co), ingen franchise. Drag: vintermorgonen klockan sju. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat.",
+  "notering": "Lyft, Borlänge. Köpsignal 6. Design DNA: eget uttryck (ingen säker märkesfärg). Två salonger i samma AB (Sveagatan + Lilla Anne & Co), ingen franchise. Drag: vintermorgonen klockan sju. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen.",
   "elliot": {}
  },
  "ivans-salong-koping": {
@@ -631,7 +632,7 @@
   "epost": "ivans.salong@hotmail.com",
   "variant": "B",
   "test": "pris-2",
-  "notering": "Utan sida, Köping. Köpsignal 3 (svagast i dag, hotmail). Drag: gatuskylten Östra Långgatan 5. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat.",
+  "notering": "Utan sida, Köping. Köpsignal 3 (svagast i dag, hotmail). Drag: gatuskylten Östra Långgatan 5. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen.",
   "elliot": {}
  }
 }
