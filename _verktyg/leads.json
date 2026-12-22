@@ -1,9 +1,10 @@
 {
  "24-flytt-stad-arboga": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-08",
   "sidan_ned": "2026-12-22",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 22 dec)"
  },
  "4-vaggar-stockholm": {
   "stage": "Mejl skickat",
@@ -83,10 +84,11 @@
   "elliot": {}
  },
  "bjorns-autoservice-markaryd": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-08",
   "sidan_ned": "2026-12-22",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 22 dec)"
  },
  "bostadsskotarna-uppsala": {
   "stage": "Mejl skickat",
@@ -103,10 +105,11 @@
   "elliot": {}
  },
  "clean-and-sweep-karlstad": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-08",
   "sidan_ned": "2026-12-22",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 22 dec)"
  },
  "clean-choice-taby": {
   "stage": "Mejl skickat",
@@ -127,10 +130,11 @@
   "elliot": {}
  },
  "dalab-stad-halmstad": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-08",
   "sidan_ned": "2026-12-22",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 22 dec)"
  },
  "di-mas-nacka": {
   "stage": "Mejl skickat",
@@ -176,10 +180,11 @@
   "notering": "inget svar (sidan ned 21 dec)"
  },
  "flyinge-bil": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-08",
   "sidan_ned": "2026-12-22",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 22 dec)"
  },
  "fonsterputskompaniet-molndal": {
   "stage": "Mejl skickat",
@@ -283,7 +288,8 @@
   "stage": "Mejl skickat",
   "skickat": "2026-12-18",
   "sidan_ned": "2027-01-01",
-  "elliot": {}
+  "elliot": {},
+  "notering": "P1 22 dec stoppad: sista_kontroll tolkar kodresten \"? } ?>\" i mejl2 som platshållare. Skrivs om eller skickas för hand."
  },
  "ita-elteknik-ekero": {
   "stage": "Mejl skickat",
@@ -377,10 +383,11 @@
   "elliot": {}
  },
  "norrkoping-allstad": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-08",
   "sidan_ned": "2026-12-22",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 22 dec)"
  },
  "norrkopings-cykel-motorcentrum": {
   "stage": "Nej tack",
@@ -428,10 +435,11 @@
   "notering": "inget svar (sidan ned 21 dec)"
  },
  "rammakaren-borensberg": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-08",
   "sidan_ned": "2026-12-22",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 22 dec)"
  },
  "rendropp-handen": {
   "stage": "Mejl skickat",
@@ -613,7 +621,7 @@
   "epost": "info@youhaircare.se",
   "variant": "B",
   "test": "pris-2",
-  "notering": "Lyft, Växjö. Köpsignal 6. Design DNA: deras färger. Drag: gången in i Blända passagen. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen.",
+  "notering": "Lyft, Växjö. Köpsignal 6. Design DNA: deras färger. Drag: gången in i Blända passagen. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen. 22 dec 09:23: 404 igen.",
   "elliot": {}
  },
  "frisorerna-anne-co-borlange": {
@@ -623,7 +631,7 @@
   "epost": "info@anneco.se",
   "variant": "A",
   "test": "pris-2",
-  "notering": "Lyft, Borlänge. Köpsignal 6. Design DNA: eget uttryck (ingen säker märkesfärg). Två salonger i samma AB (Sveagatan + Lilla Anne & Co), ingen franchise. Drag: vintermorgonen klockan sju. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen.",
+  "notering": "Lyft, Borlänge. Köpsignal 6. Design DNA: eget uttryck (ingen säker märkesfärg). Två salonger i samma AB (Sveagatan + Lilla Anne & Co), ingen franchise. Drag: vintermorgonen klockan sju. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen. 22 dec 09:23: 404 igen.",
   "elliot": {}
  },
  "ivans-salong-koping": {
@@ -633,7 +641,7 @@
   "epost": "ivans.salong@hotmail.com",
   "variant": "B",
   "test": "pris-2",
-  "notering": "Utan sida, Köping. Köpsignal 3 (svagast i dag, hotmail). Drag: gatuskylten Östra Långgatan 5. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen.",
+  "notering": "Utan sida, Köping. Köpsignal 3 (svagast i dag, hotmail). Drag: gatuskylten Östra Långgatan 5. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen. 22 dec 09:23: 404 igen.",
   "elliot": {}
  }
 }
