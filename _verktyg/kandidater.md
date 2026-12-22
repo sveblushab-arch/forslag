@@ -512,6 +512,20 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 21 dec (Dagens lista, places_search – betyget BELAGT, v.52 skönhet/frisör, ingen verkstad/däck)
+- Mustaschen & Papiljotten AB, Kristinehamn, frisör (säljer även hårprodukter och kläder) – Google 5,0/14 – 0550-167 70 – mån–tors 09–18, fre 09–17, lör 10–15. Konkurrent: Tvillingklippet 5,0/34.
+- Tvillingklippet, Kristinehamn, frisör – Google 5,0/34 – 070-032 89 60 – mån–fre 10–19, lör 10–16. Bolagsform okänd: kontrollera AB/HB/KB.
+- Salong sax'N cut AB, Kristinehamn, frisör – Google 4,7/26 – 0550-191 05 – mån–fre 09–18 (vanliga tider). Ett omdöme klagar på en klippning (känsligt, använd inte som svaghet). Konkurrent: Tvillingklippet 5,0/34.
+- HAIR4U, Kristinehamn, frisör/barberare – Google 4,8/23 – 070-759 48 29 – mån–fre 09–17.30. Bolagsform okänd.
+- Delsol Skönhetsvård, Ystad, skönhet (fillers, botox) – Google 5,0/33 – 070-485 68 25 – mån–fre 10–18, lör 10–15. Bolagsform okänd. Konkurrent: Klinik Kontur 5,0/17.
+- Skin&Care, Ystad, hudvård/fransar/bryn – Google 4,9/16 – 070-686 83 58 – mån–tors 09–17, fre 09–16 (vanliga tider). Bolagsform okänd.
+- Salong Vackra Massage & Hudvård, Ystad, massage/hudvård – Google 4,6/19 – 073-241 22 12 – Google visar bara lör 10–16 (möjlig brist, kolla mot egen sida). Bolagsform okänd.
+- Klinik Kontur, Ystad, skönhetsklinik – Google 5,0/17 – 073-646 82 77 – mån–fre 08–18. Bolagsform okänd.
+- Prima EL, Kungälv, el – Google 5,0/36 – 031-320 41 52 – mån–fre 07–16. Bolagsform okänd. Konkurrent: Jordnära Elteknik Väst AB 4,9/19.
+- AW Elteam AB, Kungälv, el – Google 4,5/17 – 0303-24 30 90 – mån–fre 07–16. Konkurrent: Prima EL 5,0/36.
+- Jordnära Elteknik Väst AB, Kungälv, el – Google 4,9/19 – 010-214 65 33 – mån–fre 07–16. Konkurrent: Prima EL 5,0/36.
+Skellefteå måleri (Målarn Skellefteå AB 5,0/106, Holmlunds Måleri AB 4,8/16) bortvalt i dag: Skellefteå mejlades 11 dec (Marklunds). Ta upp igen efter 25 dec. Capillago Kristinehamn = kedja. Kungälv Elektriker 9 omdömen, W&S 2 omdömen.
+
 ## Google Maps-kandidater 18 dec (Dagens lista, places_search – betyget BELAGT, v.51 städ/fönsterputs, ingen verkstad/däck)
 - Dala Proffs AB, Borlänge, städ (hem, flytt, kontor, trapp) – Google 4,9/14 – 070-443 55 54 – Google: alla dagar 07–21 (kolla mot egen sida). Konkurrent: Feja Dalarna (kedja) 4,9/56.
 - Linnea städ AB, Luleå, städ/flytt – Google 4,6/114 – 0920-301 22 – mån–fre 07.30–16. Några omdömen klagar på storstädning (känsligt, använd inte som svaghet). Konkurrent: Lokal Städ Luleå 4,9/36 (enskild firma, ej lead).
