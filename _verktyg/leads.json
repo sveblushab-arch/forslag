@@ -18,10 +18,11 @@
   "elliot": {}
  },
  "adelof-stad-tranas": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-11",
   "sidan_ned": "2026-12-25",
-  "elliot": {}
+  "elliot": {},
+  "notering": "Svarade \"Nej tack\" 21 dec. Spärrad."
  },
  "adra-flytt-stad-uddevalla": {
   "stage": "Mejl skickat",
@@ -434,10 +435,11 @@
   "elliot": {}
  },
  "rent-i-hoga-kusten-ullanger": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-11",
   "sidan_ned": "2026-12-25",
-  "elliot": {}
+  "elliot": {},
+  "notering": "Svarade nej 21 dec (\"inget behov just nu\"). Spärrad."
  },
  "sala-motorcenter": {
   "stage": "Mejl skickat",

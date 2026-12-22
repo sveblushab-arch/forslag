@@ -491,6 +491,18 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 22 dec (Dagens lista, places_search – betyget BELAGT, v.52 skönhet/frisör, ingen verkstad/däck)
+- Valves., Lidköping, frisör/skönhet (browlift) – Google 4,6/34 – 0510-242 11 – mån–fre 08–18, lör 09–15. Bolagsform okänd. Ett par omdömen missnöjda (känsligt, använd inte som svaghet). Konkurrent: Montses Hudvård 4,9/35.
+- Montses Hudvård, Lidköping, hudvård/massage – Google 4,9/35 – 073-891 83 76 – mån–fre 10–18. Bolagsform okänd.
+- Saras hudvård, Lidköping, hudvård/massage – Google 4,7/13 – 073-631 31 98 – mån 09–15, tis–ons 09–18, tors–fre 09–15. Bolagsform okänd.
+- Hälsorummet Annika Pettersson, Lidköping, massage/fotvård/skönhet – Google 4,5/22 – 0510-285 19 – mån 08.15–16, tis–tors 08.15–18, fre 08.15–16. Bolagsform okänd.
+- Hair by felicia, Avesta, frisör – Google 4,9/15 – 070-764 84 53 – inga tider på Google (möjlig brist). Bolagsform okänd. Avesta: WAU, Avesta Salon, Beauty Room och Avesta Salongen ligger redan i kön.
+- Mora Färg & Interiör AB, Mora, färgbutik – Google 4,7/10 – 0250-155 44 – mån–fre 09–18, lör 10–15, sön 11–15.
+- Katrineholms Spolservice AB, Katrineholm, VVS/avlopp – Google 5,0/54 – 070-286 55 68 – Google: dygnet runt (kolla mot egen sida). Konkurrent: Oppunda VVS AB 4,1/51.
+- Oppunda VVS AB, Katrineholm, VVS – Google 4,1/51 – 0150-555 30 – mån–fre 07–16. Konkurrent: Katrineholms Spolservice AB 5,0/54.
+- Mählqvist Pipe AB, Katrineholm, VVS – Google 4,0/20 – 0150-66 95 50 – mån–fre 09.30–16. Flera omdömen klagar på fakturor och svar (känsligt, använd inte som svaghet; låg prioritet).
+Mora måleri: alla under 10 omdömen. Lidköping: Estetiska Hudvårdskliniken 2 omdömen.
+
 ## Google Maps-kandidater 21 dec (Dagens lista, places_search – betyget BELAGT, v.52 skönhet/frisör, ingen verkstad/däck)
 - Mustaschen & Papiljotten AB, Kristinehamn, frisör (säljer även hårprodukter och kläder) – Google 5,0/14 – 0550-167 70 – mån–tors 09–18, fre 09–17, lör 10–15. Konkurrent: Tvillingklippet 5,0/34.
 - Tvillingklippet, Kristinehamn, frisör – Google 5,0/34 – 070-032 89 60 – mån–fre 10–19, lör 10–16. Bolagsform okänd: kontrollera AB/HB/KB.
