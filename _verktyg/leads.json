@@ -78,10 +78,11 @@
   "elliot": {}
  },
  "bilverkstan-i-varnamo": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-09",
   "sidan_ned": "2026-12-23",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 23 dec)"
  },
  "bjorns-autoservice-markaryd": {
   "stage": "Nej tack",
@@ -124,10 +125,11 @@
   "elliot": {}
  },
  "dackplus-kalix": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-09",
   "sidan_ned": "2026-12-23",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 23 dec)"
  },
  "dalab-stad-halmstad": {
   "stage": "Nej tack",
@@ -167,10 +169,11 @@
   "elliot": {}
  },
  "femettans-bilservice-hjo": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-09",
   "sidan_ned": "2026-12-23",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 23 dec)"
  },
  "five-star-stad-lund": {
   "stage": "Nej tack",
@@ -273,10 +276,11 @@
   "elliot": {}
  },
  "house-of-beauty-nykoping": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-09",
   "sidan_ned": "2026-12-23",
-  "elliot": {}
+  "elliot": {},
+  "notering": "inget svar (sidan ned 23 dec)"
  },
  "hs-stad-asarum": {
   "stage": "Mejl skickat",
@@ -304,10 +308,10 @@
   "elliot": {}
  },
  "johnnys-dackservice-hammaro": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-02",
   "sidan_ned": "2026-12-23",
-  "notering": "Öppnade sidan 2 dec. Ring.",
+  "notering": "inget svar (sidan ned 23 dec); tidigare: Öppnade sidan 2 dec. Ring.",
   "elliot": {}
  },
  "klart-rent-malmo": {
@@ -318,10 +322,10 @@
   "elliot": {}
  },
  "kronholms-bil-gummi-bergshamra": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-02",
   "sidan_ned": "2026-12-23",
-  "notering": "Öppnade sidan 2 dec. Ring.",
+  "notering": "inget svar (sidan ned 23 dec); tidigare: Öppnade sidan 2 dec. Ring.",
   "elliot": {}
  },
  "larssons-louge-gnesta": {
@@ -621,7 +625,7 @@
   "epost": "info@youhaircare.se",
   "variant": "B",
   "test": "pris-2",
-  "notering": "Lyft, Växjö. Köpsignal 6. Design DNA: deras färger. Drag: gången in i Blända passagen. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen. 22 dec 09:23: 404 igen.",
+  "notering": "Lyft, Växjö. Köpsignal 6. Design DNA: deras färger. Drag: gången in i Blända passagen. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen. 22 dec 09:23: 404 igen. 23 dec 09:23: ej mergad, ej skickat.",
   "elliot": {}
  },
  "frisorerna-anne-co-borlange": {
@@ -631,7 +635,7 @@
   "epost": "info@anneco.se",
   "variant": "A",
   "test": "pris-2",
-  "notering": "Lyft, Borlänge. Köpsignal 6. Design DNA: eget uttryck (ingen säker märkesfärg). Två salonger i samma AB (Sveagatan + Lilla Anne & Co), ingen franchise. Drag: vintermorgonen klockan sju. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen. 22 dec 09:23: 404 igen.",
+  "notering": "Lyft, Borlänge. Köpsignal 6. Design DNA: eget uttryck (ingen säker märkesfärg). Två salonger i samma AB (Sveagatan + Lilla Anne & Co), ingen franchise. Drag: vintermorgonen klockan sju. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen. 22 dec 09:23: 404 igen. 23 dec 09:23: ej mergad, ej skickat.",
   "elliot": {}
  },
  "ivans-salong-koping": {
@@ -641,7 +645,7 @@
   "epost": "ivans.salong@hotmail.com",
   "variant": "B",
   "test": "pris-2",
-  "notering": "Utan sida, Köping. Köpsignal 3 (svagast i dag, hotmail). Drag: gatuskylten Östra Långgatan 5. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen. 22 dec 09:23: 404 igen.",
+  "notering": "Utan sida, Köping. Köpsignal 3 (svagast i dag, hotmail). Drag: gatuskylten Östra Långgatan 5. | Livekoll 21 dec 09:23: 404, sidan inte på main (PR #2 omergad) – ej skickat. Livekoll 13:23: 404 igen. 22 dec 09:23: 404 igen. 23 dec 09:23: ej mergad, ej skickat.",
   "elliot": {}
  }
 }
