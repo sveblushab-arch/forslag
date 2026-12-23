@@ -512,6 +512,15 @@ Byggda (flyttade härifrån): Däckarna i Mellerud (dackarnamellerud.se = webbho
 ### Bortvalda 4 dec (sök inte igen)
 Växjö: Växjö Autoservice + Biltec (Autoexperten, aktuella sidor), SwedenCars (egen domän, ej läsbar), Växjö Auto Klinik + Bilverkstad i Växjö (EF), AutoCare/OBD/Super Auto Repair (inget bolag/ingen e-post/förlust). Västerås el: Elite El, Västerås Eltjänst, Elektriker'N (aktuella sidor). Torstenssons Rör (EF), Jönköpings Rörtjänst (koncern 49 Mkr), Charlottes Städ (inget bolag), Däckfix Birsta (bara Facebook). Lyft utan brist: Klaessons Rör, Ståhlgrens VVS, Autodena, Auto-Center Kristinehamn (©2023), Ronnys VVS (comfort.se-kedjesida), Carina Städservice. Däckmakarna Skurup och Sölvesborgs Gummi: inget belagt betyg. Tranås Däckservice: dackteam-sida med bokning (Hultmans vald i Tranås). Butiker nära-träff: Västra Cykelaffären Linköping, Karlskrona Båt & Fiske, Kisa Cykel (619 tkr), Kungälvs Motor och Cykel, Leander Pehrson (kedjan Living).
 
+## Google Maps-kandidater 23 dec (Dagens lista, places_search – betyget BELAGT, v.52 skönhet/frisör, ingen verkstad/däck)
+- Frisörateljén, Vimmerby, frisör – Google 4,6/37 – 0492-128 68 – mån–tors 09–13 och 14–18, fre 09–13 och 14–17, lör 10–14. Bolagsform okänd. Konkurrent: Kevin Barbershop 5,0/26.
+- V.I.P Hair Style, Vimmerby, frisör – Google 4,9/10 – 070-787 48 38 – mån–fre 14–18, lör 09–15. Bolagsform okänd.
+- Lilibarbershop, Vimmerby, barberare (drop-in) – Google 4,7/27 – 076-412 34 36 – mån–fre 10–19, lör 10–15. Bolagsform okänd.
+- Kevin Barbershop, Vimmerby, barberare – Google 5,0/26 – 072-003 94 17 – mån–tis 09–18, ons 09–19, tors 12–16. Bolagsform okänd. Klipphörnet ligger redan i kön.
+- Byggkraft Snickare, Ljungby, bygg/snickeri – Google 5,0/21 – 073-819 92 71 – mån–fre 08–18. Bolagsform okänd. Konkurrent: Jonas Bygg & Snickeri 5,0/12.
+- Jonas Bygg & Snickeri, Ljungby, bygg – Google 5,0/12 – 070-623 06 97 – mån–fre 06–20 (kolla mot egen sida). Bolagsform okänd.
+Alingsås skönhet: bara MedEstetica 4,6/25 över gränsen, bortvald (omdömen om Konsumentverket/ARN, känsligt). Sala el: alla under 10 omdömen, Bravida kedja.
+
 ## Google Maps-kandidater 22 dec (Dagens lista, places_search – betyget BELAGT, v.52 skönhet/frisör, ingen verkstad/däck)
 - Valves., Lidköping, frisör/skönhet (browlift) – Google 4,6/34 – 0510-242 11 – mån–fre 08–18, lör 09–15. Bolagsform okänd. Ett par omdömen missnöjda (känsligt, använd inte som svaghet). Konkurrent: Montses Hudvård 4,9/35.
 - Montses Hudvård, Lidköping, hudvård/massage – Google 4,9/35 – 073-891 83 76 – mån–fre 10–18. Bolagsform okänd.
