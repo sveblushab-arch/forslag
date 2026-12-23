@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frisörerna Anne &amp; Co – frisör på Sveagatan i Borlänge</title>
+<style>
+@font-face{font-family:Dm;font-weight:400;font-display:swap;src:url(f/dm-serif-display-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Ws;font-weight:400;font-display:swap;src:url(f/work-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Ws;font-weight:600;font-display:swap;src:url(f/work-sans-latin-600-normal.woff2) format("woff2")}
+:root{--bg:#161c2e;--yta:#1f2740;--ink:#f4efe6;--mut:#c3c8d4;--acc:#a1b09c;--pa:#1a2233;--sol:#e9b98c;--line:rgba(244,239,230,.15)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 Ws,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 32px}
+.top{position:absolute;top:var(--sbk-top);left:0;right:0;z-index:5}
+.top .w{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:22px}
+.lg{font:400 24px/1 Dm,serif;text-decoration:none;white-space:nowrap}
+.meny{display:flex;align-items:center;gap:26px;list-style:none;font-size:16px}
+.meny a{text-decoration:none;color:var(--mut);display:inline-flex;align-items:center;min-height:44px}
+.meny a:hover{color:var(--ink)}
+.meny .tel{color:var(--ink);font-weight:600;border:1.5px solid rgba(244,239,230,.4);border-radius:999px;padding:0 16px}
+.meny .tel:hover{border-color:var(--ink)}
+.knapp,.sek{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 30px;border-radius:999px;font:600 17px/1.2 Ws,sans-serif;text-decoration:none;transition:transform .15s ease-out,background-color .15s,border-color .15s}
+.knapp{background:var(--acc);color:var(--pa)}
+.knapp:hover{background:#b6c3b1}
+.sek{border:1.5px solid rgba(244,239,230,.5);color:var(--ink)}
+.sek:hover{border-color:var(--ink)}
+.knapp:active,.sek:active{transform:translateY(1px)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+/* Hero: gryning */
+.hero{position:relative;overflow:hidden;text-align:center;padding:calc(var(--sbk-top) + 120px) 0 0;background:linear-gradient(180deg,#10151f 0%,#161c2e 40%,#2c3350 70%,#6b5d63 88%,#a77f6c 100%)}
+.klocka{position:relative;display:inline-block;font:400 clamp(120px,24vw,280px)/.86 Dm,serif;letter-spacing:-.04em;color:var(--ink);font-variant-numeric:lining-nums}
+.klocka small{display:block;font:600 15px/1.4 Ws,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sol);margin-bottom:14px}
+h1{font:400 clamp(34px,4.6vw,58px)/1.06 Dm,serif;letter-spacing:-.02em;max-width:17ch;margin:26px auto 16px}
+.under{color:var(--mut);max-width:34em;margin:0 auto 30px}
+.betyget{margin-top:18px;font-size:15px;color:var(--mut)}
+.betyget b{color:var(--ink);font-weight:600}
+.horisont{position:relative;height:190px;margin-top:40px}
+.horisont svg{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:max(100%,1100px);height:190px;display:block}
+@media (prefers-reduced-motion:no-preference){
+ .sol{animation:upp 2.4s cubic-bezier(.2,.7,.2,1) both .2s}
+}
+@keyframes upp{from{transform:translateY(60px);opacity:.2}to{transform:none;opacity:1}}
+/* Sektioner */
+.sec{padding:96px 0}
+.yta{background:var(--yta)}
+h2{font:400 clamp(32px,4.2vw,52px)/1.06 Dm,serif;letter-spacing:-.02em;margin-bottom:16px;max-width:18ch}
+.lead{color:var(--mut);max-width:36em}
+.tider{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:start}
+table{width:100%;border-collapse:collapse}
+td{padding:13px 0;border-bottom:1px solid var(--line)}
+td+td{text-align:right;font-variant-numeric:tabular-nums}
+td small{font-size:13px;color:var(--sol);margin-left:10px;letter-spacing:.04em}
+tr.idag td{color:var(--acc);font-weight:600}
+.kalla{font-size:15px;color:var(--mut);margin-top:14px}
+.pris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;margin-top:44px}
+.grp h3{font:400 26px/1.2 Dm,serif;padding-bottom:10px;border-bottom:1px solid var(--acc);margin-bottom:4px}
+.rad{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.rad em{font-style:normal;display:block}
+.rad small{display:block;font-size:14px;color:var(--mut)}
+.rad b{white-space:nowrap;font-weight:600}
+.not{margin-top:24px;font-size:15px;color:var(--mut);max-width:40em}
+.efter{margin-top:28px}
+.mer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 64px;margin-top:40px}
+.mer div{border-top:1px solid var(--acc);padding-top:16px}
+.mer h3{font:400 26px/1.2 Dm,serif;margin-bottom:6px}
+.mer p{color:var(--mut)}
+.om{max-width:760px}
+.om p{color:var(--mut);margin-bottom:18px;max-width:38em}
+.om .stor{font:400 clamp(26px,3.2vw,36px)/1.25 Dm,serif;color:var(--ink);margin-bottom:26px}
+.adr{font:400 clamp(32px,4vw,48px)/1.05 Dm,serif;margin:4px 0 12px}
+.adr a{text-decoration:none}
+.nr{font:600 22px/1.3 Ws,sans-serif;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.hitta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+.knappar{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.fr{border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:14px 0;font:400 22px/1.25 Dm,serif}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s ease-out}
+details[open] summary:after{transform:rotate(-135deg)}
+details p{padding:0 0 20px;color:var(--mut)}
+footer{padding:36px 0 110px;font-size:15px;color:var(--mut);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:900px){.tider,.pris,.hitta,.mer{grid-template-columns:minmax(0,1fr);gap:36px}}
+@media (max-width:700px){
+ .w{padding:0 20px}
+ .top .w{padding-top:12px}
+ .lg{font-size:21px}
+ .meny li:not(:last-child){display:none}
+ .meny .tel{padding:0 14px;font-size:15px}
+ .hero{padding-top:calc(var(--sbk-top) + 92px)}
+ .klocka{font-size:clamp(104px,33vw,150px)}
+ .klocka small{font-size:13px;margin-bottom:10px}
+ h1{font-size:clamp(31px,8.6vw,40px);margin-top:22px}
+ .under{font-size:16px;margin-bottom:24px}
+ .hero .knapp{width:100%}
+ .horisont{height:120px;margin-top:28px}
+ .horisont svg{height:120px;width:760px}
+ .sec{padding:64px 0}
+ .knappar{flex-direction:column}
+ .knappar a{width:100%}
+ summary{font-size:20px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+ <a class="lg" href="#start">Anne &amp; Co</a>
+ <ul class="meny">
+  <li><a href="#tider">Öppettider</a></li>
+  <li><a href="#priser">Priser</a></li>
+  <li><a href="#om">Om oss</a></li>
+  <li><a class="tel" href="tel:+4624380277">0243-802 77</a></li>
+ </ul>
+</div></header>
+
+<main id="start">
+<section class="hero">
+ <div class="w">
+  <p class="klocka"><small>Onsdag och fredag</small>07:00</p>
+  <h1>Frisörerna på Sveagatan, öppet före jobbet</h1>
+  <p class="under">Klippning, färg, peruker och Head Spa mitt i Borlänge. Vi öppnar 07 på onsdagar och fredagar och 07:30 måndag, tisdag och torsdag.</p>
+  <a class="knapp" href="https://www.bokadirekt.se/places/frisorerna-anne-co-42372">Boka en morgontid</a>
+  <p class="betyget"><b>4,9</b> på Bokadirekt, 5 121 betyg</p>
+ </div>
+ <div class="horisont" aria-hidden="true">
+  <svg viewBox="0 0 1100 190" preserveAspectRatio="xMidYMax slice">
+   <defs><radialGradient id="g" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#f6d2a8" stop-opacity=".75"/><stop offset="1" stop-color="#f6d2a8" stop-opacity="0"/></radialGradient></defs>
+   <ellipse cx="550" cy="190" rx="520" ry="170" fill="url(#g)"/>
+   <g class="sol"><circle cx="550" cy="178" r="74" fill="#efc69a"/></g>
+   <path d="M0 150 L70 138 L120 146 L190 128 L260 140 L330 124 L380 134 L440 120 L520 136 L600 126 L660 138 L730 118 L800 132 L860 122 L930 140 L1000 126 L1100 138 V190 H0Z" fill="#a1b09c" fill-opacity=".55"/>
+   <path d="M0 168 L90 160 L170 166 L260 156 L350 166 L450 158 L550 168 L650 158 L760 166 L850 156 L950 166 L1100 158 V190 H0Z" fill="#1f2740"/>
+  </svg>
+ </div>
+</section>
+
+<section class="sec yta" id="tider">
+ <div class="w tider">
+  <div>
+   <h2>Öppettider</h2>
+   <p class="lead">Samma tider som när du bokar. Efter 18 på vardagar och hela lördagen tillkommer 20 kr per kvart.</p>
+  </div>
+  <div>
+   <table>
+    <tr data-d="1"><td>Måndag</td><td>07:30–20</td></tr>
+    <tr data-d="2"><td>Tisdag</td><td>07:30–20</td></tr>
+    <tr data-d="3"><td>Onsdag <small>från sju</small></td><td>07–20</td></tr>
+    <tr data-d="4"><td>Torsdag</td><td>07:30–20</td></tr>
+    <tr data-d="5"><td>Fredag <small>från sju</small></td><td>07–17</td></tr>
+    <tr data-d="6"><td>Lördag</td><td>09–14</td></tr>
+    <tr data-d="0"><td>Söndag</td><td>Stängt</td></tr>
+   </table>
+   <p class="kalla">Källa: vår sida på Bokadirekt, 21 december 2026.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="priser">
+ <div class="w">
+  <h2>Klippning</h2>
+  <p class="lead">Tiden står vid varje klippning, så vet du hur länge du sitter innan jobbet.</p>
+  <div class="pris">
+   <div class="grp">
+    <h3>Vuxna</h3>
+    <div class="rad"><span><em>Klippning</em><small>30 min</small></span><b>625 kr</b></div>
+    <div class="rad"><span><em>Klippning</em><small>45 min</small></span><b>725 kr</b></div>
+    <div class="rad"><span><em>Klippning</em><small>60 min</small></span><b>825 kr</b></div>
+    <div class="rad"><span><em>Klippning och brynfärgning</em><small>60 min</small></span><b>1 015 kr</b></div>
+    <div class="rad"><span><em>Maskinklippning</em><small>15 min</small></span><b>335 kr</b></div>
+    <div class="rad"><span><em>Texturerat hår</em><small>45 min</small></span><b>från 725 kr</b></div>
+    <div class="rad"><span><em>Texturerat hår</em><small>75 min</small></span><b>från 895 kr</b></div>
+   </div>
+   <div class="grp">
+    <h3>Barn</h3>
+    <div class="rad"><span><em>Barn 0–6 år</em><small>30 min</small></span><b>425 kr</b></div>
+    <div class="rad"><span><em>Barn 7–12 år</em><small>30 min</small></span><b>525 kr</b></div>
+    <div class="rad"><span><em>Barn 7–12 år, extra tid</em><small>45 min</small></span><b>525 kr</b></div>
+   </div>
+  </div>
+  <p class="not">Priser och tider enligt Bokadirekt. Färg, slingor, permanent och förlängning ser du med pris när du bokar. Avbokar du senare än 24 timmar innan debiteras halva priset.</p>
+  <div class="efter"><a class="knapp" href="https://www.bokadirekt.se/places/frisorerna-anne-co-42372">Boka tid</a></div>
+ </div>
+</section>
+
+<section class="sec yta" id="mer">
+ <div class="w">
+  <h2>Mer än klipp</h2>
+  <div class="mer">
+   <div><h3>Peruker</h3><p>Personlig rådgivning i ett eget, avskilt rum hos oss.</p></div>
+   <div><h3>Head Spa</h3><p>Hårbottenvård, massage och lugn. Det senaste vi öppnat.</p></div>
+   <div><h3>Hårförlängning</h3><p>Vi arbetar med Great Lengths och Hair Talk/BHBD.</p></div>
+   <div><h3>Färg och permanent</h3><p>Slingor, färgning och permanent. Permanent från 2 640 kr.</p></div>
+  </div>
+  <div class="knappar"><a class="knapp" href="https://www.bokadirekt.se/places/frisorerna-anne-co-42372">Se alla behandlingar</a></div>
+ </div>
+</section>
+
+<section class="sec" id="om">
+ <div class="w"><div class="om">
+  <h2>Om oss</h2>
+  <p class="stor">Över 30 års erfarenhet i frisörbranschen. Tre av oss har mästarbrev.</p>
+  <p>Vi är ett familjärt gäng på Sveagatan 6. Vi gillar det gedigna hantverket och lär oss gärna nya tekniker.</p>
+  <p>Vår mindre salong, Lilla Anne &amp; Co, ligger en kort promenad bort, på Tunagatan 25.</p>
+ </div></div>
+</section>
+
+<section class="sec yta" id="hitta">
+ <div class="w hitta">
+  <div>
+   <h2>Hitta hit</h2>
+   <p class="adr"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sveagatan+6%2C+784+33+Borl%C3%A4nge">Sveagatan 6</a></p>
+   <p>784 33 Borlänge</p>
+   <a class="nr" href="tel:+4624380277">0243-802 77</a>
+   <div class="knappar">
+    <a class="knapp" href="https://www.bokadirekt.se/places/frisorerna-anne-co-42372">Boka tid</a>
+    <a class="sek" href="https://www.google.com/maps/search/?api=1&amp;query=Sveagatan+6%2C+784+33+Borl%C3%A4nge">Visa på kartan</a>
+   </div>
+  </div>
+  <div class="fr" id="fragor">
+   <details><summary>Hur tidigt öppnar ni?</summary><p>07 på onsdagar och fredagar, 07:30 måndag, tisdag och torsdag. Lördagar 09–14.</p></details>
+   <details><summary>Kostar det mer på kvällen?</summary><p>Efter 18 på vardagar och hela lördagen tillkommer 20 kr per kvart.</p></details>
+   <details><summary>Hur avbokar jag?</summary><p>Hör av dig senast 24 timmar innan. Senare avbokning debiteras med halva priset.</p></details>
+   <details><summary>Hur bokar jag?</summary><p>På Bokadirekt, där ser du lediga tider och priser. Du kan också ringa oss på 0243-802 77.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="w">
+ <span>Frisörerna Anne &amp; Co, Sveagatan 6, Borlänge</span>
+ <a href="tel:+4624380277">0243-802 77</a>
+</div></footer>
+<script>
+(function(){var d=new Date().getDay();var r=document.querySelector('tr[data-d="'+d+'"]');if(r)r.classList.add('idag');})();
+</script>
+</body></html>

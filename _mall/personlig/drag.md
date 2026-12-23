@@ -10,7 +10,12 @@ Lägg till en rad överst när sidan är byggd: `datum · slug · drag i några 
 
 - **Hårslingor två gånger samma dag (18 dec):** Hårporten och Finess fick båda tjänster som hårslingor/färgprov – olika färger och typsnitt, men samma slags drag. Nästa salong tar sitt drag från något annat än håret självt (plats, tid, deras egen skylt eller ett arbetsmoment).
 
+- **Veckoanalys v.51 (20 dec), kontaktark 390 och 1366 px av alla 22 personliga sidor:** (1) 17 dec: Umeå Cleaning Crew, Välstädarna och TMS Allservice är samma sida i mobilen (grön/grädde, fet sans-rubrik, rund grön knapp, kort till höger). Bostadsskötarna och Maximalt Rent likaså (vit/ljusblå, betygschip över rubriken, blå runda knappar). (2) 18 dec: fem mörkgröna/petrol salonger och städsidor (Eccellente, Frisörerna på Gården, Hair Creative, Salt Studio, Skvallertorget) har samma uppbyggnad: ort-rad, stor rubrik vänster, "4,x på Bokadirekt", två knappar under varandra. Färgen skiljer, formen inte. (3) Fyra drag är samma slag "tjänstelistan som objekt" med olika ord: säkringar (Solid El), hårslingor (Finess), staplar i minuter (Skvallertorget), kursivt register (Marielles). Två är "betyget som bild" (Hårteamet, ICON). bygg.py stoppar nu samma dragfamilj bland de 8 senaste och samma grundton/ljushet i samma bransch (bara för sidor som inte är publicerade).
+
 ## Logg (nyast överst)
+- 2026-12-21 · ivans-salong-koping · gatuskylten Östra Långgatan 5 i emaljblått · färg (kobolt #1f4fb5)
+- 2026-12-21 · frisorerna-anne-co-borlange · vintermorgonen klockan sju på Sveagatan · mörk (#161c2e)
+- 2026-12-21 · you-haircare-vaxjo · gången in i Blända passagen med ljuset längst in · färg (marin #343b5c)
 - 2026-12-20 · holuxa v3 · 60-30-10: kräm (#f6f2ea) 60, Holuxas marin (#0e193b) 30, violett (#6c47ff) 10 bara på köpknappar; deras ETB inne i glaskuben på marin scen med svävande pris + Köp, förtroenderad, frilagda produkter på krämvita scener, +-knapp på varje produkt · ljus
 - 2026-12-20 · beeezytcg v3 · filmisk planet-hero: jätterubrik med 3D-slab som bryter igenom texten, riktiga kortbilder (pokemontcg.io), slab-karusell, Twitch-spelare och sociala kanaler i varje del · mörk (#04060c) med blå horisont
 - 2026-12-20 · beeezytcg v2 · mörk hero med riktig 3D-slab (tjocklek, baksida, dra för att vända) + ljus galleri-butik som Arena Club/Alt, egna påhittade kortmotiv, nästan ingen text · mörk hero (#060b17) + ljus kall grå (#f2f4f8)

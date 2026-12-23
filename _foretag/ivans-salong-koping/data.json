@@ -1,0 +1,296 @@
+{
+  "slug": "ivans-salong-koping",
+  "namn": "Ivans salong",
+  "bolag": "Ivans salong AB",
+  "bolagsform": "AB",
+  "logo": [
+    "Ivans",
+    "salong"
+  ],
+  "tema": "salong",
+  "schemaTyp": "HairSalon",
+  "adress": "Östra Långgatan 5",
+  "postnr": "731 32",
+  "stad": "Köping",
+  "telefon": "070-790 99 42",
+  "telefonIntl": "+46707909942",
+  "bokning": "https://www.bokadirekt.se/places/ivans-salong-i-koping-39308",
+  "instagram": null,
+  "facebook": null,
+  "betyg": [
+    {
+      "kalla": "Bokadirekt",
+      "snitt": "4,8",
+      "antal": "1 015 betyg"
+    }
+  ],
+  "oppettider": [
+    [
+      "Måndag",
+      9,
+      18
+    ],
+    [
+      "Tisdag",
+      9,
+      18
+    ],
+    [
+      "Onsdag",
+      9,
+      18
+    ],
+    [
+      "Torsdag",
+      9,
+      18
+    ],
+    [
+      "Fredag",
+      9,
+      18
+    ],
+    [
+      "Lördag",
+      10,
+      15
+    ],
+    [
+      "Söndag",
+      null,
+      null
+    ]
+  ],
+  "tjanster": {
+    "Klippning": [
+      [
+        "Damklippning",
+        "",
+        "230–520 kr"
+      ],
+      [
+        "Herrklippning",
+        "",
+        "230–350 kr"
+      ],
+      [
+        "Barn, upp till 12 år",
+        "",
+        "180–330 kr"
+      ],
+      [
+        "Maskinklippning",
+        "",
+        "190 kr"
+      ],
+      [
+        "Lugg",
+        "",
+        "150 kr"
+      ],
+      [
+        "Skäggtrimning",
+        "",
+        "160 kr"
+      ]
+    ],
+    "Färg och mer": [
+      [
+        "Färg och slingor",
+        "",
+        "från 890 kr"
+      ],
+      [
+        "Permanent",
+        "",
+        "från 1 590 kr"
+      ],
+      [
+        "Extensions, Hairtalk",
+        "",
+        "från 890 kr"
+      ],
+      [
+        "Styling och uppsättning",
+        "",
+        "från 150 kr"
+      ]
+    ],
+    "Fransar och bryn": [
+      [
+        "Fransförlängning",
+        "",
+        "290–1 390 kr"
+      ],
+      [
+        "Lashlift och browlift",
+        "",
+        "690–1 200 kr"
+      ],
+      [
+        "Phibrows microblading",
+        "",
+        "från 1 290 kr"
+      ],
+      [
+        "Brynplockning",
+        "",
+        "250 kr"
+      ]
+    ],
+    "Laser": [
+      [
+        "Philaser tatueringsborttagning",
+        "",
+        "från 899 kr"
+      ]
+    ]
+  },
+  "varfor": [
+    {
+      "big": "4,8",
+      "titel": "på Bokadirekt",
+      "text": "Snittbetyg från 1 015 betyg."
+    },
+    {
+      "big": "4",
+      "titel": "sorters behandlingar",
+      "text": "Hår, färg, fransar och bryn, och laser."
+    },
+    {
+      "big": "6",
+      "titel": "dagar i veckan",
+      "text": "Vardagar 09–18 och lördagar 10–15."
+    }
+  ],
+  "faq": [
+    [
+      "Var ligger ni?",
+      "På Östra Långgatan 5 i Köping."
+    ],
+    [
+      "Vilka tider har ni?",
+      "Vardagar 09–18 och lördagar 10–15, enligt Bokadirekt."
+    ],
+    [
+      "Gör ni fransar och bryn?",
+      "Ja, fransförlängning, lashlift, browlift, microblading och brynplockning."
+    ],
+    [
+      "Hur bokar jag?",
+      "På Bokadirekt, där ser du lediga tider och priser. Du kan också ringa oss."
+    ]
+  ],
+  "seo": {
+    "title": "Ivans salong – hår, fransar och bryn på Östra Långgatan i Köping",
+    "description": "Frisör och skönhet på Östra Långgatan 5 i Köping. Klippning, färg, fransförlängning, microblading och laserborttagning av tatueringar. 4,8 på Bokadirekt med 1 015 betyg."
+  },
+  "text": {
+    "navTjanster": "Priser",
+    "tjanstRubrik": "Allt vi gör, del för del",
+    "prisNot": "Priser enligt Bokadirekt. Exakt pris och lediga tider ser du när du bokar.",
+    "tjanstCta": "Boka tid",
+    "enhet": "klippning",
+    "enhetPlural": "klippningar",
+    "pratText": "Vill ni ställa frågor innan ni bestämmer er? Jag ringer gärna, eller tar ett kort videosamtal – tio minuter räcker.",
+    "varforKicker": "Därför bokar Köping oss",
+    "varforRubrik": "4,8 på Bokadirekt med 1 015 betyg",
+    "kontaktRubrik": "Boka din tid",
+    "kontaktText": "Boka på Bokadirekt eller ring oss. Vardagar 09–18, lördagar 10–15.",
+    "rubrik": "Hår, fransar och bryn mitt i Köping",
+    "ingress": "Frisör och skönhet på Östra Långgatan 5 i Köping. 4,8 på Bokadirekt med 1 015 betyg.",
+    "pitchRubrik": "Ivans salong, 1 015 betyg förtjänar en egen sida",
+    "pitchIngress": "Ni har redan nöjda kunder och onlinebokning. Det som saknas är en egen plats på nätet där allt ni gör syns. Den här sidan är redan byggd och kan vara live på ivanssalong.se inom 7 dagar."
+  },
+  "pitch": {
+    "snittpris": 350,
+    "doman": "ivanssalong.se",
+    "idag": [
+      "Ingen egen hemsida",
+      "Allt i en lång lista på Bokadirekt",
+      "Fransar, bryn och laser syns inte för sig",
+      "Ingen egen adress att dela"
+    ],
+    "medSida": [
+      "En egen sida på ivanssalong.se",
+      "Hår, fransar, bryn och laser var för sig",
+      "Boka med ett tryck",
+      "En länk att dela med kunderna"
+    ]
+  },
+  "mejl": {
+    "till": "ivans.salong@hotmail.com",
+    "hej": "Ivans salong",
+    "ert": "salongen",
+    "iakttagelse": "Ni har 4,8 på Bokadirekt med 1 015 betyg, och flera av dem är från december.",
+    "problem": "Men ni har ingen egen hemsida, så allt ni gör står i en lång lista på Bokadirekt.",
+    "svagheter": [
+      {
+        "brist": "Ni har ingen egen hemsida, bara profilen på Bokadirekt",
+        "forbattring": "Den nya samlar hår, fransar, bryn och laser på en egen sida med er adress och era tider",
+        "kalla": "Bokadirekt-profilen 21 dec har ingen webbplatslänk; webbsök 21 dec på 'Ivans salong Köping Östra Långgatan 5' och sex namnvarianter gav ingen egen sida; dns.google 21 dec: ivanssalong.se och ivanssalongkoping.se finns inte",
+        "styrka": "stark"
+      }
+    ],
+    "nyttVarde": "En sak till: ni gör hår, fransar, microblading och laserborttagning av tatueringar. På den nya får varje del en egen rad, så kunden hittar rätt direkt.",
+    "adressKalla": "er Bokadirekt-profil",
+    "fordelar": [
+      [
+        "En egen sida",
+        "Er egen adress på nätet, som ni äger."
+      ],
+      [
+        "Allt ni gör syns",
+        "Hår, fransar, bryn och laser var för sig."
+      ],
+      [
+        "Boka med ett tryck",
+        "Knappen går direkt till Bokadirekt."
+      ],
+      [
+        "Rätt tider",
+        "Vardagar 09–18, lördag 10–15."
+      ]
+    ],
+    "prisJamforelse": "ungefär som några få nya kunder",
+    "kontaktVal": "tar ett kort videosamtal",
+    "amne": "Ivans salong, jag har byggt en hemsida åt er",
+    "variant": "B",
+    "test": "pris-2",
+    "psDatum": "4 januari"
+  },
+  "kallor": [
+    "https://www.bokadirekt.se/places/ivans-salong-i-koping-39308 (Apify web-fetch 21 dec: jsonLd med e-post ivans.salong@hotmail.com och telefon 070-790 99 42, öppettider, tjänster och priser, personal, 4,8 med 1 015 betyg, nya betyg 12–16 dec, ingen webbplatslänk)",
+    "allabolag.se Ivans salong AB (Aktiebolag, Östra Långgatan 5 Köping, oms 2025 1 194 tkr, 2 anställda; bara AB listade, inget EF med samma namn)",
+    "dns.google 21 dec: ivanssalong.se och ivanssalongkoping.se Status 3 (NXDOMAIN)",
+    "WebSearch 21 dec: ivanssalong.se, ivans-salong.se, ivanssalongkoping.se, ivanssalong.nu, ivanssalong.com, ivanssalongikoping.se 0 träffar; 'Ivans salong Köping Östra Långgatan 5' ingen egen sida"
+  ],
+  "status": {
+    "byggd": "2026-12-21",
+    "kopsignal": 3,
+    "signaler": "+2 1 015 betyg på Bokadirekt med flera nya i december; +1 kunder bokar själva (Bokadirekt)",
+    "variant": "B"
+  },
+  "domankoll": {
+    "namnDoman": "ivanssalong.se",
+    "status": "ledig",
+    "bevis": "dns.google 21 dec: ivanssalong.se och ivanssalongkoping.se ger NXDOMAIN (Status 3); webbsök 21 dec på sex namnvarianter och på namn plus adress gav ingen egen sida; Bokadirekt-profilen har ingen webbplatslänk"
+  },
+  "underlag": {
+    "om": "Frisör och skönhet på Östra Långgatan 5 i Köping: klippning, färg, permanent, extensions (Hairtalk), fransförlängning, lashlift/browlift, Phibrows microblading, brynplockning, Philaser tatueringsborttagning. Personal enligt Bokadirekt: Ivan, Sanar, Gera, Felicia (elev). Ivans salong AB, oms 2025 1 194 tkr, 2 anställda (allabolag).",
+    "orter": "Köping (Östra Långgatan 5)",
+    "personer": "Ivan, Sanar, Gera och Felicia (elev), förnamn från Bokadirekt",
+    "varumarke": "Ingen egen sajt, ingen logga använd"
+  },
+  "personlig": {
+    "koncept": "Ivans salong har ingen egen sida och nås bara via en lång lista på Bokadirekt, så sidan ger dem en egen adress bokstavligt: deras gatuskylt Östra Långgatan 5 i emaljblått och vitt, med husnumret i varmgult, och hår, fransar, bryn och laser var för sig.",
+    "drag": "gatuskylten Östra Långgatan 5 i emaljblått",
+    "rubrikfont": "Unbounded",
+    "brodfont": "Figtree",
+    "acc": "#ffcf4a",
+    "bg": "#1f4fb5",
+    "hero": "B-gatuskylt: Östra Långgatan med husnumret 5 i gult",
+    "knapp": "#ffcf4a",
+    "jamfordMed": "frisorerna-anne-co-borlange"
+  }
+}

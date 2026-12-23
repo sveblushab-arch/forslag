@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>You Haircare – frisör i Blända passagen, Växjö</title>
+<style>
+@font-face{font-family:Sy;font-weight:700;font-display:swap;src:url(f/syne-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Sy;font-weight:800;font-display:swap;src:url(f/syne-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Hk;font-weight:400;font-display:swap;src:url(f/hanken-grotesk-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Hk;font-weight:700;font-display:swap;src:url(f/hanken-grotesk-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#343b5c;--yta:#2b314d;--ink:#f4efe8;--mut:#c3c6d6;--acc:#ceb19c;--pa:#232840;--line:rgba(244,239,232,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 Hk,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 32px}
+.top{position:absolute;top:var(--sbk-top);left:0;right:0;z-index:5}
+.top .w{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:30px}
+.lg{font:800 26px/1 Sy,sans-serif;letter-spacing:-.02em;text-decoration:none}
+.meny{display:flex;align-items:center;gap:26px;list-style:none;font-size:16px}
+.meny a{text-decoration:none;color:var(--mut);display:inline-flex;align-items:center;min-height:44px}
+.meny a:hover{color:var(--ink)}
+.meny .tel{color:var(--ink);font-weight:700}
+.knapp,.sek{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 30px;border-radius:4px;font:700 17px/1.2 Hk,sans-serif;text-decoration:none;transition:transform .15s ease-out,background-color .15s,border-color .15s}
+.knapp{background:var(--acc);color:var(--pa)}
+.knapp:hover{background:#dcc4b1}
+.sek{border:1.5px solid rgba(244,239,232,.55);color:var(--ink)}
+.sek:hover{border-color:var(--ink)}
+.knapp:active,.sek:active{transform:translateY(1px)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+/* Hero: passagen */
+.hero{padding:calc(var(--sbk-top) + 92px) 0 84px;text-align:center}
+.gang{max-width:760px;margin:0 auto}
+.gang svg{display:block;width:100%;height:auto}
+.gang .ljus{opacity:1}
+.gang .you{font:800 44px/1 Sy,sans-serif;letter-spacing:-.03em;fill:var(--pa)}
+@media (prefers-reduced-motion:no-preference){
+ .gang svg{animation:in 1.6s cubic-bezier(.2,.7,.2,1) both}
+ .gang .ljus{animation:tand 1.4s .35s ease-out both}
+}
+@keyframes in{from{transform:scale(.94);opacity:.6}to{transform:none;opacity:1}}
+@keyframes tand{from{opacity:0}to{opacity:1}}
+h1{font:800 clamp(34px,5.4vw,68px)/1.04 Sy,sans-serif;letter-spacing:-.03em;margin:40px auto 16px;max-width:16ch}
+.var{color:var(--mut);max-width:34em;margin:0 auto 28px}
+.var b{color:var(--ink)}
+.cta{display:flex;justify-content:center;align-items:center;gap:22px;flex-wrap:wrap}
+.cta .nr{font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--acc);display:inline-flex;align-items:center;min-height:44px}
+/* Sektioner */
+.sec{padding:96px 0}
+.yta{background:var(--yta)}
+h2{font:800 clamp(30px,4.2vw,52px)/1.06 Sy,sans-serif;letter-spacing:-.03em;margin-bottom:16px;max-width:16ch}
+.lead{color:var(--mut);max-width:36em}
+.tva{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+table{width:100%;border-collapse:collapse}
+td{padding:12px 0;border-bottom:1px solid var(--line)}
+td+td{text-align:right;font-variant-numeric:tabular-nums}
+tr.idag td{color:var(--acc);font-weight:700}
+.kalla{font-size:15px;color:var(--mut);margin-top:14px}
+.pris{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px;margin-top:44px}
+.grp h3{font:700 22px/1.2 Sy,sans-serif;letter-spacing:-.01em;padding-bottom:10px;border-bottom:1px solid var(--acc);margin-bottom:4px}
+.rad{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.rad b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.not{margin-top:24px;font-size:15px;color:var(--mut)}
+.efter{margin-top:28px}
+.lag{list-style:none;columns:2;column-gap:64px;margin-top:36px}
+.lag li{break-inside:avoid;padding:14px 0;border-bottom:1px solid var(--line)}
+.lag b{font:700 20px/1.3 Sy,sans-serif;display:block}
+.lag span{color:var(--mut);font-size:15px}
+.adr{font:800 clamp(24px,2.6vw,34px)/1.1 Sy,sans-serif;letter-spacing:-.02em;margin:4px 0 10px}
+.adr a{text-decoration:none}
+.hitta p{color:var(--mut)}
+.hitta .knappar{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.fr{border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:14px 0;font:700 19px/1.3 Hk,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s ease-out}
+details[open] summary:after{transform:rotate(-135deg)}
+details p{padding:0 0 20px;color:var(--mut)}
+footer{padding:36px 0 110px;font-size:15px;color:var(--mut);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:900px){.tva,.pris{grid-template-columns:minmax(0,1fr);gap:40px}.lag{columns:1}}
+@media (max-width:700px){
+ .w{padding:0 20px}
+ .top .w{padding-top:10px}
+ .meny li:not(:last-child){display:none}
+ .hero{padding-top:calc(var(--sbk-top) + 70px);padding-bottom:60px}
+ .gang{margin:0 -20px}
+ h1{font-size:clamp(32px,9.4vw,44px);margin-top:28px}
+ .cta{flex-direction:column;gap:10px}
+ .cta .knapp{width:100%}
+ .sec{padding:64px 0}
+ .hitta .knappar a{width:100%}
+ .adr{font-size:25px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+ <a class="lg" href="#start">YOU</a>
+ <ul class="meny">
+  <li><a href="#tider">Öppettider</a></li>
+  <li><a href="#priser">Priser</a></li>
+  <li><a href="#hitta">Hitta hit</a></li>
+  <li><a class="tel" href="tel:+4647047008">0470-470 08</a></li>
+ </ul>
+</div></header>
+
+<main id="start">
+<section class="hero">
+ <div class="w">
+  <div class="gang" aria-hidden="true">
+   <svg viewBox="0 0 600 340">
+    <defs>
+     <radialGradient id="glod" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#f1e2d3"/><stop offset=".55" stop-color="#ceb19c"/><stop offset="1" stop-color="#b8977f"/>
+     </radialGradient>
+     <linearGradient id="golv" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2b314d"/><stop offset="1" stop-color="#6f6a78"/>
+     </linearGradient>
+     <linearGradient id="vl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#262b45"/><stop offset="1" stop-color="#434866"/>
+     </linearGradient>
+     <linearGradient id="vr" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#262b45"/><stop offset="1" stop-color="#434866"/>
+     </linearGradient>
+    </defs>
+    <polygon points="0,0 600,0 400,105 200,105" fill="#2b314d"/>
+    <polygon points="0,0 200,105 200,245 0,340" fill="url(#vl)"/>
+    <polygon points="600,0 400,105 400,245 600,340" fill="url(#vr)"/>
+    <polygon points="0,340 200,245 400,245 600,340" fill="url(#golv)"/>
+    <g stroke="#f4efe8" stroke-opacity=".14" stroke-width="1" fill="none">
+     <path d="M60 32V311M120 63V283M165 87V262M185 97V252"/>
+     <path d="M540 32V311M480 63V283M435 87V262M415 97V252"/>
+     <path d="M150 340L267 245M450 340L333 245M300 340V245"/>
+     <path d="M69 307H531M126 280H474M160 264H440"/>
+     <path d="M57 30H543M114 60H486M156 82H444"/>
+    </g>
+    <g fill="#ceb19c" fill-opacity=".16">
+     <polygon points="72,58 112,78 112,208 72,228"/>
+     <polygon points="528,58 488,78 488,208 528,228"/>
+    </g>
+    <g class="ljus">
+     <polygon points="200,245 400,245 520,340 80,340" fill="#ceb19c" fill-opacity=".14"/>
+     <rect x="200" y="105" width="200" height="140" fill="url(#glod)"/>
+     <text class="you" x="300" y="192" text-anchor="middle">YOU</text>
+    </g>
+   </svg>
+  </div>
+  <h1>Frisör inne i Blända passagen</h1>
+  <p class="var">Sandgärdsgatan 12B i Växjö. <b>4,9 på Bokadirekt</b> med 1 962 betyg.</p>
+  <div class="cta">
+   <a class="knapp" href="https://www.bokadirekt.se/places/you-haircare-38944">Boka tid</a>
+   <a class="nr" href="tel:+4647047008">eller ring 0470-470 08</a>
+  </div>
+ </div>
+</section>
+
+<section class="sec yta" id="tider">
+ <div class="w tva">
+  <div>
+   <h2>Öppettider</h2>
+   <p class="lead">Samma tider som när du bokar. Lördagar har vi öppet 09–14.</p>
+  </div>
+  <div>
+   <table>
+    <tr data-d="1"><td>Måndag</td><td>09–18</td></tr>
+    <tr data-d="2"><td>Tisdag</td><td>09–18</td></tr>
+    <tr data-d="3"><td>Onsdag</td><td>09–18</td></tr>
+    <tr data-d="4"><td>Torsdag</td><td>09–18</td></tr>
+    <tr data-d="5"><td>Fredag</td><td>09–18</td></tr>
+    <tr data-d="6"><td>Lördag</td><td>09–14</td></tr>
+    <tr data-d="0"><td>Söndag</td><td>Stängt</td></tr>
+   </table>
+   <p class="kalla">Källa: vår sida på Bokadirekt, 21 december 2026. Tiderna kan variera runt helger.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="priser">
+ <div class="w">
+  <h2>Klippning och färg</h2>
+  <p class="lead">Tiden står vid varje klippning, så vet du hur länge du sitter.</p>
+  <div class="pris">
+   <div class="grp">
+    <h3>Cut Your Hair</h3>
+    <div class="rad"><span>15 min</span><b>300–320 kr</b></div>
+    <div class="rad"><span>30 min</span><b>460–480 kr</b></div>
+    <div class="rad"><span>45 min</span><b>660–680 kr</b></div>
+    <div class="rad"><span>60 min</span><b>840–860 kr</b></div>
+    <div class="rad"><span>75 min</span><b>995–1 100 kr</b></div>
+   </div>
+   <div class="grp">
+    <h3>Färg, styling och naglar</h3>
+    <div class="rad"><span>Color Hair</span><b>från 980 kr</b></div>
+    <div class="rad"><span>Cut &amp; Color Hair</span><b>från 1 080 kr</b></div>
+    <div class="rad"><span>Hairextensions</span><b>690–1 969 kr</b></div>
+    <div class="rad"><span>Do Your Lashes And Brows</span><b>från 190 kr</b></div>
+    <div class="rad"><span>Lola Nails By You</span><b>från 350 kr</b></div>
+   </div>
+  </div>
+  <p class="not">Priser och tider enligt Bokadirekt. Lediga tider ser du när du bokar.</p>
+  <div class="efter"><a class="knapp" href="https://www.bokadirekt.se/places/you-haircare-38944">Boka tid</a></div>
+ </div>
+</section>
+
+<section class="sec yta" id="lag">
+ <div class="w">
+  <h2>Vilka som klipper</h2>
+  <p class="lead">Du väljer själv vem du bokar när du bokar på Bokadirekt.</p>
+  <ul class="lag">
+   <li><b>Viktor</b><span>Grundare, frisör med gesällbrev</span></li>
+   <li><b>Fanny</b><span>Frisör med gesällbrev</span></li>
+   <li><b>Thea</b><span>Frisör med gesällbrev</span></li>
+   <li><b>Jennifer</b><span>Frisör med gesällbrev</span></li>
+   <li><b>Elin</b><span>Frisör, trainee</span></li>
+   <li><b>Ronja</b><span>Nagelteknolog, Lola Nails</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="sec" id="hitta">
+ <div class="w tva">
+  <div class="hitta">
+   <h2>Hitta hit</h2>
+   <p class="adr"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sandg%C3%A4rdsgatan+12B%2C+352+30+V%C3%A4xj%C3%B6">Sandgärdsgatan 12B</a></p>
+   <p>Inne i Blända passagen, 352 30 Växjö</p>
+   <div class="knappar">
+    <a class="knapp" href="tel:+4647047008">Ring 0470-470 08</a>
+    <a class="sek" href="https://www.google.com/maps/search/?api=1&amp;query=Sandg%C3%A4rdsgatan+12B%2C+352+30+V%C3%A4xj%C3%B6">Visa på kartan</a>
+   </div>
+  </div>
+  <div class="fr" id="fragor">
+   <details><summary>Var ligger ni?</summary><p>Inne i Blända passagen, Sandgärdsgatan 12B i centrala Växjö.</p></details>
+   <details><summary>Har ni öppet på lördagar?</summary><p>Ja, 09–14 enligt Bokadirekt. Söndagar har vi stängt.</p></details>
+   <details><summary>Hur bokar jag?</summary><p>På Bokadirekt, där ser du lediga tider, priser och vem du bokar. Du kan också ringa oss.</p></details>
+   <details><summary>Gör ni naglar också?</summary><p>Ja, Ronja har Lola Nails hos oss. Det bokas också på Bokadirekt.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="w">
+ <span>You Haircare, Sandgärdsgatan 12B, Växjö</span>
+ <a href="tel:+4647047008">0470-470 08</a>
+</div></footer>
+<script>
+(function(){var d=new Date().getDay();var r=document.querySelector('tr[data-d="'+d+'"]');if(r)r.classList.add('idag');})();
+</script>
+</body></html>

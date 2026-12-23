@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ivans salong – hår, fransar och bryn på Östra Långgatan i Köping</title>
+<style>
+@font-face{font-family:Ub;font-weight:500;font-display:swap;src:url(f/unbounded-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Ub;font-weight:700;font-display:swap;src:url(f/unbounded-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Ft;font-weight:400;font-display:swap;src:url(f/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Ft;font-weight:600;font-display:swap;src:url(f/figtree-latin-600-normal.woff2) format("woff2")}
+:root{--bg:#1f4fb5;--yta:#f5f1e6;--ink:#ffffff;--mut:#dbe4f7;--acc:#ffcf4a;--pa:#14213d;--djup:#12306f;--line:rgba(255,255,255,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Ft,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 32px}
+.top{position:absolute;top:var(--sbk-top);left:0;right:0;z-index:5}
+.top .w{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:22px}
+.lg{font:700 19px/1 Ub,sans-serif;text-decoration:none;white-space:nowrap;letter-spacing:-.02em}
+.meny{display:flex;align-items:center;gap:24px;list-style:none;font-size:16px}
+.meny a{text-decoration:none;color:var(--mut);display:inline-flex;align-items:center;min-height:44px}
+.meny a:hover{color:var(--ink)}
+.meny .tel{color:var(--pa);background:var(--ink);font-weight:600;border-radius:12px;padding:0 16px}
+.knapp,.sek{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 28px;border-radius:14px;font:600 17px/1.2 Ft,sans-serif;text-decoration:none;transition:transform .15s ease-out,background-color .15s,border-color .15s}
+.knapp{background:var(--acc);color:var(--pa)}
+.knapp:hover{background:#ffdb74}
+.sek{border:2px solid rgba(255,255,255,.6);color:var(--ink)}
+.sek:hover{border-color:var(--ink)}
+.knapp:active,.sek:active{transform:translateY(1px)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+/* Hero: gatuskylten */
+.hero{padding:calc(var(--sbk-top) + 124px) 0 96px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center}
+.skylt{order:2}
+.skylt svg{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(8,22,60,.35))}
+@media (prefers-reduced-motion:no-preference){.skylt svg{animation:sving 1.4s cubic-bezier(.2,.8,.2,1) both .15s;transform-origin:50% 0}}
+@keyframes sving{0%{transform:rotate(-4deg);opacity:0}60%{transform:rotate(1.2deg);opacity:1}100%{transform:none}}
+h1{font:700 clamp(36px,5vw,64px)/1.04 Ub,sans-serif;letter-spacing:-.035em;margin-bottom:20px;max-width:14ch}
+.under{color:var(--mut);max-width:32em;margin-bottom:28px}
+.rad1{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.betyget{font-size:15px;color:var(--mut)}
+.betyget b{color:var(--acc);font:700 20px/1 Ub,sans-serif;margin-right:6px}
+/* Sektioner */
+.sec{padding:96px 0}
+.ljus{background:var(--yta);color:var(--pa)}
+.ljus .lead,.ljus .rad small,.ljus .not{color:#4a556e}
+.ljus .rad{border-color:rgba(20,33,61,.14)}
+h2{font:700 clamp(28px,3.6vw,44px)/1.08 Ub,sans-serif;letter-spacing:-.03em;margin-bottom:14px;max-width:18ch}
+.lead{color:var(--mut);max-width:36em}
+.del{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;padding:44px 0;border-top:2px solid var(--pa)}
+.del:first-of-type{margin-top:40px}
+.del h3{font:700 clamp(22px,2.4vw,28px)/1.15 Ub,sans-serif;letter-spacing:-.02em}
+.del h3 span{display:block;font:400 16px/1.5 Ft,sans-serif;color:#4a556e;margin-top:8px;letter-spacing:0}
+.rad{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.rad b{white-space:nowrap;font-weight:600}
+.not{margin-top:28px;font-size:15px;max-width:40em}
+.efter{margin-top:24px}
+.tider{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:start}
+table{width:100%;border-collapse:collapse}
+td{padding:13px 0;border-bottom:1px solid var(--line)}
+td+td{text-align:right;font-variant-numeric:tabular-nums}
+tr.idag td{color:var(--acc);font-weight:600}
+.kalla{font-size:15px;color:var(--mut);margin-top:14px}
+.vi{margin-top:26px;color:var(--mut);max-width:34em}
+.adr{font:700 clamp(28px,3.4vw,40px)/1.1 Ub,sans-serif;letter-spacing:-.03em;margin:4px 0 12px}
+.adr a{text-decoration:none}
+.nr{font:600 22px/1.3 Ft,sans-serif;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.knappar{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+footer{padding:36px 0 110px;font-size:15px;color:var(--mut);background:var(--djup)}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:900px){.hgrid,.tider,.del{grid-template-columns:minmax(0,1fr);gap:28px}.skylt{order:0;max-width:520px}}
+@media (max-width:700px){
+ .w{padding:0 20px}
+ .top .w{padding-top:12px}
+ .lg{font-size:16px}
+ .meny li:not(:last-child){display:none}
+ .meny .tel{font-size:15px;padding:0 14px}
+ .hero{padding-top:calc(var(--sbk-top) + 84px);padding-bottom:64px}
+ h1{font-size:clamp(30px,8.6vw,40px)}
+ .under{font-size:16px}
+ .rad1{flex-direction:column;align-items:stretch;gap:16px}
+ .rad1 .knapp{width:100%}
+ .betyget{text-align:center}
+ .sec{padding:64px 0}
+ .del{padding:32px 0}
+ .knappar{flex-direction:column}
+ .knappar a{width:100%}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+ <a class="lg" href="#start">Ivans salong</a>
+ <ul class="meny">
+  <li><a href="#priser">Priser</a></li>
+  <li><a href="#tider">Öppettider</a></li>
+  <li><a href="#hitta">Hitta hit</a></li>
+  <li><a class="tel" href="tel:+46707909942">070-790 99 42</a></li>
+ </ul>
+</div></header>
+
+<main id="start">
+<section class="hero">
+ <div class="w hgrid">
+  <div class="skylt" aria-hidden="true">
+   <svg viewBox="0 0 600 190">
+    <rect x="4" y="4" width="592" height="182" rx="16" fill="#12306f"/>
+    <rect x="16" y="16" width="568" height="158" rx="9" fill="none" stroke="#fff" stroke-width="5"/>
+    <line x1="452" y1="16" x2="452" y2="174" stroke="#fff" stroke-width="5"/>
+    <text x="234" y="92" text-anchor="middle" fill="#fff" font-family="Ub,sans-serif" font-weight="700" font-size="44" letter-spacing="-1">ÖSTRA</text>
+    <text x="234" y="146" text-anchor="middle" fill="#fff" font-family="Ub,sans-serif" font-weight="700" font-size="44" letter-spacing="-1">LÅNGGATAN</text>
+    <text x="518" y="134" text-anchor="middle" fill="#ffcf4a" font-family="Ub,sans-serif" font-weight="700" font-size="104">5</text>
+    <circle cx="30" cy="95" r="4" fill="#8fa6d8"/><circle cx="570" cy="95" r="4" fill="#8fa6d8"/>
+   </svg>
+  </div>
+  <div>
+   <h1>Hår, fransar och bryn mitt i Köping</h1>
+   <p class="under">Klipp och färg, fransförlängning, microblading och laserborttagning av tatueringar. Vardagar 09–18 och lördagar 10–15.</p>
+   <div class="rad1">
+    <a class="knapp" href="https://www.bokadirekt.se/places/ivans-salong-i-koping-39308">Boka tid</a>
+    <p class="betyget"><b>4,8</b>på Bokadirekt, 1 015 betyg</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec ljus" id="priser">
+ <div class="w">
+  <h2>Allt vi gör, del för del</h2>
+  <p class="lead">Fyra sorters behandlingar under samma tak. Priserna är från Bokadirekt, där ser du också tiden.</p>
+
+  <div class="del">
+   <h3>Klippning<span>Dam, herr och barn.</span></h3>
+   <div>
+    <div class="rad"><span>Damklippning</span><b>230–520 kr</b></div>
+    <div class="rad"><span>Herrklippning</span><b>230–350 kr</b></div>
+    <div class="rad"><span>Barn, upp till 12 år</span><b>180–330 kr</b></div>
+    <div class="rad"><span>Maskinklippning</span><b>190 kr</b></div>
+    <div class="rad"><span>Lugg</span><b>150 kr</b></div>
+    <div class="rad"><span>Skäggtrimning</span><b>160 kr</b></div>
+   </div>
+  </div>
+
+  <div class="del">
+   <h3>Färg och mer<span>Färg, permanent, extensions och uppsättning.</span></h3>
+   <div>
+    <div class="rad"><span>Färg och slingor</span><b>från 890 kr</b></div>
+    <div class="rad"><span>Permanent</span><b>från 1 590 kr</b></div>
+    <div class="rad"><span>Extensions, Hairtalk</span><b>från 890 kr</b></div>
+    <div class="rad"><span>Styling och uppsättning</span><b>från 150 kr</b></div>
+   </div>
+  </div>
+
+  <div class="del">
+   <h3>Fransar och bryn<span>Förlängning, lyft och plockning.</span></h3>
+   <div>
+    <div class="rad"><span>Fransförlängning</span><b>290–1 390 kr</b></div>
+    <div class="rad"><span>Lashlift och browlift</span><b>690–1 200 kr</b></div>
+    <div class="rad"><span>Phibrows microblading</span><b>från 1 290 kr</b></div>
+    <div class="rad"><span>Brynplockning</span><b>250 kr</b></div>
+   </div>
+  </div>
+
+  <div class="del">
+   <h3>Laser<span>Borttagning av tatueringar.</span></h3>
+   <div>
+    <div class="rad"><span>Philaser tatueringsborttagning</span><b>från 899 kr</b></div>
+   </div>
+  </div>
+
+  <p class="not">Priser enligt Bokadirekt, 21 december 2026. Exakt pris och lediga tider ser du när du bokar.</p>
+  <div class="efter"><a class="knapp" href="https://www.bokadirekt.se/places/ivans-salong-i-koping-39308">Boka tid</a></div>
+ </div>
+</section>
+
+<section class="sec" id="tider">
+ <div class="w tider">
+  <div>
+   <h2>Öppettider</h2>
+   <p class="lead">Samma tider som när du bokar.</p>
+   <p class="vi">Hos oss jobbar Ivan, Sanar och Gera, och Felicia som går som elev.</p>
+  </div>
+  <div>
+   <table>
+    <tr data-d="1"><td>Måndag</td><td>09–18</td></tr>
+    <tr data-d="2"><td>Tisdag</td><td>09–18</td></tr>
+    <tr data-d="3"><td>Onsdag</td><td>09–18</td></tr>
+    <tr data-d="4"><td>Torsdag</td><td>09–18</td></tr>
+    <tr data-d="5"><td>Fredag</td><td>09–18</td></tr>
+    <tr data-d="6"><td>Lördag</td><td>10–15</td></tr>
+    <tr data-d="0"><td>Söndag</td><td>Stängt</td></tr>
+   </table>
+   <p class="kalla">Källa: vår sida på Bokadirekt, 21 december 2026.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec ljus" id="hitta">
+ <div class="w">
+  <h2>Hitta hit</h2>
+  <p class="adr"><a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%96stra+L%C3%A5nggatan+5%2C+731+32+K%C3%B6ping">Östra Långgatan 5</a></p>
+  <p>731 32 Köping</p>
+  <a class="nr" href="tel:+46707909942">070-790 99 42</a>
+  <div class="knappar">
+   <a class="knapp" href="https://www.bokadirekt.se/places/ivans-salong-i-koping-39308">Boka tid</a>
+   <a class="sek" style="border-color:#14213d;color:#14213d" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%96stra+L%C3%A5nggatan+5%2C+731+32+K%C3%B6ping">Visa på kartan</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="w">
+ <span>Ivans salong, Östra Långgatan 5, Köping</span>
+ <a href="tel:+46707909942">070-790 99 42</a>
+</div></footer>
+<script>
+(function(){var d=new Date().getDay();var r=document.querySelector('tr[data-d="'+d+'"]');if(r)r.classList.add('idag');})();
+</script>
+</body></html>
