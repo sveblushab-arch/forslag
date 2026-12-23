@@ -257,7 +257,7 @@
     "amne": "Ivans salong, jag har byggt en hemsida åt er",
     "variant": "B",
     "test": "pris-2",
-    "psDatum": "4 januari"
+    "psDatum": "18 januari"
   },
   "kallor": [
     "https://www.bokadirekt.se/places/ivans-salong-i-koping-39308 (Apify web-fetch 21 dec: jsonLd med e-post ivans.salong@hotmail.com och telefon 070-790 99 42, öppettider, tjänster och priser, personal, 4,8 med 1 015 betyg, nya betyg 12–16 dec, ingen webbplatslänk)",

@@ -234,7 +234,7 @@
     "amne": "Frisörerna Anne & Co, jag har byggt en hemsida åt er",
     "variant": "A",
     "test": "pris-2",
-    "psDatum": "4 januari"
+    "psDatum": "18 januari"
   },
   "kallor": [
     "https://www.bokadirekt.se/places/frisorerna-anne-co-42372 (Apify web-fetch 21 dec: jsonLd med e-post info@anneco.se och telefon 0243-802 77, öppettider, tjänster och priser, 4,9 med 5 121 betyg, pristillägg efter 18 och avbokningsregel)",
