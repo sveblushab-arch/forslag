@@ -3,7 +3,7 @@ tags: [hubb, bransch]
 ---
 # Bransch: Hantverk och el
 
-14 leads. Del av [[Hjärnan]].
+13 leads. Del av [[Hjärnan]].
 
 ```base
 filters:

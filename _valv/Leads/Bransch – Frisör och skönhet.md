@@ -3,7 +3,7 @@ tags: [hubb, bransch]
 ---
 # Bransch: Frisör och skönhet
 
-13 leads. Del av [[Hjärnan]].
+15 leads. Del av [[Hjärnan]].
 
 ```base
 filters:

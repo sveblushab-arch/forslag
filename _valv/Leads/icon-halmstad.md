@@ -17,7 +17,7 @@ svar:
 sidan_ned: "2027-01-01"
 forslag: "https://forslag.sveblush.shop/icon-halmstad/?intern=1"
 nuvarande_sajt: "https://www.iconhalmstad.se/"
-notering: 
+notering: "P1 22 dec stoppad: sista_kontroll tolkar kodresten \"? } ?>\" i mejl2 som platshållare. Skrivs om eller skickas för hand."
 ringd: 
 utfall: 
 nasta_steg: 
