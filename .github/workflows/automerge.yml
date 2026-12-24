@@ -1,0 +1,41 @@
+name: Slå ihop körningarnas ändringar
+# Elliots ja 24 dec 2026: ändringar från de schemalagda körningarna går live utan manuell merge.
+# Gäller bara grenar i det här repot som heter claude/project-thread-*. Stoppar vid konflikt.
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review]
+permissions:
+  contents: write
+  pull-requests: write
+  pages: write
+jobs:
+  merge:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'claude/project-thread-') &&
+      github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+      N: ${{ github.event.pull_request.number }}
+      SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Stoppa ändringar av själva automatiken
+        run: |
+          files=$(gh api --paginate "repos/$R/pulls/$N/files" --jq '.[] | .filename, (.previous_filename // empty)')
+          if grep -q '^\.github/' <<<"$files"; then
+            echo "::error::Ändrar .github/ och måste slås ihop av Elliot"; exit 1
+          fi
+      - name: Slå ihop
+        run: |
+          for i in 1 2 3 4 5 6; do
+            if gh api -X PUT "repos/$R/pulls/$N/merge" -f merge_method=merge -f sha="$SHA"; then exit 0; fi
+            if [ "$(gh api "repos/$R/pulls/$N" --jq .merged)" = "true" ]; then exit 0; fi
+            sleep 10
+          done
+          echo "::error::Kunde inte slås ihop, troligen konflikt"; exit 1
+      - name: Bygg om sajten
+        run: gh api -X POST "repos/$R/pages/builds"
