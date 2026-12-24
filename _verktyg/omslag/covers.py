@@ -97,6 +97,15 @@ COVERS = {
             + ''.join(f'<span style="flex:1;height:84px;border-radius:12px;background:{b};display:grid;place-items:center;font-weight:800;font-size:26px;color:{c}">{t}</span>' for t, b, c in (('Bild', '#24242a', '#8a8a8a'), ('▶ Video', '#2fe06f', '#04140a'), ('Bild', '#24242a', '#8a8a8a'), ('Bild', '#24242a', '#8a8a8a')))
             + '</div>'),
 
+    'wix-fastpris-eller-webbyra': dict(chip='Jämförelse 2027', h1='Wix, fastpris <span>eller byrå?</span>', sub='Räkna på år 2, inte bara på bygget.',
+        art=phone('sb-ex-ny-m.jpg', 690, 140, 300, 620, -6)
+            + '<div class="card" style="left:1020px;top:150px;width:520px;padding:26px 28px">'
+            + '<div style="font-size:20px;color:#a9a9a9;font-weight:600;margin-bottom:18px">Kostnad per år, exkl. moms</div>'
+            + ''.join(f'<div style="display:flex;align-items:center;gap:14px;margin:0 0 16px"><span style="width:130px;font-size:22px;font-weight:700;color:#fff">{n}</span><span style="flex:1;display:flex;flex-direction:column;gap:6px"><span style="height:18px;width:{a}%;border-radius:9px;background:#3a3a42"></span><span style="height:18px;width:{b}%;border-radius:9px;background:{c}"></span></span></div>' for n, a, b, c in (('Wix', 8, 9, '#2fe06f'), ('Fastpris', 36, 25, '#2fe06f'), ('Byrå', 100, 27, '#2fe06f')))
+            + '<div style="display:flex;gap:22px;margin-top:8px;font-size:18px;color:#a9a9a9"><span><b style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#3a3a42;margin-right:8px"></b>År 1</span><span><b style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#2fe06f;margin-right:8px"></b>År 2</span></div>'
+            + '</div>'
+            + '<div class="card" style="left:1080px;top:600px;width:400px;padding:20px 24px;text-align:center"><div style="font-size:18px;color:#a9a9a9;font-weight:600">Det som avgör</div><div style="font-size:34px;font-weight:800;color:#fff;margin-top:6px">Ändringar per år</div></div>'),
+
 }
 
 with sync_playwright() as pw:
