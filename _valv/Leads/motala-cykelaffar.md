@@ -1,6 +1,6 @@
 ---
 namn: "Motala Cykelaffär"
-stage: "Svar"
+stage: "Nej tack"
 ort: "Motala"
 telefon: "0141-21 18 89"
 epost: "butik@motalacykelaffar.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-07"
 p1: 
 p2: 
 svar: 
-sidan_ned: 
-forslag: "https://forslag.sveblush.shop/motala-cykelaffar/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://www.motalacykelaffar.se/"
-notering: "Sa ja 8 dec. Ring Mats 0141-21 18 89: tider, cykelmärken, egna bilder."
+notering: "Sa ja 8 dec. Ring Mats 0141-21 18 89: tider, cykelmärken, egna bilder. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Motala Cykelaffär
 
-Bransch: [[Bransch – Butik]] · Läge: [[Läge – Svar]]
+Bransch: [[Bransch – Butik]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

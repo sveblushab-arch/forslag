@@ -1,6 +1,6 @@
 ---
 namn: "Arts TCG"
-stage: "Byggd"
+stage: "Nej tack"
 ort: "Borås"
 telefon: "072-525 82 58"
 epost: 
@@ -14,10 +14,10 @@ skickat:
 p1: 
 p2: 
 svar: 
-sidan_ned: 
-forslag: "https://forslag.sveblush.shop/arts-tcg-boras/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://artstcg.se"
-notering: "Förslag v2 live 17 dec. Elliot skickar DM själv. Pris ej satt."
+notering: "Förslag v2 live 17 dec. Elliot skickar DM själv. Pris ej satt. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Arts TCG
 
-Bransch: [[Bransch – Övrigt]] · Läge: [[Läge – Byggd]]
+Bransch: [[Bransch – Övrigt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

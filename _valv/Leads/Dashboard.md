@@ -9,13 +9,13 @@ cssclasses: [sb-dashboard]
 <header class="sb-head">
 <div class="sb-head-text"><div class="sb-eyebrow"><span class="sb-live"></span>SveBlush · hjärnan</div>
 <h1 class="sb-title">Dashboard</h1>
-<div class="sb-sub">Uppdaterad 25 dec 00:20 · leads ur repot, synkas hit varje morgon 07:43 · <a class="internal-link" data-href="Hjärnan" href="Hjärnan">öppna hjärnan</a></div>
+<div class="sb-sub">Uppdaterad 25 dec 00:26 · leads ur repot, synkas hit varje morgon 07:43 · <a class="internal-link" data-href="Hjärnan" href="Hjärnan">öppna hjärnan</a></div>
 </div><div class="sb-core" aria-hidden="true"><div class="sb-core-3d"><i class="r1"></i><i class="r2"></i><i class="r3"></i><b></b><em class="o1"></em><em class="o2"></em><em class="o3"></em></div></div></header>
 <div class="sb-section" style="--i:1"><span class="sb-sec-nr">01</span><span class="sb-sec-namn">Översikt</span><span class="sb-sec-rad">läget just nu</span></div>
 <section class="sb-grid sb-kpis">
 <div class="sb-card sb-kpi " style="--i:0"><div class="sb-label">Leads</div><div class="sb-num" style="--to:102"></div><div class="sb-foot">i databasen</div></div>
 <div class="sb-card sb-kpi " style="--i:1"><div class="sb-label">Mejlade</div><div class="sb-num" style="--to:91"></div><div class="sb-foot">av leadsen i databasen</div></div>
-<div class="sb-card sb-kpi sb-good" style="--i:2"><div class="sb-label">Positiva svar</div><div class="sb-num" style="--to:5"></div><div class="sb-foot">2,2 % av de mejlade sa ja</div></div>
+<div class="sb-card sb-kpi sb-good" style="--i:2"><div class="sb-label">Positiva svar</div><div class="sb-num" style="--to:1"></div><div class="sb-foot">0,0 % av de mejlade sa ja</div></div>
 <div class="sb-card sb-kpi sb-good" style="--i:3"><div class="sb-label">Kunder</div><div class="sb-num" style="--to:1"></div><div class="sb-foot">betalande</div></div>
 <div class="sb-card sb-kpi sb-warn" style="--i:4"><div class="sb-label">Samtal loggade</div><div class="sb-num" style="--to:0"></div><div class="sb-foot">fältet ringd i Obsidian</div></div>
 <div class="sb-card sb-kpi " style="--i:5"><div class="sb-label">Sidor ned 7 d</div><div class="sb-num" style="--to:0"></div><div class="sb-foot">ring innan de försvinner</div></div>
@@ -23,10 +23,7 @@ cssclasses: [sb-dashboard]
 <div class="sb-section" style="--i:2"><span class="sb-sec-nr">02</span><span class="sb-sec-namn">I dag</span><span class="sb-sec-rad">det som ger pengar närmast</span></div>
 <section class="sb-grid sb-two">
 <div class="sb-card" style="--i:9"><div class="sb-card-title">Ring i dag</div><ul class="sb-list">
-<li><div><a class="internal-link" data-href="atta-abrahim-kalltorp" href="atta-abrahim-kalltorp">Atta &amp; Abrahim Bilverkstad</a><span class="sb-pill">svarat</span><div class="sb-muted">Göteborg · Sa ja 30 nov. Väntar på material (logga, bilder, namn).</div></div><a class="sb-tel" href="tel:031-7075914">031-707 59 14</a></li>
-<li><div><a class="internal-link" data-href="motala-cykelaffar" href="motala-cykelaffar">Motala Cykelaffär</a><span class="sb-pill">svarat</span><div class="sb-muted">Motala · Sa ja 8 dec. Ring Mats 0141-21 18 89: tider, cykelmärken, egna bilder.</div></div><a class="sb-tel" href="tel:0141-211889">0141-21 18 89</a></li>
-<li><div><a class="internal-link" data-href="holuxa" href="holuxa">Holuxa</a><span class="sb-pill">svarat</span><div class="sb-muted">Gävle/Sandviken · Kontakt via Instagram först, de bad om mejl. Förslaget mejlat till info@holuxa.se 20 dec p</div></div><a class="sb-tel" href="tel:"></a></li>
-<li><div><a class="internal-link" data-href="tristart-bilverkstad" href="tristart-bilverkstad">Tristart Bilverkstad</a><span class="sb-pill">svarat</span><div class="sb-muted">Bollnäs · Intresserade efter samtal 7 dec.</div></div><a class="sb-tel" href="tel:0278-10110">0278-101 10</a></li>
+<li class="sb-muted">Inget i kön just nu.</li>
 </ul></div>
 <div class="sb-card" style="--i:10"><div class="sb-card-title">Sidan tas ned snart</div><ul class="sb-list">
 <li class="sb-muted">Inga nedtagningar närmaste 7 dagarna.</li>
@@ -37,9 +34,9 @@ cssclasses: [sb-dashboard]
 <div class="sb-card sb-wide" style="--i:6"><div class="sb-card-title">Tratten</div>
 <div class="sb-row"><div class="sb-row-l">Byggd</div><div class="sb-track"><div class="sb-bar" style="--w:100%;--d:0"></div></div><div class="sb-row-r">102</div></div>
 <div class="sb-row"><div class="sb-row-l"><a class="internal-link" data-href="Läge – Mejl skickat" href="Läge – Mejl skickat">Mejl skickat</a></div><div class="sb-track"><div class="sb-bar" style="--w:89%;--d:1"></div></div><div class="sb-row-r">91</div></div>
-<div class="sb-row"><div class="sb-row-l"><a class="internal-link" data-href="Läge – Svar" href="Läge – Svar">Svar</a></div><div class="sb-track"><div class="sb-bar" style="--w:5%;--d:2"></div></div><div class="sb-row-r">5</div></div>
+<div class="sb-row"><div class="sb-row-l"><a class="internal-link" data-href="Läge – Svar" href="Läge – Svar">Svar</a></div><div class="sb-track"><div class="sb-bar" style="--w:2%;--d:2"></div></div><div class="sb-row-r">1</div></div>
 <div class="sb-row"><div class="sb-row-l"><a class="internal-link" data-href="Läge – Kund" href="Läge – Kund">Kund</a></div><div class="sb-track"><div class="sb-bar" style="--w:2%;--d:3"></div></div><div class="sb-row-r">1</div></div>
-<div class="sb-conv"><div><b>89,2 %</b><span>byggda som mejlats</span></div><div><b>2,2 %</b><span>mejlade som sagt ja</span></div><div><b>20,0 %</b><span>ja som blivit kund</span></div></div>
+<div class="sb-conv"><div><b>89,2 %</b><span>byggda som mejlats</span></div><div><b>0,0 %</b><span>mejlade som sagt ja</span></div><div><b>100,0 %</b><span>ja som blivit kund</span></div></div>
 </div>
 <div class="sb-card" style="--i:7"><div class="sb-card-title">Branscher</div><div class="sb-donut-wrap">
 <div class="sb-donut-stage"><div class="sb-donut-tilt"><div class="sb-donut" style="background:conic-gradient(#7c9cff 0.00% 47.06%, #b18cff 47.06% 67.65%, #53e0c7 67.65% 86.76%, #ffb86b 86.76% 91.18%, #ff7ab6 91.18% 95.59%, #9aa4b2 95.59% 98.53%, #ffd36b 98.53% 100.00%)"></div></div><div class="sb-donut-label"><span>68</span><small>leads</small></div></div>

@@ -1,6 +1,6 @@
 ---
 namn: "Tristart Bilverkstad"
-stage: "Svar"
+stage: "Nej tack"
 ort: "Bollnäs"
 telefon: "0278-101 10"
 epost: "tristarbilverkstad@gmail.com"
@@ -14,10 +14,10 @@ skickat:
 p1: 
 p2: 
 svar: 
-sidan_ned: 
-forslag: "https://forslag.sveblush.shop/tristart-bilverkstad/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: 
-notering: "Intresserade efter samtal 7 dec."
+notering: "Intresserade efter samtal 7 dec. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Tristart Bilverkstad
 
-Bransch: [[Bransch – Verkstad och däck]] · Läge: [[Läge – Svar]]
+Bransch: [[Bransch – Verkstad och däck]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

@@ -1,6 +1,6 @@
 ---
 namn: "The Swedish Fish"
-stage: "Byggd"
+stage: "Nej tack"
 ort: 
 telefon: 
 epost: 
@@ -14,10 +14,10 @@ skickat:
 p1: 
 p2: 
 svar: 
-sidan_ned: 
-forslag: "https://forslag.sveblush.shop/the-swedish-fish/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://theswedishfish.se"
-notering: "Förslag live 17 dec (v4). Elliot skickar DM själv."
+notering: "Förslag live 17 dec (v4). Elliot skickar DM själv. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # The Swedish Fish
 
-Bransch: [[Bransch – Övrigt]] · Läge: [[Läge – Byggd]]
+Bransch: [[Bransch – Övrigt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

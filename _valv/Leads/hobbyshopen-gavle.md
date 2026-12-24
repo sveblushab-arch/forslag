@@ -1,6 +1,6 @@
 ---
 namn: "HobbyShopen"
-stage: "Besök"
+stage: "Nej tack"
 ort: "Gävle"
 telefon: "026-18 62 99"
 epost: 
@@ -14,10 +14,10 @@ skickat:
 p1: 
 p2: 
 svar: 
-sidan_ned: 
-forslag: "https://forslag.sveblush.shop/hobbyshopen-gavle/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://www.hobbyshopen.com/"
-notering: "Enskild firma, besöksläge. Betalningslänk finns."
+notering: "Enskild firma, besöksläge. Betalningslänk finns. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # HobbyShopen
 
-Bransch: [[Bransch – Kortbutik]] · Läge: [[Läge – Besök]]
+Bransch: [[Bransch – Kortbutik]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

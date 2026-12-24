@@ -73,9 +73,10 @@
   "elliot": {}
  },
  "arts-tcg-boras": {
-  "stage": "Byggd",
-  "notering": "Förslag v2 live 17 dec. Elliot skickar DM själv. Pris ej satt.",
-  "elliot": {}
+  "stage": "Nej tack",
+  "notering": "Förslag v2 live 17 dec. Elliot skickar DM själv. Pris ej satt. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25).",
+  "elliot": {},
+  "sidan_ned": "2026-12-25"
  },
  "asl-service-borlange": {
   "stage": "Nej tack",
@@ -86,9 +87,9 @@
   "notering": "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
  },
  "atta-abrahim-kalltorp": {
-  "stage": "Svar",
-  "notering": "Sa ja 30 nov. Väntar på material (logga, bilder, namn).",
-  "sidan_ned": null,
+  "stage": "Nej tack",
+  "notering": "Sa ja 30 nov. Väntar på material (logga, bilder, namn). | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25).",
+  "sidan_ned": "2026-12-25",
   "elliot": {}
  },
  "bb-stadservice-kungens-kurva": {
@@ -343,9 +344,10 @@
   "p2": "2026-12-10"
  },
  "hobbyshopen-gavle": {
-  "stage": "Besök",
-  "notering": "Enskild firma, besöksläge. Betalningslänk finns.",
-  "elliot": {}
+  "stage": "Nej tack",
+  "notering": "Enskild firma, besöksläge. Betalningslänk finns. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25).",
+  "elliot": {},
+  "sidan_ned": "2026-12-25"
  },
  "homever-varmdo": {
   "stage": "Nej tack",
@@ -492,10 +494,10 @@
   "elliot": {}
  },
  "motala-cykelaffar": {
-  "stage": "Svar",
+  "stage": "Nej tack",
   "skickat": "2026-12-07",
-  "sidan_ned": null,
-  "notering": "Sa ja 8 dec. Ring Mats 0141-21 18 89: tider, cykelmärken, egna bilder.",
+  "sidan_ned": "2026-12-25",
+  "notering": "Sa ja 8 dec. Ring Mats 0141-21 18 89: tider, cykelmärken, egna bilder. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25).",
   "elliot": {}
  },
  "norrkoping-allstad": {
@@ -718,9 +720,10 @@
   "sidan_ned": "2026-12-25"
  },
  "the-swedish-fish": {
-  "stage": "Byggd",
-  "notering": "Förslag live 17 dec (v4). Elliot skickar DM själv.",
-  "elliot": {}
+  "stage": "Nej tack",
+  "notering": "Förslag live 17 dec (v4). Elliot skickar DM själv. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25).",
+  "elliot": {},
+  "sidan_ned": "2026-12-25"
  },
  "tms-allservice-virserum": {
   "stage": "Nej tack",
@@ -731,9 +734,9 @@
   "notering": "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
  },
  "tristart-bilverkstad": {
-  "stage": "Svar",
-  "notering": "Intresserade efter samtal 7 dec.",
-  "sidan_ned": null,
+  "stage": "Nej tack",
+  "notering": "Intresserade efter samtal 7 dec. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25).",
+  "sidan_ned": "2026-12-25",
   "elliot": {}
  },
  "umea-cleaning-crew-umea": {
@@ -844,9 +847,10 @@
   "sidan_ned": "2026-12-25"
  },
  "holuxa": {
-  "stage": "Svar",
+  "stage": "Nej tack",
   "skickat": "2026-12-20",
-  "notering": "Kontakt via Instagram först, de bad om mejl. Förslaget mejlat till info@holuxa.se 20 dec på Elliots ja. Öppnade sidan 21 dec. Ingen påminnelse via utskicket (egen tråd). Pris: Lyft av befintlig webbshop 9 990 + 549 kr/mån exkl. moms.",
-  "elliot": {}
+  "notering": "Kontakt via Instagram först, de bad om mejl. Förslaget mejlat till info@holuxa.se 20 dec på Elliots ja. Öppnade sidan 21 dec. Ingen påminnelse via utskicket (egen tråd). Pris: Lyft av befintlig webbshop 9 990 + 549 kr/mån exkl. moms. | Sidan arkiverad 25 dec, affären nedlagd (Elliots val 25 dec 00:25).",
+  "elliot": {},
+  "sidan_ned": "2026-12-25"
  }
 }
