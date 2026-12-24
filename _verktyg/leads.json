@@ -119,10 +119,11 @@
   "elliot": {}
  },
  "dackhuset-uppsala": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-10",
   "sidan_ned": "2026-12-24",
-  "elliot": {}
+  "elliot": {},
+  "notering": "24 dec: inget svar, sidan nedtagen."
  },
  "dackplus-kalix": {
   "stage": "Nej tack",
@@ -302,10 +303,11 @@
   "elliot": {}
  },
  "jk-bilexperten-tranas": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-10",
   "sidan_ned": "2026-12-24",
-  "elliot": {}
+  "elliot": {},
+  "notering": "24 dec: inget svar, sidan nedtagen."
  },
  "johnnys-dackservice-hammaro": {
   "stage": "Nej tack",
@@ -335,10 +337,11 @@
   "elliot": {}
  },
  "ludvika-gummiverkstad": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-10",
   "sidan_ned": "2026-12-24",
-  "elliot": {}
+  "elliot": {},
+  "notering": "24 dec: inget svar, sidan nedtagen."
  },
  "lundby-stadhjalp-goteborg": {
   "stage": "Mejl skickat",
@@ -347,10 +350,11 @@
   "elliot": {}
  },
  "malmlings-bil-sater": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-10",
   "sidan_ned": "2026-12-24",
-  "elliot": {}
+  "elliot": {},
+  "notering": "24 dec: inget svar, sidan nedtagen."
  },
  "marielles-hudvard-sundsvall": {
   "stage": "Mejl skickat",
@@ -459,10 +463,11 @@
   "notering": "2026-12-21: svarade \"inget behov just nu, tack\" (Mai) på sista mejlet. Spärrad."
  },
  "sala-motorcenter": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-10",
   "sidan_ned": "2026-12-24",
-  "elliot": {}
+  "elliot": {},
+  "notering": "24 dec: inget svar, sidan nedtagen."
  },
  "salong-finess-skovde": {
   "stage": "Mejl skickat",
@@ -519,10 +524,11 @@
   "elliot": {}
  },
  "soders-bil-kristianstad": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-10",
   "sidan_ned": "2026-12-24",
-  "elliot": {}
+  "elliot": {},
+  "notering": "24 dec: inget svar, sidan nedtagen."
  },
  "solid-el-saltsjobaden": {
   "stage": "Mejl skickat",
@@ -578,16 +584,18 @@
   "elliot": {}
  },
  "varmlands-bilteknik-karlstad": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-10",
   "sidan_ned": "2026-12-24",
-  "elliot": {}
+  "elliot": {},
+  "notering": "24 dec: inget svar, sidan nedtagen."
  },
  "vasterdala-dack-dala-jarna": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-10",
   "sidan_ned": "2026-12-24",
-  "elliot": {}
+  "elliot": {},
+  "notering": "24 dec: inget svar, sidan nedtagen."
  },
  "victoria-golv-solna": {
   "stage": "Mejl skickat",
