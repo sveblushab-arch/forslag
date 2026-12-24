@@ -41,12 +41,13 @@
   "p1": "2026-12-22"
  },
  "all-stad-malmo": {
-  "stage": "Mejl skickat",
+  "stage": "Nej tack",
   "skickat": "2026-12-14",
   "sidan_ned": "2026-12-28",
   "elliot": {},
   "p1": "2026-12-18",
-  "p2": "2026-12-24"
+  "p2": "2026-12-24",
+  "notering": "2026-12-24: svarade \"Vi är inte intresserade\" på sista mejlet. Spärrad, sidan borttagen."
  },
  "alles-fonsterputs-varberg": {
   "stage": "Väntar",
