@@ -90,6 +90,13 @@ COVERS = {
     'vad-kostar-en-reklamvideo-for-foretag': dict(chip='Video 2027', h1='Vad kostar en <span>reklamvideo?</span>', sub='Från filmteam till animerat under 1 000 kr.',
         art=phone('sb-video-mdcards-poster.jpg', 830, 130, 310, 640, -5) + phone('sb-video-tcgswap-poster.jpg', 1170, 100, 320, 660, 4)
             + '<div class="card" style="left:1040px;top:700px;width:330px;padding:20px 26px"><div style="font-size:18px;color:#a9a9a9;font-weight:600">Animerad video</div><div style="font-size:44px;font-weight:800;letter-spacing:-.03em">från 799 kr</div></div>'),
+    'produktvideo-for-webbshop': dict(chip='Video för webbshop', h1='Produktvideo <span>som säljer</span>', sub='Vad den ska visa, och vad den kostar.',
+        art=laptop('sb-mdcards-dator.jpg', 700, 120, 820, 500, 'mdcards.se')
+            + '<div style="position:absolute;left:1066px;top:330px;width:128px;height:128px;border-radius:50%;background:rgba(47,224,111,.95);display:grid;place-items:center;box-shadow:0 0 0 18px rgba(47,224,111,.18),0 30px 60px -10px rgba(0,0,0,.8)"><div style="width:0;height:0;border-left:44px solid #04140a;border-top:28px solid transparent;border-bottom:28px solid transparent;margin-left:12px"></div></div>'
+            + '<div class="card" style="left:760px;top:690px;width:700px;padding:18px 22px;display:flex;gap:16px;align-items:center"><span style="font-size:18px;color:#a9a9a9;font-weight:600;width:120px">Produkt-galleri</span>'
+            + ''.join(f'<span style="flex:1;height:84px;border-radius:12px;background:{b};display:grid;place-items:center;font-weight:800;font-size:26px;color:{c}">{t}</span>' for t, b, c in (('Bild', '#24242a', '#8a8a8a'), ('▶ Video', '#2fe06f', '#04140a'), ('Bild', '#24242a', '#8a8a8a'), ('Bild', '#24242a', '#8a8a8a')))
+            + '</div>'),
+
 }
 
 with sync_playwright() as pw:
