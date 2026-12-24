@@ -1,5 +1,11 @@
 # Förslag – SveBlush hemsidebyrå
 
+## Publicera från en schemalagd körning (24 dec 2026, Elliots ja)
+- Kan du pusha direkt till main: gör det efter `git fetch` + rebase. Annars: pusha din gren `claude/project-thread-*` och öppna en pull request mot main **när arbetet är klart och kontrollerat** (inte som utkast). `.github/workflows/automerge.yml` slår ihop den och bygger om sajten, normalt inom ett par minuter. Vänta inte på Elliot och be honom inte trycka Merge.
+- Utgå alltid från senaste main (`git fetch origin main` + rebase) innan du pushar, annars blir det lätt konflikt i `_verktyg/leads.json`.
+- Kontrollera efteråt att PR:en är sammanslagen och att sidan ger 200 innan något mejl skickas. Konflikt: rebasa, lös den med båda sidors ändringar kvar och pusha igen.
+- Ändra aldrig något i `.github/`: automatiken stoppar en sådan PR och Elliot får avgöra.
+
 Förhandsvisningar av hemsidor till företag. Varje mapp `<slug>/` är en publicerad sida (GitHub Pages, noindex).
 
 ## Produktionslinje (för automationen)
