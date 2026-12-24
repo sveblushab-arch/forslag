@@ -1,10 +1,10 @@
 ---
 tags: [agent]
-nar: "vardagar 08:00 och 12:30"
+nar: "vardagar 07:51 (från 29 dec) och 12:24 (från 28 dec)"
 ---
 # Dagens lista och ringpass
 
-**När:** vardagar 08:00 och 12:30
+**När:** Dagens lista vardagar 07:51 från 29 dec och Het lista vardagar 12:24 från 28 dec (Elliots ja 24 dec). Båda hoppar över röda dagar och helgaftnar. Måndag 28 dec kommer listan i stället 08:00 i drifttråden (engångskörning). Ändrar inga filer och ringer eller mejlar aldrig.
 
 Vem du ska ringa först: de som öppnat sidan, svarat eller har ring_igen i dag.
 

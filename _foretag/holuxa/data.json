@@ -1,0 +1,22 @@
+{
+  "slug": "holuxa",
+  "namn": "Holuxa",
+  "egenSida": true,
+  "kanal": "instagram",
+  "typ": "webbshop-lyft",
+  "tema": "kort",
+  "stad": "Gävle/Sandviken",
+  "befintligSajt": {
+    "url": "https://holuxa.se",
+    "plattform": "Shopify"
+  },
+  "mejl": {
+    "till": "info@holuxa.se",
+    "svagheter": [
+      {"brist": "Kategorierna Andra TCG och Squishies är tomma", "kalla": "holuxa.se december 2026"},
+      {"brist": "Express i Gävle och Sandviken syns inte på startsidan", "kalla": "holuxa.se december 2026"}
+    ]
+  },
+  "status": {"byggd": "2026-12-20"},
+  "not": "Specialbyggt förslag (holuxa/index.html + lager.html). Deras egna produktbilder på Elliots ja, bara i förslaget. Byggs aldrig om med mallen."
+}

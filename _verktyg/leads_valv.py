@@ -3,6 +3,8 @@
 Källor:
   _foretag/<slug>/data.json  fakta om företaget (namn, ort, telefon, svagheter)
   _verktyg/leads.json        status som körningarna sätter (stage, skickat, p1, p2, svar, sidan_ned, notering)
+                             p1/p2 = datum då påminnelse 1/2 faktiskt skickades. Sätt med
+                             python3 _verktyg/paminnelse.py p1 <datum> <slug> ... direkt efter utskicket.
   _valv/Leads/<slug>.md      Obsidian-anteckningen. Elliots fält (ringd, utfall, nasta_steg, ring_igen)
                              och avsnittet "## Mina anteckningar" skrivs ALDRIG över.
 
@@ -83,7 +85,8 @@ def main():
             "namn": d.get("namn"), "stage": rec.get("stage"), "ort": d.get("stad"),
             "telefon": d.get("telefon"), "epost": mejl.get("till"), "bransch": d.get("tema"),
             "typ": d.get("typ"), "kopsignal": st.get("kopsignal"), "variant": st.get("variant"),
-            "pris": "gamla (4 900/6 900)" if d.get("prisVersion") == "2026-11" else "nya (6 990/9 990)",
+            "pris": "gamla (4 900/6 900)" if d.get("prisVersion") == "2026-11"
+                    else "webbshop (6 990/9 990)" if str(d.get("typ") or "").startswith("webbshop") else "nya (6 990/9 990)",
             "byggd": st.get("byggd"), "skickat": rec.get("skickat"), "p1": rec.get("p1"), "p2": rec.get("p2"),
             "svar": rec.get("svar"), "sidan_ned": rec.get("sidan_ned"),
             "forslag": f"https://forslag.sveblush.shop/{slug}/?intern=1" if live else "",

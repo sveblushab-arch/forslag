@@ -3,7 +3,7 @@ tags: [hubb, bransch]
 ---
 # Bransch: Kortbutik
 
-2 leads. Del av [[Hjärnan]].
+3 leads. Del av [[Hjärnan]].
 
 ```base
 filters:

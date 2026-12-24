@@ -11,7 +11,7 @@ variant: "A"
 pris: "nya (6 990/9 990)"
 byggd: "2026-12-17"
 skickat: "2026-12-17"
-p1: 
+p1: "2026-12-21"
 p2: 
 svar: 
 sidan_ned: "2026-12-31"

@@ -3,7 +3,7 @@ tags: [hubb, lage]
 ---
 # Läge: Mejl skickat
 
-64 leads. Agenten som flyttar leads hit: [[Utskick (Del B)]]. Del av [[Hjärnan]].
+56 leads. Agenten som flyttar leads hit: [[Utskick (Del B)]]. Del av [[Hjärnan]].
 
 ```base
 filters:

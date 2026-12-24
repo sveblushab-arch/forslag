@@ -3,7 +3,7 @@ tags: [hubb, bransch]
 ---
 # Bransch: Övrigt
 
-3 leads. Del av [[Hjärnan]].
+2 leads. Del av [[Hjärnan]].
 
 ```base
 filters:
