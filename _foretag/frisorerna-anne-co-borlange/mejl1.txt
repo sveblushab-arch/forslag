@@ -10,7 +10,7 @@ Två saker kostar er kunder i dag:
 • Översta nyheten är semesterstängt vecka 29–30. Den nya visar det som gäller nu.
 
 Så jag har byggt en ny version av er sida som löser det. Den är redan klar:
-https://forslag.sveblush.shop/frisorerna-anne-co-borlange/#forslag
+forslag.sveblush.shop/frisorerna-anne-co-borlange/#forslag
 
 Ni behöver inte göra något själva, jag sköter allt.
 

@@ -40,17 +40,18 @@ def kontrollera(slug, nr):
         fel.append(f"ogiltig mottagare: {till}")
     if namn and nr == 1 and namn not in body:
         fel.append(f"företagsnamnet '{namn}' saknas i texten")
-    lankar = re.findall(r"https?://\S+", body)
-    ratt = f"https://forslag.sveblush.shop/{slug}/#forslag"
+    lankar = re.findall(r"(?:https?://\S+|(?<![\w./])forslag\.sveblush\.shop/\S+)", body)
+    ratt = f"forslag.sveblush.shop/{slug}/#forslag"  # utan https:// (24 dec): connectorn gör om https-länkar till google.com/url
+    if re.search(r"https?://", body + amne):
+        fel.append("https:// i mejlet – Gmail-connectorn gör om det till en google.com/url-omdirigering (Redirect Notice). Skriv forslag.sveblush.shop/<slug>/#forslag utan https://")
     utan_lank = nr == 1 and (data.get("mejl") or {}).get("variant") == "B" and (data.get("mejl") or {}).get("test") == "lank-2"  # test 2: förstamejl utan länk
     if utan_lank and lankar:
         fel.append(f"variant B ska inte ha någon länk i förstamejlet: {lankar}")
     elif (nr == 1 and not utan_lank) or nr == "_lank":
-        gammal = f"https://sveblushab-arch.github.io/forslag/{slug}/#forslag"  # byggt före 25 nov 08:20 – skickas vidare automatiskt
-        if lankar not in ([ratt], [gammal]):
+        if lankar != [ratt]:
             fel.append(f"länkar {lankar} – ska vara exakt [{ratt}]")
     if nr == 1:
-        text_utan = re.sub(r"https?://\S+", "", body.split("Varma hälsningar")[0])
+        text_utan = re.sub(r"(?:https?://\S+|forslag\.sveblush\.shop/\S+)", "", body.split("Varma hälsningar")[0])
         dom = re.search(r"\b[\w-]+\.(?:se|com|nu|net|org|io)\b", text_utan, re.I)
         if dom:
             fel.append(f"webbadress i mejltexten ({dom.group(0)}) blir en extra länk – skriv om (t.ex. 'på Kundernas sida')")
@@ -78,7 +79,7 @@ def kontrollera(slug, nr):
         if data.get("typ") == "lyft" and not data.get("prisVersion") and slug not in undantag:
             if not sv or str(sv[0].get("styrka", "")).strip().lower() != "stark":
                 fel.append("Lyft utan stark brist först (mejl.svagheter[0].styrka = \"stark\") – se 'STARK BRIST KRÄVS FÖR LYFT' i kallor-och-svagheter.md; sätt stage 'Väntar (svag Lyft)'")
-        ord_ = len(re.sub(r"https?://\S+", "", body.split("Varma hälsningar")[0]).split())
+        ord_ = len(re.sub(r"(?:https?://\S+|forslag\.sveblush\.shop/\S+)", "", body.split("Varma hälsningar")[0]).split())
         if ord_ > 150:
             fel.append(f"förstamejlet har {ord_} ord före signaturen – högst 150")
     if re.search(r"[\[\]{}]|XXX|TODO|<[a-z]", body + amne):

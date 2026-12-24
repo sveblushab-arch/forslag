@@ -10,6 +10,10 @@ from teman import TEMAN, illustration
 
 ROT = pathlib.Path(__file__).resolve().parent.parent
 BAS_URL = "https://forslag.sveblush.shop"
+# Länken i mejlen skrivs UTAN https:// (24 dec): Gmail-connectorn gör om varje https://-länk till en
+# osignerad google.com/url-omdirigering som visar "Redirect Notice" och troligen ger skräppost.
+# Mottagarens mejlprogram gör själv om forslag.sveblush.shop/... till en klickbar länk.
+MEJL_URL = "forslag.sveblush.shop"
 KRAV = ["slug", "namn", "bolag", "bolagsform", "logo", "tema", "adress", "postnr", "stad", "telefon", "telefonIntl",
         "betyg", "oppettider", "tjanster", "varfor", "faq", "text", "pitch", "seo", "schemaTyp", "mejl"]
 TEXTKRAV = ["rubrik", "ingress", "tjanstRubrik", "prisNot", "varforKicker", "varforRubrik", "kontaktRubrik", "kontaktText",
@@ -392,7 +396,7 @@ def svag_block(m):
 
 
 def bygg_mejl(d, s):
-    m, lank = d["mejl"], f'{BAS_URL}/{d["slug"]}/#forslag'
+    m, lank = d["mejl"], f'{MEJL_URL}/{d["slug"]}/#forslag'
     ford = "\n".join(f"• {a}. {b}" for a, b in m["fordelar"])
     sig = f'Varma hälsningar\n{s["namn"]}\n{s["foretag"]} · {s.get("webb", "")}\n{s["tel"]} · {s["mejl"]}'.replace(" · \n", "\n")
     # Förstamejl v2 (24 nov, efter forskning: Gong/Woodpecker/Instantly – under ca 125 ord, ett enda
