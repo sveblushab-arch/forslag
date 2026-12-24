@@ -3,7 +3,7 @@ tags: [hubb, lage]
 ---
 # Läge: Nej tack
 
-59 leads. Agenten som flyttar leads hit: [[Inkorg]]. Del av [[Hjärnan]].
+66 leads. Agenten som flyttar leads hit: [[Inkorg]]. Del av [[Hjärnan]].
 
 ```base
 filters:
