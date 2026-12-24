@@ -11,8 +11,8 @@ variant: "A"
 pris: "gamla (4 900/6 900)"
 byggd: "2026-12-11"
 skickat: "2026-12-11"
-p1: 
-p2: 
+p1: "2026-12-15"
+p2: "2026-12-21"
 svar: 
 sidan_ned: "2026-12-25"
 forslag: "https://forslag.sveblush.shop/sedin-bygg-frolunda/?intern=1"

@@ -3,7 +3,7 @@ tags: [hubb, bransch]
 ---
 # Bransch: Verkstad och däck
 
-12 leads. Del av [[Hjärnan]].
+4 leads. Del av [[Hjärnan]].
 
 ```base
 filters:

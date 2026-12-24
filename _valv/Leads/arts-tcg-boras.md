@@ -8,7 +8,7 @@ bransch:
 typ: "webbshop-omdesign"
 kopsignal: 
 variant: 
-pris: "nya (6 990/9 990)"
+pris: "webbshop (6 990/9 990)"
 byggd: "2026-12-17"
 skickat: 
 p1: 

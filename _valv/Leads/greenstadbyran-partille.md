@@ -11,7 +11,7 @@ variant: "B"
 pris: "gamla (4 900/6 900)"
 byggd: "2026-12-16"
 skickat: "2026-12-16"
-p1: 
+p1: "2026-12-21"
 p2: 
 svar: 
 sidan_ned: "2026-12-30"

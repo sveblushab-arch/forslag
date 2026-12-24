@@ -6,7 +6,7 @@ nar: "vardagar 15:41"
 
 **När:** vardagar 15:41
 
-Bygger buffert till nästa dags utskick.
+Bygger buffert till nästa dags utskick. Nya förslagssidor är pausade till 4 jan 2027 (Elliots val 22 dec), så fram till dess loggar den bara.
 
 Del av [[Hjärnan]] · alla agenter: [[Agenter]]
 

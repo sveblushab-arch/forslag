@@ -11,8 +11,8 @@ variant: "B"
 pris: "gamla (4 900/6 900)"
 byggd: "2026-12-14"
 skickat: "2026-12-14"
-p1: 
-p2: 
+p1: "2026-12-18"
+p2: "2026-12-24"
 svar: 
 sidan_ned: "2026-12-28"
 forslag: "https://forslag.sveblush.shop/gottfridssons-borgholm/?intern=1"

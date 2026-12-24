@@ -1,10 +1,10 @@
 ---
 tags: [agent]
-nar: "måndagar 10:47"
+nar: "körs inte (24 dec)"
 ---
 # Sajtkoll och design
 
-**När:** måndagar 10:47
+**När:** körs inte. Uppgiften fanns inte bland projektets schemalagda uppgifter vid kontrollen 24 dec. Tidigare: måndagar 10:47.
 
 Skärmdumpar i mobil, länkar, kvalitetschecklistan. Ger högst 3 förslag och publicerar aldrig.
 
