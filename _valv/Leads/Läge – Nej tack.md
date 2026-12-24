@@ -1,15 +1,15 @@
 ---
 tags: [hubb, lage]
 ---
-# Läge: Mejl skickat
+# Läge: Nej tack
 
-56 leads. Agenten som flyttar leads hit: [[Utskick (Del B)]]. Del av [[Hjärnan]].
+59 leads. Agenten som flyttar leads hit: [[Inkorg]]. Del av [[Hjärnan]].
 
 ```base
 filters:
   and:
     - 'file.hasTag("lead")'
-    - 'stage == "Mejl skickat"'
+    - 'stage == "Nej tack"'
 views:
   - type: table
     name: Leads

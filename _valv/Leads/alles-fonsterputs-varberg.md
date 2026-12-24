@@ -1,6 +1,6 @@
 ---
 namn: "Alles Fönsterputs"
-stage: "Väntar"
+stage: "Nej tack"
 ort: "Varberg"
 telefon: "076-047 30 89"
 epost: "info@allesfonsterputs.com"
@@ -14,10 +14,10 @@ skickat:
 p1: 
 p2: 
 svar: 
-sidan_ned: 
-forslag: "https://forslag.sveblush.shop/alles-fonsterputs-varberg/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://allesfonsterputs.com/"
-notering: "Svag Lyft, ska inte skickas."
+notering: "Svag Lyft, ska inte skickas. | Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Alles Fönsterputs
 
-Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Väntar]]
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

@@ -1,6 +1,6 @@
 ---
 namn: "Wrandings Rörmokeri"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Bålsta"
 telefon: "08-10 12 00"
 epost: "kontakt@wrandings.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-14"
 p1: "2026-12-18"
 p2: "2026-12-24"
 svar: 
-sidan_ned: "2026-12-28"
-forslag: "https://forslag.sveblush.shop/wrandings-rormokeri-balsta/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://wrandings.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Wrandings Rörmokeri
 
-Bransch: [[Bransch – Hantverk och el]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Hantverk och el]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

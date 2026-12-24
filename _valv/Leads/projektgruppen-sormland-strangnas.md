@@ -1,6 +1,6 @@
 ---
 namn: "Projektgruppen i Sörmland"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Strängnäs"
 telefon: "0152-44 04 80"
 epost: "info@pgs-ab.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-15"
 p1: "2026-12-21"
 p2: 
 svar: 
-sidan_ned: "2026-12-29"
-forslag: "https://forslag.sveblush.shop/projektgruppen-sormland-strangnas/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://pgs-ab.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Projektgruppen i Sörmland
 
-Bransch: [[Bransch – Hantverk och el]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Hantverk och el]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

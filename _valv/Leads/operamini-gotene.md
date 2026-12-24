@@ -1,6 +1,6 @@
 ---
 namn: "Operamini"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Götene"
 telefon: "0511-142 42"
 epost: "offert@operaminisverige.se"
@@ -15,9 +15,9 @@ p1: "2026-12-15"
 p2: "2026-12-21"
 svar: 
 sidan_ned: "2026-12-25"
-forslag: "https://forslag.sveblush.shop/operamini-gotene/?intern=1"
+forslag: 
 nuvarande_sajt: "https://operaminisverige.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Operamini
 
-Bransch: [[Bransch – Hantverk och el]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Hantverk och el]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

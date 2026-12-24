@@ -1,6 +1,6 @@
 ---
 namn: "Villoeco Städ"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Märsta"
 telefon: "08-512 922 22"
 epost: "stad@villoeco.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-14"
 p1: "2026-12-18"
 p2: "2026-12-24"
 svar: 
-sidan_ned: "2026-12-28"
-forslag: "https://forslag.sveblush.shop/villoeco-marsta/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://www.villoecostad.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Villoeco Städ
 
-Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

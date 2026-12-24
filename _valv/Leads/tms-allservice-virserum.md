@@ -1,6 +1,6 @@
 ---
 namn: "TM:s Allservice"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Virserum"
 telefon: "070-063 17 37"
 epost: "info@tmsallservice.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-17"
 p1: "2026-12-21"
 p2: 
 svar: 
-sidan_ned: "2026-12-31"
-forslag: "https://forslag.sveblush.shop/tms-allservice-virserum/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://tmsallservice.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # TM:s Allservice
 
-Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

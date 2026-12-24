@@ -1,6 +1,6 @@
 ---
 namn: "A&B Kvalitet"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Åkersberga"
 telefon: "073-517 14 51"
 epost: "info@abkvalitet.se"
@@ -15,9 +15,9 @@ p1: "2026-12-15"
 p2: "2026-12-21"
 svar: 
 sidan_ned: "2026-12-25"
-forslag: "https://forslag.sveblush.shop/ab-kvalitet-akersberga/?intern=1"
+forslag: 
 nuvarande_sajt: "https://www.abkvalitet.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # A&B Kvalitet
 
-Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

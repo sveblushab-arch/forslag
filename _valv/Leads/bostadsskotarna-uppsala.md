@@ -1,6 +1,6 @@
 ---
 namn: "Bostadsskötarna"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Uppsala"
 telefon: "018-12 12 27"
 epost: "info@bostadsskotarna.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-17"
 p1: "2026-12-21"
 p2: 
 svar: 
-sidan_ned: "2026-12-31"
-forslag: "https://forslag.sveblush.shop/bostadsskotarna-uppsala/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://bostadsskotarna.se/"
-notering: "Öppnade sidan 17 dec 09:48 från Uppsala. Ring 018-12 12 27."
+notering: "Öppnade sidan 17 dec 09:48 från Uppsala. Ring 018-12 12 27. | Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Bostadsskötarna
 
-Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 
