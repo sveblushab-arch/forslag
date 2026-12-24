@@ -1,6 +1,6 @@
 ---
 namn: "B&B Städservice"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Kungens Kurva"
 telefon: "08-740 04 44"
 epost: "info@bbstadservice.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-15"
 p1: "2026-12-21"
 p2: 
 svar: 
-sidan_ned: "2026-12-29"
-forslag: "https://forslag.sveblush.shop/bb-stadservice-kungens-kurva/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://www.bbstadservice.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # B&B Städservice
 
-Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

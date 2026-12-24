@@ -3,7 +3,7 @@ tags: [hubb, bransch]
 ---
 # Bransch: Städ och flytt
 
-33 leads. Del av [[Hjärnan]].
+32 leads. Del av [[Hjärnan]].
 
 ```base
 filters:

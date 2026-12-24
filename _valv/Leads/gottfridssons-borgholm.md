@@ -1,6 +1,6 @@
 ---
 namn: "Gottfridssons Flytt & Städ"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Borgholm"
 telefon: "0485-50 25 04"
 epost: "info@gottfridssonsflytt.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-14"
 p1: "2026-12-18"
 p2: "2026-12-24"
 svar: 
-sidan_ned: "2026-12-28"
-forslag: "https://forslag.sveblush.shop/gottfridssons-borgholm/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://www.gottfridssonsflytt.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Gottfridssons Flytt & Städ
 
-Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

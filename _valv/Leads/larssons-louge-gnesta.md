@@ -1,6 +1,6 @@
 ---
 namn: "Larssons Louge"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Gnesta"
 telefon: "0158-106 00"
 epost: "info@larssonslouge.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-17"
 p1: "2026-12-21"
 p2: 
 svar: 
-sidan_ned: "2026-12-31"
-forslag: "https://forslag.sveblush.shop/larssons-louge-gnesta/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://larssonslouge.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Larssons Louge
 
-Bransch: [[Bransch – Frisör och skönhet]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Frisör och skönhet]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

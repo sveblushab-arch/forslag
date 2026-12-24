@@ -1,6 +1,6 @@
 ---
 namn: "Smidig Flytt 365"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Eskilstuna"
 telefon: "08-27 09 09"
 epost: "info@smidigflytt365.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-15"
 p1: "2026-12-21"
 p2: 
 svar: 
-sidan_ned: "2026-12-29"
-forslag: "https://forslag.sveblush.shop/smidig-flytt-365-eskilstuna/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://www.smidigflytt365.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Smidig Flytt 365
 
-Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

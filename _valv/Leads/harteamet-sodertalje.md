@@ -14,10 +14,10 @@ skickat: "2026-12-18"
 p1: 
 p2: 
 svar: 
-sidan_ned: "2027-01-01"
-forslag: "https://forslag.sveblush.shop/harteamet-sodertalje/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://harteamet.nu/"
-notering: "Mejlet studsade 18 dec (adressen finns inte). Får ringas: 08-550 615 00."
+notering: "Mejlet studsade 18 dec (adressen finns inte). Får ringas: 08-550 615 00. | Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 

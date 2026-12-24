@@ -1,6 +1,6 @@
 ---
 namn: "Adra Flytt & Städ"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Uddevalla"
 telefon: "070-969 96 07"
 epost: "info@adra-flytt.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-18"
 p1: "2026-12-22"
 p2: 
 svar: 
-sidan_ned: "2026-12-31"
-forslag: "https://forslag.sveblush.shop/adra-flytt-stad-uddevalla/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://www.adra-flytt.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Adra Flytt & Städ
 
-Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Städ och flytt]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

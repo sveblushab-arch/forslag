@@ -1,6 +1,6 @@
 ---
 namn: "El-Strandh"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Västerhaninge"
 telefon: "08-500 265 00"
 epost: "info@elstrandh.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-16"
 p1: "2026-12-21"
 p2: 
 svar: 
-sidan_ned: "2026-12-30"
-forslag: "https://forslag.sveblush.shop/el-strandh-vasterhaninge/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://elstrandh.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # El-Strandh
 
-Bransch: [[Bransch – Hantverk och el]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Hantverk och el]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 

@@ -1,6 +1,6 @@
 ---
 namn: "Marielles Hudvård"
-stage: "Mejl skickat"
+stage: "Nej tack"
 ort: "Sundsvall"
 telefon: "060-12 80 87"
 epost: "info@marielles.se"
@@ -14,10 +14,10 @@ skickat: "2026-12-18"
 p1: "2026-12-22"
 p2: 
 svar: 
-sidan_ned: "2027-01-01"
-forslag: "https://forslag.sveblush.shop/marielles-hudvard-sundsvall/?intern=1"
+sidan_ned: "2026-12-25"
+forslag: 
 nuvarande_sajt: "https://www.marielles.se/"
-notering: 
+notering: "Sidan arkiverad 25 dec (Elliot: ner med alla, inga fler förslag)."
 ringd: 
 utfall: 
 nasta_steg: 
@@ -28,7 +28,7 @@ tags: [lead]
 
 # Marielles Hudvård
 
-Bransch: [[Bransch – Frisör och skönhet]] · Läge: [[Läge – Mejl skickat]]
+Bransch: [[Bransch – Frisör och skönhet]] · Läge: [[Läge – Nej tack]]
 
 *Fälten ringd, utfall, nasta_steg och ring_igen samt Mina anteckningar är dina. Resten skrivs av agenterna.*
 
