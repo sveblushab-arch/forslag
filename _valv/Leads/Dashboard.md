@@ -9,7 +9,7 @@ cssclasses: [sb-dashboard]
 <header class="sb-head">
 <div class="sb-head-text"><div class="sb-eyebrow"><span class="sb-live"></span>SveBlush · hjärnan</div>
 <h1 class="sb-title">Dashboard</h1>
-<div class="sb-sub">Uppdaterad 23 dec 23:38 · leads ur repot, synkas hit varje morgon 07:43 · <a class="internal-link" data-href="Hjärnan" href="Hjärnan">öppna hjärnan</a></div>
+<div class="sb-sub">Uppdaterad 24 dec 10:06 · leads ur repot, synkas hit varje morgon 07:43 · <a class="internal-link" data-href="Hjärnan" href="Hjärnan">öppna hjärnan</a></div>
 </div><div class="sb-core" aria-hidden="true"><div class="sb-core-3d"><i class="r1"></i><i class="r2"></i><i class="r3"></i><b></b><em class="o1"></em><em class="o2"></em><em class="o3"></em></div></div></header>
 <div class="sb-section" style="--i:1"><span class="sb-sec-nr">01</span><span class="sb-sec-namn">Översikt</span><span class="sb-sec-rad">läget just nu</span></div>
 <section class="sb-grid sb-kpis">
@@ -18,7 +18,7 @@ cssclasses: [sb-dashboard]
 <div class="sb-card sb-kpi sb-good" style="--i:2"><div class="sb-label">Positiva svar</div><div class="sb-num" style="--to:4"></div><div class="sb-foot">1,1 % av de mejlade sa ja</div></div>
 <div class="sb-card sb-kpi sb-good" style="--i:3"><div class="sb-label">Kunder</div><div class="sb-num" style="--to:1"></div><div class="sb-foot">betalande</div></div>
 <div class="sb-card sb-kpi sb-warn" style="--i:4"><div class="sb-label">Samtal loggade</div><div class="sb-num" style="--to:0"></div><div class="sb-foot">fältet ringd i Obsidian</div></div>
-<div class="sb-card sb-kpi sb-warn" style="--i:5"><div class="sb-label">Sidor ned 7 d</div><div class="sb-num" style="--to:42"></div><div class="sb-foot">ring innan de försvinner</div></div>
+<div class="sb-card sb-kpi sb-warn" style="--i:5"><div class="sb-label">Sidor ned 7 d</div><div class="sb-num" style="--to:52"></div><div class="sb-foot">ring innan de försvinner</div></div>
 </section>
 <div class="sb-section" style="--i:2"><span class="sb-sec-nr">02</span><span class="sb-sec-namn">I dag</span><span class="sb-sec-rad">det som ger pengar närmast</span></div>
 <section class="sb-grid sb-two">
