@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Skymning Kaffebar · exempelsida från SveBlush</title>
+<meta name="claude:search" content="Exempelsida för ett påhittat kafé, Skymning Kaffebar. En kaffekopp i 3D följer med ned medan man scrollar och landar i ett mjölkstänk med bönor och isbitar. Man kan vrida koppen och prova en beställning.">
+<meta name="description" content="Exempelsida: ett påhittat kafé där kaffekoppen följer med i 3D när man scrollar.">
+<meta name="theme-color" content="#1a0f0a">
+<link rel="preload" href="f/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Gloock;src:url(f/gloock.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:300 900;src:url(f/figtree.woff2) format("woff2");font-display:swap}
+:root{--natt:#1a0f0a;--bark:#3a2216;--karamell:#b98550;--ljus:#f1e2cc;--papper:#ead7bb;--text:#2a1710;--guld:#f0c987;--r:22px}
+*{box-sizing:border-box;margin:0}
+html{background:var(--natt);-webkit-text-size-adjust:100%}
+body{font:500 17px/1.55 Figtree,system-ui,sans-serif;color:var(--ljus);background:var(--natt);overflow-x:clip}
+h1,h2,h3{font:400 1em/1.02 Gloock,Georgia,serif;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(46px,6.5vw,112px)}h2{font-size:clamp(38px,4.7vw,78px)}h3{font-size:clamp(24px,2vw,32px);line-height:1.12}
+a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
+section{position:relative}
+.bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.in{position:relative;z-index:3;width:min(1360px,100% - clamp(40px,8vw,140px));margin:auto}
+#scen{position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.knapp{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border:0;border-radius:99px;background:var(--guld);color:var(--text);font:700 17px/1 Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .18s cubic-bezier(.23,1,.32,1),background .18s;white-space:nowrap}
+.lank{display:inline-flex;align-items:center;min-height:44px;font-weight:650;text-underline-offset:6px;text-decoration-thickness:1.5px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+@media(hover:hover){.knapp:hover{background:#ffdda3}.lank:hover{text-decoration-color:currentColor}}
+.knapp:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--guld);outline-offset:4px;border-radius:8px}
+.papper :focus-visible{outline-color:#7a3d14}
+
+/* meny */
+.topp{position:fixed;z-index:9;left:0;right:0;top:0;padding:14px clamp(20px,4vw,70px);display:flex;align-items:center;gap:30px;transition:background .3s,color .3s}
+.topp.fast{background:rgba(26,15,10,.86)}
+.logga{font:400 28px/1 Gloock,serif;text-decoration:none;display:flex;align-items:center;min-height:44px}
+.topp nav{display:flex;gap:26px;margin-left:auto}.topp nav a{text-decoration:none;font-weight:600;font-size:16px;min-height:44px;display:flex;align-items:center}
+.topp .knapp{min-height:44px;padding:0 20px;font-size:15px}
+
+/* start */
+.start{height:100svh;min-height:620px}
+.start .bg img{position:absolute;inset:0;object-position:62% 100%}
+.start .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,9,5,.78),rgba(18,9,5,.35) 42%,transparent 62%),linear-gradient(180deg,rgba(18,9,5,.6),transparent 26%)}
+.start .in{height:100%;display:flex;flex-direction:column;justify-content:center;padding-bottom:9vh}
+.start h1{max-width:8.2em}
+.start p{margin-top:22px;max-width:31ch;font-size:clamp(17px,1.35vw,21px);color:#e9d6bd}
+.val{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:32px}
+.grepp{position:absolute;z-index:4;touch-action:pan-y;cursor:grab}.grepp:active{cursor:grabbing}
+
+/* rosteriet */
+.papper{background:var(--papper);color:var(--text)}
+.papper .bg{background:radial-gradient(120% 70% at 50% 40%,#f6e9d4,var(--papper) 70%)}
+.rost{padding:clamp(90px,13vh,170px) 0 clamp(120px,20vh,240px)}
+.rost .in{z-index:1}
+.rostgrid{display:grid;grid-template-columns:1fr minmax(300px,30vw) 1fr;gap:clamp(24px,3vw,56px);align-items:start}
+.bild{border-radius:var(--r);overflow:hidden;background:#cdb08a}
+.rost .v .bild{aspect-ratio:4/4.6}.rost .h{padding-top:14vh}
+.rost h2{margin-bottom:22px}.rost p{max-width:36ch}
+.rost .v h3{margin:26px 0 8px}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}.par .bild{aspect-ratio:1/1.12}
+.par figcaption{font-weight:650;margin-top:10px;line-height:1.3}.par figcaption span{display:block;font-weight:500;color:#6a4933}
+
+/* stänket */
+.stank{height:430vh}
+.scenyta{position:sticky;top:0;height:100svh;overflow:hidden}
+.scenyta .bg{background:radial-gradient(60% 55% at 50% 58%,#e0b27a 0,#c08a53 48%,#94602f 100%)}
+.ordyta{position:sticky;top:0;height:100svh;margin-top:-100svh;z-index:3;pointer-events:none}.ordyta a{pointer-events:auto}
+.scenyta svg{position:absolute;inset:0;width:100%;height:100%}
+.ord{position:absolute;z-index:3;max-width:min(8.4em,86vw);font-size:clamp(17px,1.3vw,20px);opacity:0;will-change:opacity,transform}
+.ord h2{color:#fff8ec}.ord p{margin-top:16px;color:#2b160b;font-weight:600;width:27ch}
+.ord.a{left:max(4vw,calc(50% - 680px));top:20vh;max-width:none}.ord.b{right:max(4vw,calc(50% - 680px));top:20vh;width:350px;max-width:none}
+.ord.a h2,.ord.b h2{max-width:5.2em}
+.ord.c{right:max(4vw,calc(50% - 680px));top:calc(20vh + 200px);width:350px;max-width:none}
+
+/* beställ */
+.best{padding:clamp(80px,12vh,150px) 0}
+.best .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,90px);align-items:center}
+.best .bild{aspect-ratio:4/5;position:relative}
+.best .bild img{position:absolute;inset:0;opacity:0;transition:opacity .45s}.best .bild img.pa{opacity:1}
+fieldset{border:0;padding:0;margin-top:26px}legend{font-weight:700;margin-bottom:10px;padding:0}
+.rad{display:flex;flex-wrap:wrap;gap:10px}
+.rad label{position:relative;cursor:pointer}
+.rad input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.rad span{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:99px;box-shadow:inset 0 0 0 1.5px #a98760;font-weight:650;transition:background .18s,color .18s}
+.rad span i{font-style:normal;font-weight:500;color:#6a4933;transition:color .18s}
+.rad input:checked+span{background:var(--bark);color:#fff3df;box-shadow:none}.rad input:checked+span i{color:#e2c198}
+.rad input:focus-visible+span{outline:3px solid #7a3d14;outline-offset:3px}
+.summa{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:34px;padding-top:24px;border-top:1.5px solid #c2a47d}
+.summa b{font:400 clamp(38px,3.4vw,54px)/1 Gloock,serif}.summa .knapp{background:var(--bark);color:#fff3df}
+@media(hover:hover){.summa .knapp:hover{background:#54311f}}
+.svar{margin-top:18px;padding:18px 22px;border-radius:var(--r);background:#fff6e6;font-weight:600}.svar:empty{display:none}
+
+/* hitta hit */
+.hitta{padding:clamp(80px,12vh,150px) 0 60px;overflow:hidden}
+.hitta .bg img{opacity:.42}.hitta .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--natt),rgba(26,15,10,.25) 45%,var(--natt))}
+.tva{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px);align-items:end}
+dl{display:grid;grid-template-columns:1fr auto;gap:0;font-variant-numeric:tabular-nums}
+dt,dd{padding:13px 0;border-bottom:1px solid rgba(241,226,204,.2);margin:0}dd{text-align:right;font-weight:650}
+.fot{margin-top:clamp(70px,12vh,130px);padding:26px 0 0;border-top:1px solid rgba(241,226,204,.2);display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center;font-size:16px;color:#d9c3a5}
+.fot a{color:#fff3df}
+
+@media(max-width:860px){
+  .topp{padding:10px 20px;gap:12px}.topp nav{display:none}.topp .knapp{margin-left:auto}
+  .start{min-height:600px}
+  .start .in{justify-content:flex-start;padding-top:92px}
+  .start .bg::after{background:linear-gradient(180deg,rgba(18,9,5,.86),rgba(18,9,5,.5) 45%,transparent 66%)}
+  .start p{margin-top:14px}.val{margin-top:20px;flex-wrap:nowrap;gap:20px}
+  .rost{padding:72px 0 110px}
+  .rostgrid{display:flex;flex-direction:column;gap:0;align-items:stretch}
+  .rost .h{order:0;padding:0}.rost .m{order:1;height:380px}.rost .v{order:2}.rost .par{display:none}
+  .rost .v{display:grid;grid-template-columns:44% 1fr;gap:20px;align-items:center}.rost .v .bild{aspect-ratio:4/5}.rost .v h3{margin-top:0}
+  .stank{height:380vh}
+  .ord.a,.ord.b{left:20px;right:20px;top:92px}.ord.b,.ord.c{width:auto}.ord.c{left:0;right:0;top:auto;bottom:5vh;display:flex;justify-content:center}.ord.a h2,.ord.b h2{max-width:7em}
+  .best .in,.tva{grid-template-columns:minmax(0,1fr)}
+  .best .bild{aspect-ratio:4/3}.rad span{padding:0 15px}
+}
+@media(prefers-reduced-motion:reduce){.stank{height:100svh}.best .bild img,.knapp{transition:none}.ord.b{display:none}.ord.a,.ord.c{opacity:1!important}}
+</style>
+</head>
+<body>
+<header class="topp" id="topp">
+  <a class="logga" href="#start">Skymning</a>
+  <nav aria-label="Meny"><a href="#rosteriet">Rosteriet</a><a href="#stank">Kaffet</a><a href="#hitta">Hitta hit</a></nav>
+  <a class="knapp" href="#bestall">Beställ</a>
+</header>
+<canvas id="scen" aria-hidden="true"></canvas>
+<main>
+<section class="start" id="start">
+  <div class="bg"><picture><source media="(max-width:860px)" srcset="bild/bar-m.webp"><img src="bild/bar.webp" alt="" fetchpriority="high"></picture></div>
+  <div class="in">
+    <h1>Kaffe när dagen är slut.</h1>
+    <p>Kaffebar i Gävle. Öppet till midnatt varje kväll.</p>
+    <div class="val"><a class="knapp" href="#bestall">Beställ och hämta</a><a class="lank" href="#hitta">Hitta hit</a></div>
+  </div>
+  <div class="grepp" id="grepp" role="img" aria-label="Glaskopp med latte i 3D. Dra i sidled för att vrida den."></div>
+</section>
+
+<section class="papper rost" id="rosteriet">
+  <div class="bg"></div>
+  <div class="in rostgrid">
+    <div class="v">
+      <div class="bild"><img src="bild/rost.webp" alt="Nyrostade kaffebönor hälls ur en mässingsskopa" loading="lazy"></div>
+      <div><h3>Tolv kilo i taget</h3><p>Rosten går på måndagar. Då luktar hela kvarteret.</p></div>
+    </div>
+    <div class="m" id="mitt"></div>
+    <div class="h">
+      <h2>Vi rostar själva.</h2>
+      <p>Bönorna vilar i fem dagar. Sedan maler vi dem när du beställer.</p>
+      <div class="par">
+        <figure><div class="bild"><img src="bild/cappuccino.webp" alt="Cappuccino i keramikkopp" loading="lazy"></div><figcaption>Cappuccino <span>48 kr</span></figcaption></figure>
+        <figure><div class="bild"><img src="bild/bulle.webp" alt="Kardemummabulle på fat" loading="lazy"></div><figcaption>Kardemummabulle <span>38 kr</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stank" id="stank">
+  <div class="scenyta" id="yta">
+    <div class="bg"><svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5423"/><stop offset=".3" stop-color="#f3cd8a"/><stop offset=".46" stop-color="#fff0cd"/><stop offset=".62" stop-color="#d79c50"/><stop offset="1" stop-color="#7c481c"/></linearGradient>
+        <linearGradient id="g2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c481c"/><stop offset=".4" stop-color="#e9b86e"/><stop offset=".55" stop-color="#fff0cd"/><stop offset="1" stop-color="#8a5423"/></linearGradient>
+        <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a869" stop-opacity=".75"/><stop offset="1" stop-color="#a8713a" stop-opacity="0"/></linearGradient>
+      </defs>
+      <path d="M0 640C300 520 520 760 820 690S1330 480 1600 600V1000H0Z" fill="url(#g3)"/>
+      <path d="M0 800C340 700 610 880 930 810S1400 690 1600 760V1000H0Z" fill="url(#g3)"/>
+      <path d="M300-20C390 170 250 330-20 400L-20 480C330 420 500 210 392-20Z" fill="url(#g1)"/>
+      <path d="M300-20C390 170 250 330-20 400L-20 412C268 342 402 172 316-20Z" fill="#6d3d16" opacity=".55"/>
+      <path d="M1620 470C1390 520 1290 690 1370 850S1330 1010 1270 1020H1390C1470 960 1490 900 1440 800S1480 600 1620 560Z" fill="url(#g2)"/>
+      <path d="M1620 470C1390 520 1290 690 1370 850L1384 838C1318 690 1410 540 1620 486Z" fill="#6d3d16" opacity=".5"/>
+    </svg></div>
+  </div>
+  <div class="ordyta">
+    <div class="ord a" id="orda"><h2>Mjölk från gården bredvid.</h2></div>
+    <div class="ord b" id="ordb"><h2>Eller iskallt.</h2><p>Samma bönor, bryggda över natten.</p></div>
+    <div class="ord c" id="ordc"><a class="knapp" href="#bestall">Beställ din kopp</a></div>
+  </div>
+</section>
+
+<section class="papper best" id="bestall">
+  <div class="bg"></div>
+  <div class="in">
+    <div class="bild" id="bilder"><img src="bild/cappuccino.webp" data-b="varm" class="pa" alt="" loading="lazy"><img src="bild/is.webp" data-b="is" alt="" loading="lazy"></div>
+    <form id="form">
+      <h2>Vad blir det?</h2>
+      <fieldset><legend>Kaffe</legend><div class="rad">
+        <label><input type="radio" name="dryck" value="Latte" data-p="52" data-b="varm" checked><span>Latte <i>52 kr</i></span></label>
+        <label><input type="radio" name="dryck" value="Cappuccino" data-p="48" data-b="varm"><span>Cappuccino <i>48 kr</i></span></label>
+        <label><input type="radio" name="dryck" value="Islatte" data-p="56" data-b="is"><span>Islatte <i>56 kr</i></span></label>
+      </div></fieldset>
+      <fieldset><legend>Mjölk</legend><div class="rad">
+        <label><input type="radio" name="mjolk" value="vanlig mjölk" data-p="0" checked><span>Vanlig</span></label>
+        <label><input type="radio" name="mjolk" value="laktosfri mjölk" data-p="0"><span>Laktosfri</span></label>
+        <label><input type="radio" name="mjolk" value="havremjölk" data-p="5"><span>Havre <i>+5 kr</i></span></label>
+      </div></fieldset>
+      <fieldset><legend>Till</legend><div class="rad">
+        <label><input type="checkbox" name="till" value="en kardemummabulle" data-p="38"><span>Kardemummabulle <i>+38 kr</i></span></label>
+        <label><input type="checkbox" name="till" value="extra shot" data-p="8"><span>Extra shot <i>+8 kr</i></span></label>
+      </div></fieldset>
+      <fieldset><legend>Hämtas om</legend><div class="rad">
+        <label><input type="radio" name="tid" value="10" checked><span>10 min</span></label>
+        <label><input type="radio" name="tid" value="20"><span>20 min</span></label>
+        <label><input type="radio" name="tid" value="40"><span>40 min</span></label>
+      </div></fieldset>
+      <div class="summa"><b id="summa" aria-live="polite">52 kr</b><button class="knapp" type="submit">Beställ och hämta</button></div>
+      <p class="svar" id="svar" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="hitta" id="hitta">
+  <div class="bg"><img src="bild/bar.webp" alt="" loading="lazy"></div>
+  <div class="in">
+    <div class="tva">
+      <h2>Lampan är tänd till midnatt.</h2>
+      <dl><dt>Mån till tors</dt><dd>11–24</dd><dt>Fre och lör</dt><dd>11–24</dd><dt>Söndag</dt><dd>12–24</dd><dt>Adress</dt><dd>Exempelgatan 1</dd></dl>
+    </div>
+    <div class="fot"><span>Skymning Kaffebar är ett påhittat företag. Bilderna är exempelbilder.</span><span>Sidan är byggd av <a href="https://sveblush.shop" rel="noopener">SveBlush</a></span></div>
+  </div>
+</section>
+</main>
+<script src="scen.js"></script>
+</body>
+</html>
